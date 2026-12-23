@@ -1,0 +1,99 @@
+{
+  "batch": "W4",
+  "generatedAt": "2026-12-18",
+  "universities": [
+    {
+      "name": "名古屋葵大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋葵大学",
+          "reason": "公式「履修要項・履修の手引き」ページ（https://www.nagoya-aoi.ac.jp/info/risyu.php）を取得し、令和8（2026）年度の履修要項PDF5件（生活環境学部・児童教育学部・健康科学部健康栄養学科・健康科学部看護学科・医療科学部理学療法学科、URLは同ページの risyuyoko/2026_*_yoko.pdf）を確認したが、ページ本文に時限時刻の記載はなく、PDF内の時限表も未確認。生活環境学部のPDF（2026_kankyo_yoko.pdf）は2回取得を試みたが、いずれも504 upstream timeoutで本文を取得できなかった。前回調査でも1PDFに時限時刻が見つかっていない。同ページには令和7・6・5年度のPDF一覧もあるが2026年度と同様の構成。学生ポータル案内・学則PDFのURLは当該ページから特定できず、当セッションの取得上限（12回）到達により他4学科PDF・学則等の追加取得は未実施。",
+          "candidateUrls": [
+            "https://www.nagoya-aoi.ac.jp/info/risyu.php",
+            "https://www.nagoya-aoi.ac.jp/info/risyuyoko/2026_kankyo_yoko.pdf",
+            "https://www.nagoya-aoi.ac.jp/info/risyuyoko/2026_jido_yoko.pdf",
+            "https://www.nagoya-aoi.ac.jp/info/risyuyoko/2026_kenko_eiyo_yoko.pdf",
+            "https://www.nagoya-aoi.ac.jp/info/risyuyoko/2026_kenko_kango_yoko.pdf",
+            "https://www.nagoya-aoi.ac.jp/info/risyuyoko/2026_iryo_rigaku_yoko.pdf",
+            "https://www.nagoya-aoi.ac.jp/info/",
+            "https://www.nagoya-aoi.ac.jp/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "名古屋外国語大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋外国語大学",
+          "reason": "公式「学事暦」ページ（https://www.nufs.ac.jp/campuslife/schedule/）を取得し、2026年度学事暦PDF（https://www.nufs.ac.jp/media/SchoolCalendar2026-01.pdf）を通読した。PDFには「補講は、授業日の第６講時または土曜第１講時・第２講時に実施する」等の記載があるが、各時限の開始・終了時刻（HH:MM）は記載されていない。学事暦ページからは履修要項・学生便覧・時間割PDFのURLを特定できず、在学生・学習支援ページも未取得。当セッションの取得上限（12回）到達により追加調査は未実施。",
+          "candidateUrls": [
+            "https://www.nufs.ac.jp/campuslife/schedule/",
+            "https://www.nufs.ac.jp/media/SchoolCalendar2026-01.pdf",
+            "https://www.nufs.ac.jp/learning_support/",
+            "https://www.nufs.ac.jp/campuslife/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "名古屋学芸大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋学芸大学",
+          "reason": "公式「学生生活・施設の紹介」ページ（https://www.nuas.ac.jp/profile/campuslife/）を取得したが、時限時刻の記載はなく、履修要項・学生便覧・時間割PDFへのリンクも当該ページ内には見当たらない（「事務からのお知らせ」 https://www.nuas.ac.jp/profile/office/ 、「大学の情報公開」 https://www.nuas.ac.jp/information/ へのリンクはあるが未取得）。公式サイトの構成は日進キャンパス（管理栄養学部・メディア造形学部・ヒューマンケア学部）と名城前医療キャンパス（看護学部）の2キャンパス制。当セッションの取得上限（12回）到達により教務・情報公開ページの追加取得は未実施。",
+          "candidateUrls": [
+            "https://www.nuas.ac.jp/profile/campuslife/",
+            "https://www.nuas.ac.jp/profile/office/",
+            "https://www.nuas.ac.jp/information/",
+            "https://www.nuas.ac.jp/profile/facility/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "名古屋芸術大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "東キャンパス",
+          "reason": "公式「履修ガイド」ページ（https://www.nua.ac.jp/student/course_registration_guide/）を取得し、2026年度履修ガイドの音楽領域「P.1～ カリキュラムについて他」PDF（https://www.nua.ac.jp/student/files/pdf/4670b01838451a8d2e9d190a10225e2e.pdf）を全15ページ通読したが、授業時限の開始・終了時刻の記載はなく（「クラス」「時間割表」への言及はあるが時限時刻の明記なし）、東・西キャンパス別の時限表も記載なし。履修ガイドPDF群は開設授業科目一覧が中心で、学生便覧・学則PDFへのリンクは当該ページから特定できず未取得。前回調査でも1PDFに時限なし。当セッションの取得上限（12回）到達により追加調査は未実施。",
+          "candidateUrls": [
+            "https://www.nua.ac.jp/student/course_registration_guide/",
+            "https://www.nua.ac.jp/student/files/pdf/4670b01838451a8d2e9d190a10225e2e.pdf",
+            "https://www.nua.ac.jp/student/"
+          ]
+        },
+        {
+          "campus": "西キャンパス",
+          "reason": "東キャンパスと同一の履修ガイドページ・2026年度音楽領域「カリキュラムについて他」PDFを確認したが、時限時刻の記載はなく、西キャンパス固有の時限表・キャンパス別授業時間の記載も確認できなかった。学生便覧・学則PDFは未取得。当セッションの取得上限（12回）到達により追加調査は未実施。",
+          "candidateUrls": [
+            "https://www.nua.ac.jp/student/course_registration_guide/",
+            "https://www.nua.ac.jp/student/files/pdf/4670b01838451a8d2e9d190a10225e2e.pdf",
+            "https://www.nua.ac.jp/student/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "名古屋産業大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋産業大学",
+          "reason": "公式「在学生・卒業生の方へ」ページ（https://www.nagoya-su.ac.jp/to-students/）および「教務課」ページ（https://www.nagoya-su.ac.jp/guide/educational-affairs/）を取得した。教務課ページには暴風警報・交通スト時の休講基準として「1時限目から実施」「3時限目から実施」等の記載はあるが、時限の開始・終了時刻の記載はない。同ページからリンクされる2026年度学年暦PDF（https://www.nagoya-su.ac.jp/manage/wp-content/uploads/2026/04/nsu-gakunenreki2026.pdf）は取得を試みたが504 upstream timeoutで本文未取得。カリキュラムPDF（R08-cal-bus.pdf / R08-cal-sen.pdf）、卒業・進級・修了要件PDFも未取得。シラバス・UNIVERSAL PASSPORTはログイン必須。当セッションの取得上限（12回）到達により追加取得は未実施。",
+          "candidateUrls": [
+            "https://www.nagoya-su.ac.jp/to-students/",
+            "https://www.nagoya-su.ac.jp/guide/educational-affairs/",
+            "https://www.nagoya-su.ac.jp/manage/wp-content/uploads/2026/04/nsu-gakunenreki2026.pdf",
+            "https://www.nagoya-su.ac.jp/manage/wp-content/uploads/2026/04/R08-cal-bus.pdf",
+            "https://www.nagoya-su.ac.jp/manage/wp-content/uploads/2026/04/R08-cal-sen.pdf"
+          ]
+        }
+      ]
+    }
+  ]
+}

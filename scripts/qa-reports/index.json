@@ -1,0 +1,507 @@
+{
+  "generatedAt": "2026-12-18T02:02:37.057Z",
+  "dataSnapshot": {
+    "generatedAt": "2026-12-18T01:32:12.781Z",
+    "universities": 1022,
+    "campuses": 1479,
+    "stats": {
+      "universities": 1022,
+      "campuses": 1479,
+      "byKind": {
+        "university": 780,
+        "junior_college": 242
+      },
+      "rescuedUniversities": 155,
+      "manualOverridesApplied": 71,
+      "manualOverridesAdded": 23,
+      "manualOverridesUpdated": 48,
+      "universityRenamesApplied": 3,
+      "campusNameOverridesApplied": 737,
+      "campusDropped": 57,
+      "mainCampusAssigned": 1022,
+      "regionInputs": {
+        "hokkaido-tohoku": {
+          "universities": 111,
+          "campuses": 165,
+          "stats": {
+            "input": 421,
+            "keptUniversities": 111,
+            "keptCampuses": 165,
+            "excludedOther": 220,
+            "excludedFacility": 34,
+            "excludedDuplicate": 2,
+            "excludedInvalid": 0
+          }
+        },
+        "kanto-tokyo-kanagawa": {
+          "universities": 213,
+          "campuses": 303,
+          "stats": {
+            "input": 1333,
+            "keptUniversities": 213,
+            "keptCampuses": 303,
+            "excludedOther": 306,
+            "excludedFacility": 288,
+            "excludedDuplicate": 32,
+            "excludedInvalid": 0,
+            "excludedOutOfScope": 404
+          }
+        },
+        "kanto-north-east": {
+          "universities": 112,
+          "campuses": 144,
+          "stats": {
+            "input": 1333,
+            "keptUniversities": 112,
+            "keptCampuses": 144,
+            "excludedOther": 141,
+            "excludedFacility": 116,
+            "excludedDuplicate": 3,
+            "excludedInvalid": 0,
+            "excludedOutOfScope": 929
+          }
+        },
+        "chubu": {
+          "universities": 151,
+          "campuses": 198,
+          "stats": {
+            "input": 621,
+            "keptUniversities": 151,
+            "keptCampuses": 198,
+            "excludedOther": 242,
+            "excludedFacility": 177,
+            "excludedDuplicate": 4,
+            "excludedInvalid": 0
+          }
+        },
+        "kinki-osaka-hyogo": {
+          "universities": 126,
+          "campuses": 181,
+          "stats": {
+            "input": 667,
+            "keptUniversities": 126,
+            "keptCampuses": 181,
+            "excludedOther": 171,
+            "excludedFacility": 55,
+            "excludedDuplicate": 10,
+            "excludedInvalid": 0,
+            "excludedOutOfScope": 250
+          }
+        },
+        "kinki-kyoto-others": {
+          "universities": 68,
+          "campuses": 112,
+          "stats": {
+            "input": 667,
+            "keptUniversities": 68,
+            "keptCampuses": 112,
+            "excludedOther": 65,
+            "excludedFacility": 68,
+            "excludedDuplicate": 5,
+            "excludedInvalid": 0,
+            "excludedOutOfScope": 417
+          }
+        },
+        "chugoku-shikoku": {
+          "universities": 86,
+          "campuses": 109,
+          "stats": {
+            "input": 277,
+            "keptUniversities": 86,
+            "keptCampuses": 109,
+            "excludedOther": 75,
+            "excludedFacility": 89,
+            "excludedDuplicate": 4,
+            "excludedInvalid": 0
+          }
+        },
+        "kyushu-okinawa": {
+          "universities": 97,
+          "campuses": 127,
+          "stats": {
+            "input": 395,
+            "keptUniversities": 97,
+            "keptCampuses": 127,
+            "excludedOther": 136,
+            "excludedFacility": 125,
+            "excludedDuplicate": 7,
+            "excludedInvalid": 0
+          }
+        }
+      },
+      "byRegion": {
+        "近畿": 201,
+        "中部": 175,
+        "関東": 332,
+        "中国・四国": 95,
+        "九州・沖縄": 116,
+        "北海道・東北": 103
+      },
+      "byPrefecture": {
+        "大阪府": 79,
+        "静岡県": 18,
+        "千葉県": 37,
+        "東京都": 168,
+        "広島県": 22,
+        "岡山県": 26,
+        "神奈川県": 43,
+        "群馬県": 23,
+        "福岡県": 50,
+        "香川県": 8,
+        "茨城県": 13,
+        "秋田県": 8,
+        "滋賀県": 11,
+        "埼玉県": 34,
+        "三重県": 9,
+        "愛知県": 60,
+        "愛媛県": 9,
+        "北海道": 44,
+        "兵庫県": 44,
+        "福島県": 9,
+        "栃木県": 14,
+        "山口県": 14,
+        "山形県": 3,
+        "沖縄県": 10,
+        "京都府": 41,
+        "長崎県": 12,
+        "岩手県": 8,
+        "岐阜県": 24,
+        "奈良県": 12,
+        "宮崎県": 9,
+        "宮城県": 16,
+        "富山県": 7,
+        "石川県": 16,
+        "熊本県": 11,
+        "佐賀県": 5,
+        "新潟県": 23,
+        "山梨県": 9,
+        "長野県": 11,
+        "青森県": 15,
+        "高知県": 5,
+        "和歌山県": 5,
+        "徳島県": 6,
+        "鹿児島県": 10,
+        "福井県": 7,
+        "大分県": 9,
+        "鳥取県": 2,
+        "島根県": 3
+      }
+    },
+    "nameEnMissing": 553,
+    "overrides": {
+      "universityOverrides": 71,
+      "campusNameOverrides": 737,
+      "campusDropOverrides": 57,
+      "universityNameOverrides": 3
+    }
+  },
+  "audit": [
+    {
+      "file": "audit/chubu.json",
+      "region": "中部",
+      "scope": "",
+      "universitiesAudited": 172,
+      "highConfidenceOverrides": 12,
+      "findingsTotal": 0,
+      "needsReview": null
+    },
+    {
+      "file": "audit/chugoku-shikoku.json",
+      "region": "中国・四国",
+      "scope": "",
+      "universitiesAudited": 95,
+      "highConfidenceOverrides": 20,
+      "findingsTotal": 0,
+      "needsReview": null
+    },
+    {
+      "file": "audit/hokkaido-tohoku.json",
+      "region": "北海道・東北",
+      "scope": "",
+      "universitiesAudited": 103,
+      "highConfidenceOverrides": 21,
+      "findingsTotal": 0,
+      "needsReview": null
+    },
+    {
+      "file": "audit/kansai-kyoto-others.json",
+      "region": "近畿",
+      "scope": "京都他",
+      "universitiesAudited": 71,
+      "highConfidenceOverrides": 4,
+      "findingsTotal": 0,
+      "needsReview": null
+    },
+    {
+      "file": "audit/kansai-osaka-hyogo.json",
+      "region": "近畿",
+      "scope": "大阪・兵庫",
+      "universitiesAudited": 127,
+      "highConfidenceOverrides": 13,
+      "findingsTotal": 0,
+      "needsReview": null
+    },
+    {
+      "file": "audit/kanto-north-east.json",
+      "region": "関東",
+      "scope": "北東",
+      "universitiesAudited": 136,
+      "highConfidenceOverrides": 9,
+      "findingsTotal": 0,
+      "needsReview": null
+    },
+    {
+      "file": "audit/kanto-tokyo-kanagawa.json",
+      "region": "関東",
+      "scope": "東京・神奈川",
+      "universitiesAudited": 210,
+      "highConfidenceOverrides": 20,
+      "findingsTotal": 0,
+      "needsReview": null
+    },
+    {
+      "file": "audit/kyushu-okinawa.json",
+      "region": "九州・沖縄",
+      "scope": "",
+      "universitiesAudited": 113,
+      "highConfidenceOverrides": 11,
+      "findingsTotal": 0,
+      "needsReview": null
+    }
+  ],
+  "campusNames": [
+    {
+      "file": "campus-names/campus-names-chubu.json",
+      "region": "中部",
+      "scope": "",
+      "universitiesAudited": 172,
+      "campuses": 72,
+      "needsReview": 6
+    },
+    {
+      "file": "campus-names/campus-names-chugoku-shikoku.json",
+      "region": "中国・四国",
+      "scope": "",
+      "universitiesAudited": 95,
+      "campuses": 36,
+      "needsReview": 9
+    },
+    {
+      "file": "campus-names/campus-names-hokkaido-tohoku.json",
+      "region": "北海道・東北",
+      "scope": "",
+      "universitiesAudited": 27,
+      "campuses": 42,
+      "needsReview": 11
+    },
+    {
+      "file": "campus-names/campus-names-kansai-kyoto-others.json",
+      "region": "近畿",
+      "scope": "京都他",
+      "universitiesAudited": 24,
+      "campuses": 54,
+      "needsReview": 14
+    },
+    {
+      "file": "campus-names/campus-names-kansai-osaka-hyogo.json",
+      "region": "近畿",
+      "scope": "大阪・兵庫",
+      "universitiesAudited": 32,
+      "campuses": 78,
+      "needsReview": 15
+    },
+    {
+      "file": "campus-names/campus-names-kanto-north-east.json",
+      "region": "関東",
+      "scope": "北東",
+      "universitiesAudited": 40,
+      "campuses": 62,
+      "needsReview": 8
+    },
+    {
+      "file": "campus-names/campus-names-kanto-tokyo-kanagawa.json",
+      "region": "関東",
+      "scope": "",
+      "universitiesAudited": 80,
+      "campuses": 208,
+      "needsReview": 29
+    },
+    {
+      "file": "campus-names/campus-names-kyushu-okinawa.json",
+      "region": "九州・沖縄",
+      "scope": "",
+      "universitiesAudited": 18,
+      "campuses": 29,
+      "needsReview": 14
+    }
+  ],
+  "fixes": [
+    {
+      "file": "fixes/qa-fixes-chubu.json",
+      "region": "中部",
+      "scope": "",
+      "universitiesAudited": 172,
+      "fixes": 31,
+      "actions": {
+        "add": 12,
+        "drop": 3,
+        "rename": 1,
+        "keep": 2,
+        "name_en": 13
+      },
+      "needsReview": 8
+    },
+    {
+      "file": "fixes/qa-fixes-chugoku-shikoku.json",
+      "region": "中国・四国",
+      "scope": "",
+      "universitiesAudited": 95,
+      "fixes": 42,
+      "actions": {
+        "add": 15,
+        "rename": 6,
+        "main": 2,
+        "drop": 5,
+        "keep": 8,
+        "name_en": 6
+      },
+      "needsReview": 12
+    },
+    {
+      "file": "fixes/qa-fixes-hokkaido-tohoku.json",
+      "region": "北海道・東北",
+      "scope": "",
+      "universitiesAudited": 103,
+      "fixes": 39,
+      "actions": {
+        "add": 3,
+        "rename": 2,
+        "drop": 11,
+        "keep": 3,
+        "name_en": 20
+      },
+      "needsReview": 22
+    },
+    {
+      "file": "fixes/qa-fixes-kansai-kyoto-others.json",
+      "region": "近畿",
+      "scope": "京都他",
+      "universitiesAudited": 73,
+      "fixes": 20,
+      "actions": {
+        "add": 6,
+        "name_en": 5,
+        "main": 1,
+        "drop": 3,
+        "keep": 5
+      },
+      "needsReview": 19
+    },
+    {
+      "file": "fixes/qa-fixes-kansai-osaka-hyogo.json",
+      "region": "近畿",
+      "scope": "大阪・兵庫",
+      "universitiesAudited": 125,
+      "fixes": 54,
+      "actions": {
+        "add": 12,
+        "rename": 3,
+        "main": 1,
+        "keep": 6,
+        "drop": 14,
+        "name_en": 18
+      },
+      "needsReview": 23
+    },
+    {
+      "file": "fixes/qa-fixes-kanto-north-east.json",
+      "region": "関東",
+      "scope": "北東",
+      "universitiesAudited": 136,
+      "fixes": 36,
+      "actions": {
+        "rename": 5,
+        "add": 13,
+        "drop": 7,
+        "main": 3,
+        "name_en": 5,
+        "keep": 3
+      },
+      "needsReview": 16
+    },
+    {
+      "file": "fixes/qa-fixes-kanto-tokyo-kanagawa.json",
+      "region": "関東",
+      "scope": "東京・神奈川",
+      "universitiesAudited": 208,
+      "fixes": 41,
+      "actions": {
+        "add": 14,
+        "rename": 2,
+        "drop": 14,
+        "name_en": 7,
+        "keep": 3,
+        "main": 1
+      },
+      "needsReview": 18
+    },
+    {
+      "file": "fixes/qa-fixes-kyushu-okinawa.json",
+      "region": "九州・沖縄",
+      "scope": "",
+      "universitiesAudited": 114,
+      "fixes": 36,
+      "actions": {
+        "add": 13,
+        "drop": 4,
+        "rename": 4,
+        "main": 5,
+        "name_en": 7,
+        "keep": 3
+      },
+      "needsReview": 17
+    }
+  ],
+  "research": [
+    {
+      "file": "research/research-aomori-public.json",
+      "name": "青森公立大学",
+      "name_en": "Aomori Public University",
+      "prefecture": "青森県",
+      "region": "北海道・東北",
+      "campuses": 1
+    },
+    {
+      "file": "research/research-ibaraki-health.json",
+      "name": "茨城県立医療大学",
+      "name_en": "Ibaraki Prefectural University of Health Sciences",
+      "prefecture": "茨城県",
+      "region": "関東",
+      "campuses": 1
+    },
+    {
+      "file": "research/research-sbi-graduate.json",
+      "name": "SBI大学院大学",
+      "name_en": "SBI Graduate School",
+      "prefecture": "東京都",
+      "region": "関東",
+      "campuses": 1
+    }
+  ],
+  "totals": {
+    "auditReports": 8,
+    "campusNameReports": 8,
+    "fixReports": 8,
+    "researchReports": 3,
+    "fixes": 299,
+    "actions": {
+      "add": 88,
+      "drop": 61,
+      "rename": 23,
+      "keep": 33,
+      "name_en": 81,
+      "main": 13
+    },
+    "needsReview": 135
+  }
+}

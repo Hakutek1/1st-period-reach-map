@@ -1,0 +1,2330 @@
+{
+  "updatedAt": "2026-12-23",
+  "overrides": [
+    {
+      "name": "青森公立大学",
+      "name_en": "Aomori Public University",
+      "kind": "university",
+      "prefecture": "青森県",
+      "region": "北海道・東北",
+      "website": "https://www.nebuta.ac.jp/",
+      "campuses": [
+        {
+          "name": "青森キャンパス",
+          "name_ja": "青森公立大学",
+          "address": "〒030-0196 青森県青森市大字合子沢字山崎153番地4",
+          "lat": 40.7525658,
+          "lng": 140.7723077,
+          "prefecture": "青森県",
+          "city": "青森市",
+          "website": "https://www.nebuta.ac.jp/",
+          "sourceLabel": "大学公式サイト（所在地/アクセス）／座標: OpenStreetMap（建物ポリゴン「青森公立大学」 way 654467183 の中心 / Nominatim 検索結果）",
+          "sourceUrl": "https://www.nebuta.ac.jp/university-information/facility-information/surrounding-map",
+          "checkedAt": "2026-12-17",
+          "coordinateSourceUrl": "https://www.openstreetmap.org/way/654467183"
+        }
+      ],
+      "notes": "■ 名称・英名：公式サイト日本語版トップ（https://www.nebuta.ac.jp/）の表記は「青森公立大学」、英語版（https://www.nebuta.ac.jp/en および https://www.nebuta.ac.jp/en/en-university-overview-outline/en-university-outline）の公式英語名は「Aomori Public University」。2013年4月に英語名を Aomori Public College から変更（ja.wikipedia 記載）。\n■ 所在地：公式英語版 University Outline に「153-4, Yamazaki, Goshizawa, Aomori City, Aomori Prefecture. Japan. Postal Code: 030-0196」。公式サイト全ページのフッターおよび交通アクセスページ（上記 sourceUrl）に「〒030-0196 青森市大字合子沢字山崎153番地4 / TEL:017-764-1555(代) FAX:017-764-1544」。大学ポートレート（https://portraits.niad.ac.jp/univ/outline/1112/1112.html）の本部所在地も同一（青森県青森市大字合子沢字山崎153-4）。\n■ キャンパス数：公式サイト（大学案内 > アクセス・大学施設 > キャンパスマップ／交通アクセス）および英語版 Campus Map に複数キャンパスの記載はなく、教育研究棟・図書館・講堂・体育館等が同一敷地に集約された単一キャンパス（八甲田山系モヤヒルズ山麓）。学科・研究科（経営経済学部、大学院経営経済学研究科）も同所。なお附属・関連施設として「国際芸術センター青森 (ACAC)」と「まちなかラボ（青森駅前再開発ビル「アウガ」6階）」があるが、いずれも学位を授与するキャンパスではなく教育・研究・地域連携の施設のため campuses には含めていない。\n■ キャンパス名：公式サイトはキャンパスに固有の名称（例「青森キャンパス」）を明示していない（「キャンパスマップ」とのみ表記）。スキーマの例に合わせて name を「青森キャンパス」としたが、これは公式名称ではなく慣例的な呼称。\n■ 座標の検証：\n (1) OpenStreetMap: 建物ポリゴン way 654467183 に name=青森公立大学（building=school）が付与されており、その中心（Nominatim の lat/lon）= 40.7525658, 140.7723077。bbox は 40.7510124–40.7539807 / 140.7704200–140.7732379（約330m×240m の教育研究棟・校舎群）。https://api.openstreetmap.org/api/0.6/way/654467183.json でタグを直接確認。Nominatim 逆ジオコーディングでは青森市山吹・郵便番号030-0142近辺と出力され、OSM側の地区名/郵便番号属性は公式所在地（大字合子沢字山崎、030-0196）と完全には一致しない（OSMのポリゴン属性由来のため）。\n (2) Yahoo!マップ（GeoTechnologies提供データ、施設「青森公立大学」ページ https://map.yahoo.co.jp/v3/place/L0Q9ljMgwrA/map の埋め込みデータ）= 40.7519813, 140.7715809。\n (3) ja.wikipedia「青森公立大学」記事の座標 = 北緯40度45分7.11秒 東経140度46分17.7秒 = 40.751975, 140.771583（(2)とほぼ一致）。\n → (1) と (2)(3) は約89m 離れるが、(2)(3)の点は (1) の建物ポリゴン bbox 内に収まっており、いずれもキャンパス敷地上の点。差は「建物ポリゴン中心」対「地図サービスの施設代表点（正門付近）」の違いと解釈。最寄駅（青森市営バス「青森公立大学前」バス停、JR筒井駅は直線約5.9km）ではなく大学敷地内の座標であることを確認。\n■ 不確実な点：国土地理院の住所検索API（msearch.gsi.go.jp/address-search/AddressSearch）は本セッションからは HTTP 521 で応答が得られず、同APIによる裏取りは未実施。上記の通り OSM と地図サービス系座標で 90m 程度の差があるため、代表点を厳密に1点に決める必要がある用途では ±100m 程度の誤差を想定されたい。採用値は OSM 建物ポリゴン中心（40.7525658, 140.7723077）、代替値として 40.7519813, 140.7715809（Yahoo!マップ/ja.wikipedia 系）を記録する。\n■ その他の参考：Mapion 電話帳（https://www.mapion.co.jp/phonebook/M11001/02201/ILSP0000035317_ipclm/）住所「青森県青森市大字合子沢字山崎１５３-４」、標高133m、マップコード 99 288 842*78。公式交通アクセスページでは青森駅前バス乗場から市営バス/JRバス東北「青森公立大学・モヤヒルズ行」約40分・560円「青森公立大学前」下車、自動車で青森駅から約30分・青森空港から約20分。"
+    },
+    {
+      "name": "茨城県立医療大学",
+      "name_en": "Ibaraki Prefectural University of Health Sciences",
+      "kind": "university",
+      "prefecture": "茨城県",
+      "region": "関東",
+      "website": "https://www.ipu.ac.jp/",
+      "campuses": [
+        {
+          "name": "茨城県立医療大学キャンパス（阿見町）",
+          "name_ja": "茨城県立医療大学",
+          "address": "〒300-0394 茨城県稲敷郡阿見町阿見4669-2",
+          "lat": 36.02691,
+          "lng": 140.21095,
+          "prefecture": "茨城県",
+          "city": "稲敷郡阿見町",
+          "website": "https://www.ipu.ac.jp/about/overview/page000074.html",
+          "sourceLabel": "大学公式サイト（所在地/アクセス）／座標: 国土地理院 住所検索API（AddressSearch）および OpenStreetMap（Nominatim、way 325694530）",
+          "sourceUrl": "https://www.ipu.ac.jp/about/overview/page000074.html",
+          "checkedAt": "2026-12-17",
+          "coordinateSourceUrl": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=茨城県稲敷郡阿見町阿見4669-2"
+        }
+      ],
+      "notes": "【公式確認】大学公式サイトの交通アクセスページ（https://www.ipu.ac.jp/about/overview/page000074.html、更新日2026年7月13日）に「所在地 茨城県立医療大学 〒300-0394 茨城県稲敷郡阿見町阿見4669-2」とあり、住所・郵便番号をこれで確認。英語名称は同公式サイトのフッター表記「IBARAKI PREFECTURAL UNIVERSITY OF HEALTH SCIENCES」、大学案内PDFおよびWikipedia英語版の「Ibaraki Prefectural University of Health Sciences」で一致を確認。大学ポートレート（https://portraits.niad.ac.jp/faculty/campus-facilities/1132/1132-1M25-01-01.html）でも所在地は「茨城県稲敷郡阿見町」と一致。【キャンパス構成】単一キャンパス。公式サイトには「阿見キャンパス」のような副名称の記載はなく、所在地は「茨城県立医療大学」、施設名は「キャンパス（マップ）」とのみ表記されるため、キャンパス名は「茨城県立医療大学キャンパス（阿見町）」と表記した（「阿見キャンパス」は茨城大学のものなので混同注意）。附属病院（https://www.hosp.ipu.ac.jp/ ）は同一地区の阿見町阿見4733に所在するが、学位授与のキャンパスではなく大学本体の所在地は4669-2のため、キャンパス一覧は1件のみ。【座標の検証】①国土地理院 住所検索APIで「茨城県稲敷郡阿見町阿見4669-2」→ 36.026962, 140.210724（「茨城県阿見町阿見４６６９番地」）。②同APIで「茨城県立医療大学」→ 36.02730452, 140.21000754（地名等データ）。③OpenStreetMap Nominatimで「茨城県立医療大学」→ way 325694530（amenity=school, name=茨城県立医療大学）、中心 36.0269085, 140.2109531、bbox 36.0246464–36.0292603, 140.2084420–140.2136112。本レポートの座標はOSMのキャンパス外形（way 325694530）の中心点 36.02691, 140.21095 を採用し、国土地理院の2点（いずれも同bbox内）と約50〜100mの差で一致することを確認した。最寄駅（土浦・荒川沖）ではなく、キャンパス敷地内の点であることを確認済み。【不確実な点・補足】Wikipedia日本語版のInfobox座標 36.0266222, 140.208361 は北緯/東経がやや西寄りで敷地外縁付近の値のため採用しなかった。OSMのwayは敷地を囲む外形ではなく学校用地ポリゴンだが、年1回程度の更新で、公式住所・国土地理院地点と整合する。より正確な建物代表点が必要な場合は国土地理院 地点情報（36.0273, 140.2100）を使用するのが望ましい。座標精度はおおよそ数十m程度。"
+    },
+    {
+      "name": "SBI大学院大学",
+      "name_en": "SBI Graduate School",
+      "kind": "university",
+      "prefecture": "東京都",
+      "region": "関東",
+      "website": "https://www.sbi-u.ac.jp/",
+      "campuses": [
+        {
+          "name": "東京キャンパス",
+          "name_ja": "SBI大学院大学",
+          "address": "〒106-6021 東京都港区六本木1-6-1 泉ガーデンタワー21階",
+          "lat": 35.6645172,
+          "lng": 139.7396659,
+          "prefecture": "東京都",
+          "city": "港区",
+          "website": "https://www.sbi-u.ac.jp/access",
+          "sourceLabel": "大学公式サイト（所在地/アクセス）／座標: 国土地理院 住所検索API（AddressSearch）＋ OpenStreetMap（建物ポリゴン「泉ガーデンタワー」way 148788622 の重心 / Nominatim）",
+          "sourceUrl": "https://www.sbi-u.ac.jp/access",
+          "checkedAt": "2026-12-17",
+          "coordinateSourceUrl": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=東京都港区六本木1-6-1"
+        }
+      ],
+      "notes": "■ 名称・英名：公式日本語サイトの表記は「SBI大学院大学」（https://www.sbi-u.ac.jp/ ）。公式英語ページ「About SBI Graduate School」（https://www.sbi-u.ac.jp/sbiuniv_eng ）に「Name | SBI Graduate School」「Established by | Educational Corporation of SBI Graduate School」とあり、name_en は公式英語名「SBI Graduate School」を採用（Wikidata Q7388954 の英語ラベル、ja.wikipedia の英語名表記も同一）。専門職大学院（通信教育）で、研究科は経営管理研究科 アントレプレナー専攻、学位は経営管理修士（専門職）（MBA）。\n■ 所在地・現在のキャンパス：公式アクセスページ（https://www.sbi-u.ac.jp/access ）に「〒106-6021 東京都港区六本木1-6-1 泉ガーデンタワー21階／東京メトロ南北線「六本木一丁目」駅直結…」。公式「大学院の概要」（https://www.sbi-u.ac.jp/outline ）の住所も同一。公式英語ページの住所も「Izumi Garden Tower 21F, 1-6-1 Roppongi, Minato-ku, Tokyo, 106-6021, JAPAN」。文部科学省 学校コード検索（https://edu-data.jp/school/56765 、令和8年5月1日時点）でも「ＳＢＩ大学院大学」は本校・東京都・〒106-6021 東京都港区六本木１－６－１ 泉ガーデンタワー２１階（学校コード F113310104081）。文科省「全国大学一覧」を基にした statresearch.jp（https://statresearch.jp/school/university/private_F113310104081.html ）の学部・研究科所在地もキャンパス1件（キャンパス名「－」、所在地 東京都港区六本木1-6-1、設置者 学校法人ＳＢＩ大学）。\n■ キャンパス数・実キャンパスの有無：現在の学位授与キャンパスは六本木の1拠点のみ。公式英語ページは「SBI Graduate School has a campus in Tokyo as well as an interactive learning hub…」「Face-to-face classes are mainly held in seminar rooms at SBI Holdings…」と記し、通信制（オンライン）中心ながら対面授業・イベント用の実キャンパスが現存する。公式ブログ 2021-03-24「新キャンパスのご紹介」（https://www.sbi-u.ac.jp/back-number/34813 ）は「4月よりキャンパスが移転…六本木一丁目 泉ガーデンタワー21階」「教室も…」と説明。2026-12-17 開催の公式イベント「次世代金融システムセミナー」（https://www.sbi-u.ac.jp/event/next-gen-finance ）の現地会場も「東京都港区六本木1-6-1 泉ガーデンタワー22階 大会議室C」で、同ビル内での現地開催を明記（キャンパス事務局は21階）。サテライトキャンパス・他都市キャンパスは公式サイト・文科省データともに確認できず。\n■ 沿革・「横浜キャンパス」：公式「概要」の沿革は「2008年4月 SBI大学院大学 開校（神奈川県・横浜）」「2016年4月 キャンパス移転（東京都・丸の内）」「2021年4月 キャンパス移転（東京都・六本木）」。現行の「横浜キャンパス」は存在しない。旧横浜キャンパスは Wayback Machine の公式アクセスページ 2015-03-31 版（http://web.archive.org/web/20150331155630/http://www.sbi-u.ac.jp/access ）に「SBI大学院大学事務局（横浜・関内） 〒231-0011 神奈川県横浜市中区太田町2-23 横浜メディアビジネスセンター6F」とあり、ja.wikipedia「太田町 (横浜市)」の横浜メディア・ビジネスセンター入居者記載とも整合（ただし旧所在地は公式沿革に住所の記載がなく、アーカイブ・第三者情報による）。旧丸の内キャンパスは 2017-11-06 版の公式アクセスページ（http://web.archive.org/web/20171106012239/http://www.sbi-u.ac.jp/access ）に「SBI大学院大学 東京キャンパス 〒100-6209 東京都千代田区丸の内1-11-1 パシフィックセンチュリープレイス丸の内9階」とあり、当時から呼称は「東京キャンパス」。検索エンジンのスニペットには現在も旧丸の内住所やゼンリン its-mo の古い「SBI大学院大学 (みなとみらい)」データが残るが、いずれも現行所在地ではない。\n■ キャンパス名：公式アクセスページ自体は固有の見出しを「アクセス」としているが、公式ブログ・イベント案内は「SBI大学院大学 東京キャンパス」と表記（例 https://www.sbi-u.ac.jp/back-number/54070 、2017年当時の公式アクセスページの見出しも「SBI大学院大学 東京キャンパス」）。これに基づき name を「東京キャンパス」とした（「六本木キャンパス」という公式呼称は確認できず）。name_ja は大学名「SBI大学院大学」。キャンパスは泉ガーデンタワー21階で、イベント時は同ビル22階の会議室を使用することがある。建物は SBIホールディングス本社等が入る泉ガーデンタワー（地上43階・2002年竣工・Wikidata Q3275660）。\n■ 座標の検証（採用値 lat=35.6645172, lng=139.7396659）：\n ① OpenStreetMap：建物ポリゴン way 148788622（building=office、name=泉ガーデンタワー、name:en=Izumi Garden Tower、building:levels=43、height=201、wikidata=Q3275660）。27頂点から算出した図形重心が 35.6645172, 139.7396659（bbox 35.6639686–35.6649638 / 139.7391175–139.7399208）。Nominatim 検索「泉ガーデンタワー」の way 中心は 35.6645054, 139.7395009（表示住所 Roppongi 1, Minato, Tokyo, 106-0032）。本レポートは建物重心を採用。 https://www.openstreetmap.org/way/148788622\n ② 国土地理院 住所検索API（AddressSearch）：「東京都港区六本木1-6-1」→ 35.664543, 139.739487（タイトル「東京都港区六本木一丁目６番」、街区単位）。「東京都港区六本木1丁目6番1号」でも同一値。採用値との差は約17mで、OSM建物ポリゴンのbbox内。\n ③ 泉ガーデン公式アクセスページ（https://izumigarden.jp/access/ ）の「googlemapで見る」リンクは https://maps.google.com/?q=35.6646308,139.7394723 （建物入口付近）。採用値と約20m。\n ④ Wikidata Q3275660（泉ガーデンタワー）の座標は 35.66467, 139.73938（建物西側、bbox内）。\n ⑤ 最寄駅でないこと：六本木一丁目駅の OSM ノード（node 6227812514）は 35.6649728, 139.7388490 で、採用地点は北西約90mのビル内。公式アクセスページは「六本木一丁目駅直結」とする。\n → 採用座標は最寄駅ではなく、大学が21階に入居する泉ガーデンタワー建物の位置。OSM・国土地理院・ビル公式地図リンク・Wikidata が半径約25m以内で一致。\n■ 旧座標に関する注意：ja.wikipedia「SBI大学院大学」および Wikidata Q7388954 の P625 は 35.6780556, 139.7668861 だが、OSM の Pacific Century Place Marunouchi（way 95274368、35.6779792, 139.7669386、千代田区丸の内1）とほぼ一致し、2016–2021年の旧丸の内キャンパス（パシフィックセンチュリープレイス丸の内9階）を示したものと判断。現行の六本木とは約4km離れており採用しなかった。\n■ 不確実な点：キャンパス名「東京キャンパス」は公式アクセスページの見出しではなく、公式ブログ・イベント案内および旧公式ページの呼称。座標は建物（泉ガーデンタワー）の代表点で、21階の区画そのものの点ではない（同一ビル内のため実用上問題なし）。国土地理院の住所検索は街区（六本木一丁目6番）レベルで、番地・号までの精度ではない。旧横浜キャンパスの住所・階数は公式沿革には記載がなく、Wayback Machine の旧公式ページと ja.wikipedia 太田町記事による補足情報。"
+    },
+    {
+      "name": "名城大学",
+      "name_en": "Meijo University",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "region": "中部",
+      "website": "https://www.meijo-u.ac.jp/",
+      "campuses": [
+        {
+          "name": "ナゴヤドーム前キャンパス",
+          "name_ja": "名城大学ナゴヤドーム前キャンパス",
+          "address": "〒461-8534 名古屋市東区矢田南4-102-9",
+          "lat": 35.1888777,
+          "lng": 136.9440037,
+          "prefecture": "愛知県",
+          "city": "名古屋市",
+          "website": "https://www.meijo-u.ac.jp/about/campus/dome.html",
+          "sourceLabel": "名城大学 公式サイト ナゴヤドーム前キャンパス／座標: 公式ページ内Googleマップリンク",
+          "sourceUrl": "https://www.meijo-u.ac.jp/about/campus/dome.html",
+          "coordinateSourceLabel": "Googleマップ（公式ページ内リンク）",
+          "coordinateSourceUrl": "https://goo.gl/maps/RDQdKUSEj3y",
+          "checkedAt": "2026-12-17"
+        }
+      ],
+      "notes": "名城大学公式サイトのキャンパス・施設紹介「ナゴヤドーム前キャンパス」で確認。住所は名古屋市東区矢田南4-102-9。座標は同ページ内Googleマップリンク（35.1888777, 136.9440037）を採用し、Navitime（35.188851, 136.943445）とも約50m以内で一致。"
+    },
+    {
+      "name": "名古屋造形大学",
+      "name_en": "Nagoya Zokei University",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "region": "中部",
+      "campuses": [
+        {
+          "name": "名城公園キャンパス",
+          "name_ja": "名城公園キャンパス",
+          "lat": 35.1905,
+          "lng": 136.9057,
+          "prefecture": "愛知県",
+          "city": "",
+          "website": "https://www.nzu.ac.jp/about/access/index.html",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 1054636757,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト 交通アクセス（Googleマップ埋め込み）",
+          "sourceUrl": "https://www.nzu.ac.jp/about/access/index.html",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒462-8545 愛知県名古屋市北区名城2丁目4番1"
+        }
+      ]
+    },
+    {
+      "name": "福井医療大学",
+      "name_en": "Fukui Health Science University",
+      "kind": "university",
+      "prefecture": "福井県",
+      "region": "中部",
+      "campuses": [
+        {
+          "name": "福井医療大学",
+          "name_ja": "福井医療大学",
+          "lat": 36.1299617,
+          "lng": 136.1657893,
+          "prefecture": "福井県",
+          "city": "",
+          "website": "https://www.fukui-hsu.ac.jp/about/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 1503768522,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト 大学概要（アクセス）＋座標: OpenStreetMap way/1503768522",
+          "sourceUrl": "https://www.fukui-hsu.ac.jp/about/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒910-3190 福井県福井市江上町55-13-1"
+        }
+      ]
+    },
+    {
+      "name": "長岡崇徳大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "新潟県",
+      "region": "中部",
+      "campuses": [
+        {
+          "name": "長岡崇徳大学",
+          "name_ja": "長岡崇徳大学",
+          "lat": 37.4236342,
+          "lng": 138.7708811,
+          "prefecture": "新潟県",
+          "city": "",
+          "website": "https://sutoku-u.ac.jp/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト 交通アクセス（Googleマップ埋め込み）",
+          "sourceUrl": "https://sutoku-u.ac.jp/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒940-2135 新潟県長岡市深沢町2278番地8"
+        }
+      ]
+    },
+    {
+      "name": "名古屋葵大学短期大学部",
+      "name_en": "",
+      "kind": "junior_college",
+      "prefecture": "岐阜県",
+      "region": "中部",
+      "campuses": [
+        {
+          "name": "名古屋葵大学短期大学部",
+          "name_ja": "名古屋葵大学短期大学部",
+          "lat": 35.1316285,
+          "lng": 136.9379088,
+          "prefecture": "岐阜県",
+          "city": "",
+          "website": "https://www.nagoya-aoi.ac.jp/about/campus.php",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト 施設・キャンパス（汐路学舎）＋座標: 親大学（名古屋葵大学）レコードと同一敷地",
+          "sourceUrl": "https://www.nagoya-aoi.ac.jp/about/campus.php",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒467-8610 名古屋市瑞穂区汐路町3-40（汐路学舎）"
+        }
+      ]
+    },
+    {
+      "name": "福井大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "福井県",
+      "region": "中部",
+      "campuses": [
+        {
+          "name": "松岡キャンパス",
+          "name_ja": "松岡キャンパス",
+          "lat": 36.1093306,
+          "lng": 136.2934207,
+          "prefecture": "福井県",
+          "city": "",
+          "website": "https://www.u-fukui.ac.jp/cont_about/data/campus/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 353250509,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト キャンパスマップ＋座標: OpenStreetMap way/353250509「福井大学（医学部）」",
+          "sourceUrl": "https://www.u-fukui.ac.jp/cont_about/data/campus/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒910-1193 福井県吉田郡永平寺町松岡下合月23号3番地"
+        }
+      ]
+    },
+    {
+      "name": "信州大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "長野県",
+      "region": "中部",
+      "campuses": [
+        {
+          "name": "上田キャンパス",
+          "name_ja": "上田キャンパス",
+          "lat": 36.3916937,
+          "lng": 138.2629941,
+          "prefecture": "長野県",
+          "city": "",
+          "website": "https://www.shinshu-u.ac.jp/guidance/guide/ueda/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 387787203,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト キャンパス案内（上田キャンパス所在地）＋座標: OpenStreetMap way/387787203「信州大学 繊維学部」",
+          "sourceUrl": "https://www.shinshu-u.ac.jp/guidance/guide/ueda/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒386-8567 長野県上田市常田3-15-1"
+        },
+        {
+          "name": "長野（教育）キャンパス",
+          "name_ja": "長野（教育）キャンパス",
+          "lat": 36.6573838,
+          "lng": 138.1812026,
+          "prefecture": "長野県",
+          "city": "",
+          "website": "https://www.shinshu-u.ac.jp/guidance/guide/nagano_education/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 306461018,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト キャンパス案内（長野（教育）キャンパス所在地）＋座標: OpenStreetMap way/306461018「信州大学教育学部」",
+          "sourceUrl": "https://www.shinshu-u.ac.jp/guidance/guide/nagano_education/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒380-8544 長野県長野市西長野6のロ"
+        },
+        {
+          "name": "長野（工学）キャンパス",
+          "name_ja": "長野（工学）キャンパス",
+          "lat": 36.6302645,
+          "lng": 138.1891036,
+          "prefecture": "長野県",
+          "city": "",
+          "website": "https://www.shinshu-u.ac.jp/guidance/guide/nagano_technology/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 141490488,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト キャンパス案内（長野（工学）キャンパス所在地）＋座標: OpenStreetMap way/141490488「信州大学（工学部）」",
+          "sourceUrl": "https://www.shinshu-u.ac.jp/guidance/guide/nagano_technology/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒380-8553 長野県長野市若里4-17-1"
+        },
+        {
+          "name": "伊那キャンパス",
+          "name_ja": "伊那キャンパス",
+          "lat": 35.8649184,
+          "lng": 137.9361032,
+          "prefecture": "長野県",
+          "city": "",
+          "website": "https://www.shinshu-u.ac.jp/guidance/guide/ina/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 476599316,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト キャンパス案内（伊那キャンパス所在地）＋座標: OpenStreetMap way/476599316「信州大学 農学部」",
+          "sourceUrl": "https://www.shinshu-u.ac.jp/guidance/guide/ina/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒399-4598 長野県上伊那郡南箕輪村8304"
+        }
+      ]
+    },
+    {
+      "name": "東海学園大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "region": "中部",
+      "campuses": [
+        {
+          "name": "三好キャンパス",
+          "name_ja": "三好キャンパス",
+          "lat": 35.1260448,
+          "lng": 137.1016933,
+          "prefecture": "愛知県",
+          "city": "",
+          "website": "https://www.tokaigakuen-u.ac.jp/about_us/access/",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 1423987995,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト 交通アクセス（Googleマップ埋め込み／所在地）＋OSM node/1423987995",
+          "sourceUrl": "https://www.tokaigakuen-u.ac.jp/about_us/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒470-0207 愛知県みよし市福谷町西ノ洞21番地233"
+        }
+      ]
+    },
+    {
+      "name": "名古屋市立大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "",
+      "region": "",
+      "campuses": [
+        {
+          "name": "北千種キャンパス",
+          "name_ja": "北千種キャンパス",
+          "lat": 35.181363,
+          "lng": 136.9477605,
+          "prefecture": "",
+          "city": "",
+          "website": "https://www.nagoya-cu.ac.jp/campus-map/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 340287804,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト キャンパスマップ＋座標: OpenStreetMap way/340287804「名古屋市立大学（芸術工学部）」",
+          "sourceUrl": "https://www.nagoya-cu.ac.jp/campus-map/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒464-0083 名古屋市千種区北千種2-1-10"
+        }
+      ]
+    },
+    {
+      "name": "名古屋大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "",
+      "region": "",
+      "campuses": [
+        {
+          "name": "大幸キャンパス",
+          "name_ja": "大幸キャンパス",
+          "lat": 35.189252,
+          "lng": 136.950361,
+          "prefecture": "",
+          "city": "",
+          "website": "https://www.nagoya-u.ac.jp/contact/directions.html",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 1423950195,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト 交通アクセス＋座標: OpenStreetMap node/1423950195「名古屋大学（医学部保健学科）」",
+          "sourceUrl": "https://www.nagoya-u.ac.jp/contact/directions.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒461-8673 名古屋市東区大幸南1の1の20"
+        }
+      ]
+    },
+    {
+      "name": "島根大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "島根県",
+      "region": "中国・四国",
+      "campuses": [
+        {
+          "name": "出雲キャンパス",
+          "name_ja": "出雲キャンパス",
+          "lat": 35.34769,
+          "lng": 132.754923,
+          "prefecture": "島根県",
+          "city": "",
+          "website": "https://www.shimane-u.ac.jp/access/",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 1423611458,
+          "amenity": "",
+          "sourceLabel": "島根大学 交通アクセス",
+          "sourceUrl": "https://www.shimane-u.ac.jp/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "島根県出雲市塩冶町89-1"
+        }
+      ]
+    },
+    {
+      "name": "島根県立大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "島根県",
+      "region": "中国・四国",
+      "campuses": [
+        {
+          "name": "浜田キャンパス",
+          "name_ja": "浜田キャンパス",
+          "lat": 34.8852099,
+          "lng": 132.0765491,
+          "prefecture": "島根県",
+          "city": "",
+          "website": "https://www.u-shimane.ac.jp/campus/hamada/utilities_hamada/access.html",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 1423611743,
+          "amenity": "",
+          "sourceLabel": "島根県立大学 交通アクセス／浜田キャンパス交通アクセス",
+          "sourceUrl": "https://www.u-shimane.ac.jp/campus/hamada/utilities_hamada/access.html",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "島根県浜田市野原町2433-2"
+        }
+      ]
+    },
+    {
+      "name": "鳥取大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "鳥取県",
+      "region": "中国・四国",
+      "campuses": [
+        {
+          "name": "米子キャンパス",
+          "name_ja": "米子キャンパス",
+          "lat": 35.4308337,
+          "lng": 133.3261101,
+          "prefecture": "鳥取県",
+          "city": "",
+          "website": "https://www.tottori-u.ac.jp/access/map/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 1121012202,
+          "amenity": "",
+          "sourceLabel": "鳥取大学 交通アクセス・キャンパスマップ",
+          "sourceUrl": "https://www.tottori-u.ac.jp/access/map/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "鳥取県米子市西町86番地"
+        }
+      ]
+    },
+    {
+      "name": "愛媛大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "",
+      "region": "",
+      "campuses": [
+        {
+          "name": "樽味キャンパス",
+          "name_ja": "樽味キャンパス",
+          "lat": 33.8384135,
+          "lng": 132.7933982,
+          "prefecture": "",
+          "city": "",
+          "website": "https://www.ehime-u.ac.jp/about/access/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 353011758,
+          "amenity": "",
+          "sourceLabel": "愛媛大学 アクセス（樽味地区）",
+          "sourceUrl": "https://www.ehime-u.ac.jp/about/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false
+        },
+        {
+          "name": "重信キャンパス",
+          "name_ja": "重信キャンパス",
+          "lat": 33.8014749,
+          "lng": 132.8794779,
+          "prefecture": "",
+          "city": "",
+          "website": "https://www.ehime-u.ac.jp/about/access/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 353011757,
+          "amenity": "",
+          "sourceLabel": "愛媛大学 アクセス（重信地区）",
+          "sourceUrl": "https://www.ehime-u.ac.jp/about/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false
+        }
+      ]
+    },
+    {
+      "name": "香川大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "香川県",
+      "region": "中国・四国",
+      "campuses": [
+        {
+          "name": "林町キャンパス",
+          "name_ja": "林町キャンパス",
+          "lat": 34.2926711,
+          "lng": 134.0631607,
+          "prefecture": "香川県",
+          "city": "",
+          "website": "https://www.kagawa-u.ac.jp/access/hayashi/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 412923848,
+          "amenity": "",
+          "sourceLabel": "香川大学 アクセス・学内マップ（林町キャンパス）",
+          "sourceUrl": "https://www.kagawa-u.ac.jp/access/hayashi/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "香川県高松市林町2217-20"
+        },
+        {
+          "name": "三木町医学部キャンパス",
+          "name_ja": "三木町医学部キャンパス",
+          "lat": 34.294026,
+          "lng": 134.123828,
+          "prefecture": "香川県",
+          "city": "",
+          "website": "https://www.kagawa-u.ac.jp/access/miki_m/",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 1423745058,
+          "amenity": "",
+          "sourceLabel": "香川大学 アクセス・学内マップ（三木町医学部キャンパス）",
+          "sourceUrl": "https://www.kagawa-u.ac.jp/access/miki_m/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "香川県木田郡三木町池戸1750-1"
+        },
+        {
+          "name": "三木町農学部キャンパス",
+          "name_ja": "三木町農学部キャンパス",
+          "lat": 34.275668,
+          "lng": 134.125078,
+          "prefecture": "香川県",
+          "city": "",
+          "website": "https://www.kagawa-u.ac.jp/access/miki_a/",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 1423745088,
+          "amenity": "",
+          "sourceLabel": "香川大学 アクセス・学内マップ（三木町農学部キャンパス）",
+          "sourceUrl": "https://www.kagawa-u.ac.jp/access/miki_a/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "香川県木田郡三木町池戸2393"
+        }
+      ]
+    },
+    {
+      "name": "広島国際大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "campuses": [
+        {
+          "name": "呉キャンパス",
+          "name_ja": "呉キャンパス",
+          "lat": 34.237713,
+          "lng": 132.6167832,
+          "prefecture": "広島県",
+          "city": "",
+          "website": "https://www.hirokoku-u.ac.jp/access/kure.html",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 1423635529,
+          "amenity": "",
+          "sourceLabel": "広島国際大学 交通アクセス（呉キャンパス）",
+          "sourceUrl": "https://www.hirokoku-u.ac.jp/access/kure.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "広島県呉市広古新開5-1-1"
+        }
+      ]
+    },
+    {
+      "name": "高知県立大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "高知県",
+      "region": "中国・四国",
+      "campuses": [
+        {
+          "name": "永国寺キャンパス",
+          "name_ja": "永国寺キャンパス",
+          "lat": 33.563727,
+          "lng": 133.534426,
+          "prefecture": "高知県",
+          "city": "",
+          "website": "https://www.u-kochi.ac.jp/soshiki/1/access-eikokuji.html",
+          "wikidata": "",
+          "osm_type": "relation",
+          "osm_id": 9433683,
+          "amenity": "",
+          "sourceLabel": "高知県立大学 永国寺キャンパスへの交通アクセス",
+          "sourceUrl": "https://www.u-kochi.ac.jp/soshiki/1/access-eikokuji.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "高知県高知市永国寺町2番22号"
+        }
+      ]
+    },
+    {
+      "name": "山口大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "",
+      "region": "",
+      "campuses": [
+        {
+          "name": "常盤キャンパス",
+          "name_ja": "常盤キャンパス",
+          "lat": 33.9565773,
+          "lng": 131.2721616,
+          "prefecture": "",
+          "city": "",
+          "website": "https://www.yamaguchi-u.ac.jp/info/campus_map/traffic_access/index.html",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 287208629,
+          "amenity": "",
+          "sourceLabel": "山口大学 交通アクセス",
+          "sourceUrl": "https://www.yamaguchi-u.ac.jp/info/campus_map/traffic_access/index.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false
+        }
+      ]
+    },
+    {
+      "name": "県立広島大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "campuses": [
+        {
+          "name": "庄原キャンパス",
+          "name_ja": "庄原キャンパス",
+          "lat": 34.825064,
+          "lng": 132.976797,
+          "prefecture": "広島県",
+          "city": "",
+          "website": "https://www.pu-hiroshima.ac.jp/soshiki/47/access.html",
+          "wikidata": "",
+          "osm_type": "relation",
+          "osm_id": 14514787,
+          "amenity": "",
+          "sourceLabel": "県立広島大学 アクセス（庄原キャンパス）",
+          "sourceUrl": "https://www.pu-hiroshima.ac.jp/soshiki/47/access.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "広島県庄原市七塚町5562番地"
+        }
+      ]
+    },
+    {
+      "name": "島根県立大学短期大学部",
+      "name_en": "",
+      "kind": "junior_college",
+      "prefecture": "島根県",
+      "region": "中国・四国",
+      "campuses": [
+        {
+          "name": "松江キャンパス",
+          "name_ja": "松江キャンパス",
+          "lat": 35.4387204,
+          "lng": 133.0600582,
+          "prefecture": "島根県",
+          "city": "",
+          "website": "https://www.u-shimane.ac.jp/access/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 565467445,
+          "amenity": "",
+          "sourceLabel": "島根県立大学 交通アクセス（松江キャンパス）",
+          "sourceUrl": "https://www.u-shimane.ac.jp/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "島根県松江市浜乃木7-24-2"
+        }
+      ]
+    },
+    {
+      "name": "高松短期大学",
+      "name_en": "",
+      "kind": "junior_college",
+      "prefecture": "香川県",
+      "region": "中国・四国",
+      "campuses": [
+        {
+          "name": "高松短期大学",
+          "name_ja": "高松短期大学",
+          "lat": 34.329687,
+          "lng": 134.088135,
+          "prefecture": "香川県",
+          "city": "",
+          "website": "https://www.takamatsu-u.ac.jp/access/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 408124314,
+          "amenity": "",
+          "sourceLabel": "高松大学・高松短期大学 交通アクセス",
+          "sourceUrl": "https://www.takamatsu-u.ac.jp/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "くらしき作陽大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "campuses": [
+        {
+          "name": "くらしき作陽大学",
+          "name_ja": "くらしき作陽大学",
+          "lat": 34.5755776,
+          "lng": 133.6780493,
+          "prefecture": "岡山県",
+          "city": "",
+          "website": "https://www.ksu.ac.jp/about/access",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 568052132,
+          "amenity": "",
+          "sourceLabel": "くらしき作陽大学 作陽短期大学 アクセス",
+          "sourceUrl": "https://www.ksu.ac.jp/about/access",
+          "checkedAt": "2026-12-17",
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "札幌市立大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "北海道",
+      "region": "北海道・東北",
+      "campuses": [
+        {
+          "name": "桑園キャンパス",
+          "name_ja": "桑園キャンパス",
+          "lat": 43.0704791,
+          "lng": 141.3358037,
+          "prefecture": "北海道",
+          "city": "",
+          "website": "https://www.scu.ac.jp/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "札幌市立大学 公式「各施設の交通アクセス」（桑園キャンパス：看護学部・看護学専攻科・看護学研究科。同ページのGoogleマップ経路リンクの目的地座標で検証）",
+          "sourceUrl": "https://www.scu.ac.jp/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒060-0011 北海道札幌市中央区北11条西13丁目"
+        },
+        {
+          "name": "サテライトキャンパス",
+          "name_ja": "サテライトキャンパス",
+          "lat": 43.0660813,
+          "lng": 141.3481479,
+          "prefecture": "北海道",
+          "city": "",
+          "website": "https://www.scu.ac.jp/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "札幌市立大学 公式「各施設の交通アクセス」（サテライトキャンパス。同ページのGoogleマップ経路リンクの目的地座標で検証）",
+          "sourceUrl": "https://www.scu.ac.jp/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒060-0004 北海道札幌市中央区北4条西5丁目 アスティ45 12階"
+        }
+      ]
+    },
+    {
+      "name": "北海道大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "北海道",
+      "region": "北海道・東北",
+      "campuses": [
+        {
+          "name": "函館キャンパス",
+          "name_ja": "函館キャンパス",
+          "lat": 41.8095732,
+          "lng": 140.7180539,
+          "prefecture": "北海道",
+          "city": "",
+          "website": "https://www2.fish.hokudai.ac.jp/department-graduate-school/access.html",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "北海道大学 大学院水産科学研究院・大学院水産科学院・水産学部 公式アクセスページ（函館キャンパス）。同ページの「Googlemapで見る」リンク（goo.gl/maps/BCptiGoeqg12→Google Maps place座標 41.8095732,140.7180539）で検証",
+          "sourceUrl": "https://www2.fish.hokudai.ac.jp/department-graduate-school/access.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒041-8611 北海道函館市港町3-1-1"
+        }
+      ]
+    },
+    {
+      "name": "京都文教大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "campuses": [
+        {
+          "name": "京都文教大学",
+          "name_ja": "京都文教大学",
+          "lat": 34.9144883,
+          "lng": 135.7841734,
+          "prefecture": "京都府",
+          "city": "",
+          "website": "https://www.kbu.ac.jp/kbu/intro/acess.html",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "京都文教大学 公式サイト「大学の紹介 > アクセス」（フッター所在地・Googleマップ埋込）",
+          "sourceUrl": "https://www.kbu.ac.jp/kbu/intro/acess.html",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒611-0041 京都府宇治市槇島町千足80"
+        }
+      ]
+    },
+    {
+      "name": "京都看護大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "campuses": [
+        {
+          "name": "京都看護大学",
+          "name_ja": "京都看護大学",
+          "lat": 34.9972775,
+          "lng": 135.7317967,
+          "prefecture": "京都府",
+          "city": "",
+          "website": "https://www.kyotokango.ac.jp/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "京都看護大学 公式サイト「アクセス」（フッター所在地・Googleマップ埋込）",
+          "sourceUrl": "https://www.kyotokango.ac.jp/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒604-8845 京都市中京区壬生東高田町1-21"
+        }
+      ]
+    },
+    {
+      "name": "滋賀短期大学",
+      "name_en": "",
+      "kind": "junior_college",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "campuses": [
+        {
+          "name": "滋賀短期大学",
+          "name_ja": "滋賀短期大学",
+          "lat": 34.9956252,
+          "lng": 135.8741364,
+          "prefecture": "滋賀県",
+          "city": "",
+          "website": "https://tandai.sumire.ac.jp/guide/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "滋賀短期大学 公式サイト「大学紹介 > 交通アクセス」（フッター所在地・Googleマップ埋込）",
+          "sourceUrl": "https://tandai.sumire.ac.jp/guide/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒520-0803 滋賀県大津市竜が丘24-4"
+        }
+      ]
+    },
+    {
+      "name": "四日市看護医療大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "三重県",
+      "region": "近畿",
+      "campuses": [
+        {
+          "name": "四日市看護医療大学",
+          "name_ja": "四日市看護医療大学",
+          "lat": 35.0228792,
+          "lng": 136.6043951,
+          "prefecture": "三重県",
+          "city": "",
+          "website": "https://www.y-nm.ac.jp/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "四日市看護医療大学 公式サイト「交通アクセス」（フッター所在地・Googleマップ埋込）",
+          "sourceUrl": "https://www.y-nm.ac.jp/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒512-8045 三重県四日市市萱生町1200"
+        }
+      ]
+    },
+    {
+      "name": "大和大学白鳳短期大学部",
+      "name_en": "",
+      "kind": "junior_college",
+      "prefecture": "奈良県",
+      "region": "近畿",
+      "campuses": [
+        {
+          "name": "大和大学白鳳短期大学部",
+          "name_ja": "大和大学白鳳短期大学部",
+          "lat": 34.5902633,
+          "lng": 135.710797,
+          "prefecture": "奈良県",
+          "city": "",
+          "website": "https://www.hakuho.ac.jp/about/access/",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 1423077226,
+          "amenity": "",
+          "sourceLabel": "大和大学白鳳短期大学部 公式サイト「大学紹介 > アクセス」（所在地・Googleマップ埋込）／対象OSM: node/1423077226（cleanスライスに存在）",
+          "sourceUrl": "https://www.hakuho.ac.jp/about/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒636-0011 奈良県北葛城郡王寺町葛下1-7-17"
+        }
+      ]
+    },
+    {
+      "name": "龍谷大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "",
+      "region": "",
+      "campuses": [
+        {
+          "name": "大宮キャンパス",
+          "name_ja": "大宮キャンパス",
+          "lat": 34.9897602,
+          "lng": 135.7500495,
+          "prefecture": "",
+          "city": "",
+          "website": "https://www.ryukoku.ac.jp/about/campus_traffic/omiya.html",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 1217541492,
+          "amenity": "",
+          "sourceLabel": "龍谷大学 公式サイト「キャンパス・施設、アクセス > 大宮キャンパス キャンパスマップ」（住所）／座標はOSM way/1217541492「龍谷大学（文学部）」",
+          "sourceUrl": "https://www.ryukoku.ac.jp/about/campus_traffic/omiya.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒600-8268 京都市下京区七条通大宮東入大工町125-1"
+        }
+      ]
+    },
+    {
+      "name": "兵庫県立大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "campuses": [
+        {
+          "name": "明石看護キャンパス",
+          "name_ja": "明石看護キャンパス",
+          "lat": 34.65961,
+          "lng": 134.980429,
+          "prefecture": "兵庫県",
+          "city": "",
+          "website": "https://www.u-hyogo.ac.jp/about/access/",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 1423054244,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト アクセスページ＋OSM生データ（兵庫県立大学（看護学部） node/1423054244）",
+          "sourceUrl": "https://www.u-hyogo.ac.jp/about/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒673-8588 兵庫県明石市北王子町13-71"
+        },
+        {
+          "name": "神戸情報科学キャンパス",
+          "name_ja": "神戸情報科学キャンパス",
+          "lat": 34.6521,
+          "lng": 135.220535,
+          "prefecture": "兵庫県",
+          "city": "",
+          "website": "https://www.u-hyogo.ac.jp/about/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト アクセス/キャンパス案内（住所）＋国土地理院 住所検索API（座標）",
+          "sourceUrl": "https://www.u-hyogo.ac.jp/about/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒650-0047 兵庫県神戸市中央区港島南町7丁目1-28"
+        },
+        {
+          "name": "淡路緑景観キャンパス",
+          "name_ja": "淡路緑景観キャンパス",
+          "lat": 34.563244,
+          "lng": 134.96608,
+          "prefecture": "兵庫県",
+          "city": "",
+          "website": "https://www.u-hyogo.ac.jp/about/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト アクセス/キャンパス案内（住所）＋国土地理院 住所検索API（座標）",
+          "sourceUrl": "https://www.u-hyogo.ac.jp/about/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒656-1726 兵庫県淡路市野島常盤954-2"
+        },
+        {
+          "name": "神戸防災キャンパス",
+          "name_ja": "神戸防災キャンパス",
+          "lat": 34.698498,
+          "lng": 135.215591,
+          "prefecture": "兵庫県",
+          "city": "",
+          "website": "https://www.u-hyogo.ac.jp/about/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト アクセス/キャンパス案内（住所）＋国土地理院 住所検索API（座標）",
+          "sourceUrl": "https://www.u-hyogo.ac.jp/about/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒651-0073 兵庫県神戸市中央区脇浜海岸通1丁目5-2（人と防災未来センター東館内）"
+        }
+      ]
+    },
+    {
+      "name": "近畿大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "campuses": [
+        {
+          "name": "おおさかメディカルキャンパス",
+          "name_ja": "おおさかメディカルキャンパス",
+          "lat": 34.475994,
+          "lng": 135.550369,
+          "prefecture": "大阪府",
+          "city": "",
+          "website": "https://www.kindai.ac.jp/about-kindai/campus-guide/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト キャンパス案内（名称）＋国土地理院 住所検索API（座標）",
+          "sourceUrl": "https://www.kindai.ac.jp/about-kindai/campus-guide/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "大阪府大阪狭山市大野東377-2"
+        }
+      ]
+    },
+    {
+      "name": "大阪工業大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "campuses": [
+        {
+          "name": "枚方キャンパス",
+          "name_ja": "枚方キャンパス",
+          "lat": 34.8410808,
+          "lng": 135.7052217,
+          "prefecture": "大阪府",
+          "city": "",
+          "website": "https://www.oit.ac.jp/oit/access/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 644676782,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト アクセス（住所・名称）＋OSM生データ（大阪工業大学（情報科学部） way/644676782）",
+          "sourceUrl": "https://www.oit.ac.jp/oit/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒573-0196 大阪府枚方市北山1-79-1"
+        }
+      ]
+    },
+    {
+      "name": "甲南大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "campuses": [
+        {
+          "name": "ポートアイランドキャンパス",
+          "name_ja": "ポートアイランドキャンパス",
+          "lat": 34.6521,
+          "lng": 135.220535,
+          "prefecture": "兵庫県",
+          "city": "",
+          "website": "https://www.konan-u.ac.jp/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト アクセス/キャンパス案内（住所）＋国土地理院 住所検索API（座標）",
+          "sourceUrl": "https://www.konan-u.ac.jp/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒650-0047 兵庫県神戸市中央区港島南町7-1-20"
+        }
+      ]
+    },
+    {
+      "name": "大阪歯科大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "campuses": [
+        {
+          "name": "天満橋キャンパス",
+          "name_ja": "天満橋キャンパス",
+          "lat": 34.690063,
+          "lng": 135.519241,
+          "prefecture": "大阪府",
+          "city": "",
+          "website": "https://www.osaka-dent.ac.jp/access.html",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト アクセス/キャンパス案内（住所）＋国土地理院 住所検索API（座標）",
+          "sourceUrl": "https://www.osaka-dent.ac.jp/access.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒540-0008 大阪府大阪市中央区大手前1丁目5番17号"
+        }
+      ]
+    },
+    {
+      "name": "大手前大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "campuses": [
+        {
+          "name": "大阪城キャンパス",
+          "name_ja": "大阪城キャンパス",
+          "lat": 34.688293,
+          "lng": 135.519302,
+          "prefecture": "大阪府",
+          "city": "",
+          "website": "https://www.otemae.ac.jp/about/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト アクセス/キャンパス案内（住所）＋国土地理院 住所検索API（座標）",
+          "sourceUrl": "https://www.otemae.ac.jp/about/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒540-0008 大阪府大阪市中央区大手前2-1-88"
+        }
+      ]
+    },
+    {
+      "name": "神戸医療未来大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "campuses": [
+        {
+          "name": "姫路キャンパス",
+          "name_ja": "姫路キャンパス",
+          "lat": 34.978138,
+          "lng": 134.737778,
+          "prefecture": "兵庫県",
+          "city": "",
+          "website": "https://www.kinwu.ac.jp/about/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト アクセス/キャンパス案内（住所）＋国土地理院 住所検索API（座標）",
+          "sourceUrl": "https://www.kinwu.ac.jp/about/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒679-2217 兵庫県神崎郡福崎町高岡1966-5"
+        },
+        {
+          "name": "大阪天王寺キャンパス",
+          "name_ja": "大阪天王寺キャンパス",
+          "lat": 34.657902,
+          "lng": 135.526031,
+          "prefecture": "大阪府",
+          "city": "",
+          "website": "https://www.kinwu.ac.jp/about/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト アクセス/キャンパス案内（住所）＋国土地理院 住所検索API（座標）",
+          "sourceUrl": "https://www.kinwu.ac.jp/about/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒543-0042 大阪府大阪市天王寺区烏ケ辻2丁目1-4"
+        }
+      ]
+    },
+    {
+      "name": "武庫川女子大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "campuses": [
+        {
+          "name": "中央キャンパス",
+          "name_ja": "中央キャンパス",
+          "lat": 34.717453,
+          "lng": 135.374451,
+          "prefecture": "兵庫県",
+          "city": "",
+          "website": "https://www.mukogawa-u.ac.jp/campus/chuo_campus.html",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "大学公式サイト アクセス/キャンパス案内（住所）＋国土地理院 住所検索API（座標）",
+          "sourceUrl": "https://www.mukogawa-u.ac.jp/campus/chuo_campus.html",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "兵庫県西宮市池開町6-46"
+        }
+      ]
+    },
+    {
+      "name": "群馬大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "昭和キャンパス",
+          "name_ja": "昭和キャンパス",
+          "lat": 36.4078708,
+          "lng": 139.0606324,
+          "prefecture": "群馬県",
+          "city": "",
+          "website": "https://www.gunma-u.ac.jp/access",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 320613787,
+          "amenity": "",
+          "sourceLabel": "群馬大学公式 交通アクセス・キャンパスマップ（昭和キャンパス）",
+          "sourceUrl": "https://www.gunma-u.ac.jp/access",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒371-8511 群馬県前橋市昭和町3-39-22"
+        },
+        {
+          "name": "桐生キャンパス",
+          "name_ja": "桐生キャンパス",
+          "lat": 36.4232508,
+          "lng": 139.3485922,
+          "prefecture": "群馬県",
+          "city": "",
+          "website": "https://www.gunma-u.ac.jp/access",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 265539011,
+          "amenity": "",
+          "sourceLabel": "群馬大学公式 交通アクセス・キャンパスマップ（桐生キャンパス）",
+          "sourceUrl": "https://www.gunma-u.ac.jp/access",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒376-8515 群馬県桐生市天神町1-5-1"
+        },
+        {
+          "name": "太田キャンパス",
+          "name_ja": "太田キャンパス",
+          "lat": 36.29747,
+          "lng": 139.375824,
+          "prefecture": "群馬県",
+          "city": "",
+          "website": "https://www.gunma-u.ac.jp/access",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "群馬大学公式 交通アクセス・キャンパスマップ（太田キャンパス）／座標: 国土地理院 住所検索API（AddressSearch）",
+          "sourceUrl": "https://www.gunma-u.ac.jp/access",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒373-0057 群馬県太田市本町29-1"
+        }
+      ]
+    },
+    {
+      "name": "千葉大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "松戸キャンパス",
+          "name_ja": "松戸キャンパス",
+          "lat": 35.7764834,
+          "lng": 139.9014966,
+          "prefecture": "千葉県",
+          "city": "",
+          "website": "https://www.chiba-u.ac.jp/campus/campus_map.html",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 55779032,
+          "amenity": "",
+          "sourceLabel": "千葉大学公式 キャンパスマップ",
+          "sourceUrl": "https://www.chiba-u.ac.jp/campus/campus_map.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒271-8510 千葉県松戸市松戸648"
+        }
+      ]
+    },
+    {
+      "name": "淑徳大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "千葉キャンパス",
+          "name_ja": "千葉キャンパス",
+          "lat": 35.5744077,
+          "lng": 140.1451706,
+          "prefecture": "千葉県",
+          "city": "",
+          "website": "https://www.shukutoku.ac.jp/university/campus.html",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 352173801,
+          "amenity": "",
+          "sourceLabel": "淑徳大学公式 キャンパス（千葉キャンパス）",
+          "sourceUrl": "https://www.shukutoku.ac.jp/university/campus.html",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒260-8701 千葉県千葉市中央区大巌寺町200"
+        },
+        {
+          "name": "千葉第二キャンパス",
+          "name_ja": "千葉第二キャンパス",
+          "lat": 35.583427,
+          "lng": 140.159134,
+          "prefecture": "千葉県",
+          "city": "",
+          "website": "https://www.shukutoku.ac.jp/university/campus.html",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "淑徳大学公式 キャンパス（千葉第二キャンパス）／座標: 国土地理院 住所検索API",
+          "sourceUrl": "https://www.shukutoku.ac.jp/university/campus.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒260-0801 千葉県千葉市中央区仁戸名町673"
+        },
+        {
+          "name": "東京キャンパス",
+          "name_ja": "東京キャンパス",
+          "lat": 35.766991,
+          "lng": 139.686584,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.shukutoku.ac.jp/university/campus.html",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "淑徳大学公式 キャンパス（東京キャンパス）／座標: 国土地理院 住所検索API",
+          "sourceUrl": "https://www.shukutoku.ac.jp/university/campus.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒174-8631 東京都板橋区前野町6-36-4"
+        }
+      ]
+    },
+    {
+      "name": "流通経済大学",
+      "campuses": [],
+      "prefecture": "茨城県",
+      "region": "関東"
+    },
+    {
+      "name": "常磐大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "茨城県",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "桜の郷キャンパス",
+          "name_ja": "桜の郷キャンパス",
+          "lat": 36.325058,
+          "lng": 140.409958,
+          "prefecture": "茨城県",
+          "city": "",
+          "website": "https://www.tokiwa.ac.jp/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "常磐大学・常磐短期大学公式 アクセス（桜の郷キャンパス）／座標: 国土地理院 住所検索API",
+          "sourceUrl": "https://www.tokiwa.ac.jp/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒311-3193 茨城県東茨城郡茨城町桜の郷280"
+        }
+      ]
+    },
+    {
+      "name": "常磐短期大学",
+      "name_en": "",
+      "kind": "junior_college",
+      "prefecture": "茨城県",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "常磐短期大学",
+          "name_ja": "常磐短期大学",
+          "lat": 36.3810383,
+          "lng": 140.4404326,
+          "prefecture": "茨城県",
+          "city": "",
+          "website": "https://www.tokiwa.ac.jp/access/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 315413909,
+          "amenity": "",
+          "sourceLabel": "常磐大学・常磐短期大学公式 アクセス／公式サイト",
+          "sourceUrl": "https://www.tokiwa.ac.jp/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒310-8585 茨城県水戸市見和1-430-1"
+        }
+      ]
+    },
+    {
+      "name": "宇都宮短期大学",
+      "name_en": "",
+      "kind": "junior_college",
+      "prefecture": "栃木県",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "宇都宮短期大学",
+          "name_ja": "宇都宮短期大学",
+          "lat": 36.5599451,
+          "lng": 139.8285009,
+          "prefecture": "栃木県",
+          "city": "",
+          "website": "https://www.ujc.ac.jp/guide/access.html",
+          "wikidata": "",
+          "osm_type": "relation",
+          "osm_id": 13677823,
+          "amenity": "",
+          "sourceLabel": "宇都宮短期大学公式 アクセスマップ（長坂キャンパス）",
+          "sourceUrl": "https://www.ujc.ac.jp/guide/access.html",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "栃木県宇都宮市下荒針町長坂3829"
+        }
+      ]
+    },
+    {
+      "name": "作新学院大学女子短期大学部",
+      "name_en": "",
+      "kind": "junior_college",
+      "prefecture": "栃木県",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "作新学院大学女子短期大学部",
+          "name_ja": "作新学院大学女子短期大学部",
+          "lat": 36.544083,
+          "lng": 139.973999,
+          "prefecture": "栃木県",
+          "city": "",
+          "website": "https://www.nicjp.niad.ac.jp/institute/daigaku000849.html",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "作新学院大学公式サイト（設置短期大学部）／独立行政法人大学改革支援・学位授与機構 NIC-Japan（所在地・英語名）／座標: 国土地理院 住所検索API",
+          "sourceUrl": "https://www.nicjp.niad.ac.jp/institute/daigaku000849.html",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒321-3295 栃木県宇都宮市竹下町908"
+        }
+      ]
+    },
+    {
+      "name": "埼玉東萌短期大学",
+      "name_en": "",
+      "kind": "junior_college",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "埼玉東萌短期大学",
+          "name_ja": "埼玉東萌短期大学",
+          "lat": 35.872292,
+          "lng": 139.780624,
+          "prefecture": "埼玉県",
+          "city": "",
+          "website": "https://www.saitamatoho.ac.jp/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "埼玉東萌短期大学公式サイト（所在地）／座標: 国土地理院 住所検索API",
+          "sourceUrl": "https://www.saitamatoho.ac.jp/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒343-0857 埼玉県越谷市新越谷2-21-1"
+        }
+      ]
+    },
+    {
+      "name": "ぐんま未来大学短期大学部",
+      "name_en": "Gunma Mirai University Junior College",
+      "kind": "junior_college",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "ぐんま未来大学短期大学部",
+          "name_ja": "ぐんま未来大学短期大学部",
+          "lat": 36.3781878,
+          "lng": 139.2959771,
+          "prefecture": "群馬県",
+          "city": "",
+          "website": "https://www.gmu.ac.jp/information/57062.html",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 358319453,
+          "amenity": "",
+          "sourceLabel": "ぐんま未来大学・ぐんま未来大学短期大学部公式『2026年度からの校名変更について』／公式アクセス／公式英語サイト GUNMA MIRAI UNIVERSITY JUNIOR COLLEGE",
+          "sourceUrl": "https://www.gmu.ac.jp/information/57062.html",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒379-2392 群馬県みどり市笠懸町阿左美606-7"
+        }
+      ]
+    },
+    {
+      "name": "國學院大學",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "東京都",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "渋谷キャンパス",
+          "name_ja": "渋谷キャンパス",
+          "lat": 35.655555,
+          "lng": 139.7118704,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.kokugakuin.ac.jp/access",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 661384511,
+          "amenity": "",
+          "sourceLabel": "國學院大學 アクセス（渋谷キャンパス住所）",
+          "sourceUrl": "https://www.kokugakuin.ac.jp/access",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒150-8440 東京都渋谷区東4-10-28"
+        },
+        {
+          "name": "たまプラーザキャンパス",
+          "name_ja": "たまプラーザキャンパス",
+          "lat": 35.5734085,
+          "lng": 139.5619483,
+          "prefecture": "神奈川県",
+          "city": "",
+          "website": "https://www.kokugakuin.ac.jp/access",
+          "wikidata": "",
+          "osm_type": "relation",
+          "osm_id": 17713710,
+          "amenity": "",
+          "sourceLabel": "國學院大學 アクセス（たまプラーザキャンパス住所）",
+          "sourceUrl": "https://www.kokugakuin.ac.jp/access",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒225-0003 神奈川県横浜市青葉区新石川3-22-1"
+        }
+      ]
+    },
+    {
+      "name": "順天堂大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "東京都",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "本郷・お茶の水キャンパス",
+          "name_ja": "本郷・お茶の水キャンパス",
+          "lat": 35.7024034,
+          "lng": 139.7603014,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.juntendo.ac.jp/access/",
+          "wikidata": "",
+          "osm_type": "relation",
+          "osm_id": 14141251,
+          "amenity": "",
+          "sourceLabel": "順天堂大学 交通アクセス（本郷・お茶の水キャンパス（本部））",
+          "sourceUrl": "https://www.juntendo.ac.jp/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒113-8421 東京都文京区本郷2-1-1"
+        }
+      ]
+    },
+    {
+      "name": "東邦大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "東京都",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "大森キャンパス",
+          "name_ja": "大森キャンパス",
+          "lat": 35.5707439,
+          "lng": 139.7247223,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.toho-u.ac.jp/campuslife/caminfo/oomori.html",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 158908092,
+          "amenity": "",
+          "sourceLabel": "東邦大学 キャンパス案内「大森キャンパス」",
+          "sourceUrl": "https://www.toho-u.ac.jp/campuslife/caminfo/oomori.html",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "東京都大田区大森西5-21-16"
+        }
+      ]
+    },
+    {
+      "name": "慶應義塾大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "東京都",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "芝共立キャンパス",
+          "name_ja": "芝共立キャンパス",
+          "lat": 35.658531,
+          "lng": 139.751541,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.keio.ac.jp/ja/about/campus/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "慶應義塾 キャンパス（大学キャンパス6つ：三田・日吉・矢上・信濃町・湘南藤沢・芝共立）／座標: 国土地理院 住所検索API",
+          "sourceUrl": "https://www.keio.ac.jp/ja/about/campus/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "東京都港区芝公園1-5-30"
+        }
+      ]
+    },
+    {
+      "name": "早稲田大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "東京都",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "喜久井町キャンパス",
+          "name_ja": "喜久井町キャンパス",
+          "lat": 35.704681,
+          "lng": 139.721512,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.waseda.jp/top/access/kikuicho-campus",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "早稲田大学 交通アクセス「喜久井町キャンパス」／座標: 国土地理院 住所検索API",
+          "sourceUrl": "https://www.waseda.jp/top/access/kikuicho-campus",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒162-0044 東京都新宿区喜久井町17"
+        },
+        {
+          "name": "日本橋キャンパス",
+          "name_ja": "日本橋キャンパス",
+          "lat": 35.682968,
+          "lng": 139.774231,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.waseda.jp/top/access/nihonbashi-campus",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "早稲田大学 交通アクセス「日本橋キャンパス」／座標: 国土地理院 住所検索API",
+          "sourceUrl": "https://www.waseda.jp/top/access/nihonbashi-campus",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒103-0027 東京都中央区日本橋1-4-1 日本橋一丁目ビルディング5F（コレド日本橋）"
+        },
+        {
+          "name": "本庄キャンパス",
+          "name_ja": "本庄キャンパス",
+          "lat": 36.217541,
+          "lng": 139.173965,
+          "prefecture": "埼玉県",
+          "city": "",
+          "website": "https://www.waseda.jp/top/access/honjo-campus",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "早稲田大学 交通アクセス「本庄キャンパス」／座標: 国土地理院 住所検索API",
+          "sourceUrl": "https://www.waseda.jp/top/access/honjo-campus",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒367-0035 埼玉県本庄市西冨田1011"
+        }
+      ]
+    },
+    {
+      "name": "日本大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "東京都",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "板橋キャンパス",
+          "name_ja": "板橋キャンパス",
+          "lat": 35.7492842,
+          "lng": 139.6910619,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.nihon-u.ac.jp/academics/undergraduate/f_medicine/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 57785303,
+          "amenity": "",
+          "sourceLabel": "日本大学 医学部（キャンパス所在地）",
+          "sourceUrl": "https://www.nihon-u.ac.jp/academics/undergraduate/f_medicine/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒173-8610 東京都板橋区大谷口上町30-1"
+        },
+        {
+          "name": "湘南キャンパス",
+          "name_ja": "湘南キャンパス",
+          "lat": 35.3802986,
+          "lng": 139.4698852,
+          "prefecture": "神奈川県",
+          "city": "",
+          "website": "https://www.brs.nihon-u.ac.jp/access_map/",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 12728084813,
+          "amenity": "",
+          "sourceLabel": "日本大学生物資源科学部 アクセスマップ（所在地）",
+          "sourceUrl": "https://www.brs.nihon-u.ac.jp/access_map/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "神奈川県藤沢市亀井野1866"
+        }
+      ]
+    },
+    {
+      "name": "法政大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "東京都",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "小金井キャンパス",
+          "name_ja": "小金井キャンパス",
+          "lat": 35.710254,
+          "lng": 139.522929,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.hosei.ac.jp/koganei/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "法政大学 小金井キャンパス（所在地・公式Googleマップ）",
+          "sourceUrl": "https://www.hosei.ac.jp/koganei/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒184-8584 東京都小金井市梶野町3-7-2"
+        }
+      ]
+    },
+    {
+      "name": "東京都立大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "東京都",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "日野キャンパス",
+          "name_ja": "日野キャンパス",
+          "lat": 35.661035,
+          "lng": 139.366745,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.tmu.ac.jp/campus_guide/access.html",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 1420785516,
+          "amenity": "",
+          "sourceLabel": "東京都立大学 交通アクセス（日野キャンパス 所在地）",
+          "sourceUrl": "https://www.tmu.ac.jp/campus_guide/access.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒191-0065 東京都日野市旭が丘6-6"
+        }
+      ]
+    },
+    {
+      "name": "帝京大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "東京都",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "板橋キャンパス",
+          "name_ja": "板橋キャンパス",
+          "lat": 35.7595131,
+          "lng": 139.714556,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.teikyo-u.ac.jp/campus/itabashi_campus",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 667819835,
+          "amenity": "",
+          "sourceLabel": "帝京大学 板橋キャンパス",
+          "sourceUrl": "https://www.teikyo-u.ac.jp/campus/itabashi_campus",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "東京都板橋区加賀2-11-1"
+        }
+      ]
+    },
+    {
+      "name": "駒澤大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "東京都",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "駒沢キャンパス",
+          "name_ja": "駒沢キャンパス",
+          "lat": 35.6291747,
+          "lng": 139.6583577,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.komazawa-u.ac.jp/access/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 91010396,
+          "amenity": "",
+          "sourceLabel": "駒澤大学 交通アクセス（駒沢キャンパス）",
+          "sourceUrl": "https://www.komazawa-u.ac.jp/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒154-8525 東京都世田谷区駒沢1-23-1"
+        }
+      ]
+    },
+    {
+      "name": "北九州市立大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "campuses": [
+        {
+          "name": "北方キャンパス",
+          "name_ja": "北方キャンパス",
+          "lat": 33.8439768,
+          "lng": 130.8784163,
+          "prefecture": "福岡県",
+          "city": "",
+          "website": "https://www.kitakyu-u.ac.jp/access/kitagata.html",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 353920879,
+          "amenity": "",
+          "sourceLabel": "北九州市立大学 北方キャンパス アクセス（所在地）／座標: OpenStreetMap way/353920879（北九州市立大学（経済学部））",
+          "sourceUrl": "https://www.kitakyu-u.ac.jp/access/kitagata.html",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒802-8577 福岡県北九州市小倉南区北方4丁目2番1号"
+        }
+      ]
+    },
+    {
+      "name": "九州工業大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "campuses": [
+        {
+          "name": "飯塚キャンパス",
+          "name_ja": "飯塚キャンパス",
+          "lat": 33.6545794,
+          "lng": 130.6719395,
+          "prefecture": "福岡県",
+          "city": "",
+          "website": "https://www.iizuka.kyutech.ac.jp/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 554784651,
+          "amenity": "",
+          "sourceLabel": "九州工業大学 情報工学部（飯塚キャンパス）公式サイト／座標: OpenStreetMap way/554784651（九州工業大学（情報工学部））",
+          "sourceUrl": "https://www.iizuka.kyutech.ac.jp/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒820-8502 福岡県飯塚市川津680-4"
+        }
+      ]
+    },
+    {
+      "name": "大分大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "大分県",
+      "region": "九州・沖縄",
+      "campuses": [
+        {
+          "name": "挾間キャンパス",
+          "name_ja": "挾間キャンパス",
+          "lat": 33.209793,
+          "lng": 131.536889,
+          "prefecture": "大分県",
+          "city": "",
+          "website": "https://www.oita-u.ac.jp/category/access.html",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 1423865795,
+          "amenity": "",
+          "sourceLabel": "大分大学 アクセス・キャンパスマップ（挾間キャンパス所在地）／座標: OpenStreetMap node/1423865795（大分大学（医学部））",
+          "sourceUrl": "https://www.oita-u.ac.jp/category/access.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒879-5593 大分県由布市挾間町医大ヶ丘1丁目1番地"
+        }
+      ]
+    },
+    {
+      "name": "長崎県立大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "長崎県",
+      "region": "九州・沖縄",
+      "campuses": [
+        {
+          "name": "佐世保校",
+          "name_ja": "佐世保校",
+          "lat": 33.1858601,
+          "lng": 129.6667922,
+          "prefecture": "長崎県",
+          "city": "",
+          "website": "https://www.sun.ac.jp/about/campus/sasebo.html",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 1423822056,
+          "amenity": "",
+          "sourceLabel": "長崎県立大学 キャンパス案内（佐世保校）・交通アクセス（所在地）／座標: 同ページ埋め込みGoogleマップの地点座標",
+          "sourceUrl": "https://www.sun.ac.jp/about/campus/sasebo.html",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒858-8580 長崎県佐世保市川下町123"
+        }
+      ]
+    },
+    {
+      "name": "熊本大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "",
+      "region": "",
+      "campuses": [
+        {
+          "name": "本荘北地区",
+          "name_ja": "本荘北地区",
+          "lat": 32.794364,
+          "lng": 130.712425,
+          "prefecture": "",
+          "city": "",
+          "website": "https://www.kumamoto-u.ac.jp/campusjouhou",
+          "wikidata": "",
+          "osm_type": "node",
+          "osm_id": 1423808343,
+          "amenity": "",
+          "sourceLabel": "熊本大学 交通アクセス＆キャンパスマップ（本荘地区）／座標: OpenStreetMap node/1423808343（熊本大学（医学部））",
+          "sourceUrl": "https://www.kumamoto-u.ac.jp/campusjouhou",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒860-8556 熊本市中央区本荘1丁目1番地1号"
+        },
+        {
+          "name": "大江地区",
+          "name_ja": "大江地区",
+          "lat": 32.7937633,
+          "lng": 130.7212094,
+          "prefecture": "",
+          "city": "",
+          "website": "https://www.kumamoto-u.ac.jp/campusjouhou",
+          "wikidata": "",
+          "osm_type": "relation",
+          "osm_id": 9195737,
+          "amenity": "",
+          "sourceLabel": "熊本大学 交通アクセス＆キャンパスマップ（大江地区）／座標: OpenStreetMap relation/9195737（熊本大学（薬学部））",
+          "sourceUrl": "https://www.kumamoto-u.ac.jp/campusjouhou",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒862-0973 熊本市中央区大江本町5番1号"
+        }
+      ]
+    },
+    {
+      "name": "佐賀大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "",
+      "region": "",
+      "campuses": [
+        {
+          "name": "鍋島キャンパス",
+          "name_ja": "鍋島キャンパス",
+          "lat": 33.2844753,
+          "lng": 130.2657301,
+          "prefecture": "",
+          "city": "",
+          "website": "https://www.saga-u.ac.jp/gaiyo1/campusmap/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 576702776,
+          "amenity": "",
+          "sourceLabel": "佐賀大学 キャンパスマップ（本庄キャンパス／鍋島キャンパス所在地）／座標: OpenStreetMap way/576702776（佐賀大学鍋島キャンパス（医学部））",
+          "sourceUrl": "https://www.saga-u.ac.jp/gaiyo1/campusmap/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒849-8501 佐賀市鍋島5-1-1"
+        }
+      ]
+    },
+    {
+      "name": "長崎大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "",
+      "region": "",
+      "campuses": [
+        {
+          "name": "坂本キャンパス1",
+          "name_ja": "坂本キャンパス1",
+          "lat": 32.7735236,
+          "lng": 129.8686014,
+          "prefecture": "",
+          "city": "",
+          "website": "https://www.nagasaki-u.ac.jp/ja/access/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 90567268,
+          "amenity": "",
+          "sourceLabel": "長崎大学 交通アクセス（坂本キャンパス1・医学部等所在地）／座標: OpenStreetMap way/90567268（長崎大学医学部）",
+          "sourceUrl": "https://www.nagasaki-u.ac.jp/ja/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒852-8523 長崎市坂本1-12-4"
+        }
+      ]
+    },
+    {
+      "name": "九州大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "",
+      "region": "",
+      "campuses": [
+        {
+          "name": "病院キャンパス",
+          "name_ja": "病院キャンパス",
+          "lat": 33.6096086,
+          "lng": 130.4153371,
+          "prefecture": "",
+          "city": "",
+          "website": "https://www.kyushu-u.ac.jp/ja/campus",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 108294913,
+          "amenity": "",
+          "sourceLabel": "九州大学 キャンパス（伊都・病院・大橋ほか）／座標: OpenStreetMap way/108294913（九州大学病院キャンパス）",
+          "sourceUrl": "https://www.kyushu-u.ac.jp/ja/campus",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒812-8582 福岡市東区馬出3-1-1"
+        }
+      ]
+    },
+    {
+      "name": "沖縄県立芸術大学",
+      "name_en": "",
+      "kind": "university",
+      "prefecture": "沖縄県",
+      "region": "九州・沖縄",
+      "campuses": [
+        {
+          "name": "首里当蔵キャンパス",
+          "name_ja": "首里当蔵キャンパス",
+          "lat": 26.2193178,
+          "lng": 127.7191117,
+          "prefecture": "沖縄県",
+          "city": "",
+          "website": "https://www.okigei.ac.jp/access/access-index.html",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "沖縄県立芸術大学 アクセス（3キャンパス所在地・公式地図ピン座標）",
+          "sourceUrl": "https://www.okigei.ac.jp/access/access-index.html",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒903-8602 沖縄県那覇市首里当蔵町1-4"
+        },
+        {
+          "name": "首里金城キャンパス",
+          "name_ja": "首里金城キャンパス",
+          "lat": 26.2156654,
+          "lng": 127.7172279,
+          "prefecture": "沖縄県",
+          "city": "",
+          "website": "https://www.okigei.ac.jp/access/access-index.html",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 1123073029,
+          "amenity": "",
+          "sourceLabel": "沖縄県立芸術大学 アクセス（首里金城キャンパス所在地・公式地図ピン座標）／座標: 同ページ地図ピン（OpenStreetMap way/1123073029「沖縄県立芸術大首里金城キャンパス」と約30mで一致）",
+          "sourceUrl": "https://www.okigei.ac.jp/access/access-index.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒903-0815 沖縄県那覇市首里金城町3-6"
+        },
+        {
+          "name": "首里崎山キャンパス",
+          "name_ja": "首里崎山キャンパス",
+          "lat": 26.2087474,
+          "lng": 127.7212268,
+          "prefecture": "沖縄県",
+          "city": "",
+          "website": "https://www.okigei.ac.jp/access/access-index.html",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "沖縄県立芸術大学 アクセス（首里崎山キャンパス所在地・公式地図ピン座標）",
+          "sourceUrl": "https://www.okigei.ac.jp/access/access-index.html",
+          "checkedAt": "2026-12-17",
+          "isMain": false,
+          "address": "〒903-0814 沖縄県那覇市首里崎山町4-212-1"
+        }
+      ]
+    },
+    {
+      "name": "佐賀女子短期大学",
+      "name_en": "SAGA WOMEN'S JUNIOR COLLEGE",
+      "kind": "junior_college",
+      "prefecture": "佐賀県",
+      "region": "九州・沖縄",
+      "campuses": [
+        {
+          "name": "佐賀女子短期大学",
+          "name_ja": "佐賀女子短期大学",
+          "lat": 33.2468304,
+          "lng": 130.2875782,
+          "prefecture": "佐賀県",
+          "city": "",
+          "website": "https://sajotan.asahigakuen.ac.jp/information/access/",
+          "wikidata": "",
+          "osm_type": "way",
+          "osm_id": 545790630,
+          "amenity": "",
+          "sourceLabel": "佐賀女子短期大学 アクセスマップ（所在地）／座標: OpenStreetMap way/545790630（佐賀女子短大）",
+          "sourceUrl": "https://sajotan.asahigakuen.ac.jp/information/access/",
+          "checkedAt": "2026-12-17",
+          "isMain": true,
+          "address": "〒840-8550 佐賀県佐賀市本庄町本庄1313"
+        }
+      ]
+    },
+    {
+      "name": "新渡戸文化短期大学",
+      "name_en": "",
+      "kind": "junior_college",
+      "prefecture": "東京都",
+      "region": "関東",
+      "campuses": [
+        {
+          "name": "東高円寺キャンパス",
+          "name_ja": "東高円寺キャンパス",
+          "lat": 35.696344,
+          "lng": 139.661497,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.nitobebunka.jp/about/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "新渡戸文化短期大学 公式サイト 学校案内・アクセス（東高円寺キャンパス）",
+          "sourceUrl": "https://www.nitobebunka.jp/about/access/",
+          "checkedAt": "2026-12-23",
+          "isMain": true,
+          "address": "〒164-8638 東京都中野区本町6-38-1"
+        },
+        {
+          "name": "中野臨検キャンパス",
+          "name_ja": "中野臨検キャンパス",
+          "lat": 35.7042541,
+          "lng": 139.6616322,
+          "prefecture": "東京都",
+          "city": "",
+          "website": "https://www.nitobebunka.jp/about/access/",
+          "wikidata": "",
+          "osm_type": "",
+          "osm_id": 0,
+          "amenity": "",
+          "sourceLabel": "新渡戸文化短期大学 公式サイト 学校案内・アクセス（中野臨検キャンパス）",
+          "sourceUrl": "https://www.nitobebunka.jp/about/access/",
+          "checkedAt": "2026-12-23",
+          "isMain": false,
+          "address": "〒164-0001 東京都中野区中野3-43-16"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1820 @@
+{
+  "region": "中国・四国",
+  "prefectures": [
+    "鳥取県",
+    "島根県",
+    "岡山県",
+    "広島県",
+    "山口県",
+    "徳島県",
+    "香川県",
+    "愛媛県",
+    "高知県"
+  ],
+  "universitiesAudited": 95,
+  "findings": {
+    "missingWatchlist": [
+      {
+        "name": "青森公立大学",
+        "source": "map-site/scripts/qa-universities.mjs WATCHLIST (baseline qa-report.json)",
+        "inRegion": false,
+        "region": "北海道・東北",
+        "presentInDataset": false,
+        "status": "missing-in-national-dataset",
+        "note": "ベースラインwatchlist 3件はいずれも中国・四国（鳥取県〜高知県）に所在しないため、地域内watchlist欠落は0件。全国データでは引き続き未収録。"
+      },
+      {
+        "name": "茨城県立医療大学",
+        "source": "map-site/scripts/qa-universities.mjs WATCHLIST (baseline qa-report.json)",
+        "inRegion": false,
+        "region": "関東",
+        "presentInDataset": false,
+        "status": "missing-in-national-dataset",
+        "note": "中国・四国に所在しないwatchlist項目。全国データでは未収録。"
+      },
+      {
+        "name": "SBI大学院大学",
+        "source": "map-site/scripts/qa-universities.mjs WATCHLIST (baseline qa-report.json)",
+        "inRegion": false,
+        "region": "関東",
+        "presentInDataset": false,
+        "status": "missing-in-national-dataset",
+        "note": "中国・四国に所在しないwatchlist項目。全国データでは未収録。"
+      },
+      {
+        "name": "公立鳥取環境大学",
+        "source": "regional official watch (MEXT 全国大学一覧 / 公式サイト)",
+        "inRegion": true,
+        "region": "中国・四国",
+        "prefecture": "鳥取県",
+        "presentInDataset": false,
+        "status": "missing-region-expected",
+        "note": "ベースラインwatchlist外だが、鳥取県の公式な公立大学。地域スライス・全国データの双方に未収録（unrecordedUniversityCandidates 参照）。"
+      }
+    ],
+    "nameEnMissing": [
+      {
+        "id": "osm-node-1423737758-2",
+        "name": "愛媛県立医療技術大学",
+        "prefecture": "愛媛県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423631562",
+        "name": "安田女子大学",
+        "prefecture": "広島県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423654818-2",
+        "name": "宇部フロンティア大学",
+        "prefecture": "山口県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-288252213",
+        "name": "宇部フロンティア大学短期大学部",
+        "prefecture": "山口県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-1336398962",
+        "name": "岡山医療専門職大学",
+        "prefecture": "岡山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423610256-2",
+        "name": "岡山学院大学",
+        "prefecture": "岡山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-220540752",
+        "name": "岡山県立大学",
+        "prefecture": "岡山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-717790283",
+        "name": "岡山商科大学",
+        "prefecture": "岡山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423611157",
+        "name": "岡山短期大学",
+        "prefecture": "岡山県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-614011266",
+        "name": "下関市市立大学",
+        "prefecture": "山口県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-2749691196",
+        "name": "下関市立大学",
+        "prefecture": "山口県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423654007",
+        "name": "下関短期大学",
+        "prefecture": "山口県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-1149928039",
+        "name": "岩国短期大学",
+        "prefecture": "山口県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423635515-2",
+        "name": "広島国際大学",
+        "prefecture": "広島県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423636051-2",
+        "name": "広島女学院大学",
+        "prefecture": "広島県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-1434624241",
+        "name": "広島都市学園大学",
+        "prefecture": "広島県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423629671",
+        "name": "広島文化学園大学",
+        "prefecture": "広島県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-130875300",
+        "name": "広島文化学園短期大学",
+        "prefecture": "広島県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423745254",
+        "name": "香川県立医療短期大学",
+        "prefecture": "香川県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-872738485-2",
+        "name": "香川県立保健医療大学",
+        "prefecture": "香川県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-648088855",
+        "name": "香川短期大学",
+        "prefecture": "香川県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-11569382075",
+        "name": "高知学園大学",
+        "prefecture": "高知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423747486",
+        "name": "高知学園短期大学",
+        "prefecture": "高知県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-397510998",
+        "name": "高知県立大学",
+        "prefecture": "高知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-relation-14946540",
+        "name": "高知大学",
+        "prefecture": "高知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423730181",
+        "name": "今治明徳短期大学",
+        "prefecture": "愛媛県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-568052132",
+        "name": "作陽音楽短期大学",
+        "prefecture": "岡山県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423655916",
+        "name": "山口学芸大学",
+        "prefecture": "山口県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-423141579",
+        "name": "山口県立大学",
+        "prefecture": "山口県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-556271313",
+        "name": "山口短期大学",
+        "prefecture": "山口県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-438356515",
+        "name": "山口東京理科大学",
+        "prefecture": "山口県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423609886-2",
+        "name": "山陽学園大学",
+        "prefecture": "岡山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423609889",
+        "name": "山陽学園短期大学",
+        "prefecture": "岡山県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423632385",
+        "name": "山陽女子短期大学",
+        "prefecture": "広島県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-312214535",
+        "name": "四国大学",
+        "prefecture": "徳島県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423654621",
+        "name": "四国大学短期大学部",
+        "prefecture": "徳島県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-1273124650-2",
+        "name": "至誠館大学",
+        "prefecture": "山口県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423609864-2",
+        "name": "就実大学",
+        "prefecture": "岡山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423609867",
+        "name": "就実短期大学",
+        "prefecture": "岡山県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423739504",
+        "name": "松山短期大学",
+        "prefecture": "愛媛県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423739476-2",
+        "name": "松山東雲女子大学",
+        "prefecture": "愛媛県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423739480",
+        "name": "松山東雲短期大学",
+        "prefecture": "愛媛県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-1336484100",
+        "name": "新見公立大学",
+        "prefecture": "岡山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423615685",
+        "name": "新見公立短期大学",
+        "prefecture": "岡山県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423743366-3",
+        "name": "聖カタリナ大学",
+        "prefecture": "愛媛県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423743366-2",
+        "name": "聖カタリナ大学短期大学部",
+        "prefecture": "愛媛県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-684118703",
+        "name": "川崎医科大学",
+        "prefecture": "岡山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-684310906",
+        "name": "川崎医療福祉大学",
+        "prefecture": "岡山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-1335995850",
+        "name": "倉敷芸術科学大学",
+        "prefecture": "岡山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-1336007316",
+        "name": "倉敷市立短期大学",
+        "prefecture": "岡山県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423608418-2",
+        "name": "中国学園大学",
+        "prefecture": "岡山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423608420",
+        "name": "中国短期大学",
+        "prefecture": "岡山県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-382133497",
+        "name": "鳥取大学",
+        "prefecture": "鳥取県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-relation-6677467",
+        "name": "鳥取短期大学",
+        "prefecture": "鳥取県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-565467445",
+        "name": "島根県立大学",
+        "prefecture": "島根県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-relation-17459741",
+        "name": "島根大学",
+        "prefecture": "島根県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-468328125",
+        "name": "東亜大学",
+        "prefecture": "山口県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-313208424",
+        "name": "徳島工業短期大学",
+        "prefecture": "徳島県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-225194690",
+        "name": "徳島大学",
+        "prefecture": "徳島県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-311872938",
+        "name": "徳島文理大学",
+        "prefecture": "徳島県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423737505",
+        "name": "徳島文理大学短期大学部",
+        "prefecture": "香川県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423659556-2",
+        "name": "梅光学院大学",
+        "prefecture": "山口県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423618975-3",
+        "name": "美作大学",
+        "prefecture": "岡山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423618975-2",
+        "name": "美作大学短期大学部",
+        "prefecture": "岡山県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-313200246",
+        "name": "鳴門教育大学",
+        "prefecture": "徳島県",
+        "kind": "university"
+      }
+    ],
+    "genericCampusNames": [
+      {
+        "type": "aggregate",
+        "campusesNamedMain": 99,
+        "singleCampusUniversitiesWithGenericName": 75,
+        "genericCampusesInMultiCampusUniversities": 24,
+        "note": "地域の全キャンパス121件のうち 99件（99 / 121）が汎用名「メインキャンパス」。単一キャンパス大学78校中75校、複数キャンパス大学17校中7校で複数の「メインキャンパス」が併存。ベースラインの基準（複数キャンパス大学で汎用名が50%以上）に合致するのは7校。"
+      },
+      {
+        "type": "generic_concentration",
+        "id": "osm-way-313200246",
+        "name": "鳴門教育大学",
+        "prefecture": "徳島県",
+        "campuses": 3,
+        "genericCampuses": 3,
+        "ratio": 1,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "distancesMeters": [
+          210,
+          372,
+          531
+        ],
+        "regionField": "中国・四国",
+        "severity": "high",
+        "note": "全3件が汎用名。同一敷地内の重複ノード（210〜531m）で、校地の区別が不能。"
+      },
+      {
+        "type": "generic_concentration",
+        "id": "osm-way-847564537",
+        "name": "吉備国際大学",
+        "prefecture": "岡山県",
+        "campuses": 4,
+        "genericCampuses": 3,
+        "ratio": 0.75,
+        "campusNames": [
+          "南あわじ志知キャンパス",
+          "メインキャンパス",
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "distancesMeters": [
+          2809,
+          30653,
+          31786,
+          84601,
+          85637,
+          116285
+        ],
+        "regionField": "中国・四国",
+        "severity": "high",
+        "note": "岡山県内の3件がすべて「メインキャンパス」。うち2件は約2.8km、1件は約31km離れており別キャンパス（高梁等）の可能性。南あわじ志知キャンパスは兵庫県/近畿。"
+      },
+      {
+        "type": "generic_concentration",
+        "id": "osm-way-400743324",
+        "name": "環太平洋大学",
+        "prefecture": "岡山県",
+        "campuses": 3,
+        "genericCampuses": 1,
+        "ratio": 0.33,
+        "campusNames": [
+          "メインキャンパス",
+          "第1キャンバス",
+          "第2キャンパス"
+        ],
+        "regionField": "中国・四国",
+        "severity": "medium",
+        "note": "「第1キャンバス」は「キャンパス」の誤記（ンバ→ンパ）。1件のみ汎用名だが3キャンパスが8.5〜11.5km離れており識別名が必要。"
+      },
+      {
+        "type": "generic_concentration",
+        "id": "osm-way-353011759",
+        "name": "松山大学",
+        "prefecture": "愛媛県",
+        "campuses": 3,
+        "genericCampuses": 2,
+        "ratio": 0.67,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス",
+          "樋又キャンパスあ"
+        ],
+        "distancesMeters": [
+          221,
+          414,
+          537
+        ],
+        "regionField": "中国・四国",
+        "severity": "medium",
+        "note": "2件が汎用名、3件目は「樋又キャンパスあ」と不要文字混入。いずれも松山市内で221〜537m。"
+      },
+      {
+        "type": "generic_concentration",
+        "id": "osm-way-311872938",
+        "name": "徳島文理大学",
+        "prefecture": "徳島県",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "ratio": 1,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "distancesMeters": [
+          145
+        ],
+        "regionField": "中国・四国",
+        "severity": "medium",
+        "note": "2件とも汎用名かつ145mしか離れておらず、同一校地の重複の疑い。"
+      },
+      {
+        "type": "generic_concentration",
+        "id": "osm-node-1423632385",
+        "name": "山陽女子短期大学",
+        "prefecture": "広島県",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "ratio": 1,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "distancesMeters": [
+          123
+        ],
+        "regionField": "中国・四国",
+        "severity": "medium",
+        "note": "2件とも汎用名かつ123m。同一校地の重複の疑い。"
+      },
+      {
+        "type": "generic_concentration",
+        "id": "osm-node-1423629671",
+        "name": "広島文化学園大学",
+        "prefecture": "広島県",
+        "campuses": 3,
+        "genericCampuses": 2,
+        "ratio": 0.67,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス",
+          "呉阿賀キャンパス"
+        ],
+        "distancesMeters": [
+          7354,
+          23577,
+          26339
+        ],
+        "regionField": "中国・四国",
+        "severity": "medium",
+        "note": "汎用名2件は約23.6km離れており別校地（広島市側と呉市側）。識別名が必要。"
+      },
+      {
+        "type": "generic_concentration",
+        "id": "osm-relation-1669466",
+        "name": "広島大学",
+        "prefecture": "広島県",
+        "campuses": 4,
+        "genericCampuses": 2,
+        "ratio": 0.5,
+        "campusNames": [
+          "メインキャンパス",
+          "東千田キャンパス",
+          "霞キャンパス",
+          "メインキャンパス"
+        ],
+        "distancesMeters": [
+          668
+        ],
+        "regionField": "中国・四国",
+        "severity": "low",
+        "note": "汎用名2件は東広島キャンパス内で668m離れた別ノード。東千田・霞は23km圏。"
+      },
+      {
+        "type": "campus_name_typo",
+        "id": "osm-way-400743324",
+        "name": "環太平洋大学",
+        "prefecture": "岡山県",
+        "campuses": [
+          "メインキャンパス",
+          "第1キャンバス",
+          "第2キャンパス"
+        ],
+        "note": "「第1キャンバス」は「第1キャンパス」の誤記。"
+      },
+      {
+        "type": "campus_name_typo",
+        "id": "osm-way-353011759",
+        "name": "松山大学",
+        "prefecture": "愛媛県",
+        "campuses": [
+          "メインキャンパス",
+          "メインキャンパス",
+          "樋又キャンパスあ"
+        ],
+        "note": "「樋又キャンパスあ」の末尾「あ」は不要文字。"
+      },
+      {
+        "type": "name_en_campus_level",
+        "id": "osm-way-353011755",
+        "name": "愛媛大学",
+        "prefecture": "愛媛県",
+        "name_en": "Ehime University Johoku Campus",
+        "expected": "Ehime University",
+        "note": "name_en にキャンパス名（Johoku=城北）が混入。大学名に正すべき。"
+      },
+      {
+        "type": "name_en_campus_level",
+        "id": "osm-relation-6605128",
+        "name": "岡山大学",
+        "prefecture": "岡山県",
+        "name_en": "Okayama University (Tsushima Campus)",
+        "expected": "Okayama University",
+        "note": "name_en にキャンパス名（Tsushima=津島）が混入。"
+      },
+      {
+        "type": "name_en_campus_level",
+        "id": "osm-relation-1669466",
+        "name": "県立広島大学",
+        "prefecture": "広島県",
+        "name_en": "Prefectural University of Hiroshima, Hiroshima Campus",
+        "expected": "Prefectural University of Hiroshima",
+        "note": "name_en にキャンパス名が混入（カンマ区切り）。"
+      },
+      {
+        "type": "name_en_campus_level",
+        "id": "osm-relation-14514787",
+        "name": "広島県立大学",
+        "prefecture": "広島県",
+        "name_en": "Prefectural University of Hiroshima, Syoubara Campus",
+        "expected": "Prefectural University of Hiroshima",
+        "note": "旧称エンティティ＋name_enにキャンパス名（Syoubara=庄原）。県立広島大学と重複。"
+      },
+      {
+        "type": "name_en_campus_level",
+        "id": "osm-way-361308717",
+        "name": "福山市立大学",
+        "prefecture": "広島県",
+        "name_en": "Fukuyama City University Minato-Machi Campus",
+        "expected": "Fukuyama City University",
+        "note": "name_en にキャンパス名（Minato-Machi）が混入。"
+      },
+      {
+        "type": "name_en_typo",
+        "id": "osm-way-353011759",
+        "name": "松山大学",
+        "prefecture": "愛媛県",
+        "name_en": "Matsuyama University Miyki Campus",
+        "expected": "Matsuyama University",
+        "note": "「Miyki」は誤記（Miyki→Miyuki? 正しくは大学名のみ）。キャンパス名混入も。"
+      },
+      {
+        "type": "name_en_abbreviation",
+        "id": "osm-way-400743324",
+        "name": "環太平洋大学",
+        "prefecture": "岡山県",
+        "name_en": "IPU",
+        "expected": "International Pacific University",
+        "note": "略称のみ。正式英語名への置換推奨。"
+      }
+    ],
+    "missingMainCampusSuspects": [
+      {
+        "id": "osm-relation-17459741",
+        "name": "島根大学",
+        "prefecture": "島根県",
+        "registeredCampuses": [
+          "メインキャンパス"
+        ],
+        "registeredCoords": {
+          "lat": 35.4877725,
+          "lng": 133.0683638
+        },
+        "missingCampuses": [
+          "出雲キャンパス"
+        ],
+        "status": "verified",
+        "severity": "high",
+        "evidence": [
+          "https://www.shimane-u.ac.jp/campus_maps/map_izumo.html",
+          "https://www.shimane-u.ac.jp/access/"
+        ],
+        "note": "公式: 松江キャンパス（法文・教育・人間科学・総合理工・材料エネルギー・生物資源科学）＋出雲キャンパス（医学部）。データは松江のみで出雲キャンパス欠落。座標は未検証のため未記載。"
+      },
+      {
+        "id": "osm-way-565467445",
+        "name": "島根県立大学",
+        "prefecture": "島根県",
+        "registeredCampuses": [
+          "メインキャンパス(松江市)",
+          "出雲キャンパス(出雲市)"
+        ],
+        "missingCampuses": [
+          "浜田キャンパス（本部）",
+          "松江キャンパス（短期大学部）の名称情報",
+          "島根県立大学短期大学部（別機関として未登録）"
+        ],
+        "status": "verified",
+        "severity": "high",
+        "evidence": [
+          "https://www.u-shimane.ac.jp/campus/matsue/",
+          "https://izumo.u-shimane.ac.jp/campus/izumo/access.html",
+          "https://hamada.u-shimane.ac.jp/undergraduate/"
+        ],
+        "note": "公式は浜田・出雲・松江の3キャンパス＋短期大学部。データの「メインキャンパス」は city=松江市（松江キャンパス＝短期大学部所在地）で、本部のある浜田キャンパスが欠落。短期大学部も独立エンティティとして未収録。"
+      },
+      {
+        "id": "osm-way-382133497",
+        "name": "鳥取大学",
+        "prefecture": "鳥取県",
+        "registeredCampuses": [
+          "鳥取キャンパス",
+          "メインキャンパス"
+        ],
+        "missingCampuses": [
+          "米子キャンパス（医学部）"
+        ],
+        "status": "verified",
+        "severity": "high",
+        "evidence": [
+          "https://www.tottori-u.ac.jp/access/campusmap-yonago/",
+          "https://www.tottori-u.ac.jp/contact/campus/"
+        ],
+        "note": "公式は鳥取キャンパス（湖山）＋米子キャンパス（医学部）の2地区。登録済み2件はいずれも鳥取市内（約1.1km差）で、米子キャンパスは未登録。2件目の「メインキャンパス」(35.5222756,134.1662713) は重複/誤ラベルの疑い。"
+      },
+      {
+        "id": "osm-node-2749691196",
+        "name": "下関市立大学",
+        "prefecture": "山口県",
+        "registeredCampuses": [
+          "サテライトキャンパス"
+        ],
+        "missingCampuses": [
+          "本学キャンパス（下関市大学町2丁目1番1号）"
+        ],
+        "status": "verified",
+        "severity": "high",
+        "evidence": [
+          "https://www.shimonoseki-cu.ac.jp/about/campus/access",
+          "https://ja.wikipedia.org/wiki/下関市立大学"
+        ],
+        "note": "公式: 本学=下関市大学町2-1-1、サテライト=下関市豊前田町3-3-1（海峡メッセ下関6F）。本学キャンパスは別エンティティ「下関市市立大学」(osm-way-614011266, 33.9873669,130.9347083) に誤名称で入っており、正規エンティティ側はサテライトのみ。"
+      },
+      {
+        "id": "osm-way-353011755",
+        "name": "愛媛大学",
+        "prefecture": "愛媛県",
+        "registeredCampuses": [
+          "城北キャンパス"
+        ],
+        "missingCampuses": [
+          "樽味キャンパス",
+          "重信キャンパス"
+        ],
+        "status": "verified",
+        "severity": "high",
+        "evidence": [
+          "https://www.ehime-u.ac.jp/about/access/",
+          "https://www.agr.ehime-u.ac.jp/parents/campusguide.html"
+        ],
+        "note": "公式: 城北・樽味・重信の3キャンパス（重信は東温市）。データは城北のみ。"
+      },
+      {
+        "id": "osm-way-380238728",
+        "name": "香川大学",
+        "prefecture": "香川県",
+        "registeredCampuses": [
+          "メインキャンパス(高松市幸町)"
+        ],
+        "missingCampuses": [
+          "林町キャンパス(高松市林町2217-20)",
+          "三木町医学部キャンパス(木田郡三木町池戸1750-1)",
+          "三木町農学部キャンパス"
+        ],
+        "status": "verified",
+        "severity": "high",
+        "evidence": [
+          "https://www.kagawa-u.ac.jp/access/"
+        ],
+        "note": "公式アクセスページは幸町・林町・三木町医学部・三木町農学部の4地区を列挙。データは幸町1件のみ。"
+      },
+      {
+        "id": "osm-way-361421510",
+        "name": "広島工業大学",
+        "prefecture": "広島県",
+        "registeredCampuses": [
+          "メインキャンパス"
+        ],
+        "missingCampuses": [
+          "沼田キャンパス（広島市安佐南区伴北6丁目4104-2）"
+        ],
+        "status": "verified",
+        "severity": "high",
+        "evidence": [
+          "https://www.it-hiroshima.ac.jp/access/numata/"
+        ],
+        "note": "公式に沼田キャンパス（沼田校舎）が存在。データは広島キャンパス側1件のみ。"
+      },
+      {
+        "id": "osm-node-1423635515-2",
+        "name": "広島国際大学",
+        "prefecture": "広島県",
+        "registeredCampuses": [
+          "メインキャンパス（name_ja: 広島国際大学（人間環境学部））"
+        ],
+        "missingCampuses": [
+          "呉キャンパス"
+        ],
+        "status": "verified",
+        "severity": "high",
+        "evidence": [
+          "https://www.hirokoku-u.ac.jp/profile/facility/campus.html",
+          "https://www.hirokoku-u.ac.jp/access/higashihiroshima.html"
+        ],
+        "note": "公式は東広島・呉の2キャンパス。データは1件のみ（name_ja=「広島国際大学（人間環境学部）」）で、呉キャンパスが未登録。キャンパス名も汎用「メインキャンパス」。"
+      },
+      {
+        "id": "osm-way-407958771",
+        "name": "山口大学",
+        "prefecture": "山口県",
+        "registeredCampuses": [
+          "メインキャンパス(吉田)",
+          "小串キャンパス"
+        ],
+        "missingCampuses": [
+          "常盤キャンパス（宇部市常盤台・工学部）"
+        ],
+        "status": "suspect",
+        "severity": "medium",
+        "evidence": [
+          "https://www.yamaguchi-u.ac.jp/"
+        ],
+        "note": "公式には吉田・小串・常盤の3キャンパスが存在するが、セッション内で公式ページ本文を取得できず未確定（要確認）。"
+      },
+      {
+        "id": "osm-way-397510998",
+        "name": "高知県立大学",
+        "prefecture": "高知県",
+        "registeredCampuses": [
+          "メインキャンパス"
+        ],
+        "missingCampuses": [
+          "池キャンパス"
+        ],
+        "status": "suspect",
+        "severity": "medium",
+        "evidence": [
+          "https://www.u-kochi.ac.jp/"
+        ],
+        "note": "公式には永国寺・池の2キャンパス。データは1件のみで、どちらの校地か名称から判別不能（要確認）。"
+      },
+      {
+        "id": "osm-relation-6605128",
+        "name": "岡山大学",
+        "prefecture": "岡山県",
+        "registeredCampuses": [
+          "津島キャンパス",
+          "鹿田キャンパス"
+        ],
+        "missingCampuses": [
+          "倉敷キャンパス（資源植物科学研究所等）の要確認"
+        ],
+        "status": "suspect",
+        "severity": "low",
+        "evidence": [
+          "https://www.okayama-u.ac.jp/"
+        ],
+        "note": "津島・鹿田は登録済み。倉敷（資源植物科学研究所）等の附属キャンパス登録有無は未確認。"
+      }
+    ],
+    "prefectureRegionIssues": [
+      {
+        "type": "cross_region_campus",
+        "id": "osm-way-847564537",
+        "name": "吉備国際大学",
+        "universityPrefecture": "岡山県",
+        "universityRegion": "中国・四国",
+        "campus": "南あわじ志知キャンパス",
+        "campusPrefecture": "兵庫県",
+        "campusRegion": "近畿",
+        "severity": "low",
+        "note": "大学（岡山県/中国・四国）のキャンパスが兵庫県/近畿に所在。データ上も campus.region=近畿 で保持されており不整合ではないが、地域別集計では中国・四国スライスに近畿の地点が混入する。"
+      },
+      {
+        "type": "prefecture_attribution",
+        "id": "osm-node-1423737505",
+        "name": "徳島文理大学短期大学部",
+        "universityPrefecture": "香川県",
+        "parentUniversity": "徳島文理大学（徳島県）",
+        "severity": "info",
+        "note": "設置者・本部は徳島県の徳島文理大学だが、短期大学部の校地は高松市（香川県）。prefecture=香川県 は校地基準として妥当だが、親大学と県が異なるため県別ロールアップで分離して見える。"
+      },
+      {
+        "type": "legacy_prefecture_university_split",
+        "id": "osm-relation-14514787",
+        "name": "広島県立大学",
+        "relatedId": "osm-relation-1669466",
+        "relatedName": "県立広島大学",
+        "prefecture": "広島県",
+        "severity": "high",
+        "status": "suspect (official page未取得)",
+        "evidence": [
+          "https://www.pu-hiroshima.ac.jp/"
+        ],
+        "note": "「広島県立大学」は現・県立広島大学の旧称（2005年統合）。データは 県立広島大学（メイン=広島, 三原）と 広島県立大学（庄原キャンパス）に分裂しており、1大学が2エンティティ・3キャンパス構成が分散。県・地域は同一だが重複管理。name_en も双方キャンパス名付き。"
+      },
+      {
+        "type": "wrong_institution_name",
+        "id": "osm-way-614011266",
+        "name": "下関市市立大学",
+        "expectedName": "下関市立大学",
+        "prefecture": "山口県",
+        "severity": "high",
+        "status": "verified",
+        "evidence": [
+          "https://www.shimonoseki-cu.ac.jp/about/campus/access"
+        ],
+        "note": "正しい法人・大学名は「下関市立大学」。「下関市市立大学」は誤名称で、正規エンティティと重複。prefecture=山口県 は正しい。"
+      },
+      {
+        "type": "region_input_coverage_mismatch",
+        "regionInput": "data/osm-clean/chugoku-shikoku.json (+ osm-regions/chugoku-shikoku.json)",
+        "cleanUniversities": 86,
+        "cleanCampuses": 109,
+        "outputUniversities": 95,
+        "outputCampuses": 121,
+        "severity": "medium",
+        "note": "地域入力のクリーンデータは86大学/109キャンパスだが、出力の中国・四国スライスは95大学/121キャンパス。差16大学は他地域入力からの追加（愛媛県立医療技術大学, 宇部フロンティア大学, 岡山学院大学, 広島国際大学, 広島女学院大学, 香川県立保健医療大学, 高松大学, 山陽学園大学, 至誠館大学, 就実大学, 松山東雲女子大学, 聖カタリナ大学, 中国学園大学, 鳥取大学, 梅光学院大学, 美作大学）で、7件のOSM合成名レコード（国立大学法人鳥取大学／就実大学・就実短期大学／学校法人美作学園 美作大学・美作大学短期大学部／中国短期大学・中国学園大学／岡山学院大学/岡山短期大学／高松大学·高松短期大学／高知県立大学/高知工科大学）が別名へ正規化・分割された。この正規化で「高松大学·高松短期大学」から高松大学のみが残り、高松短期大学が欠落した。"
+      },
+      {
+        "type": "prefecture_coverage_gap",
+        "publicInstitutions": {
+          "鳥取県": "公式: 鳥取大学・公立鳥取環境大学・鳥取看護大学＋鳥取短期大学 / データ: 2大学（鳥取大学・鳥取短期大学）",
+          "島根県": "公式: 島根大学・島根県立大学＋島根県立大学短期大学部 / データ: 2大学（島根大学・島根県立大学）",
+          "香川県": "公式: 香川大学・香川県立保健医療大学・高松大学・四国学院大学＋高松短期大学・香川短期大学・徳島文理大学短期大学部・せとうち観光専門職短期大学 / データ: 8件（廃止済み香川県立医療短期大学を含み、高松短期大学が欠落）"
+        },
+        "byPrefecture": {
+          "広島県": 23,
+          "香川県": 8,
+          "岡山県": 25,
+          "愛媛県": 9,
+          "山口県": 15,
+          "高知県": 5,
+          "徳島県": 6,
+          "鳥取県": 2,
+          "島根県": 2
+        },
+        "severity": "medium",
+        "status": "概ね公式照合済み（MEXT全国大学一覧ページはHTTP 521で本文取得できず、各機関公式サイト・検索結果で補完）",
+        "evidence": [
+          "https://www.mext.go.jp/a_menu/koutou/ichiran/mext_00038.html",
+          "https://www.kankyo-u.ac.jp/"
+        ],
+        "note": "鳥取県・島根県は件数が公式より少なく、香川県は廃止短大1件と欠落短大1件が入れ替わり。他県（岡山・広島・山口・徳島・愛媛・高知）は公式な大学・短大の顔ぶれと概ね一致。"
+      },
+      {
+        "type": "checks_passed",
+        "regionMismatch": 0,
+        "prefectureNotInCampuses": 0,
+        "abnormalCoordinates": 0,
+        "universitiesWithoutCampuses": 0,
+        "detail": "中国・四国の95大学すべてで prefecture は9県のいずれか、region は「中国・四国」で一致。prefecture がキャンパス県に含まれない例は0、異常座標（日本国外・非有限）は0、キャンパス0件の大学は0。全121キャンパスが緯度33.0〜36.0・経度130.0〜135.0の範囲内。唯一の地域混在は吉備国際大学の兵庫県キャンパス（campus.region=近畿）。"
+      }
+    ],
+    "duplicateOrCoordIssues": [
+      {
+        "type": "duplicate_institution",
+        "name": "下関市市立大学 / 下関市立大学",
+        "ids": [
+          "osm-way-614011266",
+          "osm-node-2749691196"
+        ],
+        "prefectures": [
+          "山口県",
+          "山口県"
+        ],
+        "distanceMeters": 3485,
+        "coords": [
+          {
+            "id": "osm-way-614011266",
+            "name": "下関市市立大学",
+            "campus": "メインキャンパス",
+            "lat": 33.9873669,
+            "lng": 130.9347083,
+            "city": "下関市"
+          },
+          {
+            "id": "osm-node-2749691196",
+            "name": "下関市立大学",
+            "campus": "サテライトキャンパス",
+            "lat": 33.9569082,
+            "lng": 130.9436085
+          }
+        ],
+        "relatedRawOsm": {
+          "name": "下関市立大学（経済学部）",
+          "osm": "node/1423653963",
+          "lat": 33.9878421,
+          "lng": 130.9346417,
+          "distanceToTypoEntityMeters": 54
+        },
+        "severity": "high",
+        "status": "verified",
+        "evidence": [
+          "https://www.shimonoseki-cu.ac.jp/about/campus/access",
+          "https://ja.wikipedia.org/wiki/下関市立大学"
+        ],
+        "note": "同一大学の重複エンティティ。誤名称側に本学キャンパス座標（大学町）があり、正規側はサテライトのみ。OSM生データの「下関市立大学（経済学部）」座標とも約54mで一致。統合必須。"
+      },
+      {
+        "type": "co_located_closed_institution",
+        "name": "香川県立医療短期大学 / 香川県立保健医療大学",
+        "ids": [
+          "osm-node-1423745254",
+          "osm-way-872738485-2"
+        ],
+        "distanceMeters": 69,
+        "coords": [
+          {
+            "id": "osm-node-1423745254",
+            "name": "香川県立医療短期大学",
+            "kind": "junior_college",
+            "lat": 34.321384,
+            "lng": 134.158268
+          },
+          {
+            "id": "osm-way-872738485-2",
+            "name": "香川県立保健医療大学",
+            "kind": "university",
+            "lat": 34.3220063,
+            "lng": 134.1582906
+          }
+        ],
+        "severity": "high",
+        "status": "verified",
+        "evidence": [
+          "https://www.nicjp.niad.ac.jp/institute/daigaku001318.html",
+          "https://ja.wikipedia.org/wiki/香川県立医療短期大学"
+        ],
+        "note": "香川県立医療短期大学は1999年設置・2007年廃止（NIC-Japan「廃止」表記）。廃止校が現行の香川県立保健医療大学と同一校地（69m）に重複登録されている。"
+      },
+      {
+        "type": "within_university_near_duplicate_generic_campuses",
+        "name": "徳島文理大学",
+        "id": "osm-way-311872938",
+        "campuses": [
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "distanceMeters": 145,
+        "severity": "medium",
+        "note": "145m差の2件。同一校地の重複ノードの疑い。ベースラインの重複判定（同一大学内100m未満）は0件だが、100〜200m圏は検出されない。"
+      },
+      {
+        "type": "within_university_near_duplicate_generic_campuses",
+        "name": "山陽女子短期大学",
+        "id": "osm-node-1423632385",
+        "campuses": [
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "distanceMeters": 123,
+        "severity": "medium",
+        "note": "123m差の2件。同一校地の重複ノードの疑い。"
+      },
+      {
+        "type": "within_university_near_duplicate_generic_campuses",
+        "name": "鳴門教育大学",
+        "id": "osm-way-313200246",
+        "campuses": [
+          "メインキャンパス×3"
+        ],
+        "distanceMeters": [
+          210,
+          372,
+          531
+        ],
+        "severity": "medium",
+        "note": "3件すべて汎用名で210〜531m。同一校地の重複ノード3点。"
+      },
+      {
+        "type": "within_university_near_duplicate_generic_campuses",
+        "name": "松山大学",
+        "id": "osm-way-353011759",
+        "campuses": [
+          "メインキャンパス",
+          "メインキャンパス",
+          "樋又キャンパスあ"
+        ],
+        "distanceMeters": [
+          221,
+          414,
+          537
+        ],
+        "severity": "medium",
+        "note": "2件の汎用名が537m差、樋又キャンパス（末尾に不要「あ」）と221m/414m。命名・重複の両面で要修正。"
+      },
+      {
+        "type": "within_university_near_duplicate_generic_campuses",
+        "name": "広島大学",
+        "id": "osm-relation-1669466",
+        "campuses": [
+          "メインキャンパス",
+          "東千田キャンパス",
+          "霞キャンパス",
+          "メインキャンパス"
+        ],
+        "distanceMeters": [
+          668
+        ],
+        "severity": "low",
+        "note": "汎用名2件が東広島キャンパス内で668m差。東千田・霞は約22〜24km。"
+      },
+      {
+        "type": "within_university_duplicate_suspect",
+        "name": "鳥取大学",
+        "id": "osm-way-382133497",
+        "campuses": [
+          "鳥取キャンパス",
+          "メインキャンパス"
+        ],
+        "distanceMeters": [
+          1108
+        ],
+        "severity": "medium",
+        "note": "2件とも鳥取市（湖山周辺）で約1.1km。公式の第2地区は米子キャンパス（医学部）であり、2件目は重複/誤ラベルの疑い＋米子欠落。"
+      },
+      {
+        "type": "within_university_far_generic_campuses",
+        "name": "吉備国際大学",
+        "id": "osm-way-847564537",
+        "campuses": [
+          "南あわじ志知キャンパス",
+          "メインキャンパス",
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "distanceMeters": [
+          2809,
+          30653,
+          31786,
+          84601,
+          85637,
+          116285
+        ],
+        "severity": "medium",
+        "note": "汎用名3件が2.8km・31km・32kmと別校地。兵庫県キャンパスは近畿。"
+      },
+      {
+        "type": "cross_institution_co_located",
+        "name": "併設大学・短期大学の同一校地（<100m）",
+        "pairs": [
+          {
+            "a": "美作大学",
+            "b": "美作大学短期大学部",
+            "meters": 3
+          },
+          {
+            "a": "聖カタリナ大学",
+            "b": "聖カタリナ大学短期大学部",
+            "meters": 12
+          },
+          {
+            "a": "広島文化学園大学",
+            "b": "広島文化学園短期大学",
+            "meters": 14
+          },
+          {
+            "a": "松山大学",
+            "b": "松山短期大学",
+            "meters": 17
+          },
+          {
+            "a": "新見公立大学",
+            "b": "新見公立短期大学",
+            "meters": 27
+          },
+          {
+            "a": "山陽学園大学",
+            "b": "山陽学園短期大学",
+            "meters": 33
+          },
+          {
+            "a": "松山東雲女子大学",
+            "b": "松山東雲短期大学",
+            "meters": 37
+          },
+          {
+            "a": "中国学園大学",
+            "b": "中国短期大学",
+            "meters": 44
+          },
+          {
+            "a": "岡山学院大学",
+            "b": "岡山短期大学",
+            "meters": 56
+          },
+          {
+            "a": "比治山大学",
+            "b": "比治山大学短期大学部",
+            "meters": 75
+          },
+          {
+            "a": "就実大学",
+            "b": "就実短期大学",
+            "meters": 84
+          }
+        ],
+        "severity": "info",
+        "note": "同一学校法人の大学＋短期大学が同一座標圏に別エンティティとして存在（正常な併設）。重複ではないが、地図上は同一点に2マーカー。ベースラインは同一大学内のみ判定するため未検出。"
+      },
+      {
+        "type": "coordinate_precision_noise",
+        "items": [
+          {
+            "id": "osm-node-1423610256-2",
+            "name": "岡山学院大学",
+            "lat": 34.57289795,
+            "lng": 133.79935095000002
+          },
+          {
+            "id": "osm-node-1423609864-2",
+            "name": "就実大学",
+            "lat": 34.677205925,
+            "lng": 133.93616300000002
+          },
+          {
+            "id": "osm-node-1423618975-3",
+            "name": "美作大学",
+            "lat": 35.0764669,
+            "lng": 134.00825379999998
+          }
+        ],
+        "severity": "low",
+        "note": "浮動小数の演算誤差由来の桁ノイズ（lng に ...00000002 / ...9999998）。実質的な位置異常ではないが桁丸め推奨。"
+      },
+      {
+        "type": "checks_passed",
+        "abnormalCoordinates": 0,
+        "nearDuplicateCampusPairsBaseline": 0,
+        "detail": "中国・四国95大学121キャンパスで、非有限座標・日本国外座標（緯度20-46/経度122-154の範囲外）は0件、同一大学内100m未満の重複ペアは0件。全キャンパスが緯度33.0〜36.0・経度130.0〜135.0に収まり、緯度経度の入れ替わりや明らかな異常値は検出されなかった（100〜1100m圏の重複疑いは上記のとおり別途検出）。"
+      }
+    ],
+    "unrecordedUniversityCandidates": [
+      {
+        "name": "公立鳥取環境大学",
+        "prefecture": "鳥取県",
+        "kind": "university",
+        "status": "missing",
+        "confidence": "high",
+        "evidence": [
+          "https://www.kankyo-u.ac.jp/"
+        ],
+        "note": "鳥取県の公立大学（環境学部）。地域データ・全国データのいずれにも未収録。公式サイト（kankyo-u.ac.jp）を検索結果で確認。座標は未登録のため未記載。"
+      },
+      {
+        "name": "鳥取看護大学",
+        "prefecture": "鳥取県",
+        "kind": "university",
+        "status": "missing",
+        "confidence": "high",
+        "evidence": [
+          "https://www.mext.go.jp/a_menu/koutou/ichiran/mext_00038.html (MEXT 全国大学一覧; 本文取得はHTTP 521で不可)"
+        ],
+        "note": "鳥取県の私立看護大学。全国データに名称一致なし。公式サイトURL・座標はセッション内で未確認（要確認）。"
+      },
+      {
+        "name": "島根県立大学短期大学部",
+        "prefecture": "島根県",
+        "kind": "junior_college",
+        "status": "missing",
+        "confidence": "high",
+        "evidence": [
+          "https://www.u-shimane.ac.jp/campus/matsue/",
+          "https://ssl.u-shimane.ac.jp/campus/"
+        ],
+        "note": "公立大学法人島根県立大学が設置する短期大学部（松江キャンパス）。公式キャンパス案内に明記。独立エンティティとして未収録で、島根県立大学（松江）に内包された状態。"
+      },
+      {
+        "name": "くらしき作陽大学",
+        "prefecture": "岡山県",
+        "kind": "university",
+        "status": "missing（同一学校法人の作陽音楽短期大学のみ登録）",
+        "confidence": "high",
+        "evidence": [
+          "https://lib.ksu.ac.jp/search/ronbuntop.html",
+          "https://www.ksu.ac.jp/"
+        ],
+        "note": "学校法人作陽学園の4年制大学。データには作陽音楽短期大学のみ存在し、くらしき作陽大学が欠落。同一校地（倉敷市）の可能性が高いが座標未確認。なお作陽音楽短期大学自体の現行性は未確認（要確認）。"
+      },
+      {
+        "name": "安田女子短期大学",
+        "prefecture": "広島県",
+        "kind": "junior_college",
+        "status": "missing（安田女子大学は登録済み）",
+        "confidence": "medium",
+        "evidence": [
+          "https://www.yasuda-u.ac.jp/",
+          "https://www.mext.go.jp/a_menu/koutou/ichiran/mext_00038.html"
+        ],
+        "note": "安田女子大学と併設の短期大学。OSM生データ・全国データに「安田女子短期大学」の名称なし。大学と同一校地（34.4785744,132.4527753）の可能性が高いが公式確認は未実施。"
+      },
+      {
+        "name": "高松短期大学",
+        "prefecture": "香川県",
+        "kind": "junior_college",
+        "status": "missing（名称正規化で脱落）",
+        "confidence": "high",
+        "evidence": [
+          "data/osm-regions/chugoku-shikoku.json: name_ja=\"高松大学·高松短期大学\" (osm way, 34.3290024,134.0877617)",
+          "https://www.mext.go.jp/a_menu/koutou/ichiran/mext_00038.html"
+        ],
+        "note": "OSM生データでは「高松大学·高松短期大学」と併記されていたが、最終出力では「高松大学」のみになり高松短期大学が欠落。同一校地の併設短大。"
+      },
+      {
+        "name": "近畿大学工学部（東広島キャンパス）",
+        "prefecture": "広島県",
+        "parentUniversity": "近畿大学（大阪府/近畿）",
+        "kind": "branch_campus",
+        "status": "missing_branch",
+        "confidence": "medium",
+        "evidence": [
+          "data/osm-regions/chugoku-shikoku.json: \"近畿大学（工学部）\" 34.4606012,132.7817045 (広島県)"
+        ],
+        "note": "近畿大学のキャンパス一覧（メイン/東京・東大阪・奈良）に東広島（工学部）がない。中国・四国スライスにも近畿大学工学部が未登録。OSM生データに座標あり（34.4606012,132.7817045）。公式確認は未実施。"
+      },
+      {
+        "name": "LEC東京リーガルマインド大学（広島キャンパス）",
+        "prefecture": "広島県",
+        "kind": "branch_campus",
+        "status": "suspect",
+        "confidence": "low",
+        "evidence": [
+          "data/osm-regions/chugoku-shikoku.json: \"ＬＥＣ東京リーガルマインド大学（総合キャリア学部）\" 34.3953836,132.4582019 (広島県)"
+        ],
+        "note": "データには LEC大学（静岡県）・LEC東京リーガルマインド大学（千葉県）のみ。OSM生データに広島の記載があるが、現行性（募集停止・閉校）は未確認。"
+      },
+      {
+        "name": "水産大学校",
+        "prefecture": "山口県",
+        "kind": "ministry_college (省庁大学校)",
+        "status": "suspect_out_of_scope",
+        "confidence": "low",
+        "evidence": [
+          "data/osm-regions/chugoku-shikoku.json: \"水産大学校\" 34.0704481,130.8925016 (山口県下関市)"
+        ],
+        "note": "農林水産省所管の省庁大学校で学校教育法上の「大学」ではないため通常の大学一覧から除外される。地図掲載方針次第で候補。"
+      },
+      {
+        "name": "非大学機関（除外妥当）",
+        "items": [
+          "放送大学山口学習センター",
+          "雇用・能力開発機構中国職業能力開発大学校",
+          "四国職業能力開発大学校",
+          "山口県立農業大学校",
+          "香川県立農業大学校",
+          "徳島県立農林水産総合支援センター農業大学校",
+          "岡山自動車大学校",
+          "広島国際学院自動車整備大学校",
+          "\"大学本部\"（愛媛県・法人本部のみ）"
+        ],
+        "kind": "non-university",
+        "status": "out_of_scope",
+        "note": "OSM生データに「大学」を含む名称で出現するが、大学・短期大学ではない（学習センター、職業能力開発大学校、農業大学校、自動車大学校、法人本部）。除外は妥当。"
+      }
+    ]
+  },
+  "highConfidenceOverrides": [
+    {
+      "type": "merge_duplicate_institution",
+      "targetId": "osm-node-2749691196",
+      "targetName": "下関市立大学",
+      "sourceId": "osm-way-614011266",
+      "sourceName": "下関市市立大学",
+      "change": "誤名称の重複エントリ「下関市市立大学」を削除し、その校地（メインキャンパス）を「下関市立大学」へ統合。下関市立大学は メインキャンパス（下関市大学町2丁目1番1号）＋サテライトキャンパス（下関市豊前田町3丁目3番1号）の2キャンパス構成にする。",
+      "resultingCampuses": [
+        {
+          "campusId": "osm-way-614011266-c1",
+          "name": "メインキャンパス",
+          "lat": 33.9873669,
+          "lng": 130.9347083,
+          "prefecture": "山口県",
+          "city": "下関市",
+          "provenance": "osm-way-614011266 (既存レコードの座標を移動。新規推測なし)"
+        },
+        {
+          "campusId": "osm-node-2749691196-c1",
+          "name": "サテライトキャンパス",
+          "lat": 33.9569082,
+          "lng": 130.9436085,
+          "prefecture": "山口県",
+          "provenance": "osm-node-2749691196 (既存)"
+        }
+      ],
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.shimonoseki-cu.ac.jp/about/campus/access",
+        "https://ja.wikipedia.org/wiki/下関市立大学"
+      ]
+    },
+    {
+      "type": "remove_closed_institution",
+      "targetId": "osm-node-1423745254",
+      "targetName": "香川県立医療短期大学",
+      "change": "2007年廃止の公立短期大学。レコード削除（または closed:true 付与）。香川県立保健医療大学（osm-way-872738485-2）が後継・同一校地（69m）。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.nicjp.niad.ac.jp/institute/daigaku001318.html",
+        "https://ja.wikipedia.org/wiki/香川県立医療短期大学"
+      ]
+    },
+    {
+      "type": "name_en_fix",
+      "targetId": "osm-way-353011759",
+      "targetName": "松山大学",
+      "from": "Matsuyama University Miyki Campus",
+      "to": "Matsuyama University",
+      "reason": "誤記「Miyki」＋キャンパス名混入。大学名のみに正規化。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.matsuyama-u.ac.jp/"
+      ]
+    },
+    {
+      "type": "name_en_fix",
+      "targetId": "osm-way-353011755",
+      "targetName": "愛媛大学",
+      "from": "Ehime University Johoku Campus",
+      "to": "Ehime University",
+      "reason": "name_en にキャンパス名（Johoku=城北）混入。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.ehime-u.ac.jp/"
+      ]
+    },
+    {
+      "type": "name_en_fix",
+      "targetId": "osm-relation-6605128",
+      "targetName": "岡山大学",
+      "from": "Okayama University (Tsushima Campus)",
+      "to": "Okayama University",
+      "reason": "name_en にキャンパス名（Tsushima=津島）混入。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.okayama-u.ac.jp/"
+      ]
+    },
+    {
+      "type": "name_en_fix",
+      "targetId": "osm-relation-1669466",
+      "targetName": "県立広島大学",
+      "from": "Prefectural University of Hiroshima, Hiroshima Campus",
+      "to": "Prefectural University of Hiroshima",
+      "reason": "name_en にキャンパス名混入（カンマ区切り）。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.pu-hiroshima.ac.jp/"
+      ]
+    },
+    {
+      "type": "name_en_fix",
+      "targetId": "osm-way-361308717",
+      "targetName": "福山市立大学",
+      "from": "Fukuyama City University Minato-Machi Campus",
+      "to": "Fukuyama City University",
+      "reason": "name_en にキャンパス名（Minato-Machi）混入。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.fcu.ac.jp/"
+      ]
+    },
+    {
+      "type": "name_en_fix",
+      "targetId": "osm-way-400743324",
+      "targetName": "環太平洋大学",
+      "from": "IPU",
+      "to": "International Pacific University",
+      "reason": "略称のみ。正式英語名へ。",
+      "verified": true,
+      "confidence": "medium",
+      "evidence": [
+        "https://www.ipu.ac.jp/"
+      ]
+    },
+    {
+      "type": "campus_name_fix",
+      "targetId": "osm-way-400743324",
+      "targetName": "環太平洋大学",
+      "changes": [
+        {
+          "campusId": "osm-way-400743324-c2",
+          "from": "第1キャンバス",
+          "to": "第1キャンパス"
+        }
+      ],
+      "reason": "「キャンバス」は「キャンパス」の誤記。",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "type": "campus_name_fix",
+      "targetId": "osm-way-353011759",
+      "targetName": "松山大学",
+      "changes": [
+        {
+          "campusId": "osm-way-353011759-c3",
+          "from": "樋又キャンパスあ",
+          "to": "樋又キャンパス"
+        }
+      ],
+      "reason": "末尾の不要文字「あ」を除去。",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "type": "add_campus_missing_coordinates (verified existence)",
+      "targetId": "osm-relation-17459741",
+      "targetName": "島根大学",
+      "addCampus": {
+        "name": "出雲キャンパス",
+        "prefecture": "島根県",
+        "city": "出雲市",
+        "lat": null,
+        "lng": null,
+        "requiresCoordinateLookup": true
+      },
+      "change": "医学部のある出雲キャンパスを追加。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.shimane-u.ac.jp/campus_maps/map_izumo.html",
+        "https://www.shimane-u.ac.jp/access/"
+      ],
+      "note": "存在は公式確認済み。座標は推測せず未設定（OSM/公式アクセスページから取得要）。"
+    },
+    {
+      "type": "add_campus_missing_coordinates (verified existence)",
+      "targetId": "osm-way-565467445",
+      "targetName": "島根県立大学",
+      "addCampus": [
+        {
+          "name": "浜田キャンパス",
+          "prefecture": "島根県",
+          "city": "浜田市",
+          "lat": null,
+          "lng": null,
+          "requiresCoordinateLookup": true
+        },
+        {
+          "name": "松江キャンパス",
+          "prefecture": "島根県",
+          "city": "松江市",
+          "lat": 35.4387204,
+          "lng": 133.0600582,
+          "provenance": "既存「メインキャンパス」(city=松江市) の名称を明確化"
+        }
+      ],
+      "change": "本部のある浜田キャンパスを追加。既存の「メインキャンパス」(city=松江市) は松江キャンパス（短期大学部所在地）として名称を明確化。短期大学部も別途登録候補。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.u-shimane.ac.jp/campus/matsue/",
+        "https://izumo.u-shimane.ac.jp/campus/izumo/access.html",
+        "https://hamada.u-shimane.ac.jp/undergraduate/"
+      ],
+      "note": "浜田キャンパスの座標は未取得のため未設定。"
+    },
+    {
+      "type": "add_campus_missing_coordinates (verified existence)",
+      "targetId": "osm-way-382133497",
+      "targetName": "鳥取大学",
+      "addCampus": {
+        "name": "米子キャンパス",
+        "prefecture": "鳥取県",
+        "city": "米子市",
+        "lat": null,
+        "lng": null,
+        "requiresCoordinateLookup": true
+      },
+      "change": "医学部のある米子キャンパスを追加。既存の2件目「メインキャンパス」(35.5222756,134.1662713) は鳥取市内・鳥取キャンパスから約1.1kmで重複/誤ラベルの疑いがあるため要確認。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.tottori-u.ac.jp/access/campusmap-yonago/",
+        "https://www.tottori-u.ac.jp/contact/campus/"
+      ],
+      "note": "座標は未取得のため未設定。"
+    },
+    {
+      "type": "add_campus_missing_coordinates (verified existence)",
+      "targetId": "osm-way-353011755",
+      "targetName": "愛媛大学",
+      "addCampus": [
+        {
+          "name": "樽味キャンパス",
+          "prefecture": "愛媛県",
+          "city": "松山市",
+          "lat": null,
+          "lng": null,
+          "requiresCoordinateLookup": true
+        },
+        {
+          "name": "重信キャンパス",
+          "prefecture": "愛媛県",
+          "city": "東温市",
+          "lat": null,
+          "lng": null,
+          "requiresCoordinateLookup": true
+        }
+      ],
+      "change": "樽味・重信の2キャンパスを追加。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.ehime-u.ac.jp/about/access/",
+        "https://www.agr.ehime-u.ac.jp/parents/campusguide.html"
+      ],
+      "note": "座標は未取得のため未設定。"
+    },
+    {
+      "type": "add_campus_missing_coordinates (verified existence)",
+      "targetId": "osm-way-380238728",
+      "targetName": "香川大学",
+      "addCampus": [
+        {
+          "name": "林町キャンパス",
+          "prefecture": "香川県",
+          "city": "高松市",
+          "address": "高松市林町2217-20",
+          "lat": null,
+          "lng": null,
+          "requiresCoordinateLookup": true
+        },
+        {
+          "name": "三木町医学部キャンパス",
+          "prefecture": "香川県",
+          "city": "木田郡三木町",
+          "address": "木田郡三木町池戸1750-1",
+          "lat": null,
+          "lng": null,
+          "requiresCoordinateLookup": true
+        },
+        {
+          "name": "三木町農学部キャンパス",
+          "prefecture": "香川県",
+          "city": "木田郡三木町",
+          "lat": null,
+          "lng": null,
+          "requiresCoordinateLookup": true
+        }
+      ],
+      "change": "幸町以外の3地区（林町・三木町医学部・三木町農学部）を追加。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.kagawa-u.ac.jp/access/"
+      ],
+      "note": "座標は未取得のため未設定。"
+    },
+    {
+      "type": "add_campus_missing_coordinates (verified existence)",
+      "targetId": "osm-way-361421510",
+      "targetName": "広島工業大学",
+      "addCampus": {
+        "name": "沼田キャンパス",
+        "prefecture": "広島県",
+        "city": "広島市安佐南区",
+        "address": "広島市安佐南区伴北6丁目4104-2",
+        "lat": null,
+        "lng": null,
+        "requiresCoordinateLookup": true
+      },
+      "change": "沼田キャンパス（沼田校舎）を追加。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.it-hiroshima.ac.jp/access/numata/"
+      ],
+      "note": "座標は未取得のため未設定。"
+    },
+    {
+      "type": "add_campus_missing_coordinates (verified existence)",
+      "targetId": "osm-node-1423635515-2",
+      "targetName": "広島国際大学",
+      "addCampus": {
+        "name": "呉キャンパス",
+        "prefecture": "広島県",
+        "city": "呉市",
+        "lat": null,
+        "lng": null,
+        "requiresCoordinateLookup": true
+      },
+      "change": "呉キャンパスを追加（公式は東広島・呉の2キャンパス体制）。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.hirokoku-u.ac.jp/profile/facility/campus.html"
+      ],
+      "note": "座標は未取得のため未設定。"
+    },
+    {
+      "type": "add_unrecorded_institution (verified existence)",
+      "targetName": "公立鳥取環境大学",
+      "addUniversity": {
+        "name": "公立鳥取環境大学",
+        "prefecture": "鳥取県",
+        "region": "中国・四国",
+        "lat": null,
+        "lng": null,
+        "requiresCoordinateLookup": true
+      },
+      "change": "未収録の公立大学を追加候補として登録。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.kankyo-u.ac.jp/"
+      ],
+      "note": "存在は公式サイトで確認。座標は未取得のため未設定。"
+    },
+    {
+      "type": "add_unrecorded_institution (verified existence)",
+      "targetName": "島根県立大学短期大学部",
+      "addUniversity": {
+        "name": "島根県立大学短期大学部",
+        "prefecture": "島根県",
+        "region": "中国・四国",
+        "kind": "junior_college",
+        "lat": 35.4387204,
+        "lng": 133.0600582,
+        "provenance": "島根県立大学 松江キャンパス既存座標を共用（公式: 松江キャンパスは短期大学部所在地）",
+        "requiresCoordinateLookup": false
+      },
+      "change": "未収録の公立短期大学部を追加。",
+      "verified": true,
+      "confidence": "high",
+      "evidence": [
+        "https://www.u-shimane.ac.jp/campus/matsue/",
+        "https://ssl.u-shimane.ac.jp/campus/"
+      ],
+      "note": "座標は既存の松江キャンパス座標を流用（新規推測なし）。"
+    },
+    {
+      "type": "add_unrecorded_institution (verified existence, school corp)",
+      "targetName": "くらしき作陽大学",
+      "addUniversity": {
+        "name": "くらしき作陽大学",
+        "prefecture": "岡山県",
+        "region": "中国・四国",
+        "lat": null,
+        "lng": null,
+        "requiresCoordinateLookup": true
+      },
+      "change": "未収録の4年制大学（作陽学園）を追加候補として登録。",
+      "verified": true,
+      "confidence": "medium",
+      "evidence": [
+        "https://lib.ksu.ac.jp/search/ronbuntop.html",
+        "https://www.ksu.ac.jp/"
+      ],
+      "note": "公式図書館ページに「くらしき作陽大学 作陽音楽短期大学 附属図書館」と明記。座標未取得。既存の作陽音楽短期大学の現行性も要確認。"
+    }
+  ],
+  "summary": "中国・四国9県の大学・短期大学95校（121キャンパス、大学68/短大27）を監査。ベースラインwatchlist 3件（青森公立大学・茨城県立医療大学・SBI大学院大学）はいずれも地域外で、地域内watchlist欠落は0。地域固有の公式未収録機関として公立鳥取環境大学、鳥取看護大学、島根県立大学短期大学部、くらしき作陽大学、安田女子短期大学、高松短期大学の6件を検出（高松短期大学はOSM合成名「高松大学·高松短期大学」の正規化で脱落）。name_en空白は65/95校（68.4%）と高率。汎用名「メインキャンパス」は121キャンパス中99件（単一キャンパス大78校中75件、複数キャンパス大17校中7校で複数併存）で、鳴門教育大学（3/3）・吉備国際大学（3/4）・広島文化学園大学・徳島文理大学・山陽女子短期大学・松山大学・広島大学が濃度上位。キャンパス名の誤記（環太平洋大学「第1キャンバス」、松山大学「樋又キャンパスあ」）やname_enのキャンパス名混入・誤記（松山大学 \"Miyki\"、愛媛大学/岡山大学/県立広島大学/福山市立大学）も検出。主要キャンパス欠落は公式確認済みで島根大学（出雲）・島根県立大学（浜田、松江は汎用名）・鳥取大学（米子）・下関市立大学（本学＝別エンティティ）・愛媛大学（樽味・重信）・香川大学（林町・三木町2）・広島工業大学（沼田）・広島国際大学（呉）の8校、未確認suspectとして山口大学（常盤）・高知県立大学（池）・岡山大学（倉敷）。重複・座標問題は「下関市市立大学」＝正しくは下関市立大学の誤名称重複（本学座標を保持、距離3.5km）、廃止済み香川県立医療短期大学と香川県立保健医療大学の69m重複、同大学内の近接重複（徳島文理大学145m、山陽女子短期大学123m、鳴門教育大学3点210〜531m、松山大学、広島大学、鳥取大学1.1km）を検出。県・地域整合は全95校でregion=中国・四国・prefecture=9県に一致し、異常座標0・キャンパス0件0・日本国外0。唯一の地域混在は吉備国際大学の兵庫県（近畿）キャンパス。県立広島大学と旧称「広島県立大学」（庄原）が2エンティティに分裂。地域入力（osm-clean 86校/109キャンパス）と出力（95校/121キャンパス）の差は他地域入力からの追加16校と合成名7件の正規化による。公式確認は10件強（MEXT一覧ページはHTTP 521で本文取得不可、各機関公式サイト・検索結果で補完）に限定し、座標は一切推測していない（highConfidenceOverridesの未取得座標はnull＋requiresCoordinateLookup:true）。"
+}

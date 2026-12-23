@@ -1,0 +1,1395 @@
+{
+  "generatedAt": "2026-12-18T23:08:03.191Z",
+  "totalUniversities": 61,
+  "totalCampuses": 93,
+  "existingCount": 16,
+  "pendingCampuses": 77,
+  "universities": [
+    {
+      "id": "osm-relation-18053889",
+      "name": "愛知みずほ大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.mizuho-c.ac.jp/c/",
+      "campuses": [
+        {
+          "campusId": "osm-relation-18053889-c1",
+          "name": "愛知みずほ大学",
+          "lat": 35.1275008,
+          "lng": 136.9215251,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1423985867",
+      "name": "愛知みずほ大学短期大学部",
+      "kind": "junior_college",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423985867-c1",
+          "name": "愛知みずほ大学短期大学部",
+          "lat": 35.127679,
+          "lng": 136.921185,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-336855839",
+      "name": "愛知医科大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "http://www.aichi-med-u.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-336855839-c1",
+          "name": "愛知医科大学",
+          "lat": 35.1922591,
+          "lng": 137.0506009,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-302009841",
+      "name": "愛知学院大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.agu.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-302009841-c1",
+          "name": "名城公園キャンパス",
+          "lat": 35.1878118,
+          "lng": 136.9053345,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        },
+        {
+          "campusId": "osm-way-302009841-c2",
+          "name": "日進キャンパス",
+          "lat": 35.1618649,
+          "lng": 137.0468542,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-way-302009841-c3",
+          "name": "末盛キャンパス",
+          "lat": 35.166898,
+          "lng": 136.9566503,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-way-302009841-c4",
+          "name": "楠元キャンパス",
+          "lat": 35.1678225,
+          "lng": 136.9614097,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-12364143930",
+      "name": "愛知学院大学短期大学部",
+      "kind": "junior_college",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-node-12364143930-c1",
+          "name": "愛知学院大学短期大学部",
+          "lat": 35.1671419,
+          "lng": 136.9617932,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1423985929",
+      "name": "愛知学泉大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423985929-c1",
+          "name": "愛知学泉大学",
+          "lat": 34.9729227,
+          "lng": 137.1433614,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1423985931",
+      "name": "愛知学泉短期大学",
+      "kind": "junior_college",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423985931-c1",
+          "name": "愛知学泉短期大学",
+          "lat": 34.9729315,
+          "lng": 137.1435907,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-547467694",
+      "name": "愛知教育大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-way-547467694-c1",
+          "name": "愛知教育大学",
+          "lat": 35.0523474,
+          "lng": 137.0497884,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-1486438907",
+      "name": "愛知県立芸術大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.aichi-fam-u.ac.jp",
+      "campuses": [
+        {
+          "campusId": "osm-way-1486438907-c1",
+          "name": "愛知県立芸術大学",
+          "lat": 35.1683835,
+          "lng": 137.0695677,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-232877374",
+      "name": "愛知県立大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-way-232877374-c1",
+          "name": "長久手キャンパス",
+          "lat": 35.1812675,
+          "lng": 137.0883203,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-way-232877374-c2",
+          "name": "守山キャンパス",
+          "lat": 35.253428,
+          "lng": 137.0459384,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1423985946",
+      "name": "愛知工科大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.aut.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423985946-c1",
+          "name": "愛知工科大学",
+          "lat": 34.8321583,
+          "lng": 137.1931345,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-336855838",
+      "name": "愛知工業大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.ait.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-336855838-c1",
+          "name": "八草キャンパス",
+          "lat": 35.1832168,
+          "lng": 137.1146195,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-way-336855838-c2",
+          "name": "本山キャンパス",
+          "lat": 35.1635777,
+          "lng": 136.9633247,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1423985980-2",
+      "name": "愛知産業大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423985980-2-c1",
+          "name": "愛知産業大学",
+          "lat": 34.92050766666667,
+          "lng": 137.22243566666666,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1423985980",
+      "name": "愛知産業大学短期大学",
+      "kind": "junior_college",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423985980-c1",
+          "name": "愛知産業大学短期大学",
+          "lat": 34.920989,
+          "lng": 137.222547,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-452930094",
+      "name": "愛知淑徳大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-way-452930094-c1",
+          "name": "長久手キャンパス",
+          "lat": 35.157985,
+          "lng": 137.0321627,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-way-452930094-c2",
+          "name": "星が丘キャンパス",
+          "lat": 35.1651528,
+          "lng": 136.9869678,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        }
+      ]
+    },
+    {
+      "id": "osm-way-248958916",
+      "name": "愛知大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "http://www.aichi-u.ac.jp/profile/campus-toyohashi.html#anchor04",
+      "campuses": [
+        {
+          "campusId": "osm-way-248958916-c1",
+          "name": "豊橋キャンパス",
+          "lat": 34.7419173,
+          "lng": 137.3874659,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-way-248958916-c2",
+          "name": "愛知大学",
+          "lat": 34.746539,
+          "lng": 137.3907678,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-way-248958916-c3",
+          "name": "名古屋キャンパス",
+          "lat": 35.1613284,
+          "lng": 136.8846206,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        },
+        {
+          "campusId": "osm-way-248958916-c4",
+          "name": "車道キャンパス",
+          "lat": 35.174574,
+          "lng": 136.9274211,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        }
+      ]
+    },
+    {
+      "id": "osm-way-1336731736",
+      "name": "愛知東邦大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.aichi-toho.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-1336731736-c1",
+          "name": "愛知東邦大学",
+          "lat": 35.169908,
+          "lng": 136.9868115,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-1333188410",
+      "name": "愛知文教女子短期大学",
+      "kind": "junior_college",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-way-1333188410-c1",
+          "name": "愛知文教女子短期大学",
+          "lat": 35.2554408,
+          "lng": 136.788661,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-603666860",
+      "name": "愛知文教大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.abu.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-603666860-c1",
+          "name": "愛知文教大学",
+          "lat": 35.2999795,
+          "lng": 137.0073719,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1423985849",
+      "name": "一宮研伸大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.ikc.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423985849-c1",
+          "name": "一宮研伸大学",
+          "lat": 35.316837,
+          "lng": 136.810964,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-464677229",
+      "name": "岡崎大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-way-464677229-c1",
+          "name": "岡崎大学",
+          "lat": 34.9549141,
+          "lng": 137.1853454,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1423979707",
+      "name": "岡崎短期大学",
+      "kind": "junior_college",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423979707-c1",
+          "name": "岡崎短期大学",
+          "lat": 34.9547427,
+          "lng": 137.1852321,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-relation-8624988",
+      "name": "金城学院大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.kinjo-u.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-relation-8624988-c1",
+          "name": "金城学院大学",
+          "lat": 35.211527,
+          "lng": 136.9948375,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1423989283",
+      "name": "桜花学園大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423989283-c1",
+          "name": "桜花学園大学",
+          "lat": 35.097774,
+          "lng": 137.113337,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1423948174",
+      "name": "至学館大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.sgk.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423948174-c1",
+          "name": "至学館大学",
+          "lat": 35.030634,
+          "lng": 136.971125,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-104247011",
+      "name": "修文大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-way-104247011-c1",
+          "name": "修文大学",
+          "lat": 35.301285,
+          "lng": 136.7818434,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-472273414",
+      "name": "人間環境大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-way-472273414-c1",
+          "name": "人間環境大学",
+          "lat": 34.8973116,
+          "lng": 137.2644024,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-312449036",
+      "name": "椙山女学園大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.sugiyama-u.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-312449036-c1",
+          "name": "椙山女学園大学",
+          "lat": 35.1599207,
+          "lng": 136.9879471,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1423987110",
+      "name": "星城大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423987110-c1",
+          "name": "東海キャンパス",
+          "lat": 35.033365,
+          "lng": 136.901199,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-node-1423987110-c2",
+          "name": "名古屋丸の内キャンパス",
+          "lat": 35.1767401,
+          "lng": 136.8962166,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1420795952",
+      "name": "総合研究大学院大学",
+      "kind": "university",
+      "prefecture": "神奈川県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-node-1420795952-c1",
+          "name": "総合研究大学院大学",
+          "lat": 35.675449,
+          "lng": 139.537395,
+          "isMain": false,
+          "prefecture": "東京都",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-node-1420795952-c2",
+          "name": "総合研究大学院大学（東京都）",
+          "lat": 35.6925179,
+          "lng": 139.7580176,
+          "isMain": false,
+          "prefecture": "東京都",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-node-1420795952-c3",
+          "name": "総合研究大学院大学（神奈川県）",
+          "lat": 35.55838,
+          "lng": 139.395433,
+          "isMain": false,
+          "prefecture": "神奈川県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-node-1420795952-c4",
+          "name": "葉山キャンパス",
+          "lat": 35.2609489,
+          "lng": 139.6079444,
+          "isMain": true,
+          "prefecture": "神奈川県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-node-1420795952-c5",
+          "name": "総合研究大学院大学（岐阜県）",
+          "lat": 35.325975,
+          "lng": 137.168975,
+          "isMain": false,
+          "prefecture": "岐阜県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-node-1420795952-c6",
+          "name": "総合研究大学院大学（愛知県）",
+          "lat": 34.9484996,
+          "lng": 137.1661804,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-node-1420795952-c7",
+          "name": "総合研究大学院大学（静岡県）",
+          "lat": 35.117785,
+          "lng": 138.93841,
+          "isMain": false,
+          "prefecture": "静岡県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-node-1420795952-c8",
+          "name": "総合研究大学院大学（大阪府）",
+          "lat": 34.8132094,
+          "lng": 135.5290405,
+          "isMain": false,
+          "prefecture": "大阪府",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-node-1420795952-c9",
+          "name": "総合研究大学院大学（京都府）",
+          "lat": 34.988253,
+          "lng": 135.666747,
+          "isMain": false,
+          "prefecture": "京都府",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-relation-17785540",
+      "name": "大同大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.daido-it.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-relation-17785540-c1",
+          "name": "大同大学",
+          "lat": 35.0804034,
+          "lng": 136.9064181,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-relation-18057056",
+      "name": "中京大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.chukyo-u.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-relation-18057056-c1",
+          "name": "名古屋キャンパス",
+          "lat": 35.1400942,
+          "lng": 136.9648401,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        },
+        {
+          "campusId": "osm-relation-18057056-c2",
+          "name": "豊田キャンパス",
+          "lat": 35.1385313,
+          "lng": 137.1496054,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-50897097",
+      "name": "中部大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.chubu.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-50897097-c1",
+          "name": "中部大学",
+          "lat": 35.2742283,
+          "lng": 137.0130109,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-194580887",
+      "name": "東海学園大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.tokaigakuen-u.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-194580887-c1",
+          "name": "名古屋キャンパス",
+          "lat": 35.1172796,
+          "lng": 136.9973548,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-way-194580887-c2",
+          "name": "三好キャンパス",
+          "lat": 35.1260448,
+          "lng": 137.1016933,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-relation-20212403",
+      "name": "藤田医科大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.fujita-hu.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-relation-20212403-c1",
+          "name": "藤田医科大学",
+          "lat": 35.0713365,
+          "lng": 137.0027238,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-230452574",
+      "name": "同朋大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.doho.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-230452574-c1",
+          "name": "同朋大学",
+          "lat": 35.1637133,
+          "lng": 136.8433107,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-193943741",
+      "name": "南山大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.nanzan-u.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-193943741-c1",
+          "name": "南山大学",
+          "lat": 35.1493093,
+          "lng": 136.9623792,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1423986966",
+      "name": "日本赤十字豊田看護大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423986966-c1",
+          "name": "日本赤十字豊田看護大学",
+          "lat": 35.103199,
+          "lng": 137.119488,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-341217561",
+      "name": "日本福祉大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-way-341217561-c1",
+          "name": "美浜キャンパス",
+          "lat": 34.7833639,
+          "lng": 136.8693303,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-way-341217561-c2",
+          "name": "半田キャンパス",
+          "lat": 34.9279027,
+          "lng": 136.9561502,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-82098568",
+      "name": "豊橋技術科学大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.tut.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-82098568-c1",
+          "name": "豊橋技術科学大学",
+          "lat": 34.7012379,
+          "lng": 137.4088694,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-250738252",
+      "name": "豊橋創造大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-way-250738252-c1",
+          "name": "豊橋創造大学",
+          "lat": 34.77663,
+          "lng": 137.4095411,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1424000245",
+      "name": "豊橋創造大学短期大学部",
+      "kind": "junior_college",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-node-1424000245-c1",
+          "name": "豊橋創造大学短期大学部",
+          "lat": 34.77654,
+          "lng": 137.409952,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-49554518",
+      "name": "豊田工業大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-way-49554518-c1",
+          "name": "豊田工業大学",
+          "lat": 35.1065434,
+          "lng": 136.9823713,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-relation-18053888",
+      "name": "名古屋葵大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.nagoya-aoi.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-relation-18053888-c1",
+          "name": "名古屋葵大学",
+          "lat": 35.1316285,
+          "lng": 136.9379088,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-5549634811",
+      "name": "名古屋外国語大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.nufs.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-node-5549634811-c1",
+          "name": "名古屋外国語大学",
+          "lat": 35.1578791,
+          "lng": 137.0422614,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-340287808",
+      "name": "名古屋学院大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.ngu.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-340287808-c1",
+          "name": "名古屋キャンパスしろとり",
+          "lat": 35.1285945,
+          "lng": 136.8992875,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        },
+        {
+          "campusId": "osm-way-340287808-c2",
+          "name": "名古屋キャンパスひびの",
+          "lat": 35.1322633,
+          "lng": 136.8933244,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        },
+        {
+          "campusId": "osm-way-340287808-c3",
+          "name": "名古屋キャンパスたいほう",
+          "lat": 35.129616,
+          "lng": 136.8959548,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        },
+        {
+          "campusId": "osm-way-340287808-c4",
+          "name": "瀬戸キャンパス",
+          "lat": 35.2663606,
+          "lng": 137.1445569,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-340632281",
+      "name": "名古屋学芸大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "http://www.nuas.ac.jp",
+      "campuses": [
+        {
+          "campusId": "osm-way-340632281-c1",
+          "name": "名古屋学芸大学",
+          "lat": 35.1574005,
+          "lng": 137.0416755,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-relation-7259129",
+      "name": "名古屋経済大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.nagoya-ku.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-relation-7259129-c1",
+          "name": "名古屋経済大学",
+          "lat": 35.3185584,
+          "lng": 136.9570531,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-340632280",
+      "name": "名古屋芸術大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "http://www.nua.ac.jp",
+      "campuses": [
+        {
+          "campusId": "osm-way-340632280-c1",
+          "name": "東キャンパス",
+          "lat": 35.2562734,
+          "lng": 136.8811189,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-way-340632280-c2",
+          "name": "西キャンパス",
+          "lat": 35.2551061,
+          "lng": 136.8621068,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-51560706",
+      "name": "名古屋工業大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.nitech.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-51560706-c1",
+          "name": "名古屋工業大学",
+          "lat": 35.157278,
+          "lng": 136.925168,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        }
+      ]
+    },
+    {
+      "id": "osm-way-340412587",
+      "name": "名古屋産業大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "http://www.nagoya-su.ac.jp",
+      "campuses": [
+        {
+          "campusId": "osm-way-340412587-c1",
+          "name": "名古屋産業大学",
+          "lat": 35.2197083,
+          "lng": 137.0315639,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-44315363",
+      "name": "名古屋市立大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.nagoya-cu.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-44315363-c1",
+          "name": "滝子(山の畑)キャンパス",
+          "lat": 35.138153,
+          "lng": 136.9263366,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-way-44315363-c2",
+          "name": "桜山(川澄)キャンパス",
+          "lat": 35.1394205,
+          "lng": 136.9352712,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        },
+        {
+          "campusId": "osm-way-44315363-c3",
+          "name": "田辺通キャンパス",
+          "lat": 35.1303554,
+          "lng": 136.9441334,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-way-44315363-c4",
+          "name": "北千種キャンパス",
+          "lat": 35.181363,
+          "lng": 136.9477605,
+          "isMain": false,
+          "prefecture": "",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-relation-7454036",
+      "name": "名古屋商科大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-relation-7454036-c1",
+          "name": "名古屋商科大学",
+          "lat": 35.152459,
+          "lng": 137.0951894,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "manual-52c14d0c",
+      "name": "名古屋造形大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.nzu.ac.jp/about/access/index.html",
+      "campuses": [
+        {
+          "campusId": "manual-52c14d0c-c1",
+          "name": "名城公園キャンパス",
+          "lat": 35.1905,
+          "lng": 136.9057,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-144866408",
+      "name": "名古屋大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.nagoya-u.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-way-144866408-c1",
+          "name": "東山キャンパス",
+          "lat": 35.1533217,
+          "lng": 136.9675059,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        },
+        {
+          "campusId": "osm-way-144866408-c2",
+          "name": "鶴舞キャンパス",
+          "lat": 35.158164,
+          "lng": 136.9211843,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        },
+        {
+          "campusId": "osm-way-144866408-c3",
+          "name": "大幸キャンパス",
+          "lat": 35.189252,
+          "lng": 136.950361,
+          "isMain": false,
+          "prefecture": "",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-node-1423951062",
+      "name": "名古屋短期大学",
+      "kind": "junior_college",
+      "prefecture": "愛知県",
+      "website": "",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423951062-c1",
+          "name": "名古屋短期大学",
+          "lat": 35.059688,
+          "lng": 136.975375,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-194043024",
+      "name": "名古屋文化短期大学",
+      "kind": "junior_college",
+      "prefecture": "愛知県",
+      "website": "https://www.nfcc-nagoya.com/",
+      "campuses": [
+        {
+          "campusId": "osm-way-194043024-c1",
+          "name": "名古屋文化短期大学",
+          "lat": 35.1715516,
+          "lng": 136.920775,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-way-340137853",
+      "name": "名古屋文理大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "http://www.nagoya-bunri.ac.jp",
+      "campuses": [
+        {
+          "campusId": "osm-way-340137853-c1",
+          "name": "名古屋文理大学",
+          "lat": 35.2482113,
+          "lng": 136.7912215,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-relation-18754783",
+      "name": "名古屋文理大学短期大学部",
+      "kind": "junior_college",
+      "prefecture": "愛知県",
+      "website": "https://www.nagoya-bunri.ac.jp/COL/",
+      "campuses": [
+        {
+          "campusId": "osm-relation-18754783-c1",
+          "name": "名古屋文理大学短期大学部",
+          "lat": 35.1991218,
+          "lng": 136.8825285,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-relation-18057187",
+      "name": "名古屋柳城短期大学",
+      "kind": "junior_college",
+      "prefecture": "愛知県",
+      "website": "https://www.ryujo.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-relation-18057187-c1",
+          "name": "名古屋柳城短期大学",
+          "lat": 35.1465389,
+          "lng": 136.9325051,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": false
+        }
+      ]
+    },
+    {
+      "id": "osm-relation-18057087",
+      "name": "名城大学",
+      "kind": "university",
+      "prefecture": "愛知県",
+      "website": "https://www.meijo-u.ac.jp/",
+      "campuses": [
+        {
+          "campusId": "osm-relation-18057087-c1",
+          "name": "天白キャンパス",
+          "lat": 35.1383058,
+          "lng": 136.9755905,
+          "isMain": true,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        },
+        {
+          "campusId": "osm-relation-18057087-c2",
+          "name": "八事キャンパス",
+          "lat": 35.1370776,
+          "lng": 136.9680406,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        },
+        {
+          "campusId": "osm-relation-18057087-c3",
+          "name": "ナゴヤドーム前キャンパス",
+          "lat": 35.1888777,
+          "lng": 136.9440037,
+          "isMain": false,
+          "prefecture": "愛知県",
+          "existingInStationTimes": true
+        }
+      ]
+    }
+  ]
+}

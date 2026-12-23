@@ -1,0 +1,1192 @@
+{
+  "generatedAt": "2026-12-22T08:47:32.717Z",
+  "queryDate": "2026-12-18",
+  "scope": {
+    "source": "scripts/qa-reports/aichi-all/research-targets.json",
+    "targetCampuses": 12,
+    "targetUniversities": 12,
+    "radiusMeters": 1500,
+    "policy": "無料・ログイン不要・オープンライセンス（CC BY 4.0 / CC BY 2.1 JP / CC0 1.0）のみ採用。ライセンス不明はスキップ。"
+  },
+  "summary": {
+    "feedsAdded": 10,
+    "campusesTotal": 12,
+    "campusesCoveredByAddedBusGtfs": 11,
+    "campusesStillUncovered": [
+      "一宮研伸大学"
+    ],
+    "feeds": [
+      {
+        "name": "nagakute_nbus",
+        "title": "長久手市N-バス",
+        "operator": "長久手市",
+        "sourceType": "GTFSデータリポジトリ",
+        "license": "CC BY 4.0",
+        "stops": 164,
+        "routes": 8,
+        "trips": 74,
+        "stopTimes": 2396,
+        "calendar": "20260305-20270331",
+        "coversQueryDate": true
+      },
+      {
+        "name": "kariya_karimaru",
+        "title": "刈谷市コミュニティバス「かりまる」",
+        "operator": "刈谷市",
+        "sourceType": "GTFSデータリポジトリ",
+        "license": "CC BY 4.0",
+        "stops": 227,
+        "routes": 15,
+        "trips": 276,
+        "stopTimes": 6600,
+        "calendar": "20260616-20270615",
+        "coversQueryDate": true
+      },
+      {
+        "name": "aoi_kotsu",
+        "title": "あおい交通",
+        "operator": "あおい交通",
+        "sourceType": "GTFSデータリポジトリ",
+        "license": "CC BY 4.0",
+        "stops": 87,
+        "routes": 5,
+        "trips": 190,
+        "stopTimes": 3285,
+        "calendar": "20261025-20270930",
+        "coversQueryDate": true
+      },
+      {
+        "name": "miyoshi_sansanbus",
+        "title": "みよし市さんさんバス",
+        "operator": "みよし市",
+        "sourceType": "GTFSデータリポジトリ",
+        "license": "CC0 1.0",
+        "stops": 137,
+        "routes": 3,
+        "trips": 92,
+        "stopTimes": 3002,
+        "calendar": "20261201-20270331",
+        "coversQueryDate": true
+      },
+      {
+        "name": "kasugai_citybus",
+        "title": "かすがいシティバス",
+        "operator": "春日井市",
+        "sourceType": "GTFSデータリポジトリ",
+        "license": "CC0 1.0",
+        "stops": 263,
+        "routes": 8,
+        "trips": 55,
+        "stopTimes": 2085,
+        "calendar": "20261001-20270930",
+        "coversQueryDate": true
+      },
+      {
+        "name": "seto_citybus",
+        "title": "瀬戸市コミュニティバス",
+        "operator": "瀬戸市",
+        "sourceType": "GTFSデータリポジトリ",
+        "license": "CC BY 4.0",
+        "stops": 231,
+        "routes": 19,
+        "trips": 104,
+        "stopTimes": 1693,
+        "calendar": "20260401-20270331",
+        "coversQueryDate": true
+      },
+      {
+        "name": "owariasahi_asapy",
+        "title": "尾張旭市あさぴー号",
+        "operator": "尾張旭市",
+        "sourceType": "GTFSデータリポジトリ",
+        "license": "CC BY 4.0",
+        "stops": 169,
+        "routes": 4,
+        "trips": 76,
+        "stopTimes": 3599,
+        "calendar": "20261111-20271130",
+        "coversQueryDate": true
+      },
+      {
+        "name": "toyota_chiikibus",
+        "title": "豊田市　地域バス",
+        "operator": "豊田市",
+        "sourceType": "GTFSデータリポジトリ",
+        "license": "CC BY 4.0",
+        "stops": 499,
+        "routes": 31,
+        "trips": 264,
+        "stopTimes": 6115,
+        "calendar": "20260401-20270331",
+        "coversQueryDate": true
+      },
+      {
+        "name": "okazaki_bus",
+        "title": "岡崎市 標準的なバス情報フォーマット（GTFS-JP）",
+        "operator": "岡崎市",
+        "sourceType": "BODIK（地域オープンデータカタログ）",
+        "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+        "stops": 100,
+        "routes": 4,
+        "trips": 24,
+        "stopTimes": 410,
+        "calendar": "20260423-20270331",
+        "coversQueryDate": true
+      },
+      {
+        "name": "toyotetsu_bus",
+        "title": "豊鉄バス",
+        "operator": "豊鉄バス（豊橋鉄道）",
+        "sourceType": "豊鉄Bus-Vision（バスロケーションオープンデータ）",
+        "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+        "stops": 1216,
+        "routes": 216,
+        "trips": 3062,
+        "stopTimes": 67891,
+        "calendar": "20261001-20270325",
+        "coversQueryDate": true
+      }
+    ]
+  },
+  "addedFeeds": [
+    {
+      "name": "nagakute_nbus",
+      "title": "長久手市N-バス",
+      "operator": "長久手市",
+      "publisher": "長久手市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.nagakute.lg.jp/kurashi_tetsuzuki/kokyokotsu/1/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nagakutecity/feeds/communitybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nagakutecity/feeds/communitybus/files/feed.zip?uid=26398696-eea8-485f-868e-7e64b21d904a",
+      "providerUrl": "",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-22T08:47:27.750Z",
+      "sha256": "8d1aa0eeb80d0ec263d9015ae7470fca1f643e0fd47c300cc97c4195c63e833f",
+      "zipBytes": 30259,
+      "dir": "transit/gtfs/nagakute_nbus",
+      "zip": "transit/gtfs/nagakute_nbus.zip",
+      "stats": {
+        "stops": 164,
+        "routes": 8,
+        "trips": 74,
+        "stopTimes": 2396,
+        "calendar": 2,
+        "calendarDates": 42
+      },
+      "feedInfo": {
+        "publisher": "長久手市",
+        "publisherUrl": "https://www.city.nagakute.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260305",
+        "endDate": "20270331",
+        "version": "2026/01/06改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260305",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 42,
+        "activeStopTimeRowsOnQueryDate": 1368,
+        "servedStopsOnQueryDate": 163,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "26398696-eea8-485f-868e-7e64b21d904a",
+        "createdAt": "2026-03-05T09:13:52.469621+09:00",
+        "fromDate": "2026-03-05",
+        "toDate": "2027-03-31",
+        "memo": "2026年1月6日現在のデータです。 ・次の停留所の移設を反映　「福祉の家」「給食センター」「片平東」 　他の停留所の位置も調整しました。 ・経路変更に伴い、藤が丘線は安昌寺→（大草西　休止）→福祉の家→大草西→安昌寺　となりました。 ・英語のデータを追加"
+      },
+      "targetCampusHits": [
+        {
+          "campus": "愛知医科大学/愛知医科大学",
+          "distanceM": 188,
+          "stopName": "愛知医大"
+        },
+        {
+          "campus": "名古屋商科大学/名古屋商科大学",
+          "distanceM": 1038,
+          "stopName": "三ケ峯ニュータウン"
+        }
+      ]
+    },
+    {
+      "name": "kariya_karimaru",
+      "title": "刈谷市コミュニティバス「かりまる」",
+      "operator": "刈谷市",
+      "publisher": "刈谷市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kariya.lg.jp/kurashi/road_park/kotsu/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kariyacity/feeds/communitybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kariyacity/feeds/communitybus/files/feed.zip?uid=50ba6f14-417e-4fa4-9a00-69e9716d33f7",
+      "providerUrl": "",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-22T08:47:28.122Z",
+      "sha256": "40596be019fb826bcfd26a8f3c7c1aa6d7d5b2118c1dc4a1c25b6cdb573a4e67",
+      "zipBytes": 102250,
+      "dir": "transit/gtfs/kariya_karimaru",
+      "zip": "transit/gtfs/kariya_karimaru.zip",
+      "stats": {
+        "stops": 227,
+        "routes": 15,
+        "trips": 276,
+        "stopTimes": 6600,
+        "calendar": 3,
+        "calendarDates": 36
+      },
+      "feedInfo": {
+        "publisher": "愛知県刈谷市",
+        "publisherUrl": "https://www.city.kariya.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260616",
+        "endDate": "20270615",
+        "version": "2026/02/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260616",
+        "endDate": "20270615",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 146,
+        "activeStopTimeRowsOnQueryDate": 3448,
+        "servedStopsOnQueryDate": 227,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "50ba6f14-417e-4fa4-9a00-69e9716d33f7",
+        "createdAt": "2026-06-16T16:02:12.524877+09:00",
+        "fromDate": "2026-06-16",
+        "toDate": "2027-06-15",
+        "memo": "ダイヤの変更はありません。 ・依佐美中学校バス停の位置を修正 ・shapes.txtを追加 "
+      },
+      "targetCampusHits": [
+        {
+          "campus": "愛知教育大学/愛知教育大学",
+          "distanceM": 642,
+          "stopName": "愛知教育大学入口"
+        }
+      ]
+    },
+    {
+      "name": "aoi_kotsu",
+      "title": "あおい交通",
+      "operator": "あおい交通",
+      "publisher": "あおい交通",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://aoi-komaki.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/aoi-komaki/feeds/aoikotsu",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/aoi-komaki/feeds/aoikotsu/files/feed.zip?uid=ba3054d8-bfd8-40b1-897e-918ebadf8b7b",
+      "providerUrl": "",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-22T08:47:28.472Z",
+      "sha256": "e8b76cb7ff8cd3dce06677797b324972cac96857d33263ba1418064bdb5c3f71",
+      "zipBytes": 47834,
+      "dir": "transit/gtfs/aoi_kotsu",
+      "zip": "transit/gtfs/aoi_kotsu.zip",
+      "stats": {
+        "stops": 87,
+        "routes": 5,
+        "trips": 190,
+        "stopTimes": 3285,
+        "calendar": 4,
+        "calendarDates": 55
+      },
+      "feedInfo": {
+        "publisher": "あおい交通",
+        "publisherUrl": "https://aoi-komaki.jp/",
+        "lang": "ja",
+        "startDate": "20261025",
+        "endDate": "20270930",
+        "version": "2026/10/25改正-見える化ver2.6gβ3"
+      },
+      "calendar": {
+        "startDate": "20261025",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 147,
+        "activeStopTimeRowsOnQueryDate": 2095,
+        "servedStopsOnQueryDate": 87,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "ba3054d8-bfd8-40b1-897e-918ebadf8b7b",
+        "createdAt": "2026-10-11T17:05:06.220471+09:00",
+        "fromDate": "2026-10-25",
+        "toDate": "2027-09-30",
+        "memo": "2026年10月25日実施 ・県営名古屋空港直行バスのダイヤを変更"
+      },
+      "targetCampusHits": [
+        {
+          "campus": "愛知文教大学/愛知文教大学",
+          "distanceM": 950,
+          "stopName": "光ヶ丘４丁目"
+        }
+      ]
+    },
+    {
+      "name": "miyoshi_sansanbus",
+      "title": "みよし市さんさんバス",
+      "operator": "みよし市",
+      "publisher": "みよし市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.aichi-miyoshi.lg.jp/kikaku/sansan-bus/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/aichi-miyoshicity/feeds/sansanbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/aichi-miyoshicity/feeds/sansanbus/files/feed.zip?uid=7fcbaf15-ace5-4903-bfd6-f1f15037a585",
+      "providerUrl": "",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+      "fetchedAt": "2026-12-22T08:47:28.807Z",
+      "sha256": "9203cc7649ae2be6e02920a709244d1b3c332bf36a0fdf09b5f28ee36405cdce",
+      "zipBytes": 60438,
+      "dir": "transit/gtfs/miyoshi_sansanbus",
+      "zip": "transit/gtfs/miyoshi_sansanbus.zip",
+      "stats": {
+        "stops": 137,
+        "routes": 3,
+        "trips": 92,
+        "stopTimes": 3002,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "みよし市企画部企画政策課",
+        "publisherUrl": "https://www.city.aichi-miyoshi.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270331",
+        "version": "2023/04/01改正-見える化ver2.6"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日・土休日"
+        ],
+        "activeTripsOnQueryDate": 92,
+        "activeStopTimeRowsOnQueryDate": 3002,
+        "servedStopsOnQueryDate": 137,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "7fcbaf15-ace5-4903-bfd6-f1f15037a585",
+        "createdAt": "2026-11-25T20:06:51.967388+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-03-31",
+        "memo": "南部コミュニティからみなよし交流センターへバス停名変更"
+      },
+      "targetCampusHits": [
+        {
+          "campus": "桜花学園大学/桜花学園大学",
+          "distanceM": 884,
+          "stopName": "しおみの丘"
+        },
+        {
+          "campus": "日本赤十字豊田看護大学/日本赤十字豊田看護大学",
+          "distanceM": 826,
+          "stopName": "緑１丁目"
+        }
+      ]
+    },
+    {
+      "name": "kasugai_citybus",
+      "title": "かすがいシティバス",
+      "operator": "春日井市",
+      "publisher": "春日井市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kasugai.lg.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kasugaicity/feeds/kasugaicitybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kasugaicity/feeds/kasugaicitybus/files/feed.zip?uid=58f5b828-c21e-4897-8d1e-587c6b44c61d",
+      "providerUrl": "",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+      "fetchedAt": "2026-12-22T08:47:29.116Z",
+      "sha256": "7d237d20f2f8acbe27d96a0adcb564c3cae670ccd30f270cdc091a8464130151",
+      "zipBytes": 32377,
+      "dir": "transit/gtfs/kasugai_citybus",
+      "zip": "transit/gtfs/kasugai_citybus.zip",
+      "stats": {
+        "stops": 263,
+        "routes": 8,
+        "trips": 55,
+        "stopTimes": 2085,
+        "calendar": 3,
+        "calendarDates": 48
+      },
+      "feedInfo": {
+        "publisher": "春日井市",
+        "publisherUrl": "https://www.city.kasugai.lg.jp/kurashi/1003481/bus/index.html",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "2026/10/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 53,
+        "activeStopTimeRowsOnQueryDate": 2054,
+        "servedStopsOnQueryDate": 263,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "58f5b828-c21e-4897-8d1e-587c6b44c61d",
+        "createdAt": "2026-09-18T14:18:19.582407+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": ""
+      },
+      "targetCampusHits": [
+        {
+          "campus": "愛知文教大学/愛知文教大学",
+          "distanceM": 1320,
+          "stopName": "かみや団地口"
+        },
+        {
+          "campus": "中部大学/中部大学",
+          "distanceM": 392,
+          "stopName": "平和公園口"
+        }
+      ]
+    },
+    {
+      "name": "seto_citybus",
+      "title": "瀬戸市コミュニティバス",
+      "operator": "瀬戸市",
+      "publisher": "瀬戸市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "http://www.city.seto.aichi.jp/docs/2020020400039/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/setocity/feeds/setocitybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/setocity/feeds/setocitybus/files/feed.zip?uid=a02dd04e-26b1-4442-8df7-1eb579a56f08",
+      "providerUrl": "",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-22T08:47:29.447Z",
+      "sha256": "c5dfa569b15f9d6963b4543303c7f350b5116dd737a0766aa5a2795aeda07eba",
+      "zipBytes": 27816,
+      "dir": "transit/gtfs/seto_citybus",
+      "zip": "transit/gtfs/seto_citybus.zip",
+      "stats": {
+        "stops": 231,
+        "routes": 19,
+        "trips": 104,
+        "stopTimes": 1693,
+        "calendar": 7,
+        "calendarDates": 189
+      },
+      "feedInfo": {
+        "publisher": "瀬戸市",
+        "publisherUrl": "https://www.city.seto.aichi.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2.1-2026年03月31日 21時34分21秒-西沢ツールver8.05"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "住民バス月～土",
+          "住民バス月～金",
+          "月・水・金・日",
+          "月・火・水・木・金",
+          "毎日",
+          "火・水・木・金"
+        ],
+        "activeTripsOnQueryDate": 92,
+        "activeStopTimeRowsOnQueryDate": 1478,
+        "servedStopsOnQueryDate": 206,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "a02dd04e-26b1-4442-8df7-1eb579a56f08",
+        "createdAt": "2026-03-31T21:56:37.295844+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      },
+      "targetCampusHits": [
+        {
+          "campus": "愛知医科大学/愛知医科大学",
+          "distanceM": 194,
+          "stopName": "愛知医大"
+        },
+        {
+          "campus": "名古屋学院大学/瀬戸キャンパス",
+          "distanceM": 233,
+          "stopName": "名古屋学院大学"
+        }
+      ]
+    },
+    {
+      "name": "owariasahi_asapy",
+      "title": "尾張旭市あさぴー号",
+      "operator": "尾張旭市",
+      "publisher": "尾張旭市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.owariasahi.lg.jp/site/asapy-bus/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/owariasahicity/feeds/communitybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/owariasahicity/feeds/communitybus/files/feed.zip?uid=287f2458-f622-47fc-bf55-766371d06a6a",
+      "providerUrl": "",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-22T08:47:29.768Z",
+      "sha256": "ce1d9e72f8637ce37350eba91071494fb277732373038af7cdcff75f65ca950b",
+      "zipBytes": 83843,
+      "dir": "transit/gtfs/owariasahi_asapy",
+      "zip": "transit/gtfs/owariasahi_asapy.zip",
+      "stats": {
+        "stops": 169,
+        "routes": 4,
+        "trips": 76,
+        "stopTimes": 3599,
+        "calendar": 3,
+        "calendarDates": 429
+      },
+      "feedInfo": {
+        "publisher": "尾張旭市",
+        "publisherUrl": "https://www.city.owariasahi.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261111",
+        "endDate": "20271130",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20261111",
+        "endDate": "20271130",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 36,
+        "activeStopTimeRowsOnQueryDate": 1709,
+        "servedStopsOnQueryDate": 169,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "287f2458-f622-47fc-bf55-766371d06a6a",
+        "createdAt": "2026-11-20T18:50:42.955103+09:00",
+        "fromDate": "2026-11-11",
+        "toDate": "2027-11-30",
+        "memo": "有効期間を2027年11月30日まで延長"
+      },
+      "targetCampusHits": [
+        {
+          "campus": "愛知医科大学/愛知医科大学",
+          "distanceM": 188,
+          "stopName": "愛知医大"
+        }
+      ]
+    },
+    {
+      "name": "toyota_chiikibus",
+      "title": "豊田市　地域バス",
+      "operator": "豊田市",
+      "publisher": "豊田市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.toyota.aichi.jp/kurashi/koutsu/bus/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/toyotacity/feeds/chiikibus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/toyotacity/feeds/chiikibus/files/feed.zip?uid=4c50b8a5-b1a9-483b-a054-8db1108ccedd",
+      "providerUrl": "",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-22T08:47:30.134Z",
+      "sha256": "a24f57976f5b1885bf28d26c0308aee7aa931102a6584279afff803b62dc950e",
+      "zipBytes": 335523,
+      "dir": "transit/gtfs/toyota_chiikibus",
+      "zip": "transit/gtfs/toyota_chiikibus.zip",
+      "stats": {
+        "stops": 499,
+        "routes": 31,
+        "trips": 264,
+        "stopTimes": 6115,
+        "calendar": 17,
+        "calendarDates": 137
+      },
+      "feedInfo": {
+        "publisher": "豊田市",
+        "publisherUrl": "https://www.city.toyota.aichi.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "旭金曜日",
+          "石野月・金曜日",
+          "稲武平日",
+          "藤岡平日",
+          "足助月～金",
+          "足助金曜日",
+          "高岡平日"
+        ],
+        "activeTripsOnQueryDate": 148,
+        "activeStopTimeRowsOnQueryDate": 3288,
+        "servedStopsOnQueryDate": 331,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "4c50b8a5-b1a9-483b-a054-8db1108ccedd",
+        "createdAt": "2026-03-18T11:23:55.152712+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026年4月1日実施 ・藤岡地域　ダイヤ変更 ・稲武地域　ダイヤ変更　運行日を変更　月曜日～金曜日運行 ・足助地域　停留所新設「おおくら台」「山谷西」「連谷口」「互いの森前」 　名称変更「喫茶杉の子前→百々橋」「山谷集会所」→「山谷町」「沢ノ堂薬師堂」→「沢ノ堂前」 　廃止停留所　「高ノ山洞」「大多賀不二平」"
+      },
+      "targetCampusHits": [
+        {
+          "campus": "愛知教育大学/愛知教育大学",
+          "distanceM": 1051,
+          "stopName": "星ヶ丘アパート"
+        }
+      ]
+    },
+    {
+      "name": "okazaki_bus",
+      "title": "岡崎市 標準的なバス情報フォーマット（GTFS-JP）",
+      "operator": "岡崎市",
+      "publisher": "岡崎市",
+      "sourceType": "BODIK（地域オープンデータカタログ）",
+      "datasetPage": "https://data.bodik.jp/dataset/232025_gtfs",
+      "sitePage": "https://data.bodik.jp/",
+      "apiEndpoint": "https://data.bodik.jp/api/3/action/package_show?id=232025_gtfs",
+      "feedUrl": "https://data.bodik.jp/dataset/841d7eb3-82db-45d2-9497-7409cf7bf63d/resource/53b81773-a28b-4ab4-8253-80095f19bb5d/download/gtfsjp3.zip",
+      "providerUrl": "",
+      "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-22T08:47:31.466Z",
+      "sha256": "435460c360124b6ffbab2745f06dc63f93a193f398f40ecd26128fd960b38155",
+      "zipBytes": 176329,
+      "dir": "transit/gtfs/okazaki_bus",
+      "zip": "transit/gtfs/okazaki_bus.zip",
+      "stats": {
+        "stops": 100,
+        "routes": 4,
+        "trips": 24,
+        "stopTimes": 410,
+        "calendar": 6,
+        "calendarDates": 67
+      },
+      "feedInfo": {
+        "publisher": "岡崎市",
+        "publisherUrl": "https://www.city.okazaki.lg.jp/1100/1184/1173/index.html",
+        "lang": "ja",
+        "startDate": "20260423",
+        "endDate": "20270331",
+        "version": "2023/04/03改正-見える化ver2.6d"
+      },
+      "calendar": {
+        "startDate": "20260423",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日（下山）",
+          "火・金（下山）",
+          "金（形埜）"
+        ],
+        "activeTripsOnQueryDate": 11,
+        "activeStopTimeRowsOnQueryDate": 233,
+        "servedStopsOnQueryDate": 63,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "resourceName": "GTFS20250404.zip",
+        "lastModified": "2026-05-28T09:09:56.774054"
+      },
+      "targetCampusHits": [
+        {
+          "campus": "岡崎大学/岡崎大学",
+          "distanceM": 422,
+          "stopName": "岡崎げんき館前"
+        },
+        {
+          "campus": "岡崎短期大学/岡崎短期大学",
+          "distanceM": 403,
+          "stopName": "岡崎げんき館前"
+        }
+      ]
+    },
+    {
+      "name": "toyotetsu_bus",
+      "title": "豊鉄バス",
+      "operator": "豊鉄バス（豊橋鉄道）",
+      "publisher": "豊鉄バス（豊橋鉄道）",
+      "sourceType": "豊鉄Bus-Vision（バスロケーションオープンデータ）",
+      "datasetPage": "https://bus-viewer.jp/toyotetsu/view/opendataToyotetsu.html",
+      "sitePage": "https://bus-viewer.jp/toyotetsu/view/opendataToyotetsu.html",
+      "apiEndpoint": "",
+      "feedUrl": "https://loc.bus-vision.jp/gtfs/toyotetsu/gtfsFeed",
+      "providerUrl": "https://www.toyotetsu.jp/",
+      "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-22T08:47:32.141Z",
+      "sha256": "3c402c69b740bc4428e51ba76898fbf4887dd03df35b21ee0f45c8d361bed249",
+      "zipBytes": 1492411,
+      "dir": "transit/gtfs/toyotetsu_bus",
+      "zip": "transit/gtfs/toyotetsu_bus.zip",
+      "stats": {
+        "stops": 1216,
+        "routes": 216,
+        "trips": 3062,
+        "stopTimes": 67891,
+        "calendar": 8,
+        "calendarDates": 54
+      },
+      "feedInfo": {
+        "publisher": "豊鉄バス",
+        "publisherUrl": "https://www.toyotetsu.jp/",
+        "lang": "ja",
+        "startDate": "20261116",
+        "endDate": "20270325",
+        "version": "20261116_20261222"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270325",
+        "activeServicesOnQueryDate": [
+          "31_2_20261116",
+          "33_1_20261001",
+          "35_1_20261012"
+        ],
+        "activeTripsOnQueryDate": 922,
+        "activeStopTimeRowsOnQueryDate": 21712,
+        "servedStopsOnQueryDate": 991,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {},
+      "targetCampusHits": [
+        {
+          "campus": "豊橋技術科学大学/豊橋技術科学大学",
+          "distanceM": 337,
+          "stopName": "竜ケ丘"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "university": "愛知医科大学",
+      "campus": "愛知医科大学",
+      "lat": 35.1922591,
+      "lng": 137.0506009,
+      "coveredByBusGtfs": true,
+      "nearestBusStop": {
+        "name": "愛知医大",
+        "feed": "nagakute_nbus",
+        "distanceM": 188,
+        "distanceKm": 0.19
+      },
+      "feedsWithin1500m": [
+        {
+          "feed": "nagakute_nbus",
+          "stopName": "愛知医大",
+          "distanceM": 188
+        },
+        {
+          "feed": "owariasahi_asapy",
+          "stopName": "愛知医大",
+          "distanceM": 188
+        },
+        {
+          "feed": "seto_citybus",
+          "stopName": "愛知医大",
+          "distanceM": 194
+        }
+      ],
+      "before": {
+        "nearestRailOrBusStop": "はなみずき通",
+        "distanceKm": 2.14,
+        "reachable": false
+      }
+    },
+    {
+      "university": "愛知教育大学",
+      "campus": "愛知教育大学",
+      "lat": 35.0523474,
+      "lng": 137.0497884,
+      "coveredByBusGtfs": true,
+      "nearestBusStop": {
+        "name": "愛知教育大学入口",
+        "feed": "kariya_karimaru",
+        "distanceM": 642,
+        "distanceKm": 0.64
+      },
+      "feedsWithin1500m": [
+        {
+          "feed": "kariya_karimaru",
+          "stopName": "愛知教育大学入口",
+          "distanceM": 642
+        },
+        {
+          "feed": "toyota_chiikibus",
+          "stopName": "星ヶ丘アパート",
+          "distanceM": 1051
+        }
+      ],
+      "before": {
+        "nearestRailOrBusStop": "富士松",
+        "distanceKm": 3.95,
+        "reachable": false
+      }
+    },
+    {
+      "university": "愛知文教大学",
+      "campus": "愛知文教大学",
+      "lat": 35.2999795,
+      "lng": 137.0073719,
+      "coveredByBusGtfs": true,
+      "nearestBusStop": {
+        "name": "光ヶ丘４丁目",
+        "feed": "aoi_kotsu",
+        "distanceM": 950,
+        "distanceKm": 0.95
+      },
+      "feedsWithin1500m": [
+        {
+          "feed": "aoi_kotsu",
+          "stopName": "光ヶ丘４丁目",
+          "distanceM": 950
+        },
+        {
+          "feed": "kasugai_citybus",
+          "stopName": "かみや団地口",
+          "distanceM": 1320
+        }
+      ],
+      "before": {
+        "nearestRailOrBusStop": "高蔵寺",
+        "distanceKm": 5.17,
+        "reachable": false
+      }
+    },
+    {
+      "university": "一宮研伸大学",
+      "campus": "一宮研伸大学",
+      "lat": 35.316837,
+      "lng": 136.810964,
+      "coveredByBusGtfs": false,
+      "nearestBusStop": null,
+      "feedsWithin1500m": [],
+      "before": {
+        "nearestRailOrBusStop": "今伊勢",
+        "distanceKm": 1.96,
+        "reachable": false
+      }
+    },
+    {
+      "university": "岡崎大学",
+      "campus": "岡崎大学",
+      "lat": 34.9549141,
+      "lng": 137.1853454,
+      "coveredByBusGtfs": true,
+      "nearestBusStop": {
+        "name": "岡崎げんき館前",
+        "feed": "okazaki_bus",
+        "distanceM": 422,
+        "distanceKm": 0.42
+      },
+      "feedsWithin1500m": [
+        {
+          "feed": "okazaki_bus",
+          "stopName": "岡崎げんき館前",
+          "distanceM": 422
+        }
+      ],
+      "before": {
+        "nearestRailOrBusStop": "東岡崎",
+        "distanceKm": 1.66,
+        "reachable": false
+      }
+    },
+    {
+      "university": "岡崎短期大学",
+      "campus": "岡崎短期大学",
+      "lat": 34.9547427,
+      "lng": 137.1852321,
+      "coveredByBusGtfs": true,
+      "nearestBusStop": {
+        "name": "岡崎げんき館前",
+        "feed": "okazaki_bus",
+        "distanceM": 403,
+        "distanceKm": 0.4
+      },
+      "feedsWithin1500m": [
+        {
+          "feed": "okazaki_bus",
+          "stopName": "岡崎げんき館前",
+          "distanceM": 403
+        }
+      ],
+      "before": {
+        "nearestRailOrBusStop": "東岡崎",
+        "distanceKm": 1.65,
+        "reachable": false
+      }
+    },
+    {
+      "university": "桜花学園大学",
+      "campus": "桜花学園大学",
+      "lat": 35.097774,
+      "lng": 137.113337,
+      "coveredByBusGtfs": true,
+      "nearestBusStop": {
+        "name": "しおみの丘",
+        "feed": "miyoshi_sansanbus",
+        "distanceM": 884,
+        "distanceKm": 0.88
+      },
+      "feedsWithin1500m": [
+        {
+          "feed": "miyoshi_sansanbus",
+          "stopName": "しおみの丘",
+          "distanceM": 884
+        }
+      ],
+      "before": {
+        "nearestRailOrBusStop": "三好ケ丘",
+        "distanceKm": 3.25,
+        "reachable": false
+      }
+    },
+    {
+      "university": "中部大学",
+      "campus": "中部大学",
+      "lat": 35.2742283,
+      "lng": 137.0130109,
+      "coveredByBusGtfs": true,
+      "nearestBusStop": {
+        "name": "平和公園口",
+        "feed": "kasugai_citybus",
+        "distanceM": 392,
+        "distanceKm": 0.39
+      },
+      "feedsWithin1500m": [
+        {
+          "feed": "kasugai_citybus",
+          "stopName": "平和公園口",
+          "distanceM": 392
+        }
+      ],
+      "before": {
+        "nearestRailOrBusStop": "高蔵寺",
+        "distanceKm": 2.99,
+        "reachable": false
+      }
+    },
+    {
+      "university": "日本赤十字豊田看護大学",
+      "campus": "日本赤十字豊田看護大学",
+      "lat": 35.103199,
+      "lng": 137.119488,
+      "coveredByBusGtfs": true,
+      "nearestBusStop": {
+        "name": "緑１丁目",
+        "feed": "miyoshi_sansanbus",
+        "distanceM": 826,
+        "distanceKm": 0.83
+      },
+      "feedsWithin1500m": [
+        {
+          "feed": "miyoshi_sansanbus",
+          "stopName": "緑１丁目",
+          "distanceM": 826
+        }
+      ],
+      "before": {
+        "nearestRailOrBusStop": "浄水",
+        "distanceKm": 2.59,
+        "reachable": false
+      }
+    },
+    {
+      "university": "豊橋技術科学大学",
+      "campus": "豊橋技術科学大学",
+      "lat": 34.7012379,
+      "lng": 137.4088694,
+      "coveredByBusGtfs": true,
+      "nearestBusStop": {
+        "name": "竜ケ丘",
+        "feed": "toyotetsu_bus",
+        "distanceM": 337,
+        "distanceKm": 0.34
+      },
+      "feedsWithin1500m": [
+        {
+          "feed": "toyotetsu_bus",
+          "stopName": "竜ケ丘",
+          "distanceM": 337
+        }
+      ],
+      "before": {
+        "nearestRailOrBusStop": "芦原(渥美線)",
+        "distanceKm": 3.25,
+        "reachable": false
+      }
+    },
+    {
+      "university": "名古屋学院大学",
+      "campus": "瀬戸キャンパス",
+      "lat": 35.2663606,
+      "lng": 137.1445569,
+      "coveredByBusGtfs": true,
+      "nearestBusStop": {
+        "name": "名古屋学院大学",
+        "feed": "seto_citybus",
+        "distanceM": 233,
+        "distanceKm": 0.23
+      },
+      "feedsWithin1500m": [
+        {
+          "feed": "seto_citybus",
+          "stopName": "名古屋学院大学",
+          "distanceM": 233
+        }
+      ],
+      "before": {
+        "nearestRailOrBusStop": "尾張瀬戸",
+        "distanceKm": 6.32,
+        "reachable": false
+      }
+    },
+    {
+      "university": "名古屋商科大学",
+      "campus": "名古屋商科大学",
+      "lat": 35.152459,
+      "lng": 137.0951894,
+      "coveredByBusGtfs": true,
+      "nearestBusStop": {
+        "name": "三ケ峯ニュータウン",
+        "feed": "nagakute_nbus",
+        "distanceM": 1038,
+        "distanceKm": 1.04
+      },
+      "feedsWithin1500m": [
+        {
+          "feed": "nagakute_nbus",
+          "stopName": "三ケ峯ニュータウン",
+          "distanceM": 1038
+        }
+      ],
+      "before": {
+        "nearestRailOrBusStop": "篠原",
+        "distanceKm": 2.34,
+        "reachable": false
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "name": "ichinomiya_ibus",
+      "title": "一宮市 i-バス（一宮市コミュニティバス）等",
+      "operator": "一宮市",
+      "url": "",
+      "sourcePage": "https://gtfs-data.jp/ / https://data.bodik.jp/",
+      "license": "不明（オープンGTFSの公開を確認できず）",
+      "reason": "一宮市のオープンライセンスGTFSは存在を確認できず、一宮研伸大学（一宮市・既存最寄り鉄道 今伊勢 1.96km）は未カバーのまま。gtfs-data.jp 全624フィード（愛知県32件）に一宮市なし、BODIK organization:232033 は 0 datasets、Bus-Vision の ichinomiya パスは 404。名鉄バスもオープンGTFS未公開。",
+      "evidence": [
+        "GET api.gtfs-data.jp/v2/feeds (624件) / ?pref=23 (32件) → 一宮市なし",
+        "CKAN package_search fq=organization:232033 → count 0",
+        "loc.bus-vision.jp/gtfs/ichinomiya/gtfsFeed → 404"
+      ]
+    },
+    {
+      "name": "meitetsu_bus",
+      "title": "名鉄バス（名古屋鉄道）",
+      "operator": "名鉄バス",
+      "url": "",
+      "sourcePage": "https://gtfs-data.jp/",
+      "license": "不明（オープンGTFSの公開を確認できず）",
+      "reason": "名鉄バスのオープンライセンスGTFSは gtfs-data.jp・BODIK・豊鉄Bus-Vision のいずれにも見当たらず未採用（一宮研伸大学は本来名鉄バス圏だがライセンス不明のためスキップ）。",
+      "evidence": [
+        "gtfs-data.jp 全件検索で 名鉄 ヒットは 名鉄海上観光船（高速船）と名鉄東部交通バス（西尾市）のみ"
+      ]
+    },
+    {
+      "name": "nisshin_kururinbus",
+      "title": "くるりんばす（日進市巡回バス）",
+      "operator": "日進市",
+      "url": "https://api.gtfs-data.jp/v2/organizations/nisshincity/feeds/communitybus/files/feed.zip?uid=991842ed-4233-45bb-b7c3-673deb715580",
+      "sourcePage": "https://www.city.nisshin.lg.jp/department/toshisangyo/ido/1/index.html",
+      "license": "CC BY 4.0",
+      "reason": "カレンダーが queryDate 2026-12-18 を包含しない（calendar期間 20261220-20280110, activeServices=0, activeTrips=0）",
+      "note": "queryDate 2026-12-18 をカバーするカレンダーが公開版に存在しない（gtfs-data.jp 現行版は 2026-12-20〜2028-01-10、BODIK 版 nisshin_gtfs_20250318.zip は 2025-03-18〜2025-09-30）。過去版は rid=prev* / files 一覧が 404 で取得不可（max_prev=37 だが非公開）。名古屋商科大学キャンパスは長久手市N-バス（三ケ峯ニュータウン 1.04km）で代替カバー済み。",
+      "evidence": [
+        "GET /v2/organizations/nisshincity/feeds/communitybus/files → gtfs_files は rid=current の1件のみ（from_date 2026-12-20）",
+        "GET .../files/feed.zip?rid=prev / previous / past / prev0 / 1 → 404",
+        "BODIK 232301_p_7787_7787 → nisshin_gtfs_20250318.zip（20250318-20250930）"
+      ]
+    },
+    {
+      "name": "toyohashi_city",
+      "title": "豊橋市バス（豊橋市 標準的なバス情報フォーマット）",
+      "operator": "豊橋市",
+      "url": "https://loc.bus-vision.jp/gtfs_v2/toyohashishi/gtfsFeed",
+      "sourcePage": "https://bus-viewer.jp/toyotetsu/view/opendataToyotetsu.html",
+      "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+      "reason": "対象キャンパスから 1500m 以内に停車停留所なし（検証は成功: stops=143, routes=4, trips=52, stop_times=996, calendar=2）／最寄り: 豊橋技術科学大学/豊橋技術科学大学 3625m @ ヤマナカ二川店(豊橋市　東部東山線やまびこ号) ; 岡崎短期大学/岡崎短期大学 22310m @ 梅薮(豊橋市　しおかぜバス) ; 岡崎大学/岡崎大学 22319m @ 梅薮(豊橋市　しおかぜバス)",
+      "note": "取得・展開は成功しカレンダーも queryDate を包含するが、対象12キャンパスのいずれからも 1.5km以内に停留所がない（最寄りは豊橋技術科学大学 3.63km @ ヤマナカ二川店）。豊橋技術科学大学は豊鉄バス（竜ケ丘 0.34km）でカバー済みのため追加せず。",
+      "evidence": [
+        "stops=143 routes=4 trips=52 stop_times=996",
+        "最寄り: 豊橋技術科学大学 3625m"
+      ]
+    }
+  ],
+  "integration": {
+    "appliedAt": "2026-12-23",
+    "entriesAdded": 9,
+    "addedIds": [
+      "aichi-med-u",
+      "aichi-bunkyo-u",
+      "okazaki-u",
+      "okazaki-jc",
+      "ohkagakuen-u",
+      "chubu-u",
+      "rctoyota",
+      "tut",
+      "nucba"
+    ],
+    "held": [
+      {
+        "target": "名古屋学院大学 瀬戸キャンパス",
+        "reason": "最寄り233mの瀬戸市コミュニティバス停は鉄道駅と接続せず、到達駅が1駅のみのためエントリ追加を見送り"
+      },
+      {
+        "target": "愛知教育大学",
+        "reason": "バス停642mで圏内だが公式1限時刻を確認できず"
+      },
+      {
+        "target": "一宮研伸大学",
+        "reason": "利用可能なオープンライセンスGTFSを確認できず圏外"
+      }
+    ]
+  }
+}

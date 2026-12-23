@@ -1,0 +1,69 @@
+{
+  "batch": "W3",
+  "generatedAt": "2026-12-18",
+  "universities": [
+    {
+      "name": "星城大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "東海キャンパス",
+          "reason": "公式トップ（https://www.seijoh-u.ac.jp/）と「在学生の方」ページ（https://www.seijoh-u.ac.jp/in-the-university/）を取得したが、後者は学内サイト（学内ネットワーク限定・AAA・証明書発行等）のリンク集のみで、時限時刻の記載はなかった。公式ドメイン内検索で『学生生活のしおり』PDFを2件特定（2026年度版 リハビリテーション学部版 https://www.seijoh-u.ac.jp/uploadfile/e61e744a173b62d9e287f5beebce5c3017cc2474.pdf 、経営学部版とみられる https://www.seijoh-u.ac.jp/uploadfile/1400878282a93b1030fbe31e6faafd99ffa44016.pdf ）。時限表はこの種のPDF内にある可能性が高いが、両PDFとも web_fetch が504（タイムアウト、timeout 60〜120秒で再試行）となり本文を確認できなかった。時限時刻は一切確認できていない（推測での採用は行っていない）。本バッチのweb検索・web取得の合計12回の上限に到達したため未確認。次段階では上記PDFのテキスト抽出（別手段）または公式シラバスページ academics/reha/reha-syllabus/ ・ academics/business/business-syllabus/ の確認が必要。",
+          "candidateUrls": [
+            "https://www.seijoh-u.ac.jp/uploadfile/e61e744a173b62d9e287f5beebce5c3017cc2474.pdf",
+            "https://www.seijoh-u.ac.jp/uploadfile/1400878282a93b1030fbe31e6faafd99ffa44016.pdf",
+            "https://www.seijoh-u.ac.jp/in-the-university/"
+          ]
+        },
+        {
+          "campus": "名古屋丸の内キャンパス",
+          "reason": "公式トップの CAMPUS 欄で名古屋丸の内キャンパス（名古屋市中区丸の内1丁目4番10号／経営学部）の所在と、アクセスページ（https://www.seijoh-u.ac.jp/access/）へのリンクを確認したのみ。同キャンパスに適用される1限時刻を明記した公式ページ・公式PDFは特定できなかった。公式ドメイン内検索で見つかった『学生生活のしおり』PDF（経営学部版とみられる https://www.seijoh-u.ac.jp/uploadfile/1400878282a93b1030fbe31e6faafd99ffa44016.pdf ）の取得を試みたが504（タイムアウト）で本文確認に至らず、その後、本バッチのweb検索・web取得の合計12回の上限に到達したため未確認。",
+          "candidateUrls": [
+            "https://www.seijoh-u.ac.jp/uploadfile/1400878282a93b1030fbe31e6faafd99ffa44016.pdf",
+            "https://www.seijoh-u.ac.jp/uploadfile/e61e744a173b62d9e287f5beebce5c3017cc2474.pdf",
+            "https://www.seijoh-u.ac.jp/access/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "東海学園大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋キャンパス",
+          "reason": "「履修の手引き」ページ（https://www.tokaigakuen-u.ac.jp/academics/course/）を取得し、学部別（経営・人文・心理・教育・スポーツ健康科学・健康栄養、各26生/25生…）の「教務要項」「教育課程」「規程」等の公式PDF URL一覧を確認した。しかしページ本体（HTML）には時限時刻の記載はなく、時限表はPDF側（各学部の教務要項＝例 keiei-26-2_kyomu-youkou.pdf、または共通の規程 kitei_2026.pdf）にある構成と判断された。経営学部26生『教務要項』PDF（https://www.tokaigakuen-u.ac.jp/wp/wp-content/themes/tokai-gakuen-unv/assets/pdf/info/pdf/keiei-26-2_kyomu-youkou.pdf）の取得を2回試みたが、いずれも504（タイムアウト、timeout 60〜120秒）で本文を確認できなかった。名古屋キャンパス固有の時限時刻は確認できていない（推測での採用は行っていない）。本バッチのweb検索・web取得の合計12回の上限に到達したため未確認。",
+          "candidateUrls": [
+            "https://www.tokaigakuen-u.ac.jp/wp/wp-content/themes/tokai-gakuen-unv/assets/pdf/info/pdf/keiei-26-2_kyomu-youkou.pdf",
+            "https://www.tokaigakuen-u.ac.jp/wp/wp-content/themes/tokai-gakuen-unv/assets/pdf/info/pdf/kitei_2026.pdf",
+            "https://www.tokaigakuen-u.ac.jp/wp/wp-content/themes/tokai-gakuen-unv/assets/pdf/info/pdf/keiei-26-3_kyoiku-katei.pdf",
+            "https://www.tokaigakuen-u.ac.jp/academics/course/"
+          ]
+        },
+        {
+          "campus": "三好キャンパス",
+          "reason": "「履修の手引き」ページ（https://www.tokaigakuen-u.ac.jp/academics/course/）の取得で、三好キャンパス（みよし市福谷町西ノ洞21番地233）・名古屋キャンパス（天白区中平二丁目901番地）の所在表記は確認したが、時限時刻の記載はHTML側になし。学部別「教務要項」PDFに時限表が含まれる可能性が高いと判断したが、当該PDF（経営学部26生 keiei-26-2_kyomu-youkou.pdf）の取得が2回とも504（タイムアウト）となり本文を確認できなかった。三好キャンパスに適用される1限時刻は確認できていない。本バッチのweb検索・web取得の合計12回の上限に到達したため未確認。",
+          "candidateUrls": [
+            "https://www.tokaigakuen-u.ac.jp/wp/wp-content/themes/tokai-gakuen-unv/assets/pdf/info/pdf/keiei-26-2_kyomu-youkou.pdf",
+            "https://www.tokaigakuen-u.ac.jp/wp/wp-content/themes/tokai-gakuen-unv/assets/pdf/info/pdf/kitei_2026.pdf",
+            "https://www.tokaigakuen-u.ac.jp/academics/course/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "総合研究大学院大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "総合研究大学院大学（愛知県）",
+          "reason": "大学院大学であり、公式ドメイン soken.ac.jp を対象に「授業時間／時限／愛知県キャンパス」で検索した結果、時限時刻を明記した公式ページ・公式PDFはヒットせず、返ったのは大学トップ（https://www.soken.ac.jp/）と「学年暦」ページ（https://www.soken.ac.jp/education/curriculum/academic_cal/）のみであった。本学は大学共同利用機関に置かれる基盤機関での研究指導が中心の博士課程大学院大学で、愛知県側の拠点（対象データ上は東岡崎駅最寄り＝岡崎地区）に1限時刻の公式記載は見当たらない。当該学年暦ページの本文取得および学生生活・履修関係ページの確認は行えておらず（本バッチのweb検索・web取得の合計12回の上限に到達、また両大学のPDF取得で504タイムアウトが連続したため）、「公式記載が存在しない」と断定はできず未確認扱いとする。1限時刻の採用は行っていない。",
+          "candidateUrls": [
+            "https://www.soken.ac.jp/education/curriculum/academic_cal/",
+            "https://www.soken.ac.jp/"
+          ]
+        }
+      ]
+    }
+  ]
+}

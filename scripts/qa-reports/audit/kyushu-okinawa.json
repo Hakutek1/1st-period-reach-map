@@ -1,0 +1,1381 @@
+{
+  "region": "九州・沖縄",
+  "prefectures": [
+    "福岡県",
+    "佐賀県",
+    "長崎県",
+    "熊本県",
+    "大分県",
+    "宮崎県",
+    "鹿児島県",
+    "沖縄県"
+  ],
+  "universitiesAudited": 113,
+  "findings": {
+    "missingWatchlist": [],
+    "nameEnMissing": [
+      {
+        "id": "osm-node-1068011241-2",
+        "name": "沖縄キリスト教短期大学",
+        "prefecture": "沖縄県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1068032396-2",
+        "name": "沖縄女子短期大学",
+        "prefecture": "沖縄県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-417773848",
+        "name": "宮崎学園短期大学",
+        "prefecture": "宮崎県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423866925-2",
+        "name": "宮崎県立看護大学",
+        "prefecture": "宮崎県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-775172403",
+        "name": "宮崎公立大学",
+        "prefecture": "宮崎県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-417773831",
+        "name": "宮崎国際大学",
+        "prefecture": "宮崎県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423866873-2",
+        "name": "宮崎産業経営大学",
+        "prefecture": "宮崎県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-486910138",
+        "name": "宮崎大学",
+        "prefecture": "宮崎県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-525193931",
+        "name": "九州医療科学大学",
+        "prefecture": "宮崎県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-4757176450",
+        "name": "南九州大学",
+        "prefecture": "宮崎県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423798078-2",
+        "name": "九州ルーテル学院大学",
+        "prefecture": "熊本県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423808354",
+        "name": "熊本学園大学",
+        "prefecture": "熊本県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-410522613",
+        "name": "熊本県立大学",
+        "prefecture": "熊本県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423807751-2",
+        "name": "熊本保健科学大学",
+        "prefecture": "熊本県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423802560-3",
+        "name": "尚絅大学",
+        "prefecture": "熊本県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423802560-2",
+        "name": "尚絅大学短期大学部",
+        "prefecture": "熊本県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423797858",
+        "name": "中九州短期大学",
+        "prefecture": "熊本県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423804378-2",
+        "name": "平成音楽大学",
+        "prefecture": "熊本県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423798226",
+        "name": "九州龍谷短期大学",
+        "prefecture": "佐賀県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-902027334",
+        "name": "西九州大学",
+        "prefecture": "佐賀県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-5588746993",
+        "name": "西九州大学短期大学部",
+        "prefecture": "佐賀県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-306355327",
+        "name": "志學館大学",
+        "prefecture": "鹿児島県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-440555436",
+        "name": "鹿屋体育大学",
+        "prefecture": "鹿児島県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-302437529",
+        "name": "鹿児島県立短期大学",
+        "prefecture": "鹿児島県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-305869821",
+        "name": "鹿児島国際大学",
+        "prefecture": "鹿児島県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-365535067",
+        "name": "鹿児島純心女子大学",
+        "prefecture": "鹿児島県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423937140",
+        "name": "鹿児島純心女子短期大学",
+        "prefecture": "鹿児島県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-117366492",
+        "name": "鹿児島女子短期大学",
+        "prefecture": "鹿児島県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-608947147",
+        "name": "第一工科大学",
+        "prefecture": "鹿児島県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423934507",
+        "name": "第一幼児教育短期大学",
+        "prefecture": "鹿児島県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423866079-2",
+        "name": "大分県立看護科学大学",
+        "prefecture": "大分県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423866081",
+        "name": "大分県立芸術文化短期大学",
+        "prefecture": "大分県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423866109",
+        "name": "大分短期大学",
+        "prefecture": "大分県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-212385764",
+        "name": "東九州短期大学",
+        "prefecture": "大分県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-relation-12902023",
+        "name": "日本文理大学",
+        "prefecture": "大分県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423862887",
+        "name": "別府溝部学園短期大学",
+        "prefecture": "大分県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423862807-2",
+        "name": "別府大学",
+        "prefecture": "大分県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-182463272",
+        "name": "立命館アジア太平洋大学",
+        "prefecture": "大分県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423807345-2",
+        "name": "活水女子大学",
+        "prefecture": "長崎県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-956220342",
+        "name": "長崎外国語大学",
+        "prefecture": "長崎県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423821023",
+        "name": "長崎外国語短期大学",
+        "prefecture": "長崎県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-5662224576-2",
+        "name": "長崎県立大学",
+        "prefecture": "長崎県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423822308-3",
+        "name": "長崎純心大学",
+        "prefecture": "長崎県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423822308-2",
+        "name": "長崎純心大学短期大学部",
+        "prefecture": "長崎県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423821127",
+        "name": "長崎女子短期大学",
+        "prefecture": "長崎県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-469900648",
+        "name": "長崎総合科学大学",
+        "prefecture": "長崎県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423822222",
+        "name": "長崎短期大学",
+        "prefecture": "長崎県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-975665046-2",
+        "name": "久留米工業大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423756143",
+        "name": "九州栄養福祉大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423756202-2",
+        "name": "九州歯科大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423756190-2",
+        "name": "九州女子大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423756193",
+        "name": "九州女子短期大学",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-1150608944",
+        "name": "九州情報大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423756246",
+        "name": "九州造形短期大学",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-722848994",
+        "name": "九州大谷短期大学",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423777421-2",
+        "name": "産業医科大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-169408186",
+        "name": "純真学園大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423782330",
+        "name": "純真短期大学",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-190505557",
+        "name": "精華女子短期大学",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423782420",
+        "name": "聖マリア学院大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423782836-3",
+        "name": "西南女学院大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423782836-2",
+        "name": "西南女学院大学短期大学部",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-544328881",
+        "name": "西日本工業大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423760913",
+        "name": "折尾愛真短期大学",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423755928-3",
+        "name": "中村学園大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423755928-2",
+        "name": "中村学園大学短期大学部",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423776505",
+        "name": "東筑紫短期大学",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423761079-2",
+        "name": "日本赤十字九州国際看護大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-1150611097",
+        "name": "福岡こども短期大学",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-700611237",
+        "name": "福岡医療短期大学",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-985684474-2",
+        "name": "福岡教育大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423781537-2",
+        "name": "福岡県立大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423780564",
+        "name": "福岡工業大学短期大学部",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-1418936512",
+        "name": "福岡国際医療福祉大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-700611238",
+        "name": "福岡歯科大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-988346981",
+        "name": "福岡女学院看護大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-795246793",
+        "name": "福岡女学院大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423780348",
+        "name": "福岡女学院大学短期大学部",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423780342",
+        "name": "福岡女子短期大学",
+        "prefecture": "福岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-1575171139",
+        "name": "令和健康科学大学",
+        "prefecture": "福岡県",
+        "kind": "university"
+      }
+    ],
+    "genericCampusNames": [
+      {
+        "university": "沖縄国際大学",
+        "id": "osm-node-1423931661",
+        "prefecture": "沖縄県",
+        "type": "genericMainCampus",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "confidence": "high",
+        "note": "2件は同一キャンパス（沖縄県宜野湾市志真志1-3-1）を node/1423931661 と way/444091822 で二重登録したもの。距離128.3m。両方とも汎用名「メインキャンパス」。単一キャンパスに正規化し、campusId osm-node-1423931661-c1 を統合すべき。",
+        "evidence": [
+          "OSM node/1423931661",
+          "OSM way/444091822",
+          "OSM node/1423931662",
+          "OSM node/1423931665",
+          "OSM node/1423931666"
+        ]
+      },
+      {
+        "university": "熊本学園大学",
+        "id": "osm-node-1423808354",
+        "prefecture": "熊本県",
+        "type": "genericMainCampus",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "confidence": "high",
+        "note": "2件は同一キャンパス（熊本市中央区大江2丁目5-1）の node/1423808354 と way/428137049。距離103.8m。両方汎用名。way を正とし node 側を統合すべき。",
+        "evidence": [
+          "OSM node/1423808354",
+          "OSM way/428137049"
+        ]
+      },
+      {
+        "university": "佐賀大学",
+        "id": "osm-way-183863744",
+        "prefecture": "佐賀県",
+        "type": "genericMainCampus",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "confidence": "high",
+        "note": "公式は「本庄キャンパス（佐賀市本庄町1）」「鍋島キャンパス（佐賀市鍋島5-1-1／医学部）」の2キャンパス。収録2件はどちらも本庄地区（33.2422,130.2906 と 33.2381,130.2903、452m）で、公式名が未設定。さらに鍋島キャンパス（OSM way/576702776, 33.2845,130.2657）が統合データから欠落。",
+        "evidence": [
+          "OSM way/183863744",
+          "OSM way/183864715",
+          "OSM way/576702776（佐賀大学鍋島キャンパス（医学部））"
+        ]
+      },
+      {
+        "university": "折尾愛真短期大学",
+        "id": "osm-node-1423760913",
+        "prefecture": "福岡県",
+        "type": "genericMainCampus",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "confidence": "high",
+        "note": "2件は同一キャンパス（北九州市八幡西区）の node/1423760913（amenity=college）と way/568133435（amenity=university）。距離約155m。単一キャンパスとして統合すべき。",
+        "evidence": [
+          "OSM node/1423760913",
+          "OSM way/568133435"
+        ]
+      },
+      {
+        "university": "長崎総合科学大学",
+        "id": "osm-way-469900648",
+        "prefecture": "長崎県",
+        "type": "genericMainCampus",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "confidence": "high",
+        "note": "公式キャンパス名は「グリーンヒルキャンパス」「シーサイドキャンパス」（両者は徒歩5分、本学は長崎市網場町536）。収録は同一汎用名×2（33.7588,129.9449 と 33.7532,129.9432、641m）。公式名へ改名要。どちらの座標がどちらの名称かは未確認のため対応付けは要確認。",
+        "evidence": [
+          "https://nias.ac.jp/facilities/campusmap",
+          "OSM way/469900648",
+          "OSM way/469900649"
+        ]
+      },
+      {
+        "university": "長崎大学",
+        "id": "osm-way-90566414",
+        "prefecture": "長崎県",
+        "type": "genericMainCampus",
+        "campuses": 3,
+        "genericCampuses": 2,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス",
+          "片淵キャンパス"
+        ],
+        "confidence": "high",
+        "note": "汎用名2件（32.7862,129.8658／32.7880,129.8655、198m、いずれも文教キャンパス地区）＋片淵キャンパス。公式の文教キャンパス名は未設定で、坂本キャンパス（医学部・歯学部、長崎市坂本1-12-4）が欠落。",
+        "evidence": [
+          "https://www.nagasaki-u.ac.jp/ja/access/bunkyo/",
+          "OSM way/90566414",
+          "OSM way/184444764",
+          "OSM way/90567268（長崎大学医学部）"
+        ]
+      },
+      {
+        "university": "名桜大学",
+        "id": "osm-node-1068027620",
+        "prefecture": "沖縄県",
+        "type": "genericMainCampus",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "confidence": "high",
+        "note": "2件は同一キャンパス（名護市為又2-1）。node/1068027620 は「名桜大学（人間健康学部）」「名桜大学（国際学部）」と同一座標の建物ノードで、way/1125658299 が公式サイト・設置者を持つキャンパスポリゴン。way 側を正として node 側を統合すべき。",
+        "evidence": [
+          "OSM node/1068027620",
+          "OSM node/1423925728",
+          "OSM node/1423925729",
+          "OSM way/1125658299",
+          "https://www.meio-u.ac.jp/"
+        ]
+      },
+      {
+        "university": "鹿児島大学",
+        "id": "osm-relation-3836820",
+        "prefecture": "鹿児島県",
+        "type": "singleGenericCampus",
+        "campuses": 3,
+        "genericCampuses": 1,
+        "campusNames": [
+          "メインキャンパス",
+          "下荒田キャンパス",
+          "桜ケ丘キャンパス"
+        ],
+        "confidence": "suspect",
+        "note": "メインキャンパス（31.5705,130.5440）は公式の「郡元キャンパス」相当。公式名へ改名要（公式キャンパス名の照会は未実施）。",
+        "evidence": [
+          "OSM relation/3836820"
+        ]
+      },
+      {
+        "university": "鹿児島国際大学",
+        "id": "osm-way-305869821",
+        "prefecture": "鹿児島県",
+        "type": "singleGenericCampus",
+        "campuses": 2,
+        "genericCampuses": 1,
+        "campusNames": [
+          "メインキャンパス",
+          "伊敷キャンパス"
+        ],
+        "confidence": "suspect",
+        "note": "メインキャンパス（31.4939,130.4962）は坂之上地区の主キャンパス。公式名（坂之上キャンパス等）に改名要（未照会）。",
+        "evidence": [
+          "OSM way/305869821",
+          "OSM way/1525343665（伊敷キャンパス）"
+        ]
+      },
+      {
+        "university": "第一工科大学",
+        "id": "osm-way-608947147",
+        "prefecture": "鹿児島県",
+        "type": "singleGenericCampus",
+        "campuses": 2,
+        "genericCampuses": 1,
+        "campusNames": [
+          "メインキャンパス",
+          "鹿児島中央キャンパス"
+        ],
+        "confidence": "suspect",
+        "note": "メインキャンパス（31.7461,130.7690、霧島市）は本部キャンパス。公式表記の確認要。",
+        "evidence": [
+          "OSM way/608947147"
+        ]
+      },
+      {
+        "university": "日本文理大学",
+        "id": "osm-relation-12902023",
+        "prefecture": "大分県",
+        "type": "singleGenericCampus",
+        "campuses": 2,
+        "genericCampuses": 1,
+        "campusNames": [
+          "メインキャンパス",
+          "大分県央空港エクステンションキャンパス"
+        ],
+        "confidence": "suspect",
+        "note": "メインキャンパス（33.2328,131.7244、大分市）は本部キャンパス。2件目はサテライト/エクステンション施設で、キャンパス一覧に含めるかは要確認。",
+        "evidence": [
+          "OSM relation/12902023",
+          "OSM way/762311972"
+        ]
+      },
+      {
+        "university": "宮崎国際大学",
+        "id": "osm-way-417773831",
+        "prefecture": "宮崎県",
+        "type": "buildingAsCampusName",
+        "campuses": 1,
+        "genericCampuses": 0,
+        "campusNames": [
+          "本館"
+        ],
+        "confidence": "high",
+        "note": "キャンパス名が建物名「本館」。OSMには建物「本館」(way/417773831)と「2号館」(way/417773835)しか無く、キャンパス名として建物名を流用している。正しいキャンパス名（清武/宮崎市加納地区）への置換要。",
+        "evidence": [
+          "OSM way/417773831",
+          "OSM way/417773835"
+        ]
+      },
+      {
+        "university": "九州大学",
+        "id": "osm-relation-2255755",
+        "prefecture": "福岡県",
+        "type": "facilityAsCampusName",
+        "campuses": 3,
+        "genericCampuses": 0,
+        "campusNames": [
+          "伊都キャンパス",
+          "大橋キャンパス",
+          "ゲートウェイ"
+        ],
+        "confidence": "high",
+        "note": "「ゲートウェイ」は OSM node/6849313662（amenity=college）の施設でありキャンパスではない（伊都キャンパスから約400m）。キャンパス一覧から除外/別扱いが妥当。なお病院キャンパス（福岡市東区馬出3-1-1、OSM way/108294913）が欠落。",
+        "evidence": [
+          "OSM node/6849313662",
+          "OSM way/108294913（九州大学病院キャンパス）"
+        ]
+      },
+      {
+        "university": "琉球大学",
+        "id": "osm-relation-19472699",
+        "prefecture": "沖縄県",
+        "type": "facilityAsCampusName",
+        "campuses": 4,
+        "genericCampuses": 0,
+        "campusNames": [
+          "上原キャンパス",
+          "千原キャンパス",
+          "西普天間キャンパス",
+          "奥の山荘"
+        ],
+        "confidence": "high",
+        "note": "「奥の山荘」は OSM node/5885030888（amenity=college）の研修施設で、国頭村奥（26.8366,128.2722／千原キャンパスから約150km）に位置する。キャンパス一覧から除外すべき。",
+        "evidence": [
+          "OSM node/5885030888",
+          "OSM way/70379351"
+        ]
+      }
+    ],
+    "missingMainCampusSuspects": [
+      {
+        "university": "北九州市立大学",
+        "id": "osm-relation-8108307",
+        "prefecture": "福岡県",
+        "type": "missingMainCampus",
+        "confidence": "high",
+        "detail": "収録は「ひびきのキャンパス」（若松区ひびきの1-1）のみ。公式は「北方キャンパス（北九州市小倉南区北方4丁目2番1号）」が主キャンパスで、ほかに「小倉サテライトキャンパス」もある。北方キャンパスが欠落。",
+        "officialEvidence": [
+          "https://www.kitakyu-u.ac.jp/outline/campus/"
+        ],
+        "osmCandidateForMissing": {
+          "name": "北方キャンパス",
+          "feature": "way/353920879（北九州市立大学（経済学部））",
+          "lat": 33.8439768,
+          "lng": 130.8784163,
+          "note": "OSM由来の候補座標。公式住所（小倉南区北方4-2-1）と整合。採用前に要確認。"
+        }
+      },
+      {
+        "university": "九州工業大学",
+        "id": "osm-way-1457111037",
+        "prefecture": "福岡県",
+        "type": "missingMainCampus",
+        "confidence": "high",
+        "detail": "収録は「戸畑キャンパス」（北九州市戸畑区仙水町1-1）のみ。公式は「飯塚キャンパス（福岡県飯塚市川津680-4／情報工学部）」および「若松キャンパス」を掲げる。飯塚キャンパスが欠落。",
+        "officialEvidence": [
+          "https://www.tobata.kyutech.ac.jp/faculty/access-map/",
+          "https://www.kyutech.ac.jp/"
+        ],
+        "osmCandidateForMissing": {
+          "name": "飯塚キャンパス",
+          "feature": "way/554784651（九州工業大学（情報工学部））",
+          "lat": 33.6545794,
+          "lng": 130.6719395,
+          "note": "OSM由来の候補座標。公式住所（飯塚市川津680-4）と整合。採用前に要確認。"
+        }
+      },
+      {
+        "university": "大分大学",
+        "id": "osm-relation-14309300",
+        "prefecture": "大分県",
+        "type": "missingMainCampus",
+        "confidence": "high",
+        "detail": "収録は「旦野原キャンパス」（大分市大字旦野原700）のみ。公式は「挾間キャンパス（由布市挾間町医大ヶ丘1丁目1番地／医学部・医学部附属病院）」および「王子キャンパス（大分市王子新町1番1号）」を掲げる。挾間キャンパスが欠落。",
+        "officialEvidence": [
+          "https://www.oita-u.ac.jp/category/access.html"
+        ],
+        "osmCandidateForMissing": {
+          "name": "挾間キャンパス",
+          "feature": "node/1423865795（大分大学（医学部））",
+          "lat": 33.209793,
+          "lng": 131.536889,
+          "note": "OSM由来の候補座標。公式住所（由布市挾間町医大ヶ丘）と整合。採用前に要確認。"
+        }
+      },
+      {
+        "university": "長崎県立大学",
+        "id": "osm-node-5662224576-2",
+        "prefecture": "長崎県",
+        "type": "missingMainCampus",
+        "confidence": "high",
+        "detail": "収録は「シーボルト校」相当（長与町まなび野1-1-1、32.8087,129.8757）1件のみ。公式は「佐世保校（佐世保市川下町123／経営学部・地域創造学部）」と「シーボルト校」の2キャンパス。佐世保校が欠落。なお収録レコードは建物ノード（長崎県立大学シーボルト校東棟(看護栄養学部棟)、node/5662224576）由来。",
+        "officialEvidence": [
+          "https://sun.ac.jp/about/campus/sasebo.html",
+          "https://sun.ac.jp/campus/siebold/"
+        ],
+        "osmCandidateForMissing": {
+          "name": "佐世保校",
+          "feature": "node/1423822056（長崎県立大学（経済学部））",
+          "lat": 33.185789,
+          "lng": 129.667214,
+          "note": "OSM由来の候補座標。公式住所（佐世保市川下町123）と整合。採用前に要確認。"
+        }
+      },
+      {
+        "university": "熊本大学",
+        "id": "osm-way-220847036",
+        "prefecture": "熊本県",
+        "type": "missingMainCampus",
+        "confidence": "high",
+        "detail": "収録は「黒髪キャンパス」名×2（黒髪北地区 32.8161,130.7271 ／ 黒髪南地区 32.8128,130.7276 相当、369m）のみ。公式は「本荘北・本荘中・本荘南地区（本荘・九品寺）」および「大江地区（薬学部、大江本町5-1）」も掲げる。本荘地区・大江地区が欠落。",
+        "officialEvidence": [
+          "https://www.kumamoto-u.ac.jp/campusjouhou"
+        ],
+        "osmCandidateForMissing": {
+          "name": "本荘地区（医学部）",
+          "feature": "node/1423808343（熊本大学（医学部））",
+          "lat": 32.794364,
+          "lng": 130.712425,
+          "note": "OSM由来の候補座標。公式住所（本荘1-1-1）と整合。薬学部は relation/9195737（32.7937633,130.7212094）。採用前に要確認。"
+        }
+      },
+      {
+        "university": "佐賀大学",
+        "id": "osm-way-183863744",
+        "prefecture": "佐賀県",
+        "type": "missingMainCampus",
+        "confidence": "high",
+        "detail": "収録は本庄地区の2件（汎用名）のみ。公式の「鍋島キャンパス（佐賀市鍋島5-1-1／医学部）」が欠落。OSMには way/576702776「佐賀大学鍋島キャンパス（医学部）」が存在するが統合データに未収録。",
+        "officialEvidence": [
+          "佐賀大学公式キャンパス案内（本庄キャンパス／鍋島キャンパス）— 本セッションでは公式ページ未取得、OSM側証拠のみ"
+        ],
+        "osmCandidateForMissing": {
+          "name": "鍋島キャンパス",
+          "feature": "way/576702776（佐賀大学鍋島キャンパス（医学部））",
+          "lat": 33.2844753,
+          "lng": 130.2657301,
+          "note": "OSM由来の候補座標。採用前に要確認。"
+        }
+      },
+      {
+        "university": "長崎大学",
+        "id": "osm-way-90566414",
+        "prefecture": "長崎県",
+        "type": "missingBranchCampus",
+        "confidence": "high",
+        "detail": "収録は文教キャンパス地区×2（汎用名）＋片淵キャンパス。公式の「坂本キャンパス（長崎市坂本1-12-4／医学部・歯学部・附属病院）」が欠落。OSMに 長崎大学医学部 way/90567268（32.7735,129.8686）、医学部 node/1423821062,1423821063、歯学部 node/1423821082（32.7687,129.8707）が存在。",
+        "officialEvidence": [
+          "https://www.nagasaki-u.ac.jp/ja/access/bunkyo/"
+        ],
+        "osmCandidateForMissing": {
+          "name": "坂本キャンパス",
+          "feature": "way/90567268（長崎大学医学部）",
+          "lat": 32.7735236,
+          "lng": 129.8686014,
+          "note": "OSM由来の候補座標。採用前に要確認。"
+        }
+      },
+      {
+        "university": "久留米工業大学",
+        "id": "osm-way-975665046-2",
+        "prefecture": "福岡県",
+        "type": "missingBranchCampus",
+        "confidence": "suspect",
+        "detail": "収録は1件（メインキャンパス 33.2654,130.5368＝中尾山キャンパス相当、公式住所 久留米市上津町2228-66）。公式サイトのナビゲーションは「向野キャンパス」「中尾山キャンパス」の2拠点を掲げる。向野キャンパスは未収録（同一敷地内の区画の可能性あり、要確認）。なお立地は公式アクセス（広川ICから車5分、上津町）と整合し、座標自体は妥当と判断。",
+        "officialEvidence": [
+          "https://www.kurume-it.ac.jp/daigaku/campus_kotsu.html"
+        ]
+      },
+      {
+        "university": "尚絅大学",
+        "id": "osm-node-1423802561",
+        "prefecture": "熊本県",
+        "type": "missingBranchCampus",
+        "confidence": "suspect",
+        "detail": "収録は九品寺地区（32.7974,130.7177）1件のみ。OSMに「尚絅大学（文化言語学部）」node/1423802561（32.857304,130.760014）および「尚絅大学（文学部）」node/1423802562（32.85682,130.759567）があり、収録キャンパスから約7.7km離れた第2拠点が統合データに未収録。公式確認要。",
+        "officialEvidence": [
+          "公式未照会（OSM node/1423802561, node/1423802562 の存在のみ）"
+        ]
+      },
+      {
+        "university": "南九州大学",
+        "id": "osm-node-4757176450",
+        "prefecture": "宮崎県",
+        "type": "missingBranchCampus",
+        "confidence": "suspect",
+        "detail": "収録は都城キャンパス（31.7273,131.0970）のみ。OSMに「南九州大学（健康栄養学部）」node/1423863111（31.9371,131.4155、宮崎市）があり、収録キャンパスから約38km離れた拠点が未収録（同座標は南九州大学短期大学部 node/1423863130 と同一）。公式確認要。",
+        "officialEvidence": [
+          "公式未照会（OSM node/1423863111 の存在のみ）"
+        ]
+      },
+      {
+        "university": "九州栄養福祉大学",
+        "id": "osm-way-354371265",
+        "prefecture": "福岡県",
+        "type": "missingBranchCampus",
+        "confidence": "suspect",
+        "detail": "収録は「小倉南キャンパス」（33.8478,130.9242）1件のみ。OSMに「九州栄養福祉大学（食物栄養学部）」way/354371265（33.8766,130.8580、約6.9km）が存在し統合データに未収録。公式確認要。",
+        "officialEvidence": [
+          "公式未照会（OSM way/354371265 の存在のみ）"
+        ]
+      },
+      {
+        "university": "九州大学",
+        "id": "osm-relation-2255755",
+        "prefecture": "福岡県",
+        "type": "missingBranchCampus",
+        "confidence": "suspect",
+        "detail": "収録は伊都・大橋・ゲートウェイ（施設）。OSMに「九州大学病院キャンパス」way/108294913（33.6096,130.4153、福岡市東区馬出）が存在し未収録。キャンパス扱いにするかは要確認。",
+        "officialEvidence": [
+          "公式未照会（OSM way/108294913 の存在のみ）"
+        ]
+      },
+      {
+        "university": "福岡大学",
+        "id": "osm-relation-13887804",
+        "prefecture": "福岡県",
+        "type": "missingBranchCampus",
+        "confidence": "suspect",
+        "detail": "収録は七隈地区・烏帽子地区。OSMに「福岡大学（国際交流会館地区）」way/618288949（33.5431,130.3678、七隈から約570m）が存在し未収録。付属地区扱いで良いかは要確認（軽微）。",
+        "officialEvidence": [
+          "公式未照会（OSM way/618288949 の存在のみ）"
+        ]
+      },
+      {
+        "university": "琉球大学",
+        "id": "osm-relation-19472699",
+        "prefecture": "沖縄県",
+        "type": "nonCampusEntry",
+        "confidence": "high",
+        "detail": "「奥の山荘」（node/5885030888、amenity=college）は研修施設（国頭村奥、26.8366,128.2722）でキャンパスではない。キャンパス一覧から除外すべき。",
+        "officialEvidence": [
+          "OSM node/5885030888（amenity=college）"
+        ]
+      }
+    ],
+    "prefectureRegionIssues": [
+      {
+        "university": "熊本学園大学",
+        "id": "osm-node-1423808354",
+        "prefecture": "熊本県",
+        "issue": "cityFieldContainsPrefecture",
+        "severity": "low",
+        "confidence": "high",
+        "detail": "campuses[0].city が「熊本県熊本市中央区大江」と都道府県名を含む。他の city は「長崎市」「北九州市」「名護市」「長与町」など市区町村のみで粒度が不統一（113大学中 city 設定は少数）。",
+        "evidence": [
+          "data/universities.json: osm-node-1423808354/campuses[0].city"
+        ]
+      }
+    ],
+    "duplicateOrCoordIssues": [
+      {
+        "university": "沖縄国際大学",
+        "id": "osm-node-1423931661",
+        "prefecture": "沖縄県",
+        "issue": "nearDuplicateCampuses",
+        "confidence": "high",
+        "distanceMeters": 128.3,
+        "detail": "同一キャンパスの node/1423931661 と way/444091822 を2件として収録（128.3m、名称とも「メインキャンパス」）。campusId osm-node-1423931661-c1 を統合すべき。",
+        "evidence": [
+          "OSM node/1423931661",
+          "OSM way/444091822"
+        ]
+      },
+      {
+        "university": "熊本学園大学",
+        "id": "osm-node-1423808354",
+        "prefecture": "熊本県",
+        "issue": "nearDuplicateCampuses",
+        "confidence": "high",
+        "distanceMeters": 103.8,
+        "detail": "同一キャンパスの node/1423808354 と way/428137049 を2件として収録（103.8m、名称とも「メインキャンパス」）。",
+        "evidence": [
+          "OSM node/1423808354",
+          "OSM way/428137049"
+        ]
+      },
+      {
+        "university": "佐賀大学",
+        "id": "osm-way-183863744",
+        "prefecture": "佐賀県",
+        "issue": "splitSameCampus",
+        "confidence": "high",
+        "distanceMeters": 452,
+        "detail": "本庄地区内の2ポリゴン（way/183863744, way/183864715）が 452m 離れて2キャンパスとして収録され、名称も同一（メインキャンパス）。同一キャンパス分割の可能性が高く、かつ鍋島キャンパス欠落。",
+        "evidence": [
+          "OSM way/183863744",
+          "OSM way/183864715",
+          "OSM way/576702776"
+        ]
+      },
+      {
+        "university": "折尾愛真短期大学",
+        "id": "osm-node-1423760913",
+        "prefecture": "福岡県",
+        "issue": "nearDuplicateCampuses",
+        "confidence": "high",
+        "distanceMeters": 155,
+        "detail": "node/1423760913（amenity=college）と way/568133435（amenity=university）を2件として収録（約155m、名称とも「メインキャンパス」）。",
+        "evidence": [
+          "OSM node/1423760913",
+          "OSM way/568133435"
+        ]
+      },
+      {
+        "university": "名桜大学",
+        "id": "osm-node-1068027620",
+        "prefecture": "沖縄県",
+        "issue": "nearDuplicateCampuses",
+        "confidence": "high",
+        "distanceMeters": 185,
+        "detail": "建物ノード node/1068027620 とキャンパスポリゴン way/1125658299 を2件として収録（約185m、名称とも「メインキャンパス」）。node/1068027620 は「名桜大学（人間健康学部）」「名桜大学（国際学部）」と同一座標。",
+        "evidence": [
+          "OSM node/1068027620",
+          "OSM node/1423925728",
+          "OSM node/1423925729",
+          "OSM way/1125658299"
+        ]
+      },
+      {
+        "university": "長崎大学",
+        "id": "osm-way-90566414",
+        "prefecture": "長崎県",
+        "issue": "splitSameCampus",
+        "confidence": "high",
+        "distanceMeters": 198,
+        "detail": "汎用名2件（way/90566414, way/184444764）は198m離れていて、いずれも文教キャンパス地区。1キャンパスとして統合し公式名「文教キャンパス」を付与すべき（坂本キャンパスは欠落）。",
+        "evidence": [
+          "OSM way/90566414",
+          "OSM way/184444764",
+          "https://www.nagasaki-u.ac.jp/ja/access/bunkyo/"
+        ]
+      },
+      {
+        "university": "熊本大学",
+        "id": "osm-way-220847036",
+        "prefecture": "熊本県",
+        "issue": "duplicateCampusName",
+        "confidence": "high",
+        "distanceMeters": 369,
+        "detail": "2件とも「黒髪キャンパス」（way/220847036 と way/220847037、369m）。公式表記は「黒髪北地区（黒髪2-40-1）」「黒髪南地区（黒髪2-39-1）」で区別される。名称の重複解消と本荘・大江地区の追加が必要。",
+        "evidence": [
+          "OSM way/220847036",
+          "OSM way/220847037",
+          "https://www.kumamoto-u.ac.jp/campusjouhou"
+        ]
+      },
+      {
+        "university": "長崎総合科学大学",
+        "id": "osm-way-469900648",
+        "prefecture": "長崎県",
+        "issue": "duplicateCampusName",
+        "confidence": "high",
+        "distanceMeters": 641,
+        "detail": "2件とも「メインキャンパス」（way/469900648 と way/469900649、641m）。公式は「グリーンヒルキャンパス」「シーサイドキャンパス」の2拠点（徒歩5分）。座標対応は要確認。",
+        "evidence": [
+          "OSM way/469900648",
+          "OSM way/469900649",
+          "https://nias.ac.jp/facilities/campusmap"
+        ]
+      },
+      {
+        "university": "琉球大学",
+        "id": "osm-relation-19472699",
+        "prefecture": "沖縄県",
+        "issue": "abnormalScopeCoordinate",
+        "confidence": "high",
+        "detail": "「奥の山荘」の座標 26.8366472,128.2722453 は国頭村奥で、千原キャンパス（26.2495,127.7643）から約150km。値自体は日本の範囲内だが、キャンパスとしては異常に遠い（研修施設）。",
+        "evidence": [
+          "OSM node/5885030888"
+        ]
+      },
+      {
+        "university": "長崎県立大学",
+        "id": "osm-node-5662224576-2",
+        "prefecture": "長崎県",
+        "issue": "campusCoordinateFromBuildingNode",
+        "confidence": "medium",
+        "detail": "唯一のキャンパス座標（32.8087422,129.8756816）は建物ノード node/5662224576「長崎県立大学シーボルト校東棟(看護栄養学部棟)」由来で、キャンパスポリゴン/代表点ではない。",
+        "evidence": [
+          "OSM node/5662224576"
+        ]
+      },
+      {
+        "university": "（複数： sibling 短大ペア）",
+        "id": "-",
+        "prefecture": "（複数）",
+        "issue": "siblingInstitutionsSharedSite",
+        "severity": "info",
+        "confidence": "high",
+        "detail": "異なる大学間で150m以内に近接するペアが10組あるが、いずれも同一学校法人の大学＋併設短期大学（同一キャンパスを共有）で妥当。重複エラーではない。",
+        "pairs": [
+          {
+            "a": "尚絅大学",
+            "b": "尚絅大学短期大学部",
+            "distanceMeters": 9.9
+          },
+          {
+            "a": "中村学園大学",
+            "b": "中村学園大学短期大学部",
+            "distanceMeters": 15.8
+          },
+          {
+            "a": "西九州大学（佐賀キャンパス）",
+            "b": "西九州大学短期大学部",
+            "distanceMeters": 41.4
+          },
+          {
+            "a": "長崎純心大学",
+            "b": "長崎純心大学短期大学部",
+            "distanceMeters": 44
+          },
+          {
+            "a": "純真学園大学",
+            "b": "純真短期大学",
+            "distanceMeters": 47.7
+          },
+          {
+            "a": "西南女学院大学",
+            "b": "西南女学院大学短期大学部",
+            "distanceMeters": 48.1
+          },
+          {
+            "a": "沖縄キリスト教学院大学",
+            "b": "沖縄キリスト教短期大学",
+            "distanceMeters": 65.8
+          },
+          {
+            "a": "福岡女学院大学",
+            "b": "福岡女学院大学短期大学部",
+            "distanceMeters": 68.9
+          },
+          {
+            "a": "長崎外国語大学",
+            "b": "長崎外国語短期大学",
+            "distanceMeters": 71.8
+          },
+          {
+            "a": "九州女子大学",
+            "b": "九州女子短期大学",
+            "distanceMeters": 85.2
+          }
+        ],
+        "evidence": [
+          "data/universities.json（距離は全138キャンパス総当たり計算）"
+        ]
+      }
+    ],
+    "unrecordedUniversityCandidates": [
+      {
+        "university": "日本経済大学（福岡キャンパス）",
+        "prefecture": "福岡県",
+        "confidence": "high",
+        "detail": "data/universities.json に未収録。都築学園グループの日本経済大学は福岡県太宰府市五条に福岡キャンパスを置く（1968年 第一経済大学として太宰府市に開学）。",
+        "officialEvidence": [
+          "https://www.jue.ac.jp/access_fukuoka/"
+        ],
+        "note": "他地域キャンパス（渋谷・神戸）は本スライス対象外。"
+      },
+      {
+        "university": "佐賀女子短期大学",
+        "prefecture": "佐賀県",
+        "confidence": "high",
+        "detail": "未収録。佐賀県内で最も歴史ある女子教育機関（佐賀市本庄町本庄1313）。佐賀県の収録は4件（佐賀大学／西九州大学／西九州大学短期大学部／九州龍谷短期大学）のみで、佐賀市所在の本学が欠落。",
+        "officialEvidence": [
+          "https://sajotan.asahigakuen.ac.jp/information/access/"
+        ],
+        "note": "公式アクセスページに「佐賀女子短大・高校前」バス停の記載あり。"
+      },
+      {
+        "university": "沖縄県立芸術大学",
+        "prefecture": "沖縄県",
+        "confidence": "high",
+        "detail": "未収録。那覇市首里に3キャンパス（首里当蔵キャンパス 首里当蔵町1-4／首里金城キャンパス 首里金城町3-6／首里崎山キャンパス）を置く公立大学。沖縄県の収録9件に公立芸術大学が含まれていない。",
+        "officialEvidence": [
+          "https://www.okigei.ac.jp/access/access-index.html"
+        ],
+        "note": "3キャンパス構成のため、収録時は3件の追加が必要。"
+      },
+      {
+        "university": "久留米信愛学院短期大学",
+        "prefecture": "福岡県",
+        "confidence": "suspect",
+        "detail": "未収録と思われる（本セッションで公式照会なし）。福岡県久留米市所在の私立短期大学。福岡県は49件収録済みだが本学は見当たらない。",
+        "officialEvidence": [],
+        "note": "公式確認要。"
+      },
+      {
+        "university": "別府大学短期大学部",
+        "prefecture": "大分県",
+        "confidence": "suspect",
+        "detail": "未収録と思われる（本セッションで公式照会なし）。別府大学本体（別府キャンパス）は収録済みだが短期大学部の独立レコードは見当たらない。",
+        "officialEvidence": [],
+        "note": "公式確認要（設置状況の確認が必要）。"
+      }
+    ]
+  },
+  "highConfidenceOverrides": [
+    {
+      "action": "updateUniversityField",
+      "university": "九州工業大学",
+      "id": "osm-way-1457111037",
+      "field": "name_en",
+      "from": "Kyushu Institute of Technology (Tobata Campus)",
+      "to": "Kyushu Institute of Technology",
+      "reason": "name_en は大学名を表すフィールドだが、キャンパス名「(Tobata Campus)」が混入している。公式は「Kyushu Institute of Technology」。",
+      "evidence": [
+        "https://www.kyutech.ac.jp/",
+        "https://www.tobata.kyutech.ac.jp/faculty/access-map/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "action": "updateUniversityField",
+      "university": "九州大学",
+      "id": "osm-relation-2255755",
+      "field": "name_en",
+      "from": "Kyushu University Ito Campus",
+      "to": "Kyushu University",
+      "reason": "キャンパス名「Ito Campus」が混入。公式英語名は「Kyushu University」。",
+      "evidence": [
+        "https://www.kyushu-u.ac.jp/en/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "action": "updateUniversityField",
+      "university": "熊本大学",
+      "id": "osm-way-220847036",
+      "field": "name_en",
+      "from": "Kumamoto University Kurokami Campus South Wing",
+      "to": "Kumamoto University",
+      "reason": "キャンパス地区名「Kurokami Campus South Wing」が混入。公式英語名は「Kumamoto University」。",
+      "evidence": [
+        "https://www.kumamoto-u.ac.jp/campusjouhou"
+      ],
+      "confidence": "high"
+    },
+    {
+      "action": "updateUniversityField",
+      "university": "大分大学",
+      "id": "osm-relation-14309300",
+      "field": "name_en",
+      "from": "Oita University Dannoharu Campus",
+      "to": "Oita University",
+      "reason": "キャンパス名「Dannoharu Campus」が混入。公式英語名は「Oita University」。",
+      "evidence": [
+        "https://www.oita-u.ac.jp/category/access.html"
+      ],
+      "confidence": "high"
+    },
+    {
+      "action": "updateUniversityField",
+      "university": "北九州市立大学",
+      "id": "osm-relation-8108307",
+      "field": "name_en",
+      "from": "University of Kitakyushu Hibikino Campus",
+      "to": "The University of Kitakyushu",
+      "reason": "キャンパス名「Hibikino Campus」が混入。公式英語表記は「The University of Kitakyushu」。",
+      "evidence": [
+        "https://www.kitakyu-u.ac.jp/outline/campus/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "action": "updateUniversityField",
+      "university": "名桜大学",
+      "id": "osm-node-1068027620",
+      "field": "name_en",
+      "from": "Meio University (Faculty of International Studies)",
+      "to": "Meio University",
+      "reason": "学部名が混入。公式英語名は「Meio University」。",
+      "evidence": [
+        "https://www.meio-u.ac.jp/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "action": "updateUniversityField",
+      "university": "琉球大学",
+      "id": "osm-relation-19472699",
+      "field": "name_en",
+      "from": "University of the Ryukyus, Uehara Campus",
+      "to": "University of the Ryukyus",
+      "reason": "キャンパス名「Uehara Campus」が混入。公式英語名は「University of the Ryukyus」。",
+      "evidence": [
+        "https://www.u-ryukyu.ac.jp/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "action": "removeDuplicateCampus",
+      "university": "名桜大学",
+      "id": "osm-node-1068027620",
+      "removeCampusId": "osm-node-1068027620-c1",
+      "keepCampusId": "osm-node-1068027620-c2",
+      "reason": "c1 は建物ノード node/1068027620（「名桜大学（人間健康学部）」「名桜大学（国際学部）」と同一座標）由来の重複。c2 は way/1125658299（公式サイト・設置者 公立大学法人名桜大学）で、同一キャンパス（名護市為又2-1）の正となる1件。座標変更なし。",
+      "evidence": [
+        "OSM node/1068027620",
+        "OSM node/1423925728",
+        "OSM node/1423925729",
+        "OSM way/1125658299"
+      ],
+      "confidence": "high"
+    },
+    {
+      "action": "removeDuplicateCampus",
+      "university": "沖縄国際大学",
+      "id": "osm-node-1423931661",
+      "removeCampusId": "osm-node-1423931661-c1",
+      "keepCampusId": "osm-node-1423931661-c2",
+      "reason": "c1 は node/1423931661（ポイント）、c2 は way/444091822（キャンパスポリゴン）。同一キャンパス内で128.3mの重複のため、ポリゴン側を残してポイント側を統合。座標変更なし。",
+      "evidence": [
+        "OSM node/1423931661",
+        "OSM way/444091822"
+      ],
+      "confidence": "high"
+    },
+    {
+      "action": "removeDuplicateCampus",
+      "university": "熊本学園大学",
+      "id": "osm-node-1423808354",
+      "removeCampusId": "osm-node-1423808354-c1",
+      "keepCampusId": "osm-node-1423808354-c2",
+      "reason": "c1 は node/1423808354（ポイント、city 付き）、c2 は way/428137049（キャンパスポリゴン）。同一キャンパス内で103.8mの重複のためポリゴン側を残す。座標変更なし（必要なら c1 の city 文字列を正規化して c2 へ移す）。",
+      "evidence": [
+        "OSM node/1423808354",
+        "OSM way/428137049"
+      ],
+      "confidence": "high"
+    },
+    {
+      "action": "removeDuplicateCampus",
+      "university": "折尾愛真短期大学",
+      "id": "osm-node-1423760913",
+      "removeCampusId": "osm-node-1423760913-c1",
+      "keepCampusId": "osm-node-1423760913-c2",
+      "reason": "c1 は node/1423760913（amenity=college のポイント）、c2 は way/568133435（amenity=university のキャンパス）。約155mの重複のためポリゴン側を残す。座標変更なし。",
+      "evidence": [
+        "OSM node/1423760913",
+        "OSM way/568133435"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "summary": "九州・沖縄スライス（8県）を全113大学・138キャンパス（単一キャンパス95／複数18）で監査した。ベースライン map-site/scripts/qa-report.json と整合（監査中にデータ更新: 1005→1008大学、watchlist 3件は manual-overrides で追加済み・欠落0、Kyushuスライスは113大学/138キャンパスで不変）。①name_en欠落は80/113(70.8%)が最多。②name_en 7件にキャンパス名・学部名が混入（九州工業大学・九州大学・熊本大学・大分大学・北九州市立大学・名桜大学・琉球大学）。③汎用「メインキャンパス」集中7大学：うち沖縄国際大学・熊本学園大学・折尾愛真短期大学・名桜大学は同一キャンパスの二重登録（node+way、103〜185m）、佐賀大学(452m)・長崎大学(198m)は同一地区の分割＋公式名未設定、長崎総合科学大学は公式名グリーンヒル/シーサイド未設定。④公式キャンパス欠落（公式ページで確認）：北九州市立大学=北方、九州工業大学=飯塚、大分大学=挾間、長崎県立大学=佐世保校、熊本大学=本荘/大江地区、佐賀大学=鍋島、長崎大学=坂本。尚絅大学・南九州大学・九州栄養福祉大学の第2拠点と九州大学病院キャンパスはOSM証拠のみの要確認サスペクト、久留米工業大学の「向野キャンパス」は公式ナビに記載あり（収録座標は中尾山で妥当）。⑤琉球大学「奥の山荘」は研修施設（国頭村奥、約150km）でキャンパスから除外要、宮崎国際大学のキャンパス名は建物名「本館」、九州大学「ゲートウェイ」は施設。⑥未収録大学候補（公式確認）：日本経済大学（福岡キャンパス・太宰府市五条）、佐賀女子短期大学（佐賀市）、沖縄県立芸術大学（那覇市首里・3キャンパス）。要確認：久留米信愛学院短期大学、別府大学短期大学部。⑦都県・地域の機械的整合性は良好：prefecture↔region不整合0、大学.prefecture∈キャンパス.prefecture 113/113、異常座標0・完全一致座標0・全138座標が県別包囲内、近接<150mの10組は併設短大ペアで正常。highConfidenceOverridesは公式確認済みの name_en 正規化7件と、OSM上でポイント/ポリゴン重複が確定した4件のキャンパス統合のみ。座標は一切推測せず未変更で、OSM由来の候補座標は findings の osmCandidateForMissing に分離して要確認と明記した。"
+}

@@ -1,0 +1,91 @@
+{
+  "batch": "W1",
+  "generatedAt": "2026-12-18",
+  "universities": [
+    {
+      "name": "愛知みずほ大学",
+      "campuses": [
+        {
+          "campus": "愛知みずほ大学",
+          "start": "09:00",
+          "end": "10:30",
+          "scope": "university-wide",
+          "sourceLabel": "愛知みずほ大学 履修の手引き 2026（2024～入学者用）／愛知みずほ大学履修規程 第10条（授業時間帯）",
+          "sourceUrl": "https://www.mizuho-c.ac.jp/wp-content/uploads/2026/05/c_tebiki.pdf",
+          "fetchedAt": "2026-12-18",
+          "notes": "公式「情報公開」ページ（https://www.mizuho-c.ac.jp/information/）の大学向け一覧にある「履修の手引き」リンクから取得した2026年度PDFの37ページ「愛知みずほ大学履修規程」第10条に「授業時間帯は次のように定める。1時限 9:00～10:30／2時限 10:40～12:10／3時限 13:00～14:30／4時限 14:40～16:10／5時限 16:20～17:50」と明記（第9条で1時限は90分）。単一キャンパス（名古屋市瑞穂区春敲町）の大学でキャンパス別の別表・別時限表はなく、全学共通（university-wide）として適用。前回調査（batch-1）で確認できなかった1限時刻を本PDFで確認した。"
+        }
+      ],
+      "needsReview": []
+    },
+    {
+      "name": "愛知みずほ大学短期大学部",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "愛知みずほ大学短期大学部",
+          "reason": "同一法人（学校法人瀬木学園）・同一サイト（www.mizuho-c.ac.jp）の公式「情報公開」ページ（https://www.mizuho-c.ac.jp/information/）で短期大学部向け公開資料を確認し、短期大学部の「短大生活ナビ」（https://www.mizuho-c.ac.jp/wp-content/uploads/2026/05/j_seikatu_navi2026.pdf）を取得したが、内容は学年暦・教育課程・カリキュラムマップ・ルーブリックのみで時限時刻の記載はなかった。大学の「履修の手引き」（https://www.mizuho-c.ac.jp/wp-content/uploads/2026/05/c_tebiki.pdf）37ページの履修規程第10条（1時限9:00～10:30）は「愛知みずほ大学履修規程」であり、短期大学部に適用される旨の記載がないため短期大学部の値としては採用していない。在学生ページ（https://www.mizuho-c.ac.jp/student/）はアクティブポータル（ログイン必須）へのリンクのみ。web検索・取得の合計上限（12回）に到達したため、短期大学部のシラバス・学則PDFおよび短期大学部独自の履修規程等は未確認。",
+          "candidateUrls": [
+            "https://www.mizuho-c.ac.jp/wp-content/uploads/2026/05/j_syllabus2026.pdf",
+            "https://www.mizuho-c.ac.jp/wp-content/uploads/2026/09/j_gakusoku.pdf",
+            "https://www.mizuho-c.ac.jp/wp-content/uploads/2026/05/j_seikatu_navi2026.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "愛知学院大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "末盛キャンパス",
+          "reason": "愛知学院大学公式「授業について」（https://www.agu.ac.jp/life/session/）の授業時間帯表は日進キャンパス・名城公園キャンパスの2表のみで、末盛キャンパスの記載はない（前回調査から変化なし）。歯学部公式サイトの時間割ページ（http://www.dent.agu.ac.jp/schedule/timetable/ および同https）は2回試行したが、いずれも504 upstream error（タイムアウト）で内容を取得できなかった。前回調査で歯学部「campusguide2026.pdf」に歯学部1限8:40～10:10の記載が確認されているが、その時限表が歯学部のどちらのキャンパス（末盛／楠元）に適用されるかを示す公式記載は今回確認できなかった。薬学部公式「在学生・卒業生の方へ」（https://www.phar.agu.ac.jp/students/）を取得したが、在学生向けの時間割はWebCampus（ログイン必須）と「授業予定表」PDF（https://www.phar.agu.ac.jp/themes/camp/assets/pdf/prospective/2026/prospective_schedule.pdf）へのリンクのみで、本文に時限時刻の記載はなかった。web検索・取得の合計上限（12回）に到達したため、上記「授業予定表」PDFおよび歯学部campusguide2026.pdfは未取得。",
+          "candidateUrls": [
+            "http://www.dent.agu.ac.jp/schedule/timetable/",
+            "https://www.dent.agu.ac.jp/",
+            "https://www.phar.agu.ac.jp/themes/camp/assets/pdf/prospective/2026/prospective_schedule.pdf"
+          ]
+        },
+        {
+          "campus": "楠元キャンパス",
+          "reason": "愛知学院大学公式「授業について」（https://www.agu.ac.jp/life/session/）の授業時間帯表は日進・名城公園の2キャンパスのみで、楠元キャンパス（薬学部・歯学部）の時限表はない。歯学部公式の時間割ページ（http://www.dent.agu.ac.jp/schedule/timetable/ および同https）は2回試行とも504 upstream error（タイムアウト）で取得できず。薬学部公式在学生ページ（https://www.phar.agu.ac.jp/students/）を取得したが、掲載はWebCampus（ログイン必須）へのリンクと「授業予定表」PDF（https://www.phar.agu.ac.jp/themes/camp/assets/pdf/prospective/2026/prospective_schedule.pdf）のリンクのみで、本文に時限時刻の記載はなかった。前回調査で確認した歯学部campusguide2026.pdfの「1限8:40～10:10」が楠元キャンパス（歯学部・薬学部）の大学の時限として適用できるかを示す公式記載は確認できなかった（楠元キャンパス内の愛知学院大学短期大学部の1限8:40～10:10は別機関の時限表であり大学には適用できない）。web検索・取得の合計上限（12回）に到達したため、薬学部「授業予定表」PDFおよび歯学部campusguide2026.pdfは未取得。",
+          "candidateUrls": [
+            "https://www.dent.agu.ac.jp/schedule/timetable/",
+            "https://www.phar.agu.ac.jp/themes/camp/assets/pdf/prospective/2026/prospective_schedule.pdf",
+            "https://www.phar.agu.ac.jp/students/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "愛知県立芸術大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "愛知県立芸術大学",
+          "reason": "公式「学生支援」ページ（https://www.aichi-fam-u.ac.jp/guide/support/）のリンク一覧（学事暦、シラバス、単位互換、学費等）を取得して確認したが、時限表を掲載したページや学生便覧・履修要項PDFへのリンクは見当たらなかった。シラバスページ（https://www.aichi-fam-u.ac.jp/guide/support/02.html）は「UNIVERSAL PASSPORTにより運用しています」との記載と学外システム（univ.aichi-pu.ac.jp、ゲストログイン）へのリンクのみ。公式サイト内検索（site:aichi-fam-u.ac.jp）では学事暦ページ（https://www.aichi-fam-u.ac.jp/guide/support/01.html）、シラバスページ、学事暦PDF（https://seidou.aichi-fam-u.ac.jp/guide/item/gakujireki_a_2026.pdf）、学則PDF（https://seidou.aichi-fam-u.ac.jp/guide/item/01_gakusoku.pdf）がヒットしたが、1限の開始・終了時刻を明記した公式ページ/PDFは確認できなかった（学則・学事暦PDF本体は未取得）。web検索・取得の合計上限（12回）に到達したため、学生便覧・履修要項等の追加確認は未実施。",
+          "candidateUrls": [
+            "https://seidou.aichi-fam-u.ac.jp/guide/item/01_gakusoku.pdf",
+            "https://www.aichi-fam-u.ac.jp/guide/support/01.html",
+            "https://www.aichi-fam-u.ac.jp/guide/support/02.html"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "愛知産業大学短期大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "愛知産業大学短期大学",
+          "reason": "大学公式ドメイン（https://www.asu.ac.jp/）のトップページを取得して確認したが、短期大学（通学課程）の時限表・履修要項ページへのリンクは見つからなかった。公式サイト内検索（site:asu.ac.jp）でもヒットしたのは「授業について」（https://www.asu.ac.jp/students/support/detail/11、1時限9:30～11:00の授業時間帯は愛知産業大学（4年制）名義）と「履修について」（https://www.asu.ac.jp/students/support/detail/13）、「年間スケジュール」（https://www.asu.ac.jp/students/support/detail/19）等の大学名義ページのみで、短期大学部に適用される旨の公式記載は確認できなかった。前回調査（batch-3）と同じく、短期大学の公式な時限表は未確認。web検索・取得の合計上限（12回）に到達したため、短期大学向けページ・資料の追加確認は未実施。",
+          "candidateUrls": [
+            "https://www.asu.ac.jp/students/support/detail/11",
+            "https://www.asu.ac.jp/students/support/detail/13",
+            "https://www.asu.ac.jp/"
+          ]
+        }
+      ]
+    }
+  ]
+}

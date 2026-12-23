@@ -1,0 +1,381 @@
+{
+  "generatedAt": "2026-12-19T12:18:05.447Z",
+  "universityCount": 26,
+  "campusCount": 32,
+  "universities": [
+    {
+      "name": "愛知みずほ大学",
+      "kind": "university",
+      "website": "https://www.mizuho-c.ac.jp/c/",
+      "campuses": [
+        {
+          "name": "愛知みずほ大学",
+          "nearest": "牛巻",
+          "nearestKm": 0.14,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "愛知みずほ大学短期大学部",
+      "kind": "junior_college",
+      "website": "",
+      "campuses": [
+        {
+          "name": "愛知みずほ大学短期大学部",
+          "nearest": "牛巻",
+          "nearestKm": 0.13,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "愛知学院大学",
+      "kind": "university",
+      "website": "https://www.agu.ac.jp/",
+      "campuses": [
+        {
+          "name": "末盛キャンパス",
+          "nearest": "末盛通二丁目",
+          "nearestKm": 0.11,
+          "isMain": false
+        },
+        {
+          "name": "楠元キャンパス",
+          "nearest": "楠元町",
+          "nearestKm": 0.14,
+          "isMain": false
+        }
+      ]
+    },
+    {
+      "name": "愛知学泉短期大学",
+      "kind": "junior_college",
+      "website": "",
+      "campuses": [
+        {
+          "name": "愛知学泉短期大学",
+          "nearest": "北岡崎",
+          "nearestKm": 1.29,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "愛知県立芸術大学",
+      "kind": "university",
+      "website": "https://www.aichi-fam-u.ac.jp",
+      "campuses": [
+        {
+          "name": "愛知県立芸術大学",
+          "nearest": "芸大通",
+          "nearestKm": 0.88,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "愛知産業大学短期大学",
+      "kind": "junior_college",
+      "website": "",
+      "campuses": [
+        {
+          "name": "愛知産業大学短期大学",
+          "nearest": "藤川",
+          "nearestKm": 0.93,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "愛知文教女子短期大学",
+      "kind": "junior_college",
+      "website": "",
+      "campuses": [
+        {
+          "name": "愛知文教女子短期大学",
+          "nearest": "国府宮",
+          "nearestKm": 1.31,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "至学館大学",
+      "kind": "university",
+      "website": "https://www.sgk.ac.jp/",
+      "campuses": [
+        {
+          "name": "至学館大学",
+          "nearest": "有松町口無池",
+          "nearestKm": 1.4,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "人間環境大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "人間環境大学",
+          "nearest": "本宿",
+          "nearestKm": 0.62,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "星城大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "東海キャンパス",
+          "nearest": "新日鉄前",
+          "nearestKm": 0.24,
+          "isMain": true
+        },
+        {
+          "name": "名古屋丸の内キャンパス",
+          "nearest": "四間道",
+          "nearestKm": 0.16,
+          "isMain": false
+        }
+      ]
+    },
+    {
+      "name": "総合研究大学院大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "総合研究大学院大学（愛知県）",
+          "nearest": "東岡崎",
+          "nearestKm": 0.4,
+          "isMain": false
+        }
+      ]
+    },
+    {
+      "name": "東海学園大学",
+      "kind": "university",
+      "website": "https://www.tokaigakuen-u.ac.jp/",
+      "campuses": [
+        {
+          "name": "名古屋キャンパス",
+          "nearest": "平針南住宅",
+          "nearestKm": 0.37,
+          "isMain": true
+        },
+        {
+          "name": "三好キャンパス",
+          "nearest": "三好ケ丘",
+          "nearestKm": 0.86,
+          "isMain": false
+        }
+      ]
+    },
+    {
+      "name": "藤田医科大学",
+      "kind": "university",
+      "website": "https://www.fujita-hu.ac.jp/",
+      "campuses": [
+        {
+          "name": "藤田医科大学",
+          "nearest": "藤田医科大学病院",
+          "nearestKm": 0.06,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "同朋大学",
+      "kind": "university",
+      "website": "https://www.doho.ac.jp/",
+      "campuses": [
+        {
+          "name": "同朋大学",
+          "nearest": "鴨付町",
+          "nearestKm": 0.1,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "名古屋葵大学",
+      "kind": "university",
+      "website": "https://www.nagoya-aoi.ac.jp/",
+      "campuses": [
+        {
+          "name": "名古屋葵大学",
+          "nearest": "大殿町",
+          "nearestKm": 0.18,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "名古屋外国語大学",
+      "kind": "university",
+      "website": "https://www.nufs.ac.jp/",
+      "campuses": [
+        {
+          "name": "名古屋外国語大学",
+          "nearest": "猪高緑地",
+          "nearestKm": 1,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "名古屋学芸大学",
+      "kind": "university",
+      "website": "http://www.nuas.ac.jp",
+      "campuses": [
+        {
+          "name": "名古屋学芸大学",
+          "nearest": "猪高緑地",
+          "nearestKm": 0.94,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "名古屋芸術大学",
+      "kind": "university",
+      "website": "http://www.nua.ac.jp",
+      "campuses": [
+        {
+          "name": "東キャンパス",
+          "nearest": "徳重・名古屋芸大",
+          "nearestKm": 0.7,
+          "isMain": true
+        },
+        {
+          "name": "西キャンパス",
+          "nearest": "徳重・名古屋芸大",
+          "nearestKm": 1.03,
+          "isMain": false
+        }
+      ]
+    },
+    {
+      "name": "名古屋産業大学",
+      "kind": "university",
+      "website": "http://www.nagoya-su.ac.jp",
+      "campuses": [
+        {
+          "name": "名古屋産業大学",
+          "nearest": "尾張旭",
+          "nearestKm": 0.53,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "名古屋市立大学",
+      "kind": "university",
+      "website": "https://www.nagoya-cu.ac.jp/",
+      "campuses": [
+        {
+          "name": "滝子(山の畑)キャンパス",
+          "nearest": "滝子",
+          "nearestKm": 0.24,
+          "isMain": false
+        },
+        {
+          "name": "田辺通キャンパス",
+          "nearest": "市大薬学部",
+          "nearestKm": 0.15,
+          "isMain": false
+        },
+        {
+          "name": "北千種キャンパス",
+          "nearest": "萱場",
+          "nearestKm": 0.12,
+          "isMain": false
+        }
+      ]
+    },
+    {
+      "name": "名古屋造形大学",
+      "kind": "university",
+      "website": "https://www.nzu.ac.jp/about/access/index.html",
+      "campuses": [
+        {
+          "name": "名城公園キャンパス",
+          "nearest": "名城公園",
+          "nearestKm": 0.15,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "名古屋短期大学",
+      "kind": "junior_college",
+      "website": "",
+      "campuses": [
+        {
+          "name": "名古屋短期大学",
+          "nearest": "地蔵池",
+          "nearestKm": 0.54,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "名古屋文化短期大学",
+      "kind": "junior_college",
+      "website": "https://www.nfcc-nagoya.com/",
+      "campuses": [
+        {
+          "name": "名古屋文化短期大学",
+          "nearest": "新栄町",
+          "nearestKm": 0.2,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "名古屋文理大学",
+      "kind": "university",
+      "website": "http://www.nagoya-bunri.ac.jp",
+      "campuses": [
+        {
+          "name": "名古屋文理大学",
+          "nearest": "国府宮",
+          "nearestKm": 1.25,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "名古屋文理大学短期大学部",
+      "kind": "junior_college",
+      "website": "https://www.nagoya-bunri.ac.jp/COL/",
+      "campuses": [
+        {
+          "name": "名古屋文理大学短期大学部",
+          "nearest": "堀越町",
+          "nearestKm": 0.09,
+          "isMain": true
+        }
+      ]
+    },
+    {
+      "name": "名古屋柳城短期大学",
+      "kind": "junior_college",
+      "website": "https://www.ryujo.ac.jp/",
+      "campuses": [
+        {
+          "name": "名古屋柳城短期大学",
+          "nearest": "恵方町",
+          "nearestKm": 0.14,
+          "isMain": true
+        }
+      ]
+    }
+  ]
+}

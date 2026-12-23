@@ -1,0 +1,980 @@
+{
+  "region": "関東",
+  "scope": "東京・神奈川",
+  "prefectures": [
+    "東京都",
+    "神奈川県"
+  ],
+  "universitiesAudited": 210,
+  "findings": {
+    "missingWatchlist": [],
+    "nameEnMissing": [
+      {
+        "name": "グロービス経営大学院大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "こども教育宝仙大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "デジタルハリウッド大学",
+        "prefecture": "東京都",
+        "website": "https://www.dhw.ac.jp/"
+      },
+      {
+        "name": "ヤマザキ動物看護大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "愛国学園短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "横浜市立大学",
+        "prefecture": "神奈川県",
+        "website": "https://www.yokohama-cu.ac.jp/"
+      },
+      {
+        "name": "横浜女子短期大学",
+        "prefecture": "神奈川県",
+        "website": ""
+      },
+      {
+        "name": "横浜商科大学",
+        "prefecture": "神奈川県",
+        "website": "https://www.shodai.ac.jp/"
+      },
+      {
+        "name": "横浜創英大学",
+        "prefecture": "神奈川県",
+        "website": "https://www.soei.ac.jp/"
+      },
+      {
+        "name": "嘉悦大学短期大学部",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "鎌倉女子大学",
+        "prefecture": "神奈川県",
+        "website": "https://www.kamakura-u.ac.jp/"
+      },
+      {
+        "name": "関東学院大学",
+        "prefecture": "神奈川県",
+        "website": "https://univ.kanto-gakuin.ac.jp/"
+      },
+      {
+        "name": "桐蔭横浜大学",
+        "prefecture": "神奈川県",
+        "website": "https://toin.ac.jp/univ/"
+      },
+      {
+        "name": "桐朋学園芸術短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "駒沢女子大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "駒沢女子短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "駒澤大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "恵泉女学園大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "国際短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "桜美林大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "産業能率大学",
+        "prefecture": "神奈川県",
+        "website": "https://www.sanno.ac.jp/"
+      },
+      {
+        "name": "自由が丘産能短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "実践女子大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "女子美術大学",
+        "prefecture": "東京都",
+        "website": "https://www.joshibi.ac.jp/"
+      },
+      {
+        "name": "女子美術大学短期大学部",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "小田原短期大学",
+        "prefecture": "神奈川県",
+        "website": ""
+      },
+      {
+        "name": "昭和医科大学",
+        "prefecture": "東京都",
+        "website": "https://www.showa-u.ac.jp/"
+      },
+      {
+        "name": "松蔭大学",
+        "prefecture": "神奈川県",
+        "website": "https://www.shoin-u.ac.jp/campus/facility/morinosato/"
+      },
+      {
+        "name": "松陰大学",
+        "prefecture": "神奈川県",
+        "website": "https://www.shoin-u.ac.jp/campus/facility/atsugi-station/"
+      },
+      {
+        "name": "湘南医療大学",
+        "prefecture": "神奈川県",
+        "website": ""
+      },
+      {
+        "name": "湘南鎌倉医療大学",
+        "prefecture": "神奈川県",
+        "website": "https://www.sku.ac.jp/"
+      },
+      {
+        "name": "上海大学",
+        "prefecture": "東京都",
+        "website": "https://www.u-shanghai.jp/"
+      },
+      {
+        "name": "情報経営イノベーション専門職大学",
+        "prefecture": "東京都",
+        "website": "https://www.i-u.ac.jp/"
+      },
+      {
+        "name": "新渡戸文化短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "神奈川歯科大学短期大学部",
+        "prefecture": "神奈川県",
+        "website": ""
+      },
+      {
+        "name": "神奈川大学",
+        "prefecture": "神奈川県",
+        "website": "https://www.kanagawa-u.ac.jp/"
+      },
+      {
+        "name": "清泉女子大学",
+        "prefecture": "東京都",
+        "website": "https://www.seisen-u.ac.jp"
+      },
+      {
+        "name": "聖路加国際大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "洗足こども短期大学",
+        "prefecture": "神奈川県",
+        "website": "https://kodomo.senzoku.ac.jp"
+      },
+      {
+        "name": "洗足学園音楽大学",
+        "prefecture": "神奈川県",
+        "website": "https://www.senzoku.ac.jp/music/"
+      },
+      {
+        "name": "創価大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "相模女子大学短期大学部",
+        "prefecture": "神奈川県",
+        "website": ""
+      },
+      {
+        "name": "津田塾大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "鶴見大学短期大学部",
+        "prefecture": "神奈川県",
+        "website": ""
+      },
+      {
+        "name": "帝京大学短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "帝京短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東京医科大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東京医療学院大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東京医療保健大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東京音楽大学",
+        "prefecture": "東京都",
+        "website": "https://www.tokyo-ondai.ac.jp/"
+      },
+      {
+        "name": "東京経済大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東京交通短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東京工業大学",
+        "prefecture": "神奈川県",
+        "website": ""
+      },
+      {
+        "name": "東京国際大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東京慈恵会医科大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東京女子体育大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東京女子体育短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東京神学大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東京聖栄大学",
+        "prefecture": "東京都",
+        "website": "https://www.tsc-05.ac.jp/"
+      },
+      {
+        "name": "東京福祉大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東京文化短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東京立正短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "東洋英和女学院大学",
+        "prefecture": "神奈川県",
+        "website": "https://www.toyoeiwa.ac.jp/daigaku/"
+      },
+      {
+        "name": "二松学舎大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "日本教育大学院大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "日本社会事業大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "日本女子体育大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "日本文化大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "白梅学園大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "白梅学園短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "白百合女子大学",
+        "prefecture": "東京都",
+        "website": "https://www.shirayuri.ac.jp"
+      },
+      {
+        "name": "文化ファッション大学院大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "文教大学",
+        "prefecture": "東京都",
+        "website": "https://open.shonan.bunkyo.ac.jp/"
+      },
+      {
+        "name": "明治薬科大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "目白大学短期大学部",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "立教女学院短期大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "和光大学",
+        "prefecture": "東京都",
+        "website": ""
+      },
+      {
+        "name": "和泉短期大学",
+        "prefecture": "神奈川県",
+        "website": ""
+      }
+    ],
+    "genericCampusNames": [
+      {
+        "name": "総合研究大学院大学",
+        "campusCount": 9,
+        "note": "9キャンパス中7件が総称「メインキャンパス」（東京都2: 三鷹・竹橋/一ツ橋、神奈川県1: 相模原市中央区由野台=JAXA/ISAS拠点、岐阜県・愛知県・静岡県・大阪府・京都府 各1）。実在するのは葉山キャンパスと各研究機関拠点で、拠点名が失われている。OSM node 1420831876 は addr:full=神奈川県相模原市中央区由野台3-1-1。"
+      },
+      {
+        "name": "日本工業大学",
+        "campusCount": 3,
+        "note": "3件すべて「メインキャンパス」。東京都側(35.6957,139.7567、OSM node 3342922550)は神田キャンパス、埼玉県宮代町に約581m離れた2件(36.0270,139.7115 / 36.0267,139.7050)は同一キャンパスの重複の疑い。"
+      },
+      {
+        "name": "慶應義塾大学",
+        "campusCount": 8,
+        "note": "「メインキャンパス」2件は実態と異なる名称。東京都側(35.6476,139.7426)はOSM上「慶応義塾大学 南別館 / Keio University South Annex」(node 1420027867、三田から約177m)、神奈川県側(35.5537,139.6413)は横浜市港北区日吉本町二丁目のポリゴン(way 250064690、日吉から約893m、看護医療学部キャンパスと推定)。芝共立キャンパスも欠落。"
+      },
+      {
+        "name": "帝京大学",
+        "campusCount": 4,
+        "note": "4件中2件が「メインキャンパス」: 東京都八王子(35.6427,139.4209)と福岡県(33.0322,130.4232、福岡キャンパス)。霞ヶ関・宇都宮と併存。板橋キャンパス(医学部)が欠落。"
+      },
+      {
+        "name": "日本大学",
+        "campusCount": 4,
+        "note": "複数キャンパス（4件）のうち2件が総称「メインキャンパス」。固有のキャンパス名への置換が必要。"
+      },
+      {
+        "name": "北里大学",
+        "campusCount": 4,
+        "note": "4件中2件が「メインキャンパス」: 青森県十和田(40.6218,141.2398)と東京都港区白金(35.6453,139.7258)。青森側は「十和田キャンパス」(40.6229,141.2377)と約213mで重複。主軸は相模原キャンパスと白金。"
+      },
+      {
+        "name": "芝浦工業大学",
+        "campusCount": 3,
+        "note": "3件中2件が「メインキャンパス」: 豊洲(35.6605,139.7951)と芝浦(35.6434,139.7497)。大宮キャンパスと併存。"
+      },
+      {
+        "name": "上智大学",
+        "campusCount": 3,
+        "note": "「メインキャンパス」2件の一方(35.7209,139.6949)はOSM上「上智大学 目白聖母キャンパス」(way 653691235、四谷から約5.2km)。もう一方(35.6837,139.7326)は四谷系、さらに「市谷キャンパス」(35.6890,139.7365、四谷から約682m)が別途あり、名称が重複・曖昧。"
+      },
+      {
+        "name": "中央大学",
+        "campusCount": 3,
+        "note": "3件中「メインキャンパス」2件: 文京区春日一丁目(35.7084,139.7488)と八王子・多摩(35.6404,139.4033)。このほか茗荷谷キャンパス(35.7178,139.7356)。春日側の位置づけは要確認。"
+      },
+      {
+        "name": "東京農業大学",
+        "campusCount": 3,
+        "note": "3件中2件が「メインキャンパス」: 北海道・網走(オホーツク、43.9675,144.2354)と東京都世田谷(35.6417,139.6323)。固有名称が失われている。"
+      },
+      {
+        "name": "東京藝術大学",
+        "campusCount": 3,
+        "note": "3件中2件が「メインキャンパス」: 35.719,139.772（上野）・35.747,139.802 と取手キャンパス(茨城県 35.882,140.117)。固有名称が失われている。"
+      },
+      {
+        "name": "日本経済大学",
+        "campusCount": 3,
+        "note": "3件中2件が「メインキャンパス」: 東京都側と福岡県(33.5058,130.5268)。神戸三宮キャンパスと併存。"
+      },
+      {
+        "name": "日本体育大学",
+        "campusCount": 3,
+        "note": "「メインキャンパス」2件(35.6219,139.6499 / 35.6257,139.6405)は約952m離れ、世田谷キャンパスとその重複/別施設(OSM node 6798338424)。固有名称が失われている。"
+      },
+      {
+        "name": "フェリス女学院大学",
+        "campusCount": 2,
+        "note": "2件とも「メインキャンパス」: 山手(35.4362,139.6479)と緑園(35.4375,139.5254)。"
+      },
+      {
+        "name": "駒澤大学",
+        "campusCount": 2,
+        "note": "2件とも「メインキャンパス」: 駒沢(35.6187,139.6078)と深沢(35.6250,139.6547)。"
+      },
+      {
+        "name": "多摩大学",
+        "campusCount": 2,
+        "note": "2件とも「メインキャンパス」: 多摩(35.6303,139.4638)と横浜(35.3868,139.4618)。"
+      },
+      {
+        "name": "多摩美術大学",
+        "campusCount": 2,
+        "note": "2件とも「メインキャンパス」: 八王子(35.6112,139.3489)と上野毛(35.6140,139.6363)。"
+      },
+      {
+        "name": "東京海洋大学",
+        "campusCount": 2,
+        "note": "2件とも「メインキャンパス」: 品川(35.6667,139.7923)と越中島(35.6264,139.7492)。"
+      },
+      {
+        "name": "東京歯科大学",
+        "campusCount": 2,
+        "note": "「メインキャンパス」2件の一方(35.7009,139.7590)はOSM上「私立東京歯科大学水道橋キャンパスさいかち坂校舎」(amenity=college, way 171480302)で別棟。主キャンパス(35.7015,139.7548)との距離約389m。千葉キャンパスは未収録。"
+      },
+      {
+        "name": "東京都市大学",
+        "campusCount": 2,
+        "note": "2件とも「メインキャンパス」: 世田谷(35.5981,139.6516)と横浜(35.5611,139.5755)。"
+      },
+      {
+        "name": "東京農工大学",
+        "campusCount": 2,
+        "note": "2件とも「メインキャンパス」: 府中(35.6836,139.4836)と小金井(35.6995,139.5179)。"
+      },
+      {
+        "name": "日本歯科大学",
+        "campusCount": 2,
+        "note": "2件とも「メインキャンパス」: 東京(35.6986,139.7452)と新潟(37.9118,139.0109)。"
+      },
+      {
+        "name": "日本赤十字看護大学",
+        "campusCount": 2,
+        "note": "2件とも「メインキャンパス」: 東京(35.6536,139.7187)と埼玉(35.8992,139.6223)。"
+      },
+      {
+        "name": "武蔵野美術大学",
+        "campusCount": 2,
+        "note": "2件とも「メインキャンパス」: 小平・鷹の台(35.7275,139.4476、OSM way 378422811=amenity:college)と武蔵野市吉祥寺東町(35.7074,139.5880)。"
+      },
+      {
+        "name": "東京電機大学",
+        "campusCount": 4,
+        "note": "4件中「メインキャンパス」(千代田区神田錦町 35.6922,139.7651)は2012年に東京千住へ移転した旧神田キャンパス。公式キャンパスは東京千住・埼玉鳩山・千葉ニュータウン。"
+      },
+      {
+        "name": "明治大学",
+        "campusCount": 4,
+        "note": "4件中「メインキャンパス」(駿河台)と中野・和泉・生田キャンパス。"
+      },
+      {
+        "name": "一橋大学",
+        "campusCount": 3,
+        "note": "3件中「メインキャンパス」(国立)と千代田・小平国際。固有名称が失われている。"
+      },
+      {
+        "name": "工学院大学",
+        "campusCount": 3,
+        "note": "3件中「メインキャンパス」と八王子・犬目キャンパス。"
+      },
+      {
+        "name": "大東文化大学",
+        "campusCount": 3,
+        "note": "3件中「メインキャンパス」と東松山・緑山キャンパス(埼玉県)。"
+      },
+      {
+        "name": "東京都立大学",
+        "campusCount": 3,
+        "note": "3件中「メインキャンパス」(南大沢)と晴海・荒川。公式は南大沢・日野・荒川の3キャンパス。"
+      },
+      {
+        "name": "亜細亜大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と日の出キャンパス。固有の主キャンパス名が失われている。"
+      },
+      {
+        "name": "横浜薬科大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」(神奈川県)と池袋キャンパス(東京都)。"
+      },
+      {
+        "name": "鎌倉女子大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と岩瀬キャンパス。"
+      },
+      {
+        "name": "玉川大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と南さつまキャンパス(鹿児島県)。"
+      },
+      {
+        "name": "国際基督教大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と那須キャンパス(栃木県)。"
+      },
+      {
+        "name": "事業構想大学院大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と仙台校(宮城県)。"
+      },
+      {
+        "name": "女子美術大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と相模原キャンパス(神奈川県)。"
+      },
+      {
+        "name": "杉野服飾大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と日野キャンパス。"
+      },
+      {
+        "name": "青山学院大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と相模原キャンパス(神奈川県)。"
+      },
+      {
+        "name": "専修大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と生田キャンパス(神奈川県)。"
+      },
+      {
+        "name": "大妻女子大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と多摩キャンパス。"
+      },
+      {
+        "name": "帝京平成大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と中野キャンパス。"
+      },
+      {
+        "name": "東京家政学院大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と千代田三番町キャンパス。"
+      },
+      {
+        "name": "東京工科大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と蒲田キャンパス。"
+      },
+      {
+        "name": "東京女子医科大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と大東キャンパス(静岡県)。"
+      },
+      {
+        "name": "東京成徳大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と八千代キャンパス(千葉県)。"
+      },
+      {
+        "name": "武蔵野大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と有明キャンパス。"
+      },
+      {
+        "name": "明治学院大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と横浜キャンパス(神奈川県)。"
+      },
+      {
+        "name": "立教大学",
+        "campusCount": 2,
+        "note": "2件中「メインキャンパス」と新座キャンパス(埼玉県)。"
+      }
+    ],
+    "missingMainCampusSuspects": [
+      {
+        "name": "慶應義塾大学",
+        "currentCampuses": [
+          "鶴岡タウンキャンパス(山形県)",
+          "メインキャンパス(神奈川県/35.5537,139.6413)",
+          "三田キャンパス(東京都)",
+          "信濃町キャンパス(東京都)",
+          "日吉キャンパス(神奈川県)",
+          "湘南藤沢キャンパス(神奈川県)",
+          "矢上キャンパス(神奈川県)",
+          "メインキャンパス(東京都/35.6476,139.7426)"
+        ],
+        "reason": "公式キャンパス一覧にある「芝共立キャンパス」(東京都港区芝公園、薬学部2〜6年生・大学院)が欠落。データ上の「メインキャンパス」2件は三田の南別館と日吉本町の別キャンパスのため、実質的なキャンパスが1件不足。",
+        "officialUrl": "https://www.keio.ac.jp/ja/about/campus/shiba/",
+        "evidence": "慶應公式「芝共立キャンパス」ページに薬学部キャンパスとして記載。OSM way 250064690 の name:en=\"Keio University\"、OSM node 1420027867 は「慶応義塾大学 南別館 / Keio University South Annex」。"
+      },
+      {
+        "name": "早稲田大学",
+        "currentCampuses": [
+          "戸山キャンパス",
+          "早稲田キャンパス",
+          "東伏見キャンパス",
+          "西早稲田キャンパス",
+          "所沢キャンパス(埼玉県)",
+          "北九州キャンパス(福岡県)"
+        ],
+        "reason": "公式に独立ページのある「喜久井町キャンパス」(新宿区)が欠落。さらに「本庄キャンパス」(埼玉県本庄市)・「日本橋キャンパス」も公式キャンパス一覧に含まれるがデータにない。",
+        "officialUrl": "https://www.waseda.jp/top/access/kikuicho-campus",
+        "evidence": "早稲田公式「喜久井町キャンパス」アクセスページ存在。キャンパス一覧の第三者整理でも早稲田・戸山・西早稲田・所沢・本庄・喜久井町・日本橋・北九州の8キャンパスが列挙されている。"
+      },
+      {
+        "name": "日本大学",
+        "currentCampuses": [
+          "メインキャンパス(東京都/35.6976,139.7630)",
+          "メインキャンパス(東京都/35.6630,139.6296)",
+          "三軒茶屋キャンパス",
+          "津田沼キャンパス(千葉県)"
+        ],
+        "reason": "日本大学は16学部が複数キャンパスに分散（公式アクセスマップ）。少なくともスコープ内の「藤沢（湘南）キャンパス」(神奈川県藤沢市、生物資源科学部)と「板橋キャンパス」(東京都板橋区、医学部)が欠落。千葉県内の理工・薬・生産工・松戸歯学部も未収録。",
+        "officialUrl": "https://www.brs.nihon-u.ac.jp/campus_life/campus_map/",
+        "evidence": "日本大学生物資源科学部公式キャンパスマップに「湘南キャンパス（東京ドーム12個分）」記載、日本大学公式 access_map に生物資源科学部のアクセスページ存在。データは代表4件のみ。"
+      },
+      {
+        "name": "法政大学",
+        "currentCampuses": [
+          "多摩キャンパス",
+          "市ヶ谷キャンパス"
+        ],
+        "reason": "公式は市ケ谷・多摩・小金井の3キャンパス。スコープ内の「小金井キャンパス」(東京都小金井市、理工系3学部)が欠落。",
+        "officialUrl": "https://www.hosei.ac.jp/koganei/",
+        "evidence": "法政大学公式「小金井キャンパス」ページおよび入試情報サイト「個性豊かな3つのキャンパス（市ケ谷・多摩・小金井）」記載。"
+      },
+      {
+        "name": "東京都立大学",
+        "currentCampuses": [
+          "メインキャンパス(南大沢 35.6201,139.3825)",
+          "晴海キャンパス",
+          "荒川キャンパス"
+        ],
+        "reason": "公式キャンパスマップは「南大沢、日野、荒川」の3キャンパス。スコープ内の「日野キャンパス」(東京都日野市旭が丘、システムデザイン学部3・4年次)が欠落し、公式3キャンパスにない「晴海キャンパス」が収録されている。",
+        "officialUrl": "https://www.tmu.ac.jp/campus_guide/map.html",
+        "evidence": "東京都立大学公式キャンパスマップに「南大沢、日野、荒川――3つのキャンパス」と記載、システムデザイン学部公式ページに日野キャンパス住所（東京都日野市旭が丘6-6）。"
+      },
+      {
+        "name": "帝京大学",
+        "currentCampuses": [
+          "メインキャンパス(八王子 35.6427,139.4209)",
+          "霞ヶ関キャンパス",
+          "宇都宮キャンパス(栃木県)",
+          "メインキャンパス(福岡県 33.0322,130.4232)"
+        ],
+        "reason": "公式にある「板橋キャンパス」(東京都板橋区、医学部・医療技術学部)が欠落。八王子・霞ヶ関・宇都宮・福岡のみ収録。",
+        "officialUrl": "https://www.teikyo-u.ac.jp/campus/itabashi_campus",
+        "evidence": "帝京大学公式「板橋キャンパス」ページ（本部棟・医学部附属病院・先端総合研究機構棟等）および医学部公式サイトに板橋キャンパス記載。"
+      },
+      {
+        "name": "東京電機大学",
+        "currentCampuses": [
+          "メインキャンパス(千代田区神田錦町 35.6922,139.7651)",
+          "東京千住キャンパス",
+          "千葉ニュータウンキャンパス(千葉県)",
+          "埼玉鳩山キャンパス(埼玉県)"
+        ],
+        "reason": "「メインキャンパス」は2012年に閉鎖・移転した旧神田キャンパスの位置。公式キャンパスは東京千住・埼玉鳩山・千葉ニュータウンの3つで、主キャンパスは東京千住。旧神田は削除または統合すべき。",
+        "officialUrl": "https://www.dendai.ac.jp/about/tdu/campus/",
+        "evidence": "東京電機大学公式キャンパス紹介は東京千住（2012年4月開設）・埼玉鳩山・千葉ニュータウン。第三者資料も「神田錦町キャンパスは平成24(2012)年に東京千住キャンパス（足立区）へ移転」と記載。"
+      }
+    ],
+    "prefectureRegionIssues": [
+      {
+        "name": "東京工業大学",
+        "issue": "廃止法人の残存・都県の誤分類・座標不整合",
+        "detail": "2024年10月に東京医科歯科大学と統合し「東京科学大学」へ。データには東京科学大学(正)と旧「東京工業大学」(osm-way-499404499)が併存する。旧レコードは prefecture=神奈川県 だが、唯一の「メインキャンパス」座標 35.5438426,139.5084756 は横浜市青葉区松風台で、東京工業大学のキャンパス（すずかけ台=横浜市緑区長津田町）ではない。すずかけ台は「東京科学大学 横浜キャンパス」(relation 18934747, 35.5148,139.4838)として既に収録済み。旧レコードは削除または東京科学大学へ統合すべき。",
+        "officialUrl": "https://www.isct.ac.jp/",
+        "evidence": "OSM way 499404499 tags: amenity=university, name=東京工業大学 のみ。/ Nominatim 逆ジオコーディング: 横浜市青葉区松風台 / OSM relation 18934747 tags: name=\"東京科学大学 横浜キャンパス\", operator=東京科学大学, 座標は緑区長津田町。旧レコードとは約3.9km離れている。"
+      },
+      {
+        "name": "上海大学",
+        "issue": "外国大学の日本校（名称・分類の確認要）",
+        "detail": "prefecture=東京都 の1件(osm-node-13107974576, 35.6982728,139.7015154)。OSM tags は branch=東京校、operator:wikidata=Q1343386（中国・上海大学）、website=https://www.u-shanghai.jp/。公式サイトは「上海大学東京校」で、名称は「上海大学東京校」とすべき。日本の大学法人ではなく中国・上海大学の日本校（2年東京+2年上海のプログラム）であり、国内大学一覧としては別扱いが望ましい。",
+        "officialUrl": "https://www.u-shanghai.jp/examinee/",
+        "evidence": "上海大学東京校公式「受験生の方へ」に「上海大学東京校は…『上海大学』の日本校」と記載。OSM node 13107974576 の tags (branch=東京校, operator:wikidata=Q1343386) および東京（新宿区）の座標。"
+      },
+      {
+        "name": "国連大学",
+        "issue": "大学以外の国連機関（分類の確認要）",
+        "detail": "prefecture=東京都 の「国連大学」(United Nations University) は国連の学術機関であり、日本の大学（文部科学省所管）ではない。OSM amenity=university として収録されているが、国内大学統計・進学対象としては除外/別区分が望ましい。所在地は東京都渋谷区。",
+        "officialUrl": "https://unu.edu/",
+        "evidence": "データ内 name_en=\"United Nations University\"、prefecture=東京都。国連大学は国際連合の機関。"
+      },
+      {
+        "name": "（スライス全体）",
+        "issue": "県外キャンパスの都県・地域フィールド（機械的不整合なし）",
+        "detail": "349キャンパスのうち74件が親大学の prefecture と異なる都県に所在（延べ46大学、例: 慶應の鶴岡=山形県、早稲田の北九州=福岡県、東海の札幌/熊本、東京農業大学のオホーツク=北海道、東京女子医科大学の大東=静岡県）。うち25件は region が関東以外（北海道・東北/中部/近畿/九州・沖縄）。campus.prefecture / campus.region は実所在地どおりで整合しており、大学.region は全210件が「関東」、大学.prefectures に大学.prefecture が含まれない例0、大学.prefecture がどのキャンパス都県にも含まれない例0。→都県・地域の機械的整合性は保たれている。",
+        "evidence": "ローカル検証（スナップショット全210大学/349キャンパス）: region!=関東 0件、prefectures不整合 0件、campus.prefecture!=university.prefecture 74件、campus.region!=関東 25件。"
+      }
+    ],
+    "duplicateOrCoordIssues": [
+      {
+        "type": "同一大学の二重登録（名称異形）",
+        "detail": "「松蔭大学」(osm-way-41902717, 神奈川県, campus=厚木森の里キャンパス 35.4427024,139.3157723) と「松陰大学」(osm-way-720888893, 神奈川県, campus=厚木ステーションキャンパス 35.438003,139.3624717) は同一大学。公式は「松蔭大学」で、両キャンパスは公式サイト(shoin-u.ac.jp)の2キャンパス。約4.27km離れた別レコードとして分裂しているため、1大学2キャンパスに統合し、「松陰大学」側の名称を「松蔭大学」に正すべき。",
+        "names": [
+          "松蔭大学",
+          "松陰大学"
+        ],
+        "officialUrl": "https://www.shoin-u.ac.jp/campus/facility/morinosato/",
+        "evidence": "松蔭大学公式サイトのパンくず・フッターは「松蔭大学・大学院」。厚木森の里キャンパス(https://www.shoin-u.ac.jp/campus/facility/morinosato/)と厚木ステーションキャンパス(https://www.shoin-u.ac.jp/campus/facility/atsugi-station/)はいずれも同じ公式サイト配下。両レコードの campus.website も各公式ページを指す。"
+      },
+      {
+        "type": "廃止・移転済みキャンパスの残存＋座標不整合",
+        "detail": "「東京工業大学」(osm-way-499404499, prefecture=神奈川県, メインキャンパス 35.5438426,139.5084756) は2024年10月の東京科学大学への統合で旧名称。座標は横浜市青葉区松風台で東京工業大学のキャンパスではなく、正しい すずかけ台(横浜市緑区長津田町)は「東京科学大学 横浜キャンパス」(relation 18934747, 35.5148,139.4838)として収録済み。重複かつ誤座標。",
+        "names": [
+          "東京工業大学",
+          "東京科学大学"
+        ],
+        "officialUrl": "https://www.isct.ac.jp/",
+        "evidence": "OSM way 499404499 tags/座標、Nominatim で「松風台, 青葉区, 横浜市」、OSM relation 18934747 の name/name:en/operator=東京科学大学、座標は「長津田町, 緑区, 横浜市」。両者約3.9km。"
+      },
+      {
+        "type": "総称「メインキャンパス」による実キャンパスの誤ラベル",
+        "detail": "次のキャンパスは総称「メインキャンパス」で収録されているが、OSM の実タグは別施設/別キャンパス。(1) 慶應義塾大学 東京都側 35.6476,139.7426 = 「慶応義塾大学 南別館 / Keio University South Annex」(node 1420027867、三田から約177m)。(2) 慶應義塾大学 神奈川県側 35.5537,139.6413 = 横浜市港北区日吉本町二丁目のポリゴン(way 250064690、日吉から約893m、看護医療学部キャンパス推定)。(3) 上智大学 35.7209,139.6949 = 「上智大学 目白聖母キャンパス」(way 653691235、四谷から約5.2km)。(4) 東京歯科大学 35.7009,139.7590 = 「私立東京歯科大学水道橋キャンパスさいかち坂校舎」(amenity=college, way 171480302)。",
+        "names": [
+          "慶應義塾大学",
+          "上智大学",
+          "東京歯科大学"
+        ],
+        "officialUrl": "https://www.sophia.ac.jp/jpn/aboutsophia/access/campus/",
+        "evidence": "OSM API で各要素のタグを直接確認（node 1420027867, way 250064690, way 653691235, way 171480302）。上智大学公式アクセスに目白聖母キャンパス、慶應公式に芝共立キャンパス(別途欠落)。"
+      },
+      {
+        "type": "近接重複の疑い",
+        "detail": "(1) 北里大学: 「メインキャンパス」(青森県 40.6218031,141.2397985) と「十和田キャンパス」(40.6229161,141.2377464) が約213mで実質重複。(2) 日本工業大学: 埼玉県宮代町側の「メインキャンパス」2件(36.0270,139.7115 / 36.0267,139.7050)が約581m。(3) 日本体育大学: 「メインキャンパス」2件(35.6219,139.6499 / 35.6257,139.6405)が約952m。いずれも固有キャンパス名がなく、重複登録の疑い。",
+        "names": [
+          "北里大学",
+          "日本工業大学",
+          "日本体育大学"
+        ],
+        "officialUrl": "https://www.kitasato-u.ac.jp/",
+        "evidence": "スナップショット座標間の距離計算（正距円筒近似）。OSM node 6798338424 は amenity=university/name=日本体育大学。"
+      },
+      {
+        "type": "旧キャンパス・別所在地の混在疑い",
+        "detail": "テンプル大学 は3キャンパスを収録: 「ジャパンキャンパス」世田谷区太子堂一丁目(35.6425,139.6739, way 207553120; OSM addr:city=世田谷区, website=https://www.tuj.ac.jp/)=TUJ現行本校、「日本キャンパス」(35.6465,139.7404, node 820360457, amenity=college; 港区南麻布の旧所在地と推定)、「ジャパンキャンパス」京都府(34.9574,135.7741, way 1432179160)。後者2件は旧校舎・別拠点の残存または誤登録の疑い。名称「ジャパンキャンパス」も重複。",
+        "names": [
+          "テンプル大学"
+        ],
+        "officialUrl": "https://www.tuj.ac.jp/",
+        "evidence": "OSM way 207553120 tags (addr:city=世田谷区, addr:neighbourhood=太子堂一丁目, email=tujinfo@tuj.temple.edu, check_date=2024-09-16)。OSM node 820360457 tags (amenity=college, name=テンプル大学 日本キャンパス)。両者約6.0km。"
+      },
+      {
+        "type": "名称・分類の確認要（上海大学）",
+        "detail": "「上海大学」(osm-node-13107974576) は OSM tags が branch=東京校、operator:wikidata=Q1343386（中国・上海大学）。公式名称は「上海大学東京校」。東京都新宿区の地点だが、中国の上海大学本体と混同しやすく、国内大学としての扱い・名称の明確化が必要。",
+        "names": [
+          "上海大学"
+        ],
+        "officialUrl": "https://www.u-shanghai.jp/",
+        "evidence": "OSM node 13107974576 tags および公式サイト https://www.u-shanghai.jp/examinee/。"
+      },
+      {
+        "type": "全体サマリ（座標・近接ペア）",
+        "detail": "完全一致座標のグループは0、異常座標（NaN/0/日本国外）は0。150m未満の近接キャンパスペアは26組あるが、大半は大妻女子大学–大妻女子大学短期大学部(20m)、女子美術大学–女子美術大学短期大学部(33m)、目白大学–目白大学短期大学部(43m)、相模女子大学–相模女子大学短期大学部(45m)、文化学園大学–文化ファッション大学院大学(47m)、白梅学園大学–白梅学園短期大学(60m)、嘉悦大学–嘉悦大学短期大学部(61m)、鶴見大学–鶴見大学短期大学部(67m)、駒沢女子大学–駒沢女子短期大学(80m)、東京女子体育大学–東京女子体育短期大学(90m)、神奈川歯科大学–神奈川歯科大学短期大学部(91m)など同一敷地の併設短大・同系列で正常。別大学の近接は 日本医科大学–日本獣医生命科学大学(91m)、ルーテル学院大学–東京神学大学(90m)、帝京平成大学 中野–明治大学 中野(94m)、一橋大学 千代田–総合研究大学院大学 メイン(12m, 学術総合センター内の別機関) などで、いずれも別機関として正当。座標の重複・異常は実質なし。",
+        "names": [
+          "（全210大学/349キャンパス）"
+        ],
+        "officialUrl": "",
+        "evidence": "スナップショット座標の全ペア距離計算（<150m: 26組、完全一致: 0、範囲外: 0）。"
+      }
+    ],
+    "unrecordedUniversityCandidates": [
+      {
+        "name": "東京理科大学",
+        "prefecture": "東京都",
+        "note": "データセット全体（1008大学）に名称・部分一致とも存在しない主要私立大学。神楽坂キャンパス（新宿区）・葛飾キャンパス（葛飾区）等、東京都内に複数キャンパス。",
+        "officialUrl": "https://www.tus.ac.jp/",
+        "evidence": "東京理科大学公式「神楽坂キャンパス」(https://www.tus.ac.jp/tuslife/campus/kagurazaka/)・「葛飾キャンパス」(https://www.tus.ac.jp/tuslife/campus/katsushika/) ページ存在。スライス内に「東京理科大学」なし。"
+      },
+      {
+        "name": "東洋大学",
+        "prefecture": "東京都",
+        "note": "データセットに存在しない主要私立大学。白山キャンパス（文京区白山5-28-20）が本部。赤羽台・川越・朝霞キャンパスも公式記載。",
+        "officialUrl": "https://www.toyo.ac.jp/nyushi/about/campus/hakusan/",
+        "evidence": "東洋大学公式 入試情報サイト「白山キャンパス」ページ、および学校法人東洋大学ファシリティーズ所在地「東京都文京区白山5-28-20（東洋大学白山キャンパス8号館2階）」。"
+      },
+      {
+        "name": "順天堂大学",
+        "prefecture": "東京都",
+        "note": "データセットに存在しない医科大学系総合大学。本郷・お茶の水キャンパス（本部、文京区本郷2-1-1）のほか、浦安・三島・静岡等にキャンパス。",
+        "officialUrl": "https://www.juntendo.ac.jp/access/",
+        "evidence": "順天堂大学公式「交通アクセス」に「本郷・お茶の水キャンパス（本部）〒113-8421 東京都文京区本郷2丁目1番1号」。スライス内に「順天堂大学」なし。"
+      },
+      {
+        "name": "東邦大学",
+        "prefecture": "東京都",
+        "note": "データセットに存在しない医科大学系大学。大森キャンパス（医学部・看護学部、大田区大森西5-21-16）と習志野キャンパス（千葉県船橋市）。",
+        "officialUrl": "https://www.toho-u.ac.jp/campuslife/caminfo/oomori.html",
+        "evidence": "東邦大学公式「大森キャンパス」ページ: 〒143-8540 東京都大田区大森西5-21-16、医学部・看護学部。スライス内に「東邦大学」なし（「東邦音楽短期大学」のみ存在）。"
+      },
+      {
+        "name": "國學院大學",
+        "prefecture": "東京都",
+        "note": "データセットに存在しない主要私立大学。渋谷キャンパス（渋谷区）が本部。たまプラーザキャンパス（横浜市青葉区、神奈川県）もある。",
+        "officialUrl": "https://www.kokugakuin.ac.jp/about/information/campus_shibuya",
+        "evidence": "國學院大學公式「渋谷キャンパス案内」ページ存在。スライス内に「國學院大學」なし。"
+      }
+    ]
+  },
+  "highConfidenceOverrides": [
+    {
+      "name": "慶應義塾大学",
+      "name_en": "Keio University",
+      "note": "現値 \"Tsuruoka Town Campus of Keio\" は鶴岡タウンキャンパス名。大学公式英語名は Keio University（OSM way 250064690 の name:en も \"Keio University\"）。"
+    },
+    {
+      "name": "早稲田大学",
+      "name_en": "Waseda University",
+      "note": "現値 \"Waseda University Toyama Campus\" は戸山キャンパス名。大学公式英語名 Waseda University。"
+    },
+    {
+      "name": "東海大学",
+      "name_en": "Tokai University",
+      "note": "現値 \"Tokai University Sapporo Campus\" は札幌キャンパス名。大学公式英語名 Tokai University。"
+    },
+    {
+      "name": "北里大学",
+      "name_en": "Kitasato University",
+      "note": "現値 \"Kitasato University, Sagamihara Campus\" は相模原キャンパス名。大学公式英語名 Kitasato University。"
+    },
+    {
+      "name": "東京科学大学",
+      "name_en": "Institute of Science Tokyo",
+      "note": "現値 \"Institute of Science Tokyo - Ookayama Campus\" は大岡山キャンパス名付き。大学名は Institute of Science Tokyo（OSM relation 18934747 の name:en も同様の campus 付き表記）。"
+    },
+    {
+      "name": "東京電機大学",
+      "name_en": "Tokyo Denki University",
+      "note": "現値 \"Tokyo Denki University Senju Campus\" は東京千住キャンパス名。"
+    },
+    {
+      "name": "東京工芸大学",
+      "name_en": "Tokyo Polytechnic University",
+      "note": "現値 \"Tokyo Polytechnic University Atsugi Campus\" は厚木キャンパス名。"
+    },
+    {
+      "name": "東京大学",
+      "name_en": "The University of Tokyo",
+      "note": "現値 \"The University of Tokyo, Komaba Ⅰ Campus\" は駒場Ⅰキャンパス名。"
+    },
+    {
+      "name": "拓殖大学",
+      "name_en": "Takushoku University",
+      "note": "現値 \"Takushoku University - Hachiōji Campus\" は八王子国際キャンパス名。"
+    },
+    {
+      "name": "目白大学",
+      "name_en": "Mejiro University",
+      "note": "現値 \"Mejiro University Shinjuku Campus\" は新宿キャンパス名。"
+    },
+    {
+      "name": "跡見学園女子大学",
+      "name_en": "Atomi University",
+      "note": "現値 \"Atomi University Bunkyo Campus\" は文京キャンパス名。"
+    },
+    {
+      "name": "国士舘大学",
+      "name_en": "Kokushikan University",
+      "note": "現値 \"Kokushikan University Setagaya Campus\" は世田谷キャンパス名。"
+    },
+    {
+      "name": "神奈川県立保健福祉大学",
+      "name_en": "Kanagawa University of Human Services",
+      "note": "現値 \"Kanagawa University of Human Services Yokosuka Campus\" は横須賀キャンパス名。"
+    },
+    {
+      "name": "日本薬科大学",
+      "name_en": "Nihon Pharmaceutical University",
+      "note": "現値 \"Nihon Pharmaceutical University Ochanomizu Campus\" はお茶の水キャンパス名。"
+    },
+    {
+      "name": "杉野服飾大学",
+      "name_en": "Sugino Fashion College",
+      "note": "現値 \"Sugino Fashion College (Hino Campus)\" は日野キャンパス名付き。"
+    },
+    {
+      "name": "日本歯科大学",
+      "name_en": "Nippon Dental University",
+      "note": "現値 \"Nippon Dental University (Department of Dentistry)\" に学部名が付加されている。"
+    },
+    {
+      "name": "立教大学",
+      "name_en": "Rikkyo University",
+      "note": "現値 \"Saint Paul's University\" は別称。公式英語名は Rikkyo University（英語版Wikipedia: \"Rikkyo University ... also known as Saint Paul's University\"）。"
+    },
+    {
+      "name": "学習院大学",
+      "name_en": "Gakushuin University",
+      "note": "現値 \"Gakushuin Schools\" は学校法人・学園名。大学の公式英語名は Gakushuin University。"
+    },
+    {
+      "name": "東京薬科大学",
+      "name_en": "Tokyo University of Pharmacy and Life Sciences",
+      "note": "現値 \"Tokyo University of Phamacy and Life Sciences\" は \"Phamacy\" の綴り誤り。"
+    },
+    {
+      "name": "東京海洋大学",
+      "name_en": "Tokyo University of Marine Science and Technology",
+      "note": "現値 \"Tokyo University of Marine Science And Technology\" の \"And\" が大文字。公式表記は and。"
+    }
+  ],
+  "summary": "監査スナップショット: map-site/data/universities.json generatedAt 2026-12-17T07:34:34.699Z（全1008大学・1447キャンパス、manualOverrides 3件適用済）。対象スライスは210大学（東京都167・神奈川県43）／349キャンパス（大学175・短期大学35）。※監査中にデータが更新された：初回読込時は1005大学・当スライス209大学・ウォッチリスト3校欠落（qa-report 07:25:43Z baseline）だったが、07:34:34Zにmanual-overrideで青森公立大学・茨城県立医療大学・SBI大学院大学が追加され、現スナップショットではウォッチリスト欠落0（SBI大学院大学は東京都港区六本木1-6-1 泉ガーデンタワー21階の東京キャンパスとして収録、当スライスは+1）。qa-report再生成(07:39Z)もmissingWatchlist 0・1008大学。 (1) name_en欠落は78/210（東京都56・神奈川県22）。加えて20大学で name_en が大学名ではなく「…Campus」等のキャンパス名・別称・誤綴りになっており、高信頼override 20件を提示（慶應→Keio University、早稲田→Waseda University、東海→Tokai University、北里→Kitasato University 等）。 (2) 総称「メインキャンパス」は349キャンパス中202件(57.9%)、171/210大学が総称を保有し134大学は全キャンパスが総称。複数キャンパス大学44校をgenericCampusNamesに列挙。特に総合研究大学院大学(9件中7件が総称、実体は葉山・三鷹・相模原由野台(JAXA)・岐阜・愛知・静岡・大阪・京都の研究拠点)、慶應(東京側メインはOSM上「南別館」、神奈川側は日吉本町の看護医療学部推定)、上智(一方は目白聖母キャンパス)、東京歯科(一方は水道橋さいかち坂校舎)、日本工業大学(3件全て総称)、北里(十和田と約213mで重複) が要注意。 (3) メイン/分岐キャンパス欠落疑い7大学（公式確認済）: 慶應義塾大学=芝共立キャンパス(港区)、早稲田大学=喜久井町・本庄・日本橋、日本大学=藤沢(湘南)・板橋ほか千葉各学部、法政大学=小金井、東京都立大学=日野(公式は南大沢・日野・荒川の3、データは晴海を含む)、帝京大学=板橋、東京電機大学=メインが2012年移転済み旧神田。 (4) 都県・地域の機械的整合性は良好: 大学.region=関東 210/210、大学.prefecture がキャンパスに含まれない例0、region配列不整合0、異常座標0、完全一致座標0。県外キャンパス74件(46大学)・関東外region25件は仕様どおり正しいタグ付与。問題は東京工業大学(2024年10月に東京科学大学へ統合済みの旧レコードが神奈川県・横浜市青葉区松風台の誤座標で残存、正しいすずかけ台は東京科学大学横浜キャンパスとして既収録)と、上海大学(OSM branch=東京校、中国・上海大学の日本校で名称・分類要確認)・国連大学(国連機関で国内大学と別扱い)。 (5) 重複/座標: 松蔭大学と松陰大学が同一大学(shoin-u.ac.jp の厚木森の里+厚木ステーション)の二重登録、テンプル大学に世田谷太子堂の現行校と南麻布の旧校舎(amenity=college)・京都府の同名キャンパスが混在。150m未満の近接26組は大半が併設短大で正常。 (6) 未収録の大学候補（公式確認済）: 東京理科大学、東洋大学、順天堂大学、東邦大学、國學院大學（いずれも東京都）。なお東京医科歯科大学は東京科学大学へ統合済みのため未収録は正常。 (7) メタ不整合: stats.regionInputs[\"kanto-tokyo-kanagawa\"] は 213大学/303キャンパス のままで実データ 210/349 と不一致（メタ更新漏れ）。"
+}

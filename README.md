@@ -1,0 +1,177 @@
+# 1限リーチマップ
+
+各大学・キャンパスに1限（1時限目）に間に合う駅を、公開時刻表（GTFS）から OpenTripPlanner (OTP) で計算して地図上に表示する静的Webアプリです。
+
+- 収録: 156キャンパスエントリ / 99大学
+  - 関東圏: 97エントリ（58大学）
+  - 名古屋圏: 59エントリ（41大学）
+- 主な機能:
+  - 大学・キャンパス選択、都道府県絞り込み、「通学圏のある大学のみ」トグル
+  - 大学一覧は実際の読み仮名による五十音順で並び、ひらがな・カタカナの読みでも検索可能
+  - 大学を選ぶと、1限に間に合う駅を所要時間の7段階色分けで表示
+  - 駅クリックで大学までの経路（乗換・時刻・ジオメトリ）を表示
+  - 「駅から大学を探す」逆引き検索
+- 地図: Leaflet（Canvas描画）+ OpenStreetMap タイル
+
+## 起動
+
+静的ファイルなので任意のHTTPサーバで配信できます。
+
+```bash
+cd map-site
+python3 -m http.server 8765 --bind 127.0.0.1
+# http://127.0.0.1:8765/
+```
+
+`?debug=1` を付けると検証用に `window.__reachMap` が公開されます。
+
+## ファイル構成
+
+```text
+map-site/
+├─ index.html / styles.css / app.js
+├─ data.js                   大学一覧・メタ情報（軽量）
+├─ data/
+│  ├─ universities.json      大学・キャンパスカタログ（OSM/Overpass ベース）
+│  ├─ university-kana.json   大学名のひらがな読み（五十音順ソート・検索用）
+│  ├─ routes/<id>.json       駅→大学の経路ジオメトリ（校区単位・遅延取得）
+│  ├─ stations/<id>.json     大学→各駅の所要時間一覧（遅延取得）
+│  └─ station-index.json     駅名前引き用索引（初回検索時に遅延取得）
+├─ scripts/
+│  ├─ station-times.mjs      1限時刻・出典URL・座標・地域(region)の定義
+│  ├─ compute-reachability.mjs  OTPで経路検索（GTFSハッシュ増分キャッシュ・並列対応）
+│  ├─ reachability.json / routes.json  OTP計算の中間生成物（.gitignore 対象）
+│  ├─ reachability-cache.mjs  キャッシュ指紋・再利用判定・並列リミッタ
+│  ├─ reachability-cache.test.mjs  キャッシュ判定の単体テスト
+│  ├─ build-data.mjs         データ生成
+│  ├─ build-docs.mjs         docs/data-sources.md からWeb配信用HTMLを生成
+│  ├─ build-site.mjs         公開用 dist/ を生成（GitHub Pages デプロイ用）
+│  ├─ scrape-meitetsu.mjs / build-meitetsu-gtfs.mjs / meitetsu-pdf-extract.py
+│  ├─ scrape-kintetsu.mjs / build-kintetsu-gtfs.mjs
+│  ├─ aichi-rail/           愛知県内鉄道（愛知環状・あおなみ・リニモ・城北）の取得/GTFS化
+│  ├─ fetch-nagoya-bus-gtfs.mjs 名古屋市営バスGTFS取得
+│  ├─ fetch-aichi-bus-gtfs.mjs 愛知県内の市町村・事業者バスGTFS取得（10フィード）
+│  ├─ aichi-bus/            バスGTFS定義・共通処理
+│  ├─ validate.mjs          カタログ・データ・docs・GTFSの自動検証
+│  ├─ build-nagoya-subway-gtfs.mjs / build-nagoya-combined-gtfs.mjs
+│  └─ qa-reports/            調査・検証レポート
+├─ docs/
+│  ├─ data-sources.md        データ出典・ライセンス・再生成手順
+│  └─ subagent-workflow.md   サブエージェント運用ルール
+├─ .github/workflows/ci-cd.yml  GitHub Actions（テスト・検証・QA・Pagesデプロイ）
+├─ dist/                     公開用ビルド出力（.gitignore 対象、npm run build:site で生成）
+└─ transit/                  GTFS/OSM/OTP の生データ・生成物（.gitignore 対象）
+```
+
+## データ出典・ライセンス（概要）
+
+| 区分 | 出典 | ライセンス / 条件 | 備考 |
+| --- | --- | --- | --- |
+| 経路計算 | OpenTripPlanner 2.10.0 | 配布物のライセンスに従う | ローカル実行 |
+| 関東圏GTFS | TokyoGTFS（`tokyo_rail.zip`）/ mini-tokyo-3d | mini-tokyo-3d: MIT（Copyright (c) 2019-2025 Akihiko Kusanagi） / TokyoGTFS: GPL-3.0-or-later | 帰属表示を保持 |
+| 名古屋市営地下鉄GTFS | 名古屋市オープンデータ「地下鉄駅別ポケット時刻表」派生JSON（2026-10-03） | CC BY 4.0 | 改変データ。名古屋市が作成したものではない |
+| 名鉄GTFS | 名古屋鉄道公式「路線別時刻表」（2026年3月14日改正） | 公式公開情報の変換。再配布時は利用条件を確認 | 非公式・非提携 |
+| 近鉄GTFS | 近鉄公式時刻表ページ（鉄道線20路線） | 公式公開情報の変換。再配布時は利用条件を確認 | 非公式・非提携 |
+| 名古屋市営バスGTFS | 名古屋市オープンデータ「市バスGTFS-JPデータ」（2026-03-28改正） | CC BY 4.0 | 提供: 名古屋市交通局 |
+| 愛知県内バスGTFS（市町村・事業者） | 長久手市N-バス・刈谷市コミュニティバス「かりまる」・あおい交通・みよし市さんさんバス・かすがいシティバス・瀬戸市コミュニティバス・尾張旭市あさぴー号・豊田市地域バス・岡崎市GTFS-JP（GTFSデータリポジトリ / BODIK）、豊鉄バス（豊鉄Bus-Vision） | CC BY 4.0 / CC0 1.0 | 詳細は docs/data-sources.md 3.6 |
+| 愛知県内鉄道GTFS | 愛知環状鉄道・あおなみ線・リニモ・城北線の公式時刻表 / 豊橋鉄道は豊鉄Bus-Visionオープンデータ | 非公式（豊橋鉄道はCC BY 4.0） | 各社非提携・権利は各社 |
+| 地図・道路・駅座標 | OpenStreetMap / Geofabrik | ODbL 1.0 | © OpenStreetMap contributors |
+| 大学・キャンパス一覧 | OpenStreetMap via Overpass API + 手動補正 | ODbL | `data/universities.json`。旧称・誤記は `data/university-name-overrides.json` で公式名称に補正し、同一大学の重複レコードはキャンパス単位で統合 |
+| 大学名の読み仮名 | 日本語Wikipedia記事冒頭・各大学公式サイト等で確認 | 事実情報（確認値） | `data/university-kana.json`。五十音順ソート・読み検索用 |
+| 1限（時限）情報 | 各大学の公式サイト・公式PDF | 各権利者に帰属 | 根拠URLは `scripts/station-times.mjs` に記載 |
+
+出典URL・帰属文面・詳しい注意事項は [docs/data-sources.md](docs/data-sources.md) を参照してください。
+Webサイトのフッターからは、`docs/data-sources.md` をUTF-8のHTMLに変換した `docs/data-sources.html` にリンクしています（`docs/data-sources.md` を更新したら `npm run build:docs` で再生成してください）。
+
+## データ再生成（要約）
+
+`transit/` は `.gitignore` 対象のため、GTFS や OTP グラフはローカルで再生成します。完全な手順は [docs/data-sources.md](docs/data-sources.md#再生成手順) にあります。
+
+```bash
+# 再計算対象だけ確認（OTP不要・出力は変更しない）
+DRY_RUN=1 npm run compute:reachability
+
+# GTFSハッシュ・入力指紋で差分を自動判定し、変更分だけ OTP 計算
+npm run compute:reachability
+# 並列度調整（既定: OTP 16 / 大学 2）
+OTP_CONCURRENCY=16 UNIVERSITY_CONCURRENCY=2 npm run compute:reachability
+# 全件を再計算する場合
+FORCE_RECOMPUTE=1 npm run compute:reachability
+
+# data.js / data/routes / data/stations / station-index.json を生成
+npm run build:data
+
+# 単体テスト・自動検証
+npm test
+npm run validate
+
+# 公開用静的サイト（dist/）生成
+npm run build:site
+```
+
+OTP計算は `scripts/reachability-cache.mjs` が地域GTFS（`tokyo_rail.zip` / `nagoya_all.zip` と鉄道停留所ファイル）のSHA-256と、大学ごとの入力（ID・名称・キャンパス・座標・1限開始・地域）＋計算条件（日付・検索窓・徒歩半径・候補距離・OTP版）から指紋を作り、`reachability.json` の `cache` / 各エントリの `cacheKey` と `routes.json` の `cacheKey` が一致する場合だけ再利用します。GTFSが変わった地域、入力が変わった大学、共通条件が変わった場合だけ再計算されます。旧出力（`cacheKey` なし）は初回だけ全件再計算（`legacy-cache`）され、以後は差分のみです。`--dry-run` / `DRY_RUN=1` で再計算対象と理由を確認できます。
+
+`scripts/reachability.json` と `scripts/routes.json` は計算時の中間生成物で `.gitignore` 対象です。ローカルに存在する場合は `npm run validate` が内容整合を確認し、存在しない環境（CIのクリーンクローン等）では該当チェックをスキップします。
+
+## 検証
+
+`npm run validate` は以下を読み取り専用でチェックし、問題があれば非0終了します。`npm test` はキャッシュ指紋・再利用判定・並列リミッタの単体テストを実行します。
+
+- 大学カタログ（1,016大学）の一意性・座標・キャンパス・読み仮名（全件必須）
+- 読み仮名辞書と大学名オーバーライドの整合
+- 全156エントリの定義・`data.js`・route/stationファイル・stationCount・station-index
+- `docs/data-sources.html` と Markdown の同期、`index.html` のキャッシュ回避版数
+- 統合GTFS・名鉄GTFSの構造、カレンダー、時刻単調性、駅/路線/便の参照整合（`transit/` が無い場合はスキップ）
+
+## CI/CD・公開
+
+`.github/workflows/ci-cd.yml` で以下を自動化しています。
+
+- Pull Request / main への push: `npm test` → `npm run validate` → `npm run qa:universities` → `npm run build:site`
+- main への push: 検証成功後に `dist/` を GitHub Pages へデプロイ
+
+初回のみ GitHub リポジトリの Settings → Pages → Build and deployment → Source を「GitHub Actions」に設定し、main ブランチへ push してください。ローカルでは `npm run build:site` で `dist/` を生成して内容を確認できます。
+
+## Git管理
+
+このプロジェクトは `map-site/` をルートとするGitリポジトリで管理しています。`transit/`（数GBの生データ・OTPグラフ・GTFS生成物）は `.gitignore` 対象です。
+
+```bash
+git status                 # 変更確認
+git log --oneline -5       # 履歴確認
+git add -A && npm run validate
+git commit -m "変更内容"
+git restore -- data.js     # 生成物などを元に戻す例
+```
+
+## 大学・キャンパスの追加手順
+
+1. `data/universities.json` から大学名・キャンパス名・座標を確認する（表記一致が必須）
+2. `scripts/station-times.mjs` にエントリを追加する
+   - `region`: 関東圏は省略可（`kanto` 扱い）、名古屋圏は `'nagoya'`
+   - `firstPeriod`: `start` / `end` / `sourceLabel` / `sourceUrl` / `fetchedAt` を必須で記入
+3. 1限時刻は必ず大学の公式サイト・公式PDFで確認する（確認できない場合は追加しない）
+4. キャンパスから最寄りの対象GTFS駅まで 1.5km 以内であること（超える場合は保留とし、別キャンパスへ案内）
+5. `npm run compute:reachability` → `npm run build:data` を実行する
+
+## 既知の制約・注意
+
+- 名古屋圏の対象は名古屋市営地下鉄・名鉄・近鉄（鉄道線20路線）・名古屋市営バス・愛知県内の市町村/事業者バス（10フィード）・愛知環状鉄道・あおなみ線・リニモ・豊橋鉄道（渥美線/市内線・豊鉄バス）・城北線。
+- 名鉄GTFSは続き表の時刻セルを座標ベースで列分割し、安全条件（同一路線・運転日・方向、境界駅一致、時刻連続0〜3分、停車駅重複なし、相互一意）で直通列車を12件結合済み。
+- 近鉄は鉄道線20路線に対応（生駒ケーブル・西信貴ケーブル・葛城山ロープウェイは除外）。
+- JR東海は公式サイトの robots.txt が時刻表検索URLを拒否し公開GTFSも無いため未収録（詳細: `docs/jr-central-source-assessment.md`）。ゆとりーとラインは対象外。
+- 1.5km圏外の大学のうち11大学のキャンパスは市町村・事業者バスGTFS追加で圏内化。うち公式1限時刻と鉄道駅からの接続を確認できた9キャンパスを追加。名古屋学院大学 瀬戸キャンパスは最寄りバス停が鉄道駅に接続しないコミュニティバス停のみのため保留、愛知教育大学はバス停642mと圏内だが公式1限時刻未確認のため保留、一宮研伸大学は利用可能なGTFSが確認できず圏外のため「準備中」。そのほか公式時限表を確認できない大学・キャンパスも「準備中」とする。
+- 経路検索は固定日 `QUERY_DATE = '2026-12-18'` の平日ダイヤ。遅延・運休は反映しない。
+- 時限根拠の備考:
+  - 一橋大学: 経済学部ページのみで確認
+  - 東京農工大学: 2027年度から100分授業へ移行予定
+  - 日本大学: 理工学部基準
+  - 名古屋市立大学・中京大学: 学部時間割PDF基準
+- 本アプリは非公式であり、各大学・交通事業者とは関係ありません。最新情報は公式情報を確認してください。
+
+## 帰属表示
+
+- 地図: © OpenStreetMap contributors (ODbL)
+- 大学一覧・キャンパス位置: OpenStreetMap contributors (ODbL)
+- 時刻表: TokyoGTFS / mini-tokyo-3d (MIT)・OpenTripPlanner / 名古屋市オープンデータ (CC BY 4.0)・名鉄・近鉄・愛知環状鉄道・あおなみ線・リニモ・城北線 公式時刻表 / 豊橋鉄道・豊鉄バス 豊鉄Bus-Vision (CC BY 4.0) / 愛知県内市町村・事業者GTFS (CC BY 4.0・CC0 1.0)
+- 時限情報: 各大学の公式サイト（取得日は `scripts/station-times.mjs` を参照）

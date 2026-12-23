@@ -1,0 +1,16 @@
+{
+  "name": "map-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compute:reachability": "node scripts/compute-reachability.mjs",
+    "merge:universities": "node scripts/merge-universities.mjs",
+    "build:data": "node scripts/build-data.mjs",
+    "build:docs": "node scripts/build-docs.mjs",
+    "build:site": "node scripts/build-site.mjs",
+    "qa:universities": "node scripts/qa-universities.mjs",
+    "test": "node --test scripts/reachability-cache.test.mjs",
+    "validate": "node scripts/validate.mjs"
+  }
+}

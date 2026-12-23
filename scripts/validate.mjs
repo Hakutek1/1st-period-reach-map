@@ -1,0 +1,507 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath, pathToFileURL} from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.join(__dirname, '..');
+const errors = [];
+let passed = 0;
+let skipped = 0;
+
+function record(pass, label, detail = '') {
+  if (pass) {
+    passed++;
+    console.log(`OK  ${label}${detail ? ` (${detail})` : ''}`);
+  } else {
+    errors.push(`${label}${detail ? `: ${detail}` : ''}`);
+    console.log(`NG  ${label}${detail ? ` (${detail})` : ''}`);
+  }
+}
+
+function check(label, fn) {
+  try {
+    const detail = fn();
+    record(true, label, typeof detail === 'string' ? detail : '');
+    return true;
+  } catch (error) {
+    record(false, label, error.message);
+    return false;
+  }
+}
+
+function section(title) {
+  console.log(`\n## ${title}`);
+}
+
+function abs(rel) {
+  return path.join(ROOT, rel);
+}
+
+function readJson(rel) {
+  return JSON.parse(fs.readFileSync(abs(rel), 'utf8'));
+}
+
+function readText(rel) {
+  return fs.readFileSync(abs(rel), 'utf8');
+}
+
+function listFiles(rel, suffix) {
+  const dir = abs(rel);
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith(suffix))
+    .map((f) => path.join(rel, f));
+}
+
+function parsePreload(text, prefix, suffix = ';') {
+  const trimmed = text.trim();
+  assert.ok(trimmed.startsWith(prefix), `missing prefix ${prefix}`);
+  const body = trimmed.slice(prefix.length).replace(new RegExp(`\\s*${suffix}\\s*$`), '');
+  return JSON.parse(body);
+}
+
+function parseDateMinutes(value) {
+  const m = /^(\d{2}):(\d{2})$/.exec(String(value ?? ''));
+  if (!m) return null;
+  const h = Number(m[1]);
+  const mnt = Number(m[2]);
+  if (h > 23 || mnt > 59) return null;
+  return h * 60 + mnt;
+}
+
+function parseTime(value) {
+  const m = /^(\d{1,3}):(\d{2})(?::(\d{2}))?$/.exec(String(value ?? '').trim());
+  if (!m) return null;
+  const h = Number(m[1]);
+  const mnt = Number(m[2]);
+  const sec = Number(m[3] || 0);
+  if (mnt > 59 || sec > 59) return null;
+  return h * 3600 + mnt * 60 + sec;
+}
+
+function parseCsv(text) {
+  const rows = [];
+  let row = [];
+  let value = '';
+  let quoted = false;
+  const clean = text.replace(/^\uFEFF/, '');
+  for (let i = 0; i < clean.length; i++) {
+    const ch = clean[i];
+    if (quoted) {
+      if (ch === '"' && clean[i + 1] === '"') {
+        value += '"';
+        i++;
+      } else if (ch === '"') quoted = false;
+      else value += ch;
+    } else if (ch === '"') quoted = true;
+    else if (ch === ',') {
+      row.push(value);
+      value = '';
+    } else if (ch === '\n') {
+      row.push(value.replace(/\r$/, ''));
+      rows.push(row);
+      row = [];
+      value = '';
+    } else value += ch;
+  }
+  if (value.length || row.length) {
+    row.push(value.replace(/\r$/, ''));
+    rows.push(row);
+  }
+  const [header, ...body] = rows;
+  if (!header) return [];
+  return body
+    .filter((r) => r.length === header.length && r.some((v) => v !== ''))
+    .map((r) => Object.fromEntries(header.map((h, i) => [h, r[i]])));
+}
+
+function checkKana(value) {
+  return /^[ぁ-ゖー]+$/.test(String(value ?? ''));
+}
+
+function weekDayName(dateStr) {
+  const d = new Date(`${dateStr}T12:00:00+09:00`);
+  return ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'][
+    d.getUTCDay()
+  ];
+}
+
+section('必須ファイル');
+const requiredFiles = [
+  'index.html',
+  'app.js',
+  'styles.css',
+  'data.js',
+  'data/universities.json',
+  'data/universities.js',
+  'data/university-kana.json',
+  'data/station-index.json',
+  'docs/data-sources.md',
+  'docs/data-sources.html',
+  'scripts/station-times.mjs',
+  'scripts/validate.mjs',
+];
+for (const rel of requiredFiles) {
+  check(`${rel} exists`, () => {
+    assert.ok(fs.statSync(abs(rel)).size > 0, 'empty or missing');
+    return '';
+  });
+}
+
+section('大学カタログ・読み仮名');
+const catalog = readJson('data/universities.json');
+let catalogUniversities = [];
+check('universities.json structure', () => {
+  assert.ok(Array.isArray(catalog.universities), 'universities not array');
+  catalogUniversities = catalog.universities;
+  assert.equal(catalog.stats?.universities, catalogUniversities.length);
+  const countCampuses = catalogUniversities.reduce(
+    (n, u) => n + (Array.isArray(u.campuses) ? u.campuses.length : 0),
+    0,
+  );
+  assert.equal(catalog.stats?.campuses, countCampuses);
+  return `${catalogUniversities.length} universities / ${countCampuses} campuses`;
+});
+check('universities.js matches universities.json', () => {
+  const parsed = parsePreload(readText('data/universities.js'), 'window.UNIVERSITIES_DATA =');
+  assert.deepStrictEqual(parsed, catalog);
+  return '';
+});
+check('university names unique', () => {
+  const seen = new Set();
+  const duplicates = [];
+  for (const u of catalogUniversities) {
+    const name = String(u.name ?? '').trim();
+    assert.ok(name, 'empty university name');
+    if (seen.has(name)) duplicates.push(name);
+    seen.add(name);
+  }
+  assert.equal(duplicates.length, 0, `duplicates: ${duplicates.slice(0, 5).join(', ')}`);
+  return `${seen.size} names`;
+});
+check('name_kana present and valid for all universities', () => {
+  const missing = [];
+  const invalid = [];
+  for (const u of catalogUniversities) {
+    const kana = String(u.name_kana ?? '').trim();
+    if (!kana) missing.push(u.name);
+    else if (!checkKana(kana)) invalid.push(`${u.name}=${kana}`);
+  }
+  assert.equal(missing.length, 0, `missing: ${missing.slice(0, 5).join(', ')}`);
+  assert.equal(invalid.length, 0, `invalid: ${invalid.slice(0, 5).join(', ')}`);
+  return `${catalogUniversities.length} readings`;
+});
+check('campuses valid and main campus assigned', () => {
+  for (const u of catalogUniversities) {
+    assert.ok(Array.isArray(u.campuses) && u.campuses.length > 0, `no campuses: ${u.name}`);
+    assert.ok(
+      u.campuses.some((c) => c.isMain === true),
+      `no main campus: ${u.name}`,
+    );
+    for (const c of u.campuses) {
+      assert.ok(Number.isFinite(Number(c.lat)) && Number.isFinite(Number(c.lng)), `bad coords: ${u.name}/${c.name}`);
+      assert.ok(Number(c.lat) >= 20 && Number(c.lat) <= 46, `lat out of range: ${u.name}/${c.name}`);
+      assert.ok(Number(c.lng) >= 122 && Number(c.lng) <= 154, `lng out of range: ${u.name}/${c.name}`);
+    }
+  }
+  return '';
+});
+check('university-kana.json matches catalog', () => {
+  const kana = readJson('data/university-kana.json');
+  const readings = kana.readings ?? kana;
+  const names = new Set(catalogUniversities.map((u) => u.name));
+  const keys = Object.keys(readings);
+  const missing = catalogUniversities.filter((u) => !(u.name in readings)).map((u) => u.name);
+  const extra = keys.filter((k) => !names.has(k));
+  const mismatch = catalogUniversities
+    .filter((u) => readings[u.name] && readings[u.name] !== u.name_kana)
+    .map((u) => u.name);
+  assert.equal(missing.length, 0, `missing keys: ${missing.slice(0, 5).join(', ')}`);
+  assert.equal(extra.length, 0, `extra keys: ${extra.slice(0, 5).join(', ')}`);
+  assert.equal(mismatch.length, 0, `mismatch: ${mismatch.slice(0, 5).join(', ')}`);
+  const invalid = keys.filter((k) => !checkKana(readings[k]));
+  assert.equal(invalid.length, 0, `invalid kana: ${invalid.slice(0, 5).join(', ')}`);
+  assert.equal(keys.length, catalogUniversities.length);
+  return `${keys.length} readings`;
+});
+check('university-name-overrides.json schema and application', () => {
+  const data = readJson('data/university-name-overrides.json');
+  assert.ok(Array.isArray(data.renames), 'renames not array');
+  const names = new Set(catalogUniversities.map((u) => u.name));
+  for (const rename of data.renames) {
+    assert.ok(rename.from && rename.to, 'missing from/to');
+    assert.ok(rename.sourceLabel && rename.sourceUrl && rename.reason, `incomplete source: ${rename.from}`);
+    assert.ok(rename.checkedAt, `missing checkedAt: ${rename.from}`);
+    assert.ok(!names.has(rename.from), `old name still exists: ${rename.from}`);
+    assert.ok(names.has(rename.to), `target name missing: ${rename.to}`);
+  }
+  for (const skip of data.skipped ?? []) {
+    assert.ok(skip.name && skip.reason, 'skipped entry missing name/reason');
+  }
+  return `${data.renames.length} renames, ${(data.skipped ?? []).length} skipped`;
+});
+
+section('エントリ定義・生成データ');
+const stationTimes = await import(`${pathToFileURL(abs('scripts/station-times.mjs')).href}?t=${Date.now()}`);
+const definitions = stationTimes.UNIVERSITIES;
+let appData;
+check('station-times definitions valid', () => {
+  assert.ok(Array.isArray(definitions) && definitions.length > 0, 'UNIVERSITIES empty');
+  const ids = new Set();
+  const catalogNames = new Set(catalogUniversities.map((u) => u.name));
+  for (const entry of definitions) {
+    assert.ok(entry.id && !ids.has(entry.id), `duplicate/invalid id: ${entry.id}`);
+    ids.add(entry.id);
+    assert.ok(entry.name && catalogNames.has(entry.name), `name not in catalog: ${entry.name}`);
+    assert.ok(entry.campus, `missing campus: ${entry.id}`);
+    assert.ok(Number.isFinite(Number(entry.lat)) && Number.isFinite(Number(entry.lng)), `bad coords: ${entry.id}`);
+    const start = parseDateMinutes(entry.firstPeriod?.start);
+    const end = parseDateMinutes(entry.firstPeriod?.end);
+    assert.ok(start !== null, `bad start: ${entry.id}`);
+    assert.ok(end !== null && end > start, `bad end: ${entry.id}`);
+    assert.ok(entry.firstPeriod?.sourceLabel && entry.firstPeriod?.sourceUrl, `missing source: ${entry.id}`);
+  }
+  return `${definitions.length} entries`;
+});
+check('data.js entries match definitions', () => {
+  appData = parsePreload(readText('data.js'), 'window.APP_DATA =');
+  assert.ok(Array.isArray(appData.universities), 'universities missing');
+  assert.equal(appData.universities.length, definitions.length);
+  const defById = new Map(definitions.map((e) => [e.id, e]));
+  const appIds = new Set();
+  for (const entry of appData.universities) {
+    assert.ok(!appIds.has(entry.id), `duplicate data.js id: ${entry.id}`);
+    appIds.add(entry.id);
+    const def = defById.get(entry.id);
+    assert.ok(def, `entry missing in station-times: ${entry.id}`);
+    assert.equal(entry.name, def.name, `name mismatch: ${entry.id}`);
+    assert.equal(entry.campus, def.campus, `campus mismatch: ${entry.id}`);
+  }
+  for (const id of defById.keys()) assert.ok(appIds.has(id), `definition missing in data.js: ${id}`);
+  return `${appData.universities.length} entries`;
+});
+check('route/station files exist and match stationCount', () => {
+  const routeFiles = new Set();
+  const stationFiles = new Set();
+  for (const entry of appData.universities) {
+    assert.ok(entry.routeFile && entry.stationFile, `missing file path: ${entry.id}`);
+    const routePath = abs(entry.routeFile);
+    const stationPath = abs(entry.stationFile);
+    assert.ok(fs.existsSync(routePath), `route file missing: ${entry.routeFile}`);
+    assert.ok(fs.existsSync(stationPath), `station file missing: ${entry.stationFile}`);
+    routeFiles.add(entry.routeFile);
+    stationFiles.add(entry.stationFile);
+    const route = JSON.parse(fs.readFileSync(routePath, 'utf8'));
+    const station = JSON.parse(fs.readFileSync(stationPath, 'utf8'));
+    assert.equal(route.universityId, entry.id, `route universityId mismatch: ${entry.id}`);
+    assert.equal(station.universityId, entry.id, `station universityId mismatch: ${entry.id}`);
+    assert.ok(Array.isArray(station.stations), `stations array missing: ${entry.id}`);
+    assert.equal(station.stations.length, entry.stationCount, `stationCount mismatch: ${entry.id}`);
+    assert.ok(route.stations && typeof route.stations === 'object', `route stations missing: ${entry.id}`);
+    assert.ok(route.geometries && typeof route.geometries === 'object', `route geometries missing: ${entry.id}`);
+    for (const s of station.stations) {
+      assert.ok(s.name && Number.isFinite(Number(s.lat)) && Number.isFinite(Number(s.lng)), `bad station: ${entry.id}`);
+      assert.ok(parseDateMinutes(s.departure) !== null, `bad departure: ${entry.id}/${s.name}`);
+      assert.ok(Number.isFinite(Number(s.minutes)), `bad minutes: ${entry.id}/${s.name}`);
+    }
+  }
+  const actualRoutes = new Set(listFiles('data/routes', '.json'));
+  const actualStations = new Set(listFiles('data/stations', '.json'));
+  const orphanRoutes = [...actualRoutes].filter((f) => !routeFiles.has(f));
+  const orphanStations = [...actualStations].filter((f) => !stationFiles.has(f));
+  assert.equal(orphanRoutes.length, 0, `orphan route files: ${orphanRoutes.slice(0, 5).join(', ')}`);
+  assert.equal(orphanStations.length, 0, `orphan station files: ${orphanStations.slice(0, 5).join(', ')}`);
+  return `${routeFiles.size} route files / ${stationFiles.size} station files`;
+});
+check('station-index.json consistent', () => {
+  const index = readJson('data/station-index.json');
+  const ids = appData.universities.map((e) => e.id);
+  assert.ok(Array.isArray(index.universityIds) && Array.isArray(index.stations));
+  assert.equal(index.universityIds.length, ids.length, 'universityIds count mismatch');
+  assert.equal(new Set(index.universityIds).size, index.universityIds.length, 'duplicate universityIds');
+  const idSet = new Set(ids);
+  const missing = ids.filter((id) => !index.universityIds.includes(id));
+  const extra = index.universityIds.filter((id) => !idSet.has(id));
+  assert.equal(missing.length, 0, `missing universityIds: ${missing.slice(0, 5).join(', ')}`);
+  assert.equal(extra.length, 0, `extra universityIds: ${extra.slice(0, 5).join(', ')}`);
+  let reachCount = 0;
+  for (const station of index.stations) {
+    assert.ok(Array.isArray(station) && station.length >= 4, 'bad station tuple');
+    assert.ok(station[0] && Number.isFinite(Number(station[1])) && Number.isFinite(Number(station[2])), `bad station: ${station[0]}`);
+    assert.ok(Array.isArray(station[3]), `reach list missing: ${station[0]}`);
+    for (const reach of station[3]) {
+      assert.ok(Array.isArray(reach) && reach.length >= 4, `bad reach tuple: ${station[0]}`);
+      assert.ok(
+        Number.isInteger(reach[0]) && reach[0] >= 0 && reach[0] < index.universityIds.length,
+        `bad university index: ${station[0]}`,
+      );
+      assert.ok(Number.isFinite(Number(reach[1])), `bad reach minutes: ${station[0]}`);
+      reachCount++;
+    }
+  }
+  return `${index.stations.length} stations / ${reachCount} reach entries / ${index.universityIds.length} universities`;
+});
+check('reachability/routes intermediate JSON valid', () => {
+  if (
+    !fs.existsSync(abs('scripts/reachability.json')) ||
+    !fs.existsSync(abs('scripts/routes.json'))
+  ) {
+    skipped++;
+    return 'SKIP (intermediate JSON not present)';
+  }
+  const reach = readJson('scripts/reachability.json');
+  const routes = readJson('scripts/routes.json');
+  assert.ok(Array.isArray(reach.universities) && reach.universities.length === appData.universities.length);
+  assert.ok(Array.isArray(routes.universities) && routes.universities.length === appData.universities.length);
+  return '';
+});
+
+section('ドキュメント・画面');
+check('docs/data-sources.html synchronized with markdown', () => {
+  execFileSync(process.execPath, [abs('scripts/build-docs.mjs'), '--check'], {cwd: ROOT, encoding: 'utf8'});
+  return '';
+});
+check('index.html script versions consistent', () => {
+  const html = readText('index.html');
+  const localScripts = [...html.matchAll(/<script[^>]+src="([^"]+)"/g)]
+    .map((m) => m[1])
+    .filter((src) => !/^https?:\/\//.test(src));
+  for (const required of ['data.js', 'data/universities.js', 'app.js']) {
+    assert.ok(localScripts.some((src) => src.split('?')[0] === required), `missing script: ${required}`);
+  }
+  const versions = new Set();
+  for (const src of localScripts) {
+    const [file, query] = src.split('?');
+    assert.ok(fs.existsSync(abs(file)), `script file missing: ${file}`);
+    const v = new URLSearchParams(query || '').get('v');
+    if (v) versions.add(v);
+    assert.ok(v, `missing cache-busting v= on ${file}`);
+  }
+  assert.equal(versions.size, 1, `mixed script versions: ${[...versions].join(', ')}`);
+  return [...versions][0];
+});
+
+section('GTFS（存在する場合）');
+if (fs.existsSync(abs('transit/gtfs/nagoya_all')) || fs.existsSync(abs('transit/gtfs/meitetsu'))) {
+  check('unified Nagoya GTFS structure', () => {
+    const dir = abs('transit/gtfs/nagoya_all');
+    if (!fs.existsSync(dir)) {
+      skipped++;
+      return 'SKIP (not built)';
+    }
+    for (const file of ['agency.txt', 'stops.txt', 'routes.txt', 'trips.txt', 'stop_times.txt', 'calendar.txt']) {
+      assert.ok(fs.existsSync(path.join(dir, file)), `missing ${file}`);
+    }
+    const stops = parseCsv(fs.readFileSync(path.join(dir, 'stops.txt'), 'utf8'));
+    const routes = parseCsv(fs.readFileSync(path.join(dir, 'routes.txt'), 'utf8'));
+    const trips = parseCsv(fs.readFileSync(path.join(dir, 'trips.txt'), 'utf8'));
+    const stopTimes = parseCsv(fs.readFileSync(path.join(dir, 'stop_times.txt'), 'utf8'));
+    const calendars = parseCsv(fs.readFileSync(path.join(dir, 'calendar.txt'), 'utf8'));
+    const calendarDatesPath = path.join(dir, 'calendar_dates.txt');
+    const calendarDates = fs.existsSync(calendarDatesPath)
+      ? parseCsv(fs.readFileSync(calendarDatesPath, 'utf8'))
+      : [];
+    const stopIds = new Set(stops.map((s) => s.stop_id));
+    const routeIds = new Set(routes.map((r) => r.route_id));
+    const serviceIds = new Set([
+      ...calendars.map((c) => c.service_id),
+      ...calendarDates.map((c) => c.service_id),
+    ]);
+    for (const cd of calendarDates) {
+      assert.ok(/^\d{8}$/.test(cd.date), `bad calendar_dates date: ${cd.date}`);
+      assert.ok(['1', '2'].includes(cd.exception_type), `bad exception_type: ${cd.exception_type}`);
+    }
+    const tripIds = new Set(trips.map((t) => t.trip_id));
+    assert.equal(stopIds.size, stops.length, 'duplicate stop_id');
+    assert.equal(tripIds.size, trips.length, 'duplicate trip_id');
+    for (const t of trips) {
+      assert.ok(routeIds.has(t.route_id), `missing route ${t.route_id} for trip ${t.trip_id}`);
+      assert.ok(serviceIds.has(t.service_id), `missing service ${t.service_id} for trip ${t.trip_id}`);
+    }
+    const lastByTrip = new Map();
+    for (const st of stopTimes) {
+      assert.ok(tripIds.has(st.trip_id), `missing trip ${st.trip_id}`);
+      assert.ok(stopIds.has(st.stop_id), `missing stop ${st.stop_id}`);
+      const arr = parseTime(st.arrival_time);
+      const dep = parseTime(st.departure_time);
+      assert.ok(arr !== null && dep !== null && dep >= arr, `bad time ${st.arrival_time}/${st.departure_time}`);
+      const prev = lastByTrip.get(st.trip_id);
+      if (prev) {
+        assert.ok(arr >= prev.dep, `non-monotonic stop_times in ${st.trip_id}`);
+        assert.ok(
+          Number(st.stop_sequence) > prev.seq,
+          `non-increasing stop_sequence in ${st.trip_id}`,
+        );
+      } else {
+        assert.ok(Number(st.stop_sequence) >= 1, `trip must start at valid sequence: ${st.trip_id}`);
+      }
+      lastByTrip.set(st.trip_id, {dep, seq: Number(st.stop_sequence)});
+    }
+    const railPath = abs('transit/gtfs/nagoya_all.rail-stops.json');
+    if (fs.existsSync(railPath)) {
+      const rail = JSON.parse(fs.readFileSync(railPath, 'utf8'));
+      assert.ok(Array.isArray(rail.railStopIds) && rail.railStopIds.length > 0, 'railStopIds missing');
+      const bad = rail.railStopIds.filter((id) => !stopIds.has(id));
+      assert.equal(bad.length, 0, `rail stop missing from stops: ${bad.slice(0, 3).join(', ')}`);
+    }
+    return `${stops.length} stops / ${routes.length} routes / ${trips.length} trips / ${stopTimes.length} stop_times`;
+  });
+  check('Meitetsu GTFS integrity', () => {
+    const dir = abs('transit/gtfs/meitetsu');
+    if (!fs.existsSync(dir)) {
+      skipped++;
+      return 'SKIP (not built)';
+    }
+    for (const file of ['agency.txt', 'stops.txt', 'routes.txt', 'trips.txt', 'stop_times.txt', 'calendar.txt', 'feed_info.txt', 'ATTRIBUTION.txt']) {
+      assert.ok(fs.existsSync(path.join(dir, file)), `missing ${file}`);
+    }
+    const stops = parseCsv(fs.readFileSync(path.join(dir, 'stops.txt'), 'utf8'));
+    const routes = parseCsv(fs.readFileSync(path.join(dir, 'routes.txt'), 'utf8'));
+    const trips = parseCsv(fs.readFileSync(path.join(dir, 'trips.txt'), 'utf8'));
+    const stopTimes = parseCsv(fs.readFileSync(path.join(dir, 'stop_times.txt'), 'utf8'));
+    const stopIds = new Set(stops.map((s) => s.stop_id));
+    const routeIds = new Set(routes.map((r) => r.route_id));
+    const tripIds = new Set(trips.map((t) => t.trip_id));
+    for (const t of trips) assert.ok(routeIds.has(t.route_id), `missing route for ${t.trip_id}`);
+    const state = new Map();
+    const seen = new Set();
+    for (const st of stopTimes) {
+      assert.ok(tripIds.has(st.trip_id), `missing trip ${st.trip_id}`);
+      assert.ok(stopIds.has(st.stop_id), `missing stop ${st.stop_id}`);
+      const arr = parseTime(st.arrival_time);
+      const dep = parseTime(st.departure_time);
+      assert.ok(arr !== null && dep !== null && dep >= arr, `bad time ${st.arrival_time}/${st.departure_time}`);
+      const prev = state.get(st.trip_id);
+      if (prev) {
+        assert.ok(arr >= prev.dep, `non-monotonic stop_times in ${st.trip_id}`);
+        assert.ok(
+          Number(st.stop_sequence) > prev.seq,
+          `non-increasing stop_sequence in ${st.trip_id}`,
+        );
+      } else {
+        assert.ok(Number(st.stop_sequence) >= 1, `trip must start at valid sequence: ${st.trip_id}`);
+      }
+      const key = `${st.trip_id}|${st.stop_id}`;
+      assert.ok(!seen.has(key), `duplicate stop in trip ${st.trip_id}`);
+      seen.add(key);
+      state.set(st.trip_id, {dep, seq: Number(st.stop_sequence)});
+    }
+    return `${stops.length} stops / ${routes.length} routes / ${trips.length} trips / ${stopTimes.length} stop_times`;
+  });
+} else {
+  skipped++;
+  console.log('SKIP transit/gtfs not present');
+}
+
+console.log(`\n${passed} checks passed, ${errors.length} failed, ${skipped} skipped`);
+if (errors.length > 0) {
+  console.error('\nValidation failed:');
+  for (const error of errors.slice(0, 30)) console.error(` - ${error}`);
+  if (errors.length > 30) console.error(` ... and ${errors.length - 30} more`);
+  process.exitCode = 1;
+} else {
+  console.log('Validation OK');
+}

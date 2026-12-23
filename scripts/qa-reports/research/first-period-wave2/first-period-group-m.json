@@ -1,0 +1,101 @@
+{
+  "group": "M",
+  "universities": [
+    {
+      "name": "創価大学",
+      "campus": "八王子キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "創価大学履修要項2026（第Ⅲ章 2．授業のしくみ (1) 授業時間）",
+      "sourceUrl": "https://wwwstorage.soka.ac.jp/9417/7425/1138/2026all.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "公式PDF（2026年度版）に「１時限 9:00～10:30」と明記。1時限90分。月・火・木は5時限、水・金は4時限まで。単一キャンパス（八王子）のみ。2025年度版履修要項でも同時刻を確認。"
+    },
+    {
+      "name": "大東文化大学",
+      "campus": "東京板橋キャンパス",
+      "start": "09:10",
+      "end": "10:40",
+      "scope": "university-wide",
+      "sourceLabel": "全学共通科目等について（授業時間）／全学教育／学部・大学院",
+      "sourceUrl": "https://www.daito.ac.jp/education/whole_university/common.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "公式ページの「授業時間」欄に「東松山・板橋キャンパス共通」として1時限 9:10～10:40 と明記（90分）。公式表記は「板橋キャンパス」。"
+    },
+    {
+      "name": "大東文化大学",
+      "campus": "東松山キャンパス",
+      "start": "09:10",
+      "end": "10:40",
+      "scope": "campus-specific",
+      "sourceLabel": "全学共通科目等について（授業時間）／全学教育／学部・大学院",
+      "sourceUrl": "https://www.daito.ac.jp/education/whole_university/common.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "公式に「東松山・板橋キャンパス共通」と表記され、板橋キャンパスと同一時刻（差分なし）。"
+    },
+    {
+      "name": "亜細亜大学",
+      "campus": "武蔵野キャンパス",
+      "start": "08:45",
+      "end": "10:30",
+      "scope": "campus-specific",
+      "sourceLabel": "授業時間・履修登録・休講・補講・教室変更｜学生生活・就職｜亜細亜大学",
+      "sourceUrl": "https://www.asia-u.ac.jp/campuslife/class/coordination.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "公式ページの「亜細亜大学の授業時間」表の1時限 8:45～10:30（105分）。ページに「※日の出キャンパスで行う授業時間は通常とは異なります」と注記。2026年4月1日更新。"
+    },
+    {
+      "name": "拓殖大学",
+      "campus": "文京キャンパス",
+      "start": "09:20",
+      "end": "11:05",
+      "scope": "university-wide",
+      "sourceLabel": "授業時間｜在学生の方｜拓殖大学",
+      "sourceUrl": "https://www.takushoku-u.ac.jp/students/time-table.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "表見出し「学部・大学院・別科（文京・八王子国際共通）」。1時限 9:20～11:05（105分）。6時限は文京キャンパスの大学院のみ対象との注記あり。"
+    },
+    {
+      "name": "拓殖大学",
+      "campus": "八王子国際キャンパス",
+      "start": "09:20",
+      "end": "11:05",
+      "scope": "campus-specific",
+      "sourceLabel": "授業時間｜在学生の方｜拓殖大学",
+      "sourceUrl": "https://www.takushoku-u.ac.jp/students/time-table.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "文京・八王子国際共通の表記で、文京キャンパスと同一時刻（差分なし）。"
+    },
+    {
+      "name": "千葉工業大学",
+      "campus": "津田沼キャンパス",
+      "start": "09:00",
+      "end": "10:00",
+      "scope": "university-wide",
+      "sourceLabel": "学生便覧 2026 工学部〔1〕学事日程・学期及び授業時間 4．授業時間",
+      "sourceUrl": "https://kmsk.is.it-chiba.ac.jp/portal/eng/common_2026/life.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "公式学生便覧に「1限 9:00～10:00（授業時間枠①）」と明記。60分を1授業時間枠とする制度で、移動時間を含む。学生便覧は新習志野・津田沼の両キャンパス共通の授業時間表。試験時間は別表（1限10:00～11:00）で異なる。"
+    },
+    {
+      "name": "千葉工業大学",
+      "campus": "新習志野キャンパス",
+      "start": "09:00",
+      "end": "10:00",
+      "scope": "campus-specific",
+      "sourceLabel": "学生便覧 2026 工学部〔1〕学事日程・学期及び授業時間 4．授業時間",
+      "sourceUrl": "https://kmsk.is.it-chiba.ac.jp/portal/eng/common_2026/life.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "学生便覧2026に本学共通の授業時間表のみ記載され、新習志野独自の時限表は確認されず。津田沼キャンパスと同一時刻（1限 9:00～10:00）。"
+    }
+  ],
+  "needsReview": [
+    {
+      "name": "亜細亜大学",
+      "campus": "日の出キャンパス",
+      "reason": "公式「授業時間」ページに日の出キャンパスは通常と異なるとの注記があり、日の出キャンパス授業時間は「3・4時限 14:15～17:00」のみ記載。1限の設定・時刻は公式に明記されていない（要確認）。",
+      "sourceUrl": "https://www.asia-u.ac.jp/campuslife/class/coordination.html"
+    }
+  ]
+}

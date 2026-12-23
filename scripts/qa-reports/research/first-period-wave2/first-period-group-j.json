@@ -1,0 +1,112 @@
+{
+  "group": "J",
+  "universities": [
+    {
+      "name": "東洋大学",
+      "campus": "赤羽台キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "東洋大学公式サイト「学内への入構時間・授業時間」（授業時間：1限 9時00分～10時30分、第1部/第2部一覧）",
+      "sourceUrl": "https://www.toyo.ac.jp/campuslife/student_support/octime/",
+      "fetchedAt": "2026-12-18",
+      "notes": "公式の授業時間表は全キャンパス共通（1時限90分、1限9:00～10:30、第2部は18:15開始）。同ページの入構時間表に「赤羽台」が明記。さらに東洋大学公式FAQ（https://support.nyushi.toyo.ac.jp/hc/ja/articles/360001676175-）が「白山・赤羽台・川越・朝霞キャンパスが9時から」と明言（板倉のみ9時半）。赤羽台は施設により入構可能時間が異なる旨の注記あり。"
+    },
+    {
+      "name": "東洋大学",
+      "campus": "川越キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "東洋大学公式サイト「学内への入構時間・授業時間」（授業時間：1限 9時00分～10時30分）",
+      "sourceUrl": "https://www.toyo.ac.jp/campuslife/student_support/octime/",
+      "fetchedAt": "2026-12-18",
+      "notes": "公式の授業時間表は全キャンパス共通（第1部 1限9:00～10:30、90分）。同ページ入構時間表に「川越」明記（8:00～22:00）。公式FAQ（https://support.nyushi.toyo.ac.jp/hc/ja/articles/360001676175-）に川越も「9時から」と明記。"
+    },
+    {
+      "name": "東洋大学",
+      "campus": "朝霞キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "東洋大学公式サイト「学内への入構時間・授業時間」（授業時間：1限 9時00分～10時30分）",
+      "sourceUrl": "https://www.toyo.ac.jp/campuslife/student_support/octime/",
+      "fetchedAt": "2026-12-18",
+      "notes": "公式の授業時間表は全キャンパス共通（第1部 1限9:00～10:30、90分）。同ページ入構時間表に「朝霞」明記（8:00～22:00）。公式FAQ（https://support.nyushi.toyo.ac.jp/hc/ja/articles/360001676175-）に朝霞も「9時から」と明記。"
+    },
+    {
+      "name": "中央大学",
+      "campus": "茗荷谷キャンパス",
+      "start": "09:00",
+      "end": "10:40",
+      "scope": "university-wide",
+      "sourceLabel": "中央大学「【重要なお知らせ】2019年度からの本学授業時間割の変更について」（1時限100分・1限 9:00～10:40、全学部対象）",
+      "sourceUrl": "https://www.chuo-u.ac.jp/visitor_student/news/2018/08/28107/",
+      "fetchedAt": "2026-12-18",
+      "notes": "告知（2018/08/03、学長名）: 2019年度から学部・大学院（専門職大学院除く）の授業時間割を1時限100分に変更、変更後の1限は9:00～10:40（対象は全学部）。告知作成時（2019年4月）の対象キャンパス列挙は多摩・後楽園・市ヶ谷田町（茗荷谷は2023年開設のため未記載）だが、全学部共通の時間割であるため茗荷谷（法学部・法学研究科）も同一。参考: 中央大学公式「授業時間」ページ（理工学研究科）も1時限 9:00～10:40（https://www.chuo-u.ac.jp/academics/graduateschool/science/info/timetable/）。法科大学院（専門職大学院）は2019年告知の対象外。"
+    },
+    {
+      "name": "慶應義塾大学",
+      "campus": "信濃町キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "campus-specific",
+      "sourceLabel": "慶應義塾大学塾生サイト 公式「振鈴表」（1限 三田・日吉（学部／KBS／KMD）・矢上・信濃町・芝共立：9:00～10:30）",
+      "sourceUrl": "https://www.students.keio.ac.jp/com/class/registration/bell-schedule.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "同ページに「授業時間帯は、キャンパス・学部・研究科により異なります」と明記。振鈴表の列で信濃町が明示的に9:00～10:30のグループに含まれる（湘南藤沢=SFCのみ9:25～10:55、日吉SDMは1限9:00～10:30）。"
+    },
+    {
+      "name": "慶應義塾大学",
+      "campus": "芝共立キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "campus-specific",
+      "sourceLabel": "慶應義塾大学塾生サイト 公式「振鈴表」（1限 三田・日吉（学部／KBS／KMD）・矢上・信濃町・芝共立：9:00～10:30）",
+      "sourceUrl": "https://www.students.keio.ac.jp/com/class/registration/bell-schedule.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "振鈴表で芝共立が明示的に9:00～10:30の列に含まれる。キャンパス・学部・研究科により授業時間帯が異なる旨の注記あり。"
+    },
+    {
+      "name": "慶應義塾大学",
+      "campus": "湘南藤沢キャンパス",
+      "start": "09:25",
+      "end": "10:55",
+      "scope": "campus-specific",
+      "sourceLabel": "慶應義塾大学塾生サイト 公式「振鈴表」（SFC列：1限 9:25～10:55）",
+      "sourceUrl": "https://www.students.keio.ac.jp/com/class/registration/bell-schedule.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "SFC（湘南藤沢）は三田・日吉・矢上・信濃町・芝共立（1限9:00～10:30）と異なり、1限9:25～10:55、2限11:10～12:40。三田とは異なる時刻であることを公式振鈴表で確認。"
+    },
+    {
+      "name": "早稲田大学",
+      "campus": "東伏見キャンパス",
+      "start": "08:50",
+      "end": "10:30",
+      "scope": "campus-specific",
+      "sourceLabel": "早稲田大学 スポーツ科学部「授業・休講・欠席」（授業時間：1時限 8:50～10:30）",
+      "sourceUrl": "https://www.waseda.jp/fsps/sps/students-2/class/",
+      "fetchedAt": "2026-12-18",
+      "notes": "スポーツ科学部（東伏見キャンパス）公式ページの授業時間表で1時限8:50～10:30、14週制。大学全体の公式「大学暦・授業時間」（全体列 1時限8:50～10:30、https://www.waseda.jp/top/about/work/organizations/academic-affairs-division/academic-calendar）と一致。2023年度変更告知（https://www.waseda.jp/top/news/87031）の対象は「全ての学部・研究科、センター及び芸術学校」。"
+    },
+    {
+      "name": "早稲田大学",
+      "campus": "所沢キャンパス",
+      "start": "08:50",
+      "end": "10:30",
+      "scope": "campus-specific",
+      "sourceLabel": "早稲田大学 人間科学部「授業・休講・補講・欠席」（授業時間：1時限 8:50～10:30）",
+      "sourceUrl": "https://www.waseda.jp/fhum/hum/students/class/",
+      "fetchedAt": "2026-12-18",
+      "notes": "人間科学部（所沢キャンパス）公式ページの授業時間表で1時限8:50～10:30、14週制。大学全体の公式「大学暦・授業時間」（全体列 1時限8:50～10:30）と一致。2023年度変更告知（https://www.waseda.jp/top/news/87031）の対象は「全ての学部・研究科、センター及び芸術学校」。"
+    }
+  ],
+  "needsReview": [
+    {
+      "name": "中央大学",
+      "campus": "茗荷谷キャンパス",
+      "reason": "茗荷谷キャンパスを名指しで時刻まで明記した中央大学公式ページ（chuo-u.ac.jp）は未発見。裏付けは全学部共通の2019年度授業時間割変更告知（全学部対象・1限9:00～10:40）と公式「授業時間」ページ（理工学研究科・1限9:00～10:40）による。2019年告知が列挙する対象キャンパスは多摩・後楽園・市ヶ谷田町のみ（茗荷谷は2023年開設）。また法科大学院（専門職大学院）は当該告知の対象外で、茗荷谷の法科大学院・大学院法学研究科の時限は別途確認が必要。",
+      "sourceUrl": "https://www.chuo-u.ac.jp/visitor_student/news/2018/08/28107/"
+    }
+  ]
+}

@@ -1,0 +1,6604 @@
+{
+ "region": "kanto-tokyo-kanagawa",
+ "label": "関東(東京・神奈川)",
+ "generatedAt": "2026-12-17T06:01:34Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL",
+ "stats": {
+  "input": 1333,
+  "keptUniversities": 213,
+  "keptCampuses": 303,
+  "excludedOther": 306,
+  "excludedFacility": 288,
+  "excludedDuplicate": 32,
+  "excludedInvalid": 0,
+  "excludedOutOfScope": 404
+ },
+ "universities": [
+  {
+   "id": "osm-way-620838225",
+   "name": "お茶の水女子大学",
+   "name_en": "Ochanomizu University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-620838225-c1",
+     "name": "メインキャンパス",
+     "name_ja": "お茶の水女子大学",
+     "lat": 35.7186359,
+     "lng": 139.7312558,
+     "prefecture": "東京都",
+     "city": "文京区",
+     "website": "https://www.ocha.ac.jp/",
+     "wikidata": "Q1152391",
+     "osm_type": "way",
+     "osm_id": 620838225,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-651667033",
+   "name": "こども教育宝仙大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-651667033-c1",
+     "name": "メインキャンパス",
+     "name_ja": "こども教育宝仙大学",
+     "lat": 35.6997373,
+     "lng": 139.678585,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q11266589",
+     "osm_type": "way",
+     "osm_id": 651667033,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1376666893",
+   "name": "グローバルBiz専門職大学",
+   "name_en": "Globiz Professional University",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1376666893-c1",
+     "name": "メインキャンパス",
+     "name_ja": "グローバルBiz専門職大学",
+     "lat": 35.533986,
+     "lng": 139.7006045,
+     "prefecture": "神奈川県",
+     "city": "川崎市",
+     "website": "https://gpu.ac.jp/",
+     "wikidata": "Q115057434",
+     "osm_type": "way",
+     "osm_id": 1376666893,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420765102",
+   "name": "グロービス経営大学院大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420765102-c1",
+     "name": "東京校",
+     "name_ja": "グロービス経営大学院大学（東京校）",
+     "lat": 35.685325,
+     "lng": 139.736748,
+     "prefecture": "東京都",
+     "city": "千代田区",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 1420765102,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-207553120",
+   "name": "テンプル大学",
+   "name_en": "Temple University, Japan Campus",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-207553120-c1",
+     "name": "ジャパンキャンパス",
+     "name_ja": "テンプル大学ジャパンキャンパス",
+     "lat": 35.6425331,
+     "lng": 139.6739327,
+     "prefecture": "東京都",
+     "city": "世田谷区",
+     "website": "https://www.tuj.ac.jp/",
+     "wikidata": "Q7698685",
+     "osm_type": "way",
+     "osm_id": 207553120,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-207553120-c2",
+     "name": "日本キャンパス",
+     "name_ja": "テンプル大学 日本キャンパス",
+     "lat": 35.6464799,
+     "lng": 139.7403705,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 820360457,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1044128868",
+   "name": "デジタルハリウッド大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1044128868-c1",
+     "name": "駿河台キャンパス",
+     "name_ja": "デジタルハリウッド大学 駿河台キャンパス",
+     "lat": 35.6985926,
+     "lng": 139.7667323,
+     "prefecture": "東京都",
+     "city": "千代田区",
+     "website": "https://www.dhw.ac.jp/",
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 1044128868,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420765277",
+   "name": "ビジネス・ブレークスルー大学院大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420765277-c1",
+     "name": "メインキャンパス",
+     "name_ja": "ビジネス・ブレークスルー大学院大学",
+     "lat": 35.687736,
+     "lng": 139.734937,
+     "prefecture": "東京都",
+     "city": "千代田区",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 1420765277,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-531244922",
+   "name": "フェリシアこども短期大学",
+   "name_en": "Felicia College of Childhood Education",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-way-531244922-c1",
+     "name": "メインキャンパス",
+     "name_ja": "フェリシアこども短期大学",
+     "lat": 35.571299,
+     "lng": 139.4948581,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7850283",
+     "osm_type": "way",
+     "osm_id": 531244922,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-351214544",
+   "name": "フェリス女学院大学",
+   "name_en": "Ferris University",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-351214544-c1",
+     "name": "メインキャンパス",
+     "name_ja": "フェリス女学院大学",
+     "lat": 35.4375116,
+     "lng": 139.5254247,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 208051305,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-351214544-c2",
+     "name": "メインキャンパス",
+     "name_ja": "フェリス女学院大学",
+     "lat": 35.4361807,
+     "lng": 139.6479202,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.ferris.ac.jp/",
+     "wikidata": "Q5445386",
+     "osm_type": "way",
+     "osm_id": 351214544,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1191857910",
+   "name": "ヤマザキ動物看護大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1191857910-c1",
+     "name": "メインキャンパス",
+     "name_ja": "ヤマザキ動物看護大学",
+     "lat": 35.6106247,
+     "lng": 139.374708,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q8048008",
+     "osm_type": "way",
+     "osm_id": 1191857910,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-51554474",
+   "name": "ルーテル学院大学",
+   "name_en": "Japan Lutheran College",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-51554474-c1",
+     "name": "メインキャンパス",
+     "name_ja": "ルーテル学院大学",
+     "lat": 35.6882048,
+     "lng": 139.5354683,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q3461604",
+     "osm_type": "way",
+     "osm_id": 51554474,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-8837903",
+   "name": "一橋大学",
+   "name_en": "Hitotsubashi University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-8837903-c1",
+     "name": "メインキャンパス",
+     "name_ja": "一橋大学",
+     "lat": 35.693699,
+     "lng": 139.4455006,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q204626",
+     "osm_type": "relation",
+     "osm_id": 8837903,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-8837903-c2",
+     "name": "千代田キャンパス",
+     "name_ja": "一橋大学千代田キャンパス",
+     "lat": 35.6926247,
+     "lng": 139.7580149,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 3730625105,
+     "amenity": "college"
+    },
+    {
+     "campusId": "osm-relation-8837903-c3",
+     "name": "小平国際キャンパス",
+     "name_ja": "一橋大学 小平国際キャンパス",
+     "lat": 35.7196379,
+     "lng": 139.4744297,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 60661170,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-179562477",
+   "name": "上智大学",
+   "name_en": "Sophia University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-179562477-c1",
+     "name": "メインキャンパス",
+     "name_ja": "上智大学",
+     "lat": 35.6837186,
+     "lng": 139.7325948,
+     "prefecture": "東京都",
+     "city": "千代田区",
+     "website": "https://www.sophia.ac.jp",
+     "wikidata": "Q1153094",
+     "osm_type": "way",
+     "osm_id": 179562477,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-179562477-c2",
+     "name": "メインキャンパス",
+     "name_ja": "上智大学",
+     "lat": 35.7209035,
+     "lng": 139.6948635,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 653691235,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-179562477-c3",
+     "name": "市谷キャンパス",
+     "name_ja": "上智大学市谷キャンパス",
+     "lat": 35.6889593,
+     "lng": 139.7364955,
+     "prefecture": "東京都",
+     "city": "千代田区",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 179564710,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-13107974576",
+   "name": "上海大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-13107974576-c1",
+     "name": "メインキャンパス",
+     "name_ja": "上海大学",
+     "lat": 35.6982728,
+     "lng": 139.7015154,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.u-shanghai.jp/",
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 13107974576,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-637807882",
+   "name": "中央大学",
+   "name_en": "Chuo University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-637807882-c1",
+     "name": "メインキャンパス",
+     "name_ja": "中央大学",
+     "lat": 35.7084294,
+     "lng": 139.7488442,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1091287",
+     "osm_type": "way",
+     "osm_id": 373596916,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-637807882-c2",
+     "name": "メインキャンパス",
+     "name_ja": "中央大学",
+     "lat": 35.6404421,
+     "lng": 139.40329,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.chuo-u.ac.jp",
+     "wikidata": "Q1091287",
+     "osm_type": "way",
+     "osm_id": 637807882,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-637807882-c3",
+     "name": "茗荷谷キャンパス",
+     "name_ja": "中央大学 茗荷谷キャンパス",
+     "lat": 35.7178178,
+     "lng": 139.7355984,
+     "prefecture": "東京都",
+     "city": "文京区",
+     "website": "https://www.chuo-u.ac.jp/",
+     "wikidata": "Q1091287",
+     "osm_type": "way",
+     "osm_id": 460469549,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-140116507",
+   "name": "事業構想大学院大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-140116507-c1",
+     "name": "メインキャンパス",
+     "name_ja": "事業構想大学院大学",
+     "lat": 35.665379,
+     "lng": 139.7136034,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q11371195",
+     "osm_type": "way",
+     "osm_id": 140116507,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-206347744",
+   "name": "亜細亜大学",
+   "name_en": "Asia University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-206347744-c1",
+     "name": "メインキャンパス",
+     "name_ja": "亜細亜大学",
+     "lat": 35.7058682,
+     "lng": 139.5350888,
+     "prefecture": "東京都",
+     "city": "武蔵野市",
+     "website": "https://www.asia-u.ac.jp/",
+     "wikidata": "Q4402470",
+     "osm_type": "way",
+     "osm_id": 206347744,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-206347744-c2",
+     "name": "日の出キャンパス",
+     "name_ja": "亜細亜大学 日の出キャンパス",
+     "lat": 35.7348305,
+     "lng": 139.269127,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 838234562,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-384533635",
+   "name": "八洲学園大学",
+   "name_en": "Yashima Gakuen University",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-384533635-c1",
+     "name": "メインキャンパス",
+     "name_ja": "八洲学園大学",
+     "lat": 35.4590805,
+     "lng": 139.6227786,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.yashima.ac.jp/univ/",
+     "wikidata": "Q8049730",
+     "osm_type": "way",
+     "osm_id": 384533635,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-369251093",
+   "name": "共立女子大学",
+   "name_en": "Kyoritsu Women's University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-369251093-c1",
+     "name": "メインキャンパス",
+     "name_ja": "共立女子大学",
+     "lat": 35.6933428,
+     "lng": 139.7574042,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q6452072",
+     "osm_type": "way",
+     "osm_id": 369251093,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-372670125",
+   "name": "共立女子短期大学",
+   "name_en": "Kyoritsu Women's Junior College",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-way-372670125-c1",
+     "name": "メインキャンパス",
+     "name_ja": "共立女子短期大学",
+     "lat": 35.6944762,
+     "lng": 139.7549259,
+     "prefecture": "東京都",
+     "city": "千代田区",
+     "website": null,
+     "wikidata": "Q6452071",
+     "osm_type": "way",
+     "osm_id": 372670125,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-834242695",
+   "name": "創価大学・創価女子短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-way-834242695-c1",
+     "name": "メインキャンパス",
+     "name_ja": "創価大学・創価女子短期大学",
+     "lat": 35.6908548,
+     "lng": 139.3259842,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 834242695,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-274308442",
+   "name": "創価女子短期大学",
+   "name_en": "Soka Women's College",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-274308442-c1",
+     "name": "メインキャンパス",
+     "name_ja": "創価女子短期大学",
+     "lat": 35.6874127,
+     "lng": 139.3289044,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 274308442,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-18717515",
+   "name": "北里大学",
+   "name_en": "Kitasato University, Sagamihara Campus",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-18717515-c1",
+     "name": "相模原キャンパス",
+     "name_ja": "北里大学 相模原キャンパス",
+     "lat": 35.5396689,
+     "lng": 139.3945576,
+     "prefecture": "神奈川県",
+     "city": "相模原市",
+     "website": "https://www.kitasato-u.ac.jp/",
+     "wikidata": "Q4389652",
+     "osm_type": "relation",
+     "osm_id": 18717515,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-123698178",
+   "name": "北里研究所・北里大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-123698178-c1",
+     "name": "メインキャンパス",
+     "name_ja": "北里研究所・北里大学",
+     "lat": 35.6453015,
+     "lng": 139.7257639,
+     "prefecture": "東京都",
+     "city": "港区",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 123698178,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1464086294",
+   "name": "千葉大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1464086294-c1",
+     "name": "墨田サテライトキャンパス",
+     "name_ja": "千葉大学 墨田サテライトキャンパス",
+     "lat": 35.7105186,
+     "lng": 139.8237274,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 1464086294,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-61294079",
+   "name": "和光大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-61294079-c1",
+     "name": "メインキャンパス",
+     "name_ja": "和光大学",
+     "lat": 35.5744264,
+     "lng": 139.4731958,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q6129517",
+     "osm_type": "way",
+     "osm_id": 61294079,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420815744",
+   "name": "和泉短期大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420815744-c1",
+     "name": "メインキャンパス",
+     "name_ja": "和泉短期大学",
+     "lat": 35.551855,
+     "lng": 139.38997,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": null,
+     "wikidata": "Q6102296",
+     "osm_type": "node",
+     "osm_id": 1420815744,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-55585706",
+   "name": "嘉悦大学",
+   "name_en": "Kaetsu University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-55585706-c1",
+     "name": "メインキャンパス",
+     "name_ja": "嘉悦大学",
+     "lat": 35.7207283,
+     "lng": 139.5158108,
+     "prefecture": "東京都",
+     "city": "小平市",
+     "website": "https://www.kaetsu.ac.jp/",
+     "wikidata": "Q11419401",
+     "osm_type": "way",
+     "osm_id": 55585706,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420771427",
+   "name": "嘉悦大学短期大学部",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420771427-c1",
+     "name": "メインキャンパス",
+     "name_ja": "嘉悦大学短期大学部",
+     "lat": 35.720664,
+     "lng": 139.515142,
+     "prefecture": "東京都",
+     "city": "小平市",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 1420771427,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-90993451",
+   "name": "国士舘大学",
+   "name_en": "Kokushikan University Setagaya Campus",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-90993451-c1",
+     "name": "世田谷キャンパス",
+     "name_ja": "国士舘大学 世田谷キャンパス",
+     "lat": 35.6478735,
+     "lng": 139.6535526,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 90993451,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-90993451-c2",
+     "name": "多摩キャンパス",
+     "name_ja": "国士舘大学 多摩キャンパス",
+     "lat": 35.6106082,
+     "lng": 139.448869,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 936971637,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-90993451-c3",
+     "name": "多摩南野キャンパス",
+     "name_ja": "国士舘大学 多摩南野キャンパス",
+     "lat": 35.6095178,
+     "lng": 139.4354866,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 1241632243,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-90993451-c4",
+     "name": "梅ヶ丘キャンパス",
+     "name_ja": "国士舘大学 梅ヶ丘キャンパス",
+     "lat": 35.649386,
+     "lng": 139.652194,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 50806200,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-90993451-c5",
+     "name": "町田キャンパス",
+     "name_ja": "国士舘大学 町田キャンパス",
+     "lat": 35.5946607,
+     "lng": 139.4656843,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 93066418,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-119137845",
+   "name": "国立音楽大学",
+   "name_en": "Kunitachi College of Music",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-119137845-c1",
+     "name": "メインキャンパス",
+     "name_ja": "国立音楽大学",
+     "lat": 35.732209,
+     "lng": 139.4119924,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q846116",
+     "osm_type": "way",
+     "osm_id": 119137845,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-96368987",
+   "name": "国連大学",
+   "name_en": "United Nations University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-96368987-c1",
+     "name": "メインキャンパス",
+     "name_ja": "国連大学",
+     "lat": 35.6625359,
+     "lng": 139.7081651,
+     "prefecture": "東京都",
+     "city": "渋谷区",
+     "website": "https://unu.edu/",
+     "wikidata": "Q492442",
+     "osm_type": "way",
+     "osm_id": 96368987,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-370278807",
+   "name": "国際仏教学大学院大学",
+   "name_en": "International College for Postgraduate Buddhist Studies",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-370278807-c1",
+     "name": "メインキャンパス",
+     "name_ja": "国際仏教学大学院大学",
+     "lat": 35.7115136,
+     "lng": 139.7410265,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 370278807,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-167050301",
+   "name": "国際医療福祉大学",
+   "name_en": "International University of Health and Welfare - Tokyo Akasaka Campus",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-167050301-c1",
+     "name": "小田原キャンパス",
+     "name_ja": "国際医療福祉大学 小田原キャンパス",
+     "lat": 35.254339,
+     "lng": 139.1536738,
+     "prefecture": "神奈川県",
+     "city": "小田原市",
+     "website": "https://odawara.iuhw.ac.jp/",
+     "wikidata": "Q11422387",
+     "osm_type": "way",
+     "osm_id": 167050301,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-167050301-c2",
+     "name": "東京赤坂キャンパス",
+     "name_ja": "国際医療福祉大学東京赤坂キャンパス",
+     "lat": 35.6762919,
+     "lng": 139.734402,
+     "prefecture": "東京都",
+     "city": "港区",
+     "website": "https://akasaka.iuhw.ac.jp/index.html",
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 6265895285,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-51552500",
+   "name": "国際基督教大学",
+   "name_en": "International Christian University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-51552500-c1",
+     "name": "メインキャンパス",
+     "name_ja": "国際基督教大学",
+     "lat": 35.6863765,
+     "lng": 139.5287847,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1141728",
+     "osm_type": "way",
+     "osm_id": 51552500,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420771745",
+   "name": "国際短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420771745-c1",
+     "name": "メインキャンパス",
+     "name_ja": "国際短期大学",
+     "lat": 35.725313,
+     "lng": 139.662829,
+     "prefecture": "東京都",
+     "city": "中野区",
+     "website": null,
+     "wikidata": "Q6426902",
+     "osm_type": "node",
+     "osm_id": 1420771745,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-661384511",
+   "name": "國學院大學",
+   "name_en": "Kokugakuin University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-661384511-c1",
+     "name": "メインキャンパス",
+     "name_ja": "國學院大學",
+     "lat": 35.655555,
+     "lng": 139.7118704,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q495330",
+     "osm_type": "way",
+     "osm_id": 661384511,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-661384511-c2",
+     "name": "たまプラーザキャンパス",
+     "name_ja": "國學院大學 たまプラーザキャンパス",
+     "lat": 35.5734085,
+     "lng": 139.5619483,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.kokugakuin.ac.jp/",
+     "wikidata": "Q495330",
+     "osm_type": "relation",
+     "osm_id": 17713710,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-279276777",
+   "name": "多摩大学",
+   "name_en": "Tama University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-279276777-c1",
+     "name": "メインキャンパス",
+     "name_ja": "多摩大学",
+     "lat": 35.6302571,
+     "lng": 139.4637953,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7680514",
+     "osm_type": "way",
+     "osm_id": 279276777,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-279276777-c2",
+     "name": "メインキャンパス",
+     "name_ja": "多摩大学",
+     "lat": 35.3868038,
+     "lng": 139.4617563,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7680514",
+     "osm_type": "way",
+     "osm_id": 109831336,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-49320633",
+   "name": "多摩美術大学",
+   "name_en": "Tama Art University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-49320633-c1",
+     "name": "メインキャンパス",
+     "name_ja": "多摩美術大学",
+     "lat": 35.6111974,
+     "lng": 139.348922,
+     "prefecture": "東京都",
+     "city": "八王子市",
+     "website": null,
+     "wikidata": "Q1141980",
+     "osm_type": "way",
+     "osm_id": 49320633,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-49320633-c2",
+     "name": "メインキャンパス",
+     "name_ja": "多摩美術大学",
+     "lat": 35.6140258,
+     "lng": 139.6362883,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1141980",
+     "osm_type": "way",
+     "osm_id": 158985593,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420772935",
+   "name": "大原大学院大学",
+   "name_en": "OHARA Graduate School of Accounting",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420772935-c1",
+     "name": "メインキャンパス",
+     "name_ja": "大原大学院大学",
+     "lat": 35.698694,
+     "lng": 139.755608,
+     "prefecture": "東京都",
+     "city": "千代田区",
+     "website": null,
+     "wikidata": "Q11433136",
+     "osm_type": "node",
+     "osm_id": 1420772935,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-179649117",
+   "name": "大妻女子大学",
+   "name_en": "Otsuma Women's University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-179649117-c1",
+     "name": "メインキャンパス",
+     "name_ja": "大妻女子大学",
+     "lat": 35.690936,
+     "lng": 139.7428446,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7109087",
+     "osm_type": "way",
+     "osm_id": 179649117,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-179649117-c2",
+     "name": "多摩キャンパス",
+     "name_ja": "大妻女子大学 多摩キャンパス",
+     "lat": 35.612684,
+     "lng": 139.4051463,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 14104649343,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420773135",
+   "name": "大妻女子大学短期大学部",
+   "name_en": "Otsuma women's University Junior College Division",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420773135-c1",
+     "name": "メインキャンパス",
+     "name_ja": "大妻女子大学短期大学部",
+     "lat": 35.690986,
+     "lng": 139.742629,
+     "prefecture": "東京都",
+     "city": "千代田区",
+     "website": null,
+     "wikidata": "Q7109084",
+     "osm_type": "node",
+     "osm_id": 1420773135,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-178582349",
+   "name": "大東文化大学",
+   "name_en": "Daito Bunka University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-178582349-c1",
+     "name": "メインキャンパス",
+     "name_ja": "大東文化大学",
+     "lat": 35.7820839,
+     "lng": 139.667933,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q860574",
+     "osm_type": "way",
+     "osm_id": 178582349,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-566257384",
+   "name": "大正大学",
+   "name_en": "Taisho University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-566257384-c1",
+     "name": "メインキャンパス",
+     "name_ja": "大正大学",
+     "lat": 35.7424374,
+     "lng": 139.7277806,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q912375",
+     "osm_type": "way",
+     "osm_id": 566257384,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-566098106",
+   "name": "女子栄養大学",
+   "name_en": "Kagawa Nutrition University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-566098106-c1",
+     "name": "駒込キャンパス",
+     "name_ja": "女子栄養大学 駒込キャンパス",
+     "lat": 35.7390405,
+     "lng": 139.7454045,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 566098106,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-254291062",
+   "name": "女子美術大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-254291062-c1",
+     "name": "メインキャンパス",
+     "name_ja": "女子美術大学",
+     "lat": 35.6941263,
+     "lng": 139.6624155,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 77043867,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-254291062-c2",
+     "name": "相模原キャンパス",
+     "name_ja": "女子美術大学 相模原キャンパス",
+     "lat": 35.5286735,
+     "lng": 139.389117,
+     "prefecture": "神奈川県",
+     "city": "相模原市",
+     "website": "https://www.joshibi.ac.jp/",
+     "wikidata": "Q846126",
+     "osm_type": "way",
+     "osm_id": 254291062,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420774791",
+   "name": "女子美術大学短期大学部",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420774791-c1",
+     "name": "メインキャンパス",
+     "name_ja": "女子美術大学短期大学部",
+     "lat": 35.6938706,
+     "lng": 139.6622326,
+     "prefecture": "東京都",
+     "city": "杉並区",
+     "website": null,
+     "wikidata": "Q6289566",
+     "osm_type": "node",
+     "osm_id": 1420774791,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-97367390",
+   "name": "学習院大学",
+   "name_en": "Gakushuin Schools",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-97367390-c1",
+     "name": "メインキャンパス",
+     "name_ja": "学習院大学",
+     "lat": 35.7188479,
+     "lng": 139.7096253,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1372362",
+     "osm_type": "way",
+     "osm_id": 97367390,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-39655714",
+   "name": "学習院女子大学",
+   "name_en": "Gakushuin Women's College",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-39655714-c1",
+     "name": "メインキャンパス",
+     "name_ja": "学習院女子大学",
+     "lat": 35.7069552,
+     "lng": 139.7122512,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "http://www2.gwc.gakushuin.ac.jp/",
+     "wikidata": "Q1064270",
+     "osm_type": "way",
+     "osm_id": 39655714,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1194678054",
+   "name": "実践女子大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1194678054-c1",
+     "name": "メインキャンパス",
+     "name_ja": "実践女子大学",
+     "lat": 35.6715797,
+     "lng": 139.3897377,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q6203214",
+     "osm_type": "way",
+     "osm_id": 1194678054,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-16077846",
+   "name": "専修大学",
+   "name_en": "Senshu University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-16077846-c1",
+     "name": "メインキャンパス",
+     "name_ja": "専修大学",
+     "lat": 35.696924,
+     "lng": 139.7541467,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.senshu-u.ac.jp/",
+     "wikidata": "Q1062568",
+     "osm_type": "relation",
+     "osm_id": 16077846,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-16077846-c2",
+     "name": "生田キャンパス",
+     "name_ja": "専修大学 生田キャンパス",
+     "lat": 35.609984,
+     "lng": 139.553677,
+     "prefecture": "神奈川県",
+     "city": "川崎市",
+     "website": "https://www.senshu-u.ac.jp/",
+     "wikidata": "Q1062568",
+     "osm_type": "way",
+     "osm_id": 98892796,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-336830390",
+   "name": "小田原短期大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-way-336830390-c1",
+     "name": "メインキャンパス",
+     "name_ja": "小田原短期大学",
+     "lat": 35.2493387,
+     "lng": 139.149905,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7077284",
+     "osm_type": "way",
+     "osm_id": 336830390,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-677702686",
+   "name": "山野美容芸術短期大学",
+   "name_en": "amano College of Aesthetics",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-way-677702686-c1",
+     "name": "メインキャンパス",
+     "name_ja": "山野美容芸術短期大学",
+     "lat": 35.6211804,
+     "lng": 139.3423421,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q8047900",
+     "osm_type": "way",
+     "osm_id": 677702686,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-478375201",
+   "name": "川崎市立看護大学",
+   "name_en": "Kawasaki City College of Nursing",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-478375201-c1",
+     "name": "メインキャンパス",
+     "name_ja": "川崎市立看護大学",
+     "lat": 35.5361726,
+     "lng": 139.669906,
+     "prefecture": "神奈川県",
+     "city": "川崎市",
+     "website": "https://www.kawasaki-cn.ac.jp/",
+     "wikidata": "Q6379744",
+     "osm_type": "way",
+     "osm_id": 478375201,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-67113647",
+   "name": "工学院大学",
+   "name_en": "Kogakuin University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-67113647-c1",
+     "name": "メインキャンパス",
+     "name_ja": "工学院大学",
+     "lat": 35.6904689,
+     "lng": 139.6956369,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.kogakuin.ac.jp/",
+     "wikidata": "Q509250",
+     "osm_type": "way",
+     "osm_id": 67113647,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-67113647-c2",
+     "name": "八王子キャンパス",
+     "name_ja": "工学院大学 八王子キャンパス",
+     "lat": 35.6850173,
+     "lng": 139.3187547,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 834253736,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-67113647-c3",
+     "name": "犬目キャンパス",
+     "name_ja": "工学院大学 犬目キャンパス",
+     "lat": 35.6826506,
+     "lng": 139.3137598,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 382771749,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-371475305",
+   "name": "帝京大学",
+   "name_en": "Teikyo University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-371475305-c1",
+     "name": "メインキャンパス",
+     "name_ja": "帝京大学",
+     "lat": 35.6426888,
+     "lng": 139.4209788,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.teikyo-u.ac.jp",
+     "wikidata": "Q1287141",
+     "osm_type": "way",
+     "osm_id": 371475305,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-371475305-c2",
+     "name": "霞ヶ関キャンパス",
+     "name_ja": "帝京大学 霞ヶ関キャンパス",
+     "lat": 35.6798027,
+     "lng": 139.7416328,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 6060351985,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420779711",
+   "name": "帝京大学短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420779711-c1",
+     "name": "メインキャンパス",
+     "name_ja": "帝京大学短期大学",
+     "lat": 35.643576,
+     "lng": 139.419849,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 1420779711,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-544872818",
+   "name": "帝京平成大学",
+   "name_en": "Teikyo Heisei University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-544872818-c1",
+     "name": "メインキャンパス",
+     "name_ja": "帝京平成大学",
+     "lat": 35.7329408,
+     "lng": 139.7192599,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.thu.ac.jp",
+     "wikidata": "Q4614539",
+     "osm_type": "way",
+     "osm_id": 544872818,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-544872818-c2",
+     "name": "中野キャンパス",
+     "name_ja": "帝京平成大学 中野キャンパス",
+     "lat": 35.7077264,
+     "lng": 139.6591572,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 1089586554,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-45179145",
+   "name": "帝京短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-way-45179145-c1",
+     "name": "メインキャンパス",
+     "name_ja": "帝京短期大学",
+     "lat": 35.6812977,
+     "lng": 139.6779727,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7695035",
+     "osm_type": "way",
+     "osm_id": 45179145,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-710288343",
+   "name": "帝京科学大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-710288343-c1",
+     "name": "千住キャンパス",
+     "name_ja": "帝京科学大学千住キャンパス",
+     "lat": 35.7485999,
+     "lng": 139.7937041,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 710288343,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-282626963",
+   "name": "恵泉女学園大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-282626963-c1",
+     "name": "メインキャンパス",
+     "name_ja": "恵泉女学園大学",
+     "lat": 35.6082004,
+     "lng": 139.4365694,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q6383857",
+     "osm_type": "way",
+     "osm_id": 282626963,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-159929351",
+   "name": "情報セキュリティ大学院大学",
+   "name_en": "Institute of Information Security",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-159929351-c1",
+     "name": "メインキャンパス",
+     "name_ja": "情報セキュリティ大学院大学",
+     "lat": 35.4680345,
+     "lng": 139.6233311,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": null,
+     "wikidata": "Q6040438",
+     "osm_type": "way",
+     "osm_id": 159929351,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1464086288",
+   "name": "情報経営イノベーション専門職大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1464086288-c1",
+     "name": "メインキャンパス",
+     "name_ja": "情報経営イノベーション専門職大学",
+     "lat": 35.711289,
+     "lng": 139.8231167,
+     "prefecture": "東京都",
+     "city": "墨田区",
+     "website": "https://www.i-u.ac.jp/",
+     "wikidata": "Q86743748",
+     "osm_type": "way",
+     "osm_id": 1464086288,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-603933521",
+   "name": "愛国学園短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-way-603933521-c1",
+     "name": "メインキャンパス",
+     "name_ja": "愛国学園短期大学",
+     "lat": 35.7398289,
+     "lng": 139.8811616,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q4696978",
+     "osm_type": "way",
+     "osm_id": 603933521,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-57025700",
+   "name": "慶應義塾大学",
+   "name_en": "Keio University - Mita Campus",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-57025700-c1",
+     "name": "メインキャンパス",
+     "name_ja": "慶應義塾大学",
+     "lat": 35.5537107,
+     "lng": 139.6413385,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 250064690,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-57025700-c2",
+     "name": "三田キャンパス",
+     "name_ja": "慶應義塾大学 - 三田キャンパス",
+     "lat": 35.6491608,
+     "lng": 139.7429386,
+     "prefecture": "東京都",
+     "city": "港区",
+     "website": "https://www.keio.ac.jp/ja/about/campus/mita.html",
+     "wikidata": "Q815432",
+     "osm_type": "way",
+     "osm_id": 57025700,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-57025700-c3",
+     "name": "信濃町キャンパス",
+     "name_ja": "慶應義塾大学 信濃町キャンパス",
+     "lat": 35.6821048,
+     "lng": 139.7175069,
+     "prefecture": "東京都",
+     "city": "新宿区",
+     "website": "https://www.keio.ac.jp/ja/",
+     "wikidata": "Q815432",
+     "osm_type": "relation",
+     "osm_id": 19290585,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-57025700-c4",
+     "name": "日吉キャンパス",
+     "name_ja": "慶應義塾大学 日吉キャンパス",
+     "lat": 35.5520655,
+     "lng": 139.6509919,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 115244541,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-57025700-c5",
+     "name": "湘南藤沢キャンパス",
+     "name_ja": "慶應義塾大学 湘南藤沢キャンパス",
+     "lat": 35.3892444,
+     "lng": 139.428453,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": "https://www.sfc.keio.ac.jp/",
+     "wikidata": "Q6383789",
+     "osm_type": "relation",
+     "osm_id": 11247934,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-57025700-c6",
+     "name": "矢上キャンパス",
+     "name_ja": "慶應義塾大学 矢上キャンパス",
+     "lat": 35.5553462,
+     "lng": 139.6548958,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 115244646,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-49190263",
+   "name": "成城大学",
+   "name_en": "Seijo University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-49190263-c1",
+     "name": "メインキャンパス",
+     "name_ja": "成城大学",
+     "lat": 35.6419154,
+     "lng": 139.6010387,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q587503",
+     "osm_type": "way",
+     "osm_id": 49190263,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1726380767",
+   "name": "成蹊大学",
+   "name_en": "Seikei University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-1726380767-c1",
+     "name": "メインキャンパス",
+     "name_ja": "成蹊大学",
+     "lat": 35.7118165,
+     "lng": 139.5730897,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q369333",
+     "osm_type": "node",
+     "osm_id": 1726380767,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-87510477",
+   "name": "戸板女子短期大学",
+   "name_en": "Toita Women's College",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-way-87510477-c1",
+     "name": "メインキャンパス",
+     "name_ja": "戸板女子短期大学",
+     "lat": 35.6510534,
+     "lng": 139.7496771,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q11496411",
+     "osm_type": "way",
+     "osm_id": 87510477,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-620838189",
+   "name": "拓殖大学",
+   "name_en": "Takushoku University - Hachiōji Campus",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-620838189-c1",
+     "name": "八王子国際キャンパス",
+     "name_ja": "拓殖大学 八王子国際キャンパス",
+     "lat": 35.6278949,
+     "lng": 139.2811167,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q534845",
+     "osm_type": "way",
+     "osm_id": 674834827,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-620838189-c2",
+     "name": "文京キャンパス",
+     "name_ja": "拓殖大学 文京キャンパス",
+     "lat": 35.7152934,
+     "lng": 139.7363193,
+     "prefecture": "東京都",
+     "city": "文京区",
+     "website": "https://www.takushoku-u.ac.jp/",
+     "wikidata": "Q534845",
+     "osm_type": "way",
+     "osm_id": 620838189,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-103425085",
+   "name": "政策研究大学院大学",
+   "name_en": "National Graduate Institute for Policy Studies",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-103425085-c1",
+     "name": "メインキャンパス",
+     "name_ja": "政策研究大学院大学",
+     "lat": 35.6638035,
+     "lng": 139.727131,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q2983850",
+     "osm_type": "way",
+     "osm_id": 103425085,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420780733",
+   "name": "文化ファッション大学院大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420780733-c1",
+     "name": "メインキャンパス",
+     "name_ja": "文化ファッション大学院大学",
+     "lat": 35.685541,
+     "lng": 139.694994,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 1420780733,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-575505286",
+   "name": "文化学園大学",
+   "name_en": "Bunka Gakuen University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-575505286-c1",
+     "name": "メインキャンパス",
+     "name_ja": "文化学園大学",
+     "lat": 35.6857074,
+     "lng": 139.6945198,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q4997733",
+     "osm_type": "way",
+     "osm_id": 575505286,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-441553510",
+   "name": "文教大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-441553510-c1",
+     "name": "東京あだちキャンパス",
+     "name_ja": "文教大学（東京あだちキャンパス）",
+     "lat": 35.807636,
+     "lng": 139.8051934,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 693525799,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-441553510-c2",
+     "name": "湘南キャンパス",
+     "name_ja": "文教大学 湘南キャンパス",
+     "lat": 35.3701029,
+     "lng": 139.4159332,
+     "prefecture": "神奈川県",
+     "city": "茅ヶ崎市",
+     "website": "https://open.shonan.bunkyo.ac.jp/",
+     "wikidata": "Q4997802",
+     "osm_type": "way",
+     "osm_id": 441553510,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-170407755",
+   "name": "日本体育大学",
+   "name_en": "Nippon Sport Science University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-170407755-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本体育大学",
+     "lat": 35.6218566,
+     "lng": 139.6498687,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q11507234",
+     "osm_type": "way",
+     "osm_id": 170407755,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-170407755-c2",
+     "name": "メインキャンパス",
+     "name_ja": "日本体育大学",
+     "lat": 35.6257182,
+     "lng": 139.6404839,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 6798338424,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-170407755-c3",
+     "name": "横浜・健志台キャンパス",
+     "name_ja": "日本体育大学 横浜･健志台キャンパス",
+     "lat": 35.5613524,
+     "lng": 139.4979301,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "http://www.nittai.ac.jp/",
+     "wikidata": "Q11507234",
+     "osm_type": "way",
+     "osm_id": 147429113,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-13057547880",
+   "name": "日本医科大学",
+   "name_en": "Nippon Medical School",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-13057547880-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本医科大学",
+     "lat": 35.7017907,
+     "lng": 139.5473833,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.nms.ac.jp/college/",
+     "wikidata": "Q615301",
+     "osm_type": "node",
+     "osm_id": 13057547880,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-4848027",
+   "name": "日本大学",
+   "name_en": "Nihon University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-4848027-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本大学",
+     "lat": 35.6975541,
+     "lng": 139.7629963,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "relation",
+     "osm_id": 4848027,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-4848027-c2",
+     "name": "メインキャンパス",
+     "name_ja": "日本大学",
+     "lat": 35.6629904,
+     "lng": 139.629618,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 76050945,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-4848027-c3",
+     "name": "三軒茶屋キャンパス",
+     "name_ja": "日本大学(三軒茶屋キャンパス)",
+     "lat": 35.6374944,
+     "lng": 139.6747932,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 417438210,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-13942424",
+   "name": "日本女子体育大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-13942424-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本女子体育大学",
+     "lat": 35.6764441,
+     "lng": 139.5892133,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q4614684",
+     "osm_type": "relation",
+     "osm_id": 13942424,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-620838246",
+   "name": "日本女子大学",
+   "name_en": "Japan Women's University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-620838246-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本女子大学",
+     "lat": 35.7169382,
+     "lng": 139.7205454,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1143226",
+     "osm_type": "way",
+     "osm_id": 620838246,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-3342922550",
+   "name": "日本工業大学",
+   "name_en": "Nippon Institute of Technology",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-3342922550-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本工業大学",
+     "lat": 35.6957405,
+     "lng": 139.7566685,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 3342922550,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420781064",
+   "name": "日本教育大学院大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420781064-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本教育大学院大学",
+     "lat": 35.685795,
+     "lng": 139.735143,
+     "prefecture": "東京都",
+     "city": "千代田区",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 1420781064,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-804897174",
+   "name": "日本文化大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-804897174-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本文化大学",
+     "lat": 35.6343097,
+     "lng": 139.3417492,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7034279",
+     "osm_type": "way",
+     "osm_id": 804897174,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-85826039",
+   "name": "日本映画大学",
+   "name_en": "Japan Institute of the Moving Image",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-85826039-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本映画大学",
+     "lat": 35.5914037,
+     "lng": 139.5126098,
+     "prefecture": "神奈川県",
+     "city": "川崎市",
+     "website": "https://www.eiga.ac.jp/",
+     "wikidata": "Q2165900",
+     "osm_type": "way",
+     "osm_id": 85826039,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-990019188",
+   "name": "日本歯科大学東京短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-990019188-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本歯科大学東京短期大学",
+     "lat": 35.6995517,
+     "lng": 139.7446896,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7754229",
+     "osm_type": "node",
+     "osm_id": 990019188,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-13057547881",
+   "name": "日本獣医生命科学大学",
+   "name_en": "Nippon Veterinary and Life Science University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-13057547881-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本獣医生命科学大学",
+     "lat": 35.7010778,
+     "lng": 139.5469013,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.nvlu.ac.jp/",
+     "wikidata": "Q7039680",
+     "osm_type": "node",
+     "osm_id": 13057547881,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1341747190",
+   "name": "日本社会事業大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1341747190-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本社会事業大学",
+     "lat": 35.7659564,
+     "lng": 139.5054421,
+     "prefecture": "東京都",
+     "city": "清瀬市",
+     "website": null,
+     "wikidata": "Q5966559",
+     "osm_type": "way",
+     "osm_id": 1341747190,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-16136158",
+   "name": "日本経済大学",
+   "name_en": "Japan University of Economics",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-16136158-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本経済大学",
+     "lat": 35.6553884,
+     "lng": 139.7020268,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q6157884",
+     "osm_type": "relation",
+     "osm_id": 16136158,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-170407860",
+   "name": "日本薬科大学",
+   "name_en": "Nihon Pharmaceutical University Ochanomizu Campus",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-170407860-c1",
+     "name": "お茶の水キャンパス",
+     "name_ja": "日本薬科大学お茶の水キャンパス",
+     "lat": 35.7051813,
+     "lng": 139.7684254,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 170407860,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420781120",
+   "name": "日本赤十字看護大学",
+   "name_en": "Japanese Red Cross College of Nursing",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420781120-c1",
+     "name": "メインキャンパス",
+     "name_ja": "日本赤十字看護大学",
+     "lat": 35.653573,
+     "lng": 139.71866,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q6158288",
+     "osm_type": "node",
+     "osm_id": 1420781120,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1550248738",
+   "name": "早稲田大学",
+   "name_en": "Waseda University Toyama Campus",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1550248738-c1",
+     "name": "戸山キャンパス",
+     "name_ja": "早稲田大学戸山キャンパス",
+     "lat": 35.7054006,
+     "lng": 139.7176018,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.waseda.jp/top/access/toyama-campus",
+     "wikidata": "Q11511497",
+     "osm_type": "way",
+     "osm_id": 39655713,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-1550248738-c2",
+     "name": "早稲田キャンパス",
+     "name_ja": "早稲田大学　早稲田キャンパス",
+     "lat": 35.7093106,
+     "lng": 139.7217749,
+     "prefecture": "東京都",
+     "city": "新宿区",
+     "website": "https://www.waseda.jp/",
+     "wikidata": "Q274486",
+     "osm_type": "way",
+     "osm_id": 1550248738,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-1550248738-c3",
+     "name": "東伏見キャンパス",
+     "name_ja": "早稲田大学東伏見キャンパス",
+     "lat": 35.7261186,
+     "lng": 139.5633031,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 330515524,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-1550248738-c4",
+     "name": "西早稲田キャンパス",
+     "name_ja": "早稲田大学西早稲田キャンパス",
+     "lat": 35.7060256,
+     "lng": 139.7076404,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 571755079,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-49334398",
+   "name": "明星大学",
+   "name_en": "Meisei University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-49334398-c1",
+     "name": "メインキャンパス",
+     "name_ja": "明星大学",
+     "lat": 35.6444243,
+     "lng": 139.4082251,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q3551631",
+     "osm_type": "way",
+     "osm_id": 49334398,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-3608646",
+   "name": "明治大学",
+   "name_en": "Meiji University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-3608646-c1",
+     "name": "メインキャンパス",
+     "name_ja": "明治大学",
+     "lat": 35.6979605,
+     "lng": 139.7616977,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.meiji.ac.jp/",
+     "wikidata": "Q46492",
+     "osm_type": "relation",
+     "osm_id": 3608646,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-3608646-c2",
+     "name": "中野キャンパス",
+     "name_ja": "明治大学 中野キャンパス",
+     "lat": 35.7068839,
+     "lng": 139.6592037,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 1089586553,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-3608646-c3",
+     "name": "和泉キャンパス",
+     "name_ja": "明治大学 和泉キャンパス",
+     "lat": 35.6707186,
+     "lng": 139.648191,
+     "prefecture": "東京都",
+     "city": "杉並区",
+     "website": "https://www.meiji.ac.jp/koho/campus_guide/izumi/campus.html",
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 38097919,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-3608646-c4",
+     "name": "生田キャンパス",
+     "name_ja": "明治大学 生田キャンパス",
+     "lat": 35.6128499,
+     "lng": 139.548886,
+     "prefecture": "神奈川県",
+     "city": "川崎市",
+     "website": "https://www.meiji.ac.jp/",
+     "wikidata": "Q46492",
+     "osm_type": "way",
+     "osm_id": 43022882,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-398080433",
+   "name": "明治学院大学",
+   "name_en": "Meiji Gakuin University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-398080433-c1",
+     "name": "メインキャンパス",
+     "name_ja": "明治学院大学",
+     "lat": 35.637552,
+     "lng": 139.7307766,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1539129",
+     "osm_type": "way",
+     "osm_id": 398080433,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-398080433-c2",
+     "name": "横浜キャンパス",
+     "name_ja": "明治学院大学 横浜キャンパス",
+     "lat": 35.3880375,
+     "lng": 139.5457493,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.meijigakuin.ac.jp/",
+     "wikidata": "Q1539129",
+     "osm_type": "relation",
+     "osm_id": 18950093,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-379690421",
+   "name": "明治薬科大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-379690421-c1",
+     "name": "メインキャンパス",
+     "name_ja": "明治薬科大学",
+     "lat": 35.7813738,
+     "lng": 139.5056073,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q6810038",
+     "osm_type": "way",
+     "osm_id": 379690421,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420781384",
+   "name": "星美学園短期大学",
+   "name_en": "Seibi Gakuen College",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420781384-c1",
+     "name": "メインキャンパス",
+     "name_ja": "星美学園短期大学",
+     "lat": 35.784891,
+     "lng": 139.714683,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7446576",
+     "osm_type": "node",
+     "osm_id": 1420781384,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-161272572",
+   "name": "星薬科大学",
+   "name_en": "Hoshi University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-161272572-c1",
+     "name": "メインキャンパス",
+     "name_ja": "星薬科大学",
+     "lat": 35.619101,
+     "lng": 139.7113039,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q8192944",
+     "osm_type": "way",
+     "osm_id": 161272572,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420781386",
+   "name": "映画専門大学院大学",
+   "name_en": "Graduate School of Film Producing",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420781386-c1",
+     "name": "メインキャンパス",
+     "name_ja": "映画専門大学院大学",
+     "lat": 35.688569,
+     "lng": 139.682014,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 1420781386,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-136169375",
+   "name": "昭和医科大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-136169375-c1",
+     "name": "旗の台キャンパス",
+     "name_ja": "昭和医科大学 旗の台キャンパス",
+     "lat": 35.6093383,
+     "lng": 139.7024542,
+     "prefecture": "東京都",
+     "city": "品川区",
+     "website": null,
+     "wikidata": "Q7503109",
+     "osm_type": "relation",
+     "osm_id": 19014965,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-136169375-c2",
+     "name": "横浜キャンパス",
+     "name_ja": "昭和医科大学 横浜キャンパス",
+     "lat": 35.5216051,
+     "lng": 139.5063275,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.showa-u.ac.jp/",
+     "wikidata": "Q7503109",
+     "osm_type": "way",
+     "osm_id": 136169375,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-58672636",
+   "name": "昭和女子大学",
+   "name_en": "Showa Women's University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-58672636-c1",
+     "name": "メインキャンパス",
+     "name_ja": "昭和女子大学",
+     "lat": 35.6438164,
+     "lng": 139.6758227,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://frn.swu.ac.jp/",
+     "wikidata": "Q861948",
+     "osm_type": "way",
+     "osm_id": 58672636,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-142276276",
+   "name": "昭和薬科大学",
+   "name_en": "Showa Pharmaceutical University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-142276276-c1",
+     "name": "メインキャンパス",
+     "name_ja": "昭和薬科大学",
+     "lat": 35.5544873,
+     "lng": 139.4698408,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7503107",
+     "osm_type": "way",
+     "osm_id": 142276276,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-48117267",
+   "name": "昭和音楽大学",
+   "name_en": "Showa Music University",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-48117267-c1",
+     "name": "メインキャンパス",
+     "name_ja": "昭和音楽大学",
+     "lat": 35.6009487,
+     "lng": 139.5076685,
+     "prefecture": "神奈川県",
+     "city": "川崎市",
+     "website": "https://www.tosei-showa-music.ac.jp/",
+     "wikidata": "Q8189541",
+     "osm_type": "way",
+     "osm_id": 48117267,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-6461868561",
+   "name": "杉野服飾大学",
+   "name_en": "Sugino Fashion College (Hino Campus)",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-6461868561-c1",
+     "name": "メインキャンパス",
+     "name_ja": "杉野服飾大学",
+     "lat": 35.631606,
+     "lng": 139.7158534,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7635119",
+     "osm_type": "node",
+     "osm_id": 6461868561,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-node-6461868561-c2",
+     "name": "日野キャンパス",
+     "name_ja": "杉野服飾大学 日野キャンパス",
+     "lat": 35.6475928,
+     "lng": 139.4230675,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.sugino-fc.ac.jp",
+     "wikidata": "Q7635119",
+     "osm_type": "way",
+     "osm_id": 637675634,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-164070375",
+   "name": "杏林大学",
+   "name_en": "Kyorin University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-164070375-c1",
+     "name": "三鷹キャンパス",
+     "name_ja": "杏林大学三鷹キャンパス",
+     "lat": 35.677724,
+     "lng": 139.5661465,
+     "prefecture": "東京都",
+     "city": "三鷹市",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 164070375,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-164070375-c2",
+     "name": "井の頭キャンパス",
+     "name_ja": "杏林大学井の頭キャンパス",
+     "lat": 35.6853218,
+     "lng": 139.5700926,
+     "prefecture": "東京都",
+     "city": "三鷹市",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 415717325,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-164070375-c3",
+     "name": "八王子キャンパス",
+     "name_ja": "杏林大学八王子キャンパス",
+     "lat": 35.7095154,
+     "lng": 139.306502,
+     "prefecture": "東京都",
+     "city": "八王子市",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 415712804,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-5933176485",
+   "name": "東京交通短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-5933176485-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京交通短期大学",
+     "lat": 35.7398265,
+     "lng": 139.7092908,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 5933176485,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-566330559",
+   "name": "東京医療保健大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-566330559-c1",
+     "name": "五反田キャンパス",
+     "name_ja": "東京医療保健大学五反田キャンパス",
+     "lat": 35.631481,
+     "lng": 139.7264252,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 566330559,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-281824145",
+   "name": "東京医療学院大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-281824145-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京医療学院大学",
+     "lat": 35.6116976,
+     "lng": 139.4295166,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 281824145,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-656916272",
+   "name": "東京国際大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-656916272-c1",
+     "name": "池袋キャンパス",
+     "name_ja": "東京国際大学 池袋キャンパス",
+     "lat": 35.7282304,
+     "lng": 139.7216251,
+     "prefecture": "東京都",
+     "city": "豊島区",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 656916272,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-43875915",
+   "name": "東京外国語大学",
+   "name_en": "Tokyo University of Foreign Studies",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-43875915-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京外国語大学",
+     "lat": 35.6741754,
+     "lng": 139.5207737,
+     "prefecture": "東京都",
+     "city": "府中市",
+     "website": "https://www.tufs.ac.jp/",
+     "wikidata": "Q1328372",
+     "osm_type": "way",
+     "osm_id": 43875915,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-5414648",
+   "name": "東京大学",
+   "name_en": "The University of Tokyo, Komaba Ⅰ Campus",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-5414648-c1",
+     "name": "弥生キャンパス",
+     "name_ja": "東京大学弥生キャンパス",
+     "lat": 35.7172782,
+     "lng": 139.7606737,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "relation",
+     "osm_id": 5414632,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-5414648-c2",
+     "name": "本郷キャンパス",
+     "name_ja": "東京大学本郷キャンパス",
+     "lat": 35.7116881,
+     "lng": 139.7633608,
+     "prefecture": "東京都",
+     "city": "文京区",
+     "website": null,
+     "wikidata": "Q11524692",
+     "osm_type": "relation",
+     "osm_id": 5414648,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-5414648-c3",
+     "name": "浅野キャンパス",
+     "name_ja": "東京大学浅野キャンパス",
+     "lat": 35.7159611,
+     "lng": 139.7643992,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "relation",
+     "osm_id": 5414631,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-5414648-c4",
+     "name": "駒場Iキャンパス",
+     "name_ja": "東京大学 駒場Ⅰキャンパス",
+     "lat": 35.660624,
+     "lng": 139.6852027,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7896466",
+     "osm_type": "way",
+     "osm_id": 317015602,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-5414648-c5",
+     "name": "駒場リサーチキャンパス",
+     "name_ja": "東京大学 駒場リサーチキャンパス",
+     "lat": 35.6618644,
+     "lng": 139.6773572,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 27406744,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-135295872",
+   "name": "東京女子体育大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-135295872-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京女子体育大学",
+     "lat": 35.6886161,
+     "lng": 139.4286677,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q11524726",
+     "osm_type": "way",
+     "osm_id": 135295872,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420783713",
+   "name": "東京女子体育短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420783713-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京女子体育短期大学",
+     "lat": 35.68895,
+     "lng": 139.427767,
+     "prefecture": "東京都",
+     "city": "国立市",
+     "website": null,
+     "wikidata": "Q7814025",
+     "osm_type": "node",
+     "osm_id": 1420783713,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-14134747",
+   "name": "東京女子医科大学",
+   "name_en": "Tokyo Women's Medical University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-14134747-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京女子医科大学",
+     "lat": 35.6982591,
+     "lng": 139.7206564,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.twmu.ac.jp/univ/",
+     "wikidata": "Q11524729",
+     "osm_type": "relation",
+     "osm_id": 14134747,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-38328087",
+   "name": "東京女子大学",
+   "name_en": "Tokyo Woman's Christian University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-38328087-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京女子大学",
+     "lat": 35.7108134,
+     "lng": 139.5899274,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1062928",
+     "osm_type": "way",
+     "osm_id": 38328087,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-259674234",
+   "name": "東京学芸大学",
+   "name_en": "Tokyo Gakugei University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-259674234-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京学芸大学",
+     "lat": 35.7062479,
+     "lng": 139.4925316,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1190904",
+     "osm_type": "way",
+     "osm_id": 259674234,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-161499587",
+   "name": "東京家政大学",
+   "name_en": "Tokyo Kasei University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-161499587-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京家政大学",
+     "lat": 35.7557535,
+     "lng": 139.7199278,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7813917",
+     "osm_type": "way",
+     "osm_id": 161499587,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-663148048",
+   "name": "東京家政学院大学",
+   "name_en": "Tokyo Kasei Gakuin University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-663148048-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京家政学院大学",
+     "lat": 35.6095272,
+     "lng": 139.3111196,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 663148048,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-663148048-c2",
+     "name": "千代田三番町キャンパス",
+     "name_ja": "東京家政学院大学 千代田三番町キャンパス",
+     "lat": 35.691486,
+     "lng": 139.742185,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7813915",
+     "osm_type": "node",
+     "osm_id": 1420783934,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-45673892",
+   "name": "東京富士大学",
+   "name_en": "Tokyo Fuji University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-45673892-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京富士大学",
+     "lat": 35.7153695,
+     "lng": 139.7007326,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q3992303",
+     "osm_type": "way",
+     "osm_id": 45673892,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-499404499",
+   "name": "東京工業大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-499404499-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京工業大学",
+     "lat": 35.5438426,
+     "lng": 139.5084756,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 499404499,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-25501650",
+   "name": "東京工科大学",
+   "name_en": "Tokyo University of Technology",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-25501650-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京工科大学",
+     "lat": 35.6257756,
+     "lng": 139.3417478,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q916902",
+     "osm_type": "way",
+     "osm_id": 25501650,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-25501650-c2",
+     "name": "蒲田キャンパス",
+     "name_ja": "東京工科大学 蒲田キャンパス",
+     "lat": 35.5646127,
+     "lng": 139.7154213,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 4312760125,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-610827919",
+   "name": "東京工芸大学",
+   "name_en": "Tokyo Polytechnic University Atsugi Campus",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-610827919-c1",
+     "name": "中野キャンパス",
+     "name_ja": "東京工芸大学 中野キャンパス",
+     "lat": 35.6932429,
+     "lng": 139.679712,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 68327916,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-610827919-c2",
+     "name": "厚木キャンパス",
+     "name_ja": "東京工芸大学 厚木キャンパス",
+     "lat": 35.4644397,
+     "lng": 139.3310455,
+     "prefecture": "神奈川県",
+     "city": "厚木市",
+     "website": "https://www.t-kougei.ac.jp/",
+     "wikidata": "Q4614484",
+     "osm_type": "way",
+     "osm_id": 610827919,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-686070438",
+   "name": "東京慈恵会医科大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-686070438-c1",
+     "name": "国領キャンパス",
+     "name_ja": "東京慈恵会医科大学国領キャンパス",
+     "lat": 35.6455998,
+     "lng": 139.5660964,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 686070438,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-352846814",
+   "name": "東京成徳大学",
+   "name_en": "Tokyo Seitoku University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-352846814-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京成徳大学",
+     "lat": 35.756462,
+     "lng": 139.7246189,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7813986",
+     "osm_type": "way",
+     "osm_id": 352846814,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420784076",
+   "name": "東京成徳短期大学",
+   "name_en": "Tokyo Seitoku College",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420784076-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京成徳短期大学",
+     "lat": 35.755758,
+     "lng": 139.724338,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7813985",
+     "osm_type": "node",
+     "osm_id": 1420784076,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420784104",
+   "name": "東京文化短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420784104-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京文化短期大学",
+     "lat": 35.696344,
+     "lng": 139.661497,
+     "prefecture": "東京都",
+     "city": "中野区",
+     "website": null,
+     "wikidata": "Q7813841",
+     "osm_type": "node",
+     "osm_id": 1420784104,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-617841973",
+   "name": "東京有明医療大学",
+   "name_en": "Tokyo Ariake University of Medical and Health Sciences",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-617841973-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京有明医療大学",
+     "lat": 35.6416266,
+     "lng": 139.7967889,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q11524915",
+     "osm_type": "way",
+     "osm_id": 617841973,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-39254833",
+   "name": "東京未来大学",
+   "name_en": "Tokyo Future University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-39254833-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京未来大学",
+     "lat": 35.7431544,
+     "lng": 139.8170265,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.tokyomirai.ac.jp/",
+     "wikidata": "Q7813883",
+     "osm_type": "way",
+     "osm_id": 39254833,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-3343292925",
+   "name": "東京歯科大学",
+   "name_en": "Tokyo Dental College",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-3343292925-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京歯科大学",
+     "lat": 35.7015468,
+     "lng": 139.7547839,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7813868",
+     "osm_type": "node",
+     "osm_id": 3343292925,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-125735272",
+   "name": "東京海洋大学",
+   "name_en": "Tokyo University of Marine Science And Technology",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-125735272-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京海洋大学",
+     "lat": 35.666714,
+     "lng": 139.7923076,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1187433",
+     "osm_type": "way",
+     "osm_id": 125735272,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-125735272-c2",
+     "name": "メインキャンパス",
+     "name_ja": "東京海洋大学",
+     "lat": 35.6263962,
+     "lng": 139.749239,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1187433",
+     "osm_type": "way",
+     "osm_id": 163558133,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-19629115",
+   "name": "東京理科大学",
+   "name_en": "Tokyo University of Science Kagurazaka Campus",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-19629115-c1",
+     "name": "神楽坂キャンパス",
+     "name_ja": "東京理科大学神楽坂キャンパス",
+     "lat": 35.6990052,
+     "lng": 139.7421892,
+     "prefecture": "東京都",
+     "city": "新宿区",
+     "website": "https://www.tus.ac.jp/",
+     "wikidata": "Q40973849",
+     "osm_type": "relation",
+     "osm_id": 19629115,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-19629115-c2",
+     "name": "葛飾キャンパス",
+     "name_ja": "東京理科大学　葛飾キャンパス",
+     "lat": 35.7716111,
+     "lng": 139.8631089,
+     "prefecture": "東京都",
+     "city": "葛飾区",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 175463006,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-5598982411",
+   "name": "東京福祉大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-5598982411-c1",
+     "name": "王子キャンパス",
+     "name_ja": "東京福祉大学 王子キャンパス",
+     "lat": 35.7515988,
+     "lng": 139.7475351,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 5598982411,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-52980054",
+   "name": "東京科学大学",
+   "name_en": "Institute of Science Tokyo - Ookayama Campus",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-52980054-c1",
+     "name": "大岡山キャンパス",
+     "name_ja": "東京科学大学 大岡山キャンパス",
+     "lat": 35.6049613,
+     "lng": 139.681613,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q130404431",
+     "osm_type": "relation",
+     "osm_id": 1422843,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-52980054-c2",
+     "name": "横浜キャンパス",
+     "name_ja": "東京科学大学 横浜キャンパス",
+     "lat": 35.5148144,
+     "lng": 139.4837616,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": "https://www.isct.ac.jp/",
+     "wikidata": "Q587326",
+     "osm_type": "relation",
+     "osm_id": 18934747,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-52980054-c3",
+     "name": "湯島キャンパス",
+     "name_ja": "東京科学大学 湯島キャンパス",
+     "lat": 35.7014957,
+     "lng": 139.7642881,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.isct.ac.jp/",
+     "wikidata": "Q116264906",
+     "osm_type": "way",
+     "osm_id": 52980054,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-52980054-c4",
+     "name": "田町キャンパス",
+     "name_ja": "東京科学大学 田町キャンパス",
+     "lat": 35.6442927,
+     "lng": 139.7471886,
+     "prefecture": "東京都",
+     "city": "港区",
+     "website": null,
+     "wikidata": "Q116264906",
+     "osm_type": "way",
+     "osm_id": 1126174657,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-52980054-c5",
+     "name": "駿河台キャンパス",
+     "name_ja": "東京科学大学 駿河台キャンパス",
+     "lat": 35.7008661,
+     "lng": 139.7611074,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 1320000145,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-101852629",
+   "name": "東京立正短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-way-101852629-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京立正短期大学",
+     "lat": 35.6906859,
+     "lng": 139.6462881,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7813976",
+     "osm_type": "way",
+     "osm_id": 101852629,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-274309470",
+   "name": "東京純心大学",
+   "name_en": "Tokyo Junshin University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-274309470-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京純心大学",
+     "lat": 35.6935008,
+     "lng": 139.3338854,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7813914",
+     "osm_type": "node",
+     "osm_id": 274309470,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-260411904",
+   "name": "東京経済大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-260411904-c1",
+     "name": "国分寺キャンパス",
+     "name_ja": "東京経済大学 国分寺キャンパス",
+     "lat": 35.6991332,
+     "lng": 139.4899995,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q848958",
+     "osm_type": "way",
+     "osm_id": 260411904,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-260411904-c2",
+     "name": "武蔵村山キャンパス",
+     "name_ja": "東京経済大学 武蔵村山キャンパス",
+     "lat": 35.7445273,
+     "lng": 139.3953569,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 380016073,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-58095927",
+   "name": "東京聖栄大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-58095927-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京聖栄大学",
+     "lat": 35.7178727,
+     "lng": 139.8566748,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.tsc-05.ac.jp/",
+     "wikidata": "Q7813984",
+     "osm_type": "way",
+     "osm_id": 58095927,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-380180207",
+   "name": "東京薬科大学",
+   "name_en": "Tokyo University of Phamacy and Life Sciences",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-380180207-c1",
+     "name": "八王子キャンパス",
+     "name_ja": "東京薬科大学 八王子キャンパス",
+     "lat": 35.6377903,
+     "lng": 139.3840353,
+     "prefecture": "東京都",
+     "city": "八王子市",
+     "website": "https://www.toyaku.ac.jp",
+     "wikidata": "Q7814017",
+     "osm_type": "way",
+     "osm_id": 380180207,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-188715669",
+   "name": "東京藝術大学",
+   "name_en": "Tokyo University of the Arts",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-188715669-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京藝術大学",
+     "lat": 35.7471423,
+     "lng": 139.8020848,
+     "prefecture": "東京都",
+     "city": "足立区",
+     "website": "https://www.geidai.ac.jp/",
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 188715669,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-188715669-c2",
+     "name": "メインキャンパス",
+     "name_ja": "東京藝術大学",
+     "lat": 35.7188716,
+     "lng": 139.7716987,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.geidai.ac.jp/",
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 422115105,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-75035101",
+   "name": "東京農工大学",
+   "name_en": "Tokyo University of Agriculture and Technology",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-75035101-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京農工大学",
+     "lat": 35.6836056,
+     "lng": 139.4835859,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1301275",
+     "osm_type": "way",
+     "osm_id": 75035101,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-75035101-c2",
+     "name": "メインキャンパス",
+     "name_ja": "東京農工大学",
+     "lat": 35.6995081,
+     "lng": 139.5178899,
+     "prefecture": "東京都",
+     "city": "小金井市",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 170289584,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-58671126",
+   "name": "東京農業大学",
+   "name_en": "Tokyo University of Agriculture",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-58671126-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京農業大学",
+     "lat": 35.6416801,
+     "lng": 139.6322839,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q909974",
+     "osm_type": "way",
+     "osm_id": 58671126,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-58671126-c2",
+     "name": "厚木キャンパス",
+     "name_ja": "東京農業大学 厚木キャンパス",
+     "lat": 35.4312233,
+     "lng": 139.3470565,
+     "prefecture": "神奈川県",
+     "city": "厚木市",
+     "website": "https://www.nodai.ac.jp/campus/map/atsugi/",
+     "wikidata": "Q909974",
+     "osm_type": "way",
+     "osm_id": 41926446,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-379008946",
+   "name": "東京造形大学",
+   "name_en": "Tokyo Zokei University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-379008946-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京造形大学",
+     "lat": 35.6163247,
+     "lng": 139.3342137,
+     "prefecture": "東京都",
+     "city": "八王子市",
+     "website": null,
+     "wikidata": "Q7814036",
+     "osm_type": "way",
+     "osm_id": 379008946,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-91375751",
+   "name": "東京都市大学",
+   "name_en": "Tokyo City University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-91375751-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京都市大学",
+     "lat": 35.5981015,
+     "lng": 139.65161,
+     "prefecture": "東京都",
+     "city": "世田谷区",
+     "website": "https://www.tcu.ac.jp/",
+     "wikidata": "Q7813855",
+     "osm_type": "way",
+     "osm_id": 91375751,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-91375751-c2",
+     "name": "メインキャンパス",
+     "name_ja": "東京都市大学",
+     "lat": 35.5611241,
+     "lng": 139.5755472,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.tcu.ac.jp/",
+     "wikidata": "Q7813855",
+     "osm_type": "way",
+     "osm_id": 157367015,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-26596432",
+   "name": "東京都立大学",
+   "name_en": "Tokyo Metropolitan University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-26596432-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京都立大学",
+     "lat": 35.6200513,
+     "lng": 139.3824877,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1148334",
+     "osm_type": "way",
+     "osm_id": 26596432,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-26596432-c2",
+     "name": "晴海キャンパス",
+     "name_ja": "東京都立大学　晴海キャンパス",
+     "lat": 35.659881,
+     "lng": 139.785779,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 1420785513,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-26596432-c3",
+     "name": "荒川キャンパス",
+     "name_ja": "東京都立大学 荒川キャンパス",
+     "lat": 35.7502087,
+     "lng": 139.7728699,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 189598472,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420789936",
+   "name": "東京都立産業技術大学院大学",
+   "name_en": "Advanced Institute of Industrial Technology",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420789936-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京都立産業技術大学院大学",
+     "lat": 35.6064427,
+     "lng": 139.7490606,
+     "prefecture": "東京都",
+     "city": "品川区",
+     "website": "https://aiit.ac.jp/",
+     "wikidata": "Q2983842",
+     "osm_type": "node",
+     "osm_id": 1420789936,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-188158811",
+   "name": "東京電機大学",
+   "name_en": "Tokyo Denki University Senju Campus",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-188158811-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京電機大学",
+     "lat": 35.6922054,
+     "lng": 139.7651479,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 188158811,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-188158811-c2",
+     "name": "東京千住キャンパス",
+     "name_ja": "東京電機大学 東京千住キャンパス",
+     "lat": 35.7480914,
+     "lng": 139.8065967,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.dendai.ac.jp/",
+     "wikidata": "Q5972896",
+     "osm_type": "way",
+     "osm_id": 352629471,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-883671977",
+   "name": "東京音楽大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-883671977-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東京音楽大学",
+     "lat": 35.6465226,
+     "lng": 139.7004781,
+     "prefecture": "東京都",
+     "city": "目黒区",
+     "website": "https://www.tokyo-ondai.ac.jp/",
+     "wikidata": "Q1195621",
+     "osm_type": "way",
+     "osm_id": 883671977,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-14326551",
+   "name": "東洋大学",
+   "name_en": "Toyo University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-14326551-c1",
+     "name": "白山キャンパス",
+     "name_ja": "東洋大学 白山キャンパス",
+     "lat": 35.7234417,
+     "lng": 139.7500359,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.toyo.ac.jp/",
+     "wikidata": "Q11527635",
+     "osm_type": "relation",
+     "osm_id": 14326551,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-14326551-c2",
+     "name": "赤羽台キャンパス",
+     "name_ja": "東洋大学 赤羽台キャンパス",
+     "lat": 35.7796094,
+     "lng": 139.7164456,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q22119618",
+     "osm_type": "relation",
+     "osm_id": 14327623,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-62361589",
+   "name": "東洋学園大学",
+   "name_en": "Toyo Gakuen University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-62361589-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東洋学園大学",
+     "lat": 35.7046761,
+     "lng": 139.7575624,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q3551504",
+     "osm_type": "way",
+     "osm_id": 62361589,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-524670781",
+   "name": "東洋英和女学院大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-524670781-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東洋英和女学院大学",
+     "lat": 35.5085944,
+     "lng": 139.5101037,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": "https://www.toyoeiwa.ac.jp/daigaku/",
+     "wikidata": "Q7830628",
+     "osm_type": "way",
+     "osm_id": 524670781,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-18968237",
+   "name": "東海大学",
+   "name_en": "Tokai University Isehara Campus",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-18968237-c1",
+     "name": "伊勢原キャンパス",
+     "name_ja": "東海大学 伊勢原キャンパス",
+     "lat": 35.4077854,
+     "lng": 139.3152764,
+     "prefecture": "神奈川県",
+     "city": "伊勢原市",
+     "website": "https://www.u-tokai.ac.jp/about/campus/campus-isehara/",
+     "wikidata": "Q132716954",
+     "osm_type": "relation",
+     "osm_id": 18968237,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-18968237-c2",
+     "name": "品川キャンパス",
+     "name_ja": "東海大学 品川キャンパス",
+     "lat": 35.6378737,
+     "lng": 139.7345656,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.u-tokai.ac.jp/about/campus/campus-shinagawa/",
+     "wikidata": "Q122764081",
+     "osm_type": "way",
+     "osm_id": 687765353,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-18968237-c3",
+     "name": "渋谷キャンパス",
+     "name_ja": "東海大学 渋谷キャンパス",
+     "lat": 35.6647994,
+     "lng": 139.6852182,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q132716952",
+     "osm_type": "relation",
+     "osm_id": 18744911,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-18968237-c4",
+     "name": "湘南キャンパス",
+     "name_ja": "東海大学 湘南キャンパス",
+     "lat": 35.3629547,
+     "lng": 139.2748181,
+     "prefecture": "神奈川県",
+     "city": "平塚市",
+     "website": "https://www.u-tokai.ac.jp/about/campus/campus-shonan/",
+     "wikidata": "Q132716953",
+     "osm_type": "relation",
+     "osm_id": 18729191,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-178752351",
+   "name": "東邦音楽短期大学",
+   "name_en": "Toho College of Music",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-way-178752351-c1",
+     "name": "メインキャンパス",
+     "name_ja": "東邦音楽短期大学",
+     "lat": 35.7229287,
+     "lng": 139.7318585,
+     "prefecture": "東京都",
+     "city": "文京区",
+     "website": "https://www.toho-music.ac.jp/juniorcollege/",
+     "wikidata": "Q11528459",
+     "osm_type": "way",
+     "osm_id": 178752351,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-41902717",
+   "name": "松蔭大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-41902717-c1",
+     "name": "厚木森の里キャンパス",
+     "name_ja": "松蔭大学 厚木森の里キャンパス",
+     "lat": 35.4427024,
+     "lng": 139.3157723,
+     "prefecture": "神奈川県",
+     "city": "厚木市",
+     "website": "https://www.shoin-u.ac.jp/campus/facility/morinosato/",
+     "wikidata": "Q2975784",
+     "osm_type": "way",
+     "osm_id": 41902717,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-720888893",
+   "name": "松陰大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-720888893-c1",
+     "name": "厚木ステーションキャンパス",
+     "name_ja": "松陰大学 厚木ステーションキャンパス",
+     "lat": 35.438003,
+     "lng": 139.3624717,
+     "prefecture": "神奈川県",
+     "city": "厚木市",
+     "website": "https://www.shoin-u.ac.jp/campus/facility/atsugi-station/",
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 720888893,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420786262",
+   "name": "桐朋学園芸術短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420786262-c1",
+     "name": "メインキャンパス",
+     "name_ja": "桐朋学園芸術短期大学",
+     "lat": 35.659346,
+     "lng": 139.583616,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7813278",
+     "osm_type": "node",
+     "osm_id": 1420786262,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1172969677",
+   "name": "桜美林大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1172969677-c1",
+     "name": "多摩キャンパス",
+     "name_ja": "桜美林大学 多摩キャンパス",
+     "lat": 35.6186141,
+     "lng": 139.4251121,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 1182746070,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-1172969677-c2",
+     "name": "東京ひなたやまキャンパス",
+     "name_ja": "桜美林大学 東京ひなたやまキャンパス",
+     "lat": 35.5684154,
+     "lng": 139.4391021,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 131221746,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-1172969677-c3",
+     "name": "相模原キャンパス",
+     "name_ja": "桜美林大学 相模原キャンパス",
+     "lat": 35.5684192,
+     "lng": 139.3959882,
+     "prefecture": "神奈川県",
+     "city": "相模原市",
+     "website": null,
+     "wikidata": "Q1017656",
+     "osm_type": "way",
+     "osm_id": 1172969677,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420823550",
+   "name": "横浜創英大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420823550-c1",
+     "name": "メインキャンパス",
+     "name_ja": "横浜創英大学",
+     "lat": 35.511895,
+     "lng": 139.510463,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.soei.ac.jp/",
+     "wikidata": "Q8054648",
+     "osm_type": "node",
+     "osm_id": 1420823550,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-392540245",
+   "name": "横浜商科大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-392540245-c1",
+     "name": "つるみキャンパス",
+     "name_ja": "横浜商科大学 つるみキャンパス",
+     "lat": 35.4982087,
+     "lng": 139.6594276,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.shodai.ac.jp/",
+     "wikidata": "Q8054618",
+     "osm_type": "way",
+     "osm_id": 392540245,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-423506306",
+   "name": "横浜国立大学",
+   "name_en": "Yokohama National University",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-423506306-c1",
+     "name": "メインキャンパス",
+     "name_ja": "横浜国立大学",
+     "lat": 35.4738166,
+     "lng": 139.5911924,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": "https://www.ynu.ac.jp/",
+     "wikidata": "Q1192619",
+     "osm_type": "way",
+     "osm_id": 423506306,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-358620568",
+   "name": "横浜女子短期大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-way-358620568-c1",
+     "name": "メインキャンパス",
+     "name_ja": "横浜女子短期大学",
+     "lat": 35.3714879,
+     "lng": 139.5771459,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": null,
+     "wikidata": "Q8054650",
+     "osm_type": "way",
+     "osm_id": 358620568,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-90818373",
+   "name": "横浜市立大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-90818373-c1",
+     "name": "福浦キャンパス",
+     "name_ja": "横浜市立大学 福浦キャンパス",
+     "lat": 35.3431409,
+     "lng": 139.651361,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": "https://www.yokohama-cu.ac.jp/",
+     "wikidata": "Q914024",
+     "osm_type": "way",
+     "osm_id": 314547252,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-90818373-c2",
+     "name": "舞岡キャンパス",
+     "name_ja": "横浜市立大学 舞岡キャンパス",
+     "lat": 35.4044227,
+     "lng": 139.5502912,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": null,
+     "wikidata": "Q15709342",
+     "osm_type": "way",
+     "osm_id": 1375182230,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-90818373-c3",
+     "name": "金沢八景キャンパス",
+     "name_ja": "横浜市立大学 金沢八景キャンパス",
+     "lat": 35.3331575,
+     "lng": 139.6176689,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.yokohama-cu.ac.jp/",
+     "wikidata": "Q914024",
+     "osm_type": "way",
+     "osm_id": 90818373,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-90818373-c4",
+     "name": "鶴見キャンパス",
+     "name_ja": "横浜市立大学 鶴見キャンパス",
+     "lat": 35.4888271,
+     "lng": 139.6837588,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 1375182242,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-170563324",
+   "name": "横浜美術大学",
+   "name_en": "Yokohama University of Art and Design",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-170563324-c1",
+     "name": "メインキャンパス",
+     "name_ja": "横浜美術大学",
+     "lat": 35.5566829,
+     "lng": 139.4969778,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.yokohama-art.ac.jp/",
+     "wikidata": "Q11121611",
+     "osm_type": "way",
+     "osm_id": 170563324,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-277528980",
+   "name": "横浜薬科大学",
+   "name_en": "Yokohama University of Pharmacy",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-277528980-c1",
+     "name": "メインキャンパス",
+     "name_ja": "横浜薬科大学",
+     "lat": 35.3832982,
+     "lng": 139.4946855,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.hamayaku.ac.jp/",
+     "wikidata": "Q8054621",
+     "osm_type": "way",
+     "osm_id": 277528980,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-277528980-c2",
+     "name": "池袋キャンパス",
+     "name_ja": "横浜薬科大学 池袋キャンパス",
+     "lat": 35.7307416,
+     "lng": 139.7203354,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 13344133999,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-89666354",
+   "name": "武蔵大学",
+   "name_en": "Musashi University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-89666354-c1",
+     "name": "メインキャンパス",
+     "name_ja": "武蔵大学",
+     "lat": 35.7368653,
+     "lng": 139.6671771,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1954006",
+     "osm_type": "way",
+     "osm_id": 89666354,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-56672219",
+   "name": "武蔵野大学",
+   "name_en": "Musashino University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-56672219-c1",
+     "name": "メインキャンパス",
+     "name_ja": "武蔵野大学",
+     "lat": 35.7181708,
+     "lng": 139.5475081,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.musashino-u.ac.jp/",
+     "wikidata": "Q6940182",
+     "osm_type": "way",
+     "osm_id": 56672219,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-56672219-c2",
+     "name": "有明キャンパス",
+     "name_ja": "武蔵野大学有明キャンパス",
+     "lat": 35.6310353,
+     "lng": 139.7864941,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q6940182",
+     "osm_type": "way",
+     "osm_id": 689415342,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-378422811",
+   "name": "武蔵野美術大学",
+   "name_en": "Musashino Art University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-378422811-c1",
+     "name": "メインキャンパス",
+     "name_ja": "武蔵野美術大学",
+     "lat": 35.707432,
+     "lng": 139.5880335,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 91585687,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-378422811-c2",
+     "name": "メインキャンパス",
+     "name_ja": "武蔵野美術大学",
+     "lat": 35.7274925,
+     "lng": 139.4475879,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1326245",
+     "osm_type": "way",
+     "osm_id": 378422811,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-56254054",
+   "name": "武蔵野音楽大学",
+   "name_en": "Musashino Academia Musicae",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-56254054-c1",
+     "name": "メインキャンパス",
+     "name_ja": "武蔵野音楽大学",
+     "lat": 35.7414522,
+     "lng": 139.6721853,
+     "prefecture": "東京都",
+     "city": "練馬区",
+     "website": "https://www.musashino-music.ac.jp/",
+     "wikidata": "Q845072",
+     "osm_type": "way",
+     "osm_id": 56254054,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-883980827",
+   "name": "法政大学",
+   "name_en": "Hosei University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-883980827-c1",
+     "name": "多摩キャンパス",
+     "name_ja": "法政大学 多摩キャンパス",
+     "lat": 35.6155386,
+     "lng": 139.296469,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 597200868,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-883980827-c2",
+     "name": "市ヶ谷キャンパス",
+     "name_ja": "法政大学 市ヶ谷キャンパス",
+     "lat": 35.6957341,
+     "lng": 139.741763,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q1323040",
+     "osm_type": "way",
+     "osm_id": 883980827,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420826134",
+   "name": "洗足こども短期大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420826134-c1",
+     "name": "メインキャンパス",
+     "name_ja": "洗足こども短期大学",
+     "lat": 35.5945579,
+     "lng": 139.6143874,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": "https://kodomo.senzoku.ac.jp",
+     "wikidata": "Q7451437",
+     "osm_type": "node",
+     "osm_id": 1420826134,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420826136",
+   "name": "洗足学園音楽大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420826136-c1",
+     "name": "メインキャンパス",
+     "name_ja": "洗足学園音楽大学",
+     "lat": 35.5936421,
+     "lng": 139.6150612,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": "https://www.senzoku.ac.jp/music/",
+     "wikidata": "Q7451444",
+     "osm_type": "node",
+     "osm_id": 1420826136,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-161959856",
+   "name": "津田塾大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-161959856-c1",
+     "name": "千駄ヶ谷キャンパス",
+     "name_ja": "津田塾大学千駄ヶ谷キャンパス",
+     "lat": 35.6805504,
+     "lng": 139.7107112,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 1333155349,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-161959856-c2",
+     "name": "小平キャンパス",
+     "name_ja": "津田塾大学 小平キャンパス",
+     "lat": 35.7220831,
+     "lng": 139.4664227,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 161959856,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-11978207885",
+   "name": "深圳大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-11978207885-c1",
+     "name": "東京校",
+     "name_ja": "深圳大学東京校",
+     "lat": 35.6879723,
+     "lng": 139.7278928,
+     "prefecture": "東京都",
+     "city": "新宿区",
+     "website": "https://szu-tokyo.jp",
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 11978207885,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-566318300",
+   "name": "清泉女子大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-566318300-c1",
+     "name": "メインキャンパス",
+     "name_ja": "清泉女子大学",
+     "lat": 35.6272735,
+     "lng": 139.7287542,
+     "prefecture": "東京都",
+     "city": "品川区",
+     "website": "https://www.seisen-u.ac.jp",
+     "wikidata": "Q11561246",
+     "osm_type": "way",
+     "osm_id": 566318300,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-165912120",
+   "name": "湘北短期大学",
+   "name_en": "Shohoku College",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-way-165912120-c1",
+     "name": "メインキャンパス",
+     "name_ja": "湘北短期大学",
+     "lat": 35.4348496,
+     "lng": 139.3467222,
+     "prefecture": "神奈川県",
+     "city": "厚木市",
+     "website": "https://www.shohoku.ac.jp/index.html",
+     "wikidata": "Q7500131",
+     "osm_type": "way",
+     "osm_id": 165912120,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-19751504",
+   "name": "湘南医療大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-19751504-c1",
+     "name": "東戸塚キャンパス",
+     "name_ja": "湘南医療大学 東戸塚キャンパス",
+     "lat": 35.4377762,
+     "lng": 139.548924,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "relation",
+     "osm_id": 19751504,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-164139725",
+   "name": "湘南工科大学",
+   "name_en": "Shonan Institute of Technology",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-164139725-c1",
+     "name": "メインキャンパス",
+     "name_ja": "湘南工科大学",
+     "lat": 35.325093,
+     "lng": 139.4518848,
+     "prefecture": "神奈川県",
+     "city": "藤沢市",
+     "website": "https://www.shonan-it.ac.jp/",
+     "wikidata": "Q11563329",
+     "osm_type": "way",
+     "osm_id": 164139725,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1080307161",
+   "name": "湘南鎌倉医療大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1080307161-c1",
+     "name": "メインキャンパス",
+     "name_ja": "湘南鎌倉医療大学",
+     "lat": 35.3425092,
+     "lng": 139.5269636,
+     "prefecture": "神奈川県",
+     "city": "鎌倉市",
+     "website": "https://www.sku.ac.jp/",
+     "wikidata": "Q85882122",
+     "osm_type": "way",
+     "osm_id": 1080307161,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-11282703333",
+   "name": "玉川大学",
+   "name_en": "Tamagawa University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-11282703333-c1",
+     "name": "メインキャンパス",
+     "name_ja": "玉川大学",
+     "lat": 35.5670245,
+     "lng": 139.4648401,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7680543",
+     "osm_type": "node",
+     "osm_id": 11282703333,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-18787332",
+   "name": "産業能率大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-18787332-c1",
+     "name": "湘南キャンパス",
+     "name_ja": "産業能率大学 湘南キャンパス",
+     "lat": 35.4147379,
+     "lng": 139.2882282,
+     "prefecture": "神奈川県",
+     "city": "伊勢原市",
+     "website": "https://www.sanno.ac.jp/",
+     "wikidata": "Q136891783",
+     "osm_type": "relation",
+     "osm_id": 18787332,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-18787332-c2",
+     "name": "自由が丘キャンパス",
+     "name_ja": "産業能率大学 自由が丘キャンパス",
+     "lat": 35.6133924,
+     "lng": 139.6603186,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "relation",
+     "osm_id": 19859602,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-78176292",
+   "name": "田園調布学園大学",
+   "name_en": "Den-en Chofu University",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-78176292-c1",
+     "name": "メインキャンパス",
+     "name_ja": "田園調布学園大学",
+     "lat": 35.5954149,
+     "lng": 139.525052,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": "https://www.dcu.ac.jp/",
+     "wikidata": "Q5256443",
+     "osm_type": "way",
+     "osm_id": 78176292,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1118590792",
+   "name": "白梅学園大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1118590792-c1",
+     "name": "メインキャンパス",
+     "name_ja": "白梅学園大学",
+     "lat": 35.7250149,
+     "lng": 139.4510521,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7498312",
+     "osm_type": "way",
+     "osm_id": 1118590792,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420790351",
+   "name": "白梅学園短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420790351-c1",
+     "name": "メインキャンパス",
+     "name_ja": "白梅学園短期大学",
+     "lat": 35.72478,
+     "lng": 139.451653,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7498315",
+     "osm_type": "node",
+     "osm_id": 1420790351,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-109158340",
+   "name": "白百合女子大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-109158340-c1",
+     "name": "メインキャンパス",
+     "name_ja": "白百合女子大学",
+     "lat": 35.6682151,
+     "lng": 139.5810166,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.shirayuri.ac.jp",
+     "wikidata": "Q7498329",
+     "osm_type": "way",
+     "osm_id": 109158340,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1290572457",
+   "name": "目白大学",
+   "name_en": "Mejiro University Shinjuku Campus",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1290572457-c1",
+     "name": "新宿キャンパス",
+     "name_ja": "目白大学 新宿キャンパス",
+     "lat": 35.7178214,
+     "lng": 139.6804677,
+     "prefecture": "東京都",
+     "city": "新宿区",
+     "website": "https://www.mejiro.ac.jp/",
+     "wikidata": "Q8191728",
+     "osm_type": "way",
+     "osm_id": 1290572457,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420790410",
+   "name": "目白大学短期大学部",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420790410-c1",
+     "name": "メインキャンパス",
+     "name_ja": "目白大学短期大学部",
+     "lat": 35.717614,
+     "lng": 139.680063,
+     "prefecture": "東京都",
+     "city": "新宿区",
+     "website": null,
+     "wikidata": "Q11581580",
+     "osm_type": "node",
+     "osm_id": 1420790410,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-53073152",
+   "name": "相模女子大学",
+   "name_en": "Sagami Women's University",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-53073152-c1",
+     "name": "メインキャンパス",
+     "name_ja": "相模女子大学",
+     "lat": 35.5336714,
+     "lng": 139.4271181,
+     "prefecture": "神奈川県",
+     "city": "相模原市",
+     "website": "https://www.sagami-wu.ac.jp/",
+     "wikidata": "Q7398962",
+     "osm_type": "way",
+     "osm_id": 53073152,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420829112",
+   "name": "相模女子大学短期大学部",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420829112-c1",
+     "name": "メインキャンパス",
+     "name_ja": "相模女子大学短期大学部",
+     "lat": 35.533984,
+     "lng": 139.427438,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": null,
+     "wikidata": "Q11582149",
+     "osm_type": "node",
+     "osm_id": 1420829112,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-187652317",
+   "name": "神奈川大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-187652317-c1",
+     "name": "みなとみらいキャンパス",
+     "name_ja": "神奈川大学 みなとみらいキャンパス",
+     "lat": 35.4585669,
+     "lng": 139.6278832,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.kanagawa-u.ac.jp/",
+     "wikidata": "Q203624",
+     "osm_type": "way",
+     "osm_id": 187652317,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-187652317-c2",
+     "name": "横浜キャンパス",
+     "name_ja": "神奈川大学 横浜キャンパス",
+     "lat": 35.4840609,
+     "lng": 139.6200943,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.kanagawa-u.ac.jp/",
+     "wikidata": "Q203624",
+     "osm_type": "relation",
+     "osm_id": 12346981,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-99511160",
+   "name": "神奈川工科大学",
+   "name_en": "Kanagawa Institute of Technology",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-99511160-c1",
+     "name": "メインキャンパス",
+     "name_ja": "神奈川工科大学",
+     "lat": 35.4866275,
+     "lng": 139.3430739,
+     "prefecture": "神奈川県",
+     "city": "厚木市",
+     "website": "https://www.kait.jp/",
+     "wikidata": "Q6360268",
+     "osm_type": "way",
+     "osm_id": 99511160,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-506002955",
+   "name": "神奈川歯科大学",
+   "name_en": "Kanagawa Dental University",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-506002955-c1",
+     "name": "メインキャンパス",
+     "name_ja": "神奈川歯科大学",
+     "lat": 35.2846264,
+     "lng": 139.6701115,
+     "prefecture": "神奈川県",
+     "city": "横須賀市",
+     "website": "https://www.kdu.ac.jp/",
+     "wikidata": "Q11588917",
+     "osm_type": "way",
+     "osm_id": 506002955,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420827042",
+   "name": "神奈川歯科大学短期大学部",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420827042-c1",
+     "name": "メインキャンパス",
+     "name_ja": "神奈川歯科大学短期大学部",
+     "lat": 35.285395,
+     "lng": 139.67045,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7500370",
+     "osm_type": "node",
+     "osm_id": 1420827042,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-358592108",
+   "name": "神奈川県立保健福祉大学",
+   "name_en": "Kanagawa University of Human Services Yokosuka Campus",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-358592108-c1",
+     "name": "横須賀キャンパス",
+     "name_ja": "神奈川県立保健福祉大学　横須賀キャンパス",
+     "lat": 35.2736401,
+     "lng": 139.6809292,
+     "prefecture": "神奈川県",
+     "city": "横須賀市",
+     "website": "https://www.kuhs.ac.jp/",
+     "wikidata": "Q3551842",
+     "osm_type": "way",
+     "osm_id": 358592108,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-14865228",
+   "name": "立教大学",
+   "name_en": "Saint Paul's University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-14865228-c1",
+     "name": "メインキャンパス",
+     "name_ja": "立教大学",
+     "lat": 35.7304563,
+     "lng": 139.7029007,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.rikkyo.ac.jp",
+     "wikidata": "Q1143235",
+     "osm_type": "relation",
+     "osm_id": 14865228,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420795659",
+   "name": "立教女学院短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420795659-c1",
+     "name": "メインキャンパス",
+     "name_ja": "立教女学院短期大学",
+     "lat": 35.693315,
+     "lng": 139.588336,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q7589871",
+     "osm_type": "node",
+     "osm_id": 1420795659,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-11243839",
+   "name": "立正大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-11243839-c1",
+     "name": "品川キャンパス",
+     "name_ja": "立正大学品川キャンパス",
+     "lat": 35.6209568,
+     "lng": 139.7236322,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "relation",
+     "osm_id": 11243839,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1254252521",
+   "name": "筑波大学",
+   "name_en": "University of Tsukuba Tokyo Campus",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1254252521-c1",
+     "name": "東京キャンパス",
+     "name_ja": "筑波大学 東京キャンパス",
+     "lat": 35.719652,
+     "lng": 139.7377508,
+     "prefecture": "東京都",
+     "city": "文京区",
+     "website": null,
+     "wikidata": "Q743615",
+     "osm_type": "way",
+     "osm_id": 1254252521,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420795952",
+   "name": "総合研究大学院大学",
+   "name_en": "SOKENDAI",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420795952-c1",
+     "name": "メインキャンパス",
+     "name_ja": "総合研究大学院大学",
+     "lat": 35.675449,
+     "lng": 139.537395,
+     "prefecture": "東京都",
+     "city": "三鷹市",
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 1420795952,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-node-1420795952-c2",
+     "name": "メインキャンパス",
+     "name_ja": "総合研究大学院大学",
+     "lat": 35.6925179,
+     "lng": 139.7580176,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 1420795953,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-node-1420795952-c3",
+     "name": "メインキャンパス",
+     "name_ja": "総合研究大学院大学",
+     "lat": 35.55838,
+     "lng": 139.395433,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 1420831876,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-node-1420795952-c4",
+     "name": "葉山キャンパス",
+     "name_ja": "総合研究大学院大学 葉山キャンパス",
+     "lat": 35.2609489,
+     "lng": 139.6079444,
+     "prefecture": "神奈川県",
+     "city": "葉山町",
+     "website": "https://www.soken.ac.jp/",
+     "wikidata": "Q2983844",
+     "osm_type": "way",
+     "osm_id": 1376682956,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-99030642",
+   "name": "聖マリアンナ医科大学",
+   "name_en": "St. Marianna University School of Medicine",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-99030642-c1",
+     "name": "メインキャンパス",
+     "name_ja": "聖マリアンナ医科大学",
+     "lat": 35.6006243,
+     "lng": 139.5491378,
+     "prefecture": "神奈川県",
+     "city": "川崎市",
+     "website": "https://www.marianna-u.ac.jp/",
+     "wikidata": "Q7589898",
+     "osm_type": "way",
+     "osm_id": 99030642,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-209161961",
+   "name": "聖心女子大学",
+   "name_en": "University of the Sacred Heart",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-209161961-c1",
+     "name": "メインキャンパス",
+     "name_ja": "聖心女子大学",
+     "lat": 35.6521738,
+     "lng": 139.7196101,
+     "prefecture": "東京都",
+     "city": "渋谷区",
+     "website": null,
+     "wikidata": "Q860278",
+     "osm_type": "way",
+     "osm_id": 209161961,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-540408832",
+   "name": "聖路加国際大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-540408832-c1",
+     "name": "メインキャンパス",
+     "name_ja": "聖路加国際大学",
+     "lat": 35.6676922,
+     "lng": 139.7757033,
+     "prefecture": "東京都",
+     "city": "中央区",
+     "website": null,
+     "wikidata": "Q7589772",
+     "osm_type": "way",
+     "osm_id": 540408832,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420796431",
+   "name": "自由が丘産能短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420796431-c1",
+     "name": "メインキャンパス",
+     "name_ja": "自由が丘産能短期大学",
+     "lat": 35.613548,
+     "lng": 139.661611,
+     "prefecture": "東京都",
+     "city": "世田谷区",
+     "website": null,
+     "wikidata": "Q6203536",
+     "osm_type": "node",
+     "osm_id": 1420796431,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-100763439",
+   "name": "芝浦工業大学",
+   "name_en": "Shibaura Institute of Technology",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-100763439-c1",
+     "name": "メインキャンパス",
+     "name_ja": "芝浦工業大学",
+     "lat": 35.6604873,
+     "lng": 139.7950913,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q4614615",
+     "osm_type": "way",
+     "osm_id": 100763439,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-100763439-c2",
+     "name": "メインキャンパス",
+     "name_ja": "芝浦工業大学",
+     "lat": 35.643389,
+     "lng": 139.7496742,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 203722815,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-620838215",
+   "name": "貞静学園短期大学",
+   "name_en": "Teisei Gakuen College",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-way-620838215-c1",
+     "name": "メインキャンパス",
+     "name_ja": "貞静学園短期大学",
+     "lat": 35.7149843,
+     "lng": 139.7377914,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q6135587",
+     "osm_type": "way",
+     "osm_id": 620838215,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420798562",
+   "name": "跡見学園女子大学",
+   "name_en": "Atomi University Bunkyo Campus",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420798562-c1",
+     "name": "文京キャンパス",
+     "name_ja": "跡見学園女子大学 文京キャンパス",
+     "lat": 35.716876,
+     "lng": 139.7345462,
+     "prefecture": "東京都",
+     "city": "文京区",
+     "website": "https://www.atomi.ac.jp/univ/",
+     "wikidata": "Q3551540",
+     "osm_type": "node",
+     "osm_id": 1420798562,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-7073987979",
+   "name": "近畿大学",
+   "name_en": "Kindai university",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-node-7073987979-c1",
+     "name": "メインキャンパス",
+     "name_ja": "近畿大学",
+     "lat": 35.6807666,
+     "lng": 139.7698671,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.kindai.ac.jp/about-kindai/campus-guide/tokyo-office/",
+     "wikidata": null,
+     "osm_type": "node",
+     "osm_id": 7073987979,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-1037433833",
+   "name": "鎌倉女子大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-1037433833-c1",
+     "name": "メインキャンパス",
+     "name_ja": "鎌倉女子大学",
+     "lat": 35.3530684,
+     "lng": 139.5391965,
+     "prefecture": "神奈川県",
+     "city": "鎌倉市",
+     "website": "https://www.kamakura-u.ac.jp/",
+     "wikidata": "Q6355335",
+     "osm_type": "way",
+     "osm_id": 1037433833,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-1037433833-c2",
+     "name": "岩瀬キャンパス",
+     "name_ja": "鎌倉女子大学 岩瀬キャンパス",
+     "lat": 35.359358,
+     "lng": 139.5458424,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 954996887,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-18950095",
+   "name": "関東学院大学",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-18950095-c1",
+     "name": "横浜・金沢八景キャンパス",
+     "name_ja": "関東学院大学 横浜・金沢八景キャンパス",
+     "lat": 35.3233328,
+     "lng": 139.6252968,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://univ.kanto-gakuin.ac.jp/",
+     "wikidata": "Q6365534",
+     "osm_type": "relation",
+     "osm_id": 18950095,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-relation-18950095-c2",
+     "name": "横浜・関内キャンパス",
+     "name_ja": "関東学院大学 横浜・関内キャンパス",
+     "lat": 35.4428351,
+     "lng": 139.6364385,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://univ.kanto-gakuin.ac.jp/",
+     "wikidata": "Q6365534",
+     "osm_type": "way",
+     "osm_id": 449631682,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-417599573",
+   "name": "電気通信大学",
+   "name_en": "University of Electro-Communications",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-417599573-c1",
+     "name": "100周年記念キャンパス",
+     "name_ja": "電気通信大学 100周年記念キャンパス",
+     "lat": 35.6559026,
+     "lng": 139.5402558,
+     "prefecture": "東京都",
+     "city": "調布市",
+     "website": "https://www.uec.ac.jp/",
+     "wikidata": "Q197720",
+     "osm_type": "way",
+     "osm_id": 417599573,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-55896463",
+   "name": "青山学院大学",
+   "name_en": "Aoyama Gakuin University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-55896463-c1",
+     "name": "メインキャンパス",
+     "name_ja": "青山学院大学",
+     "lat": 35.660551,
+     "lng": 139.7103095,
+     "prefecture": "東京都",
+     "city": "渋谷区",
+     "website": null,
+     "wikidata": "Q616359",
+     "osm_type": "way",
+     "osm_id": 55896463,
+     "amenity": "university"
+    },
+    {
+     "campusId": "osm-way-55896463-c2",
+     "name": "相模原キャンパス",
+     "name_ja": "青山学院大学 相模原キャンパス",
+     "lat": 35.5666705,
+     "lng": 139.4024722,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": null,
+     "wikidata": "Q616359",
+     "osm_type": "way",
+     "osm_id": 72302039,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-70081967",
+   "name": "青森大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-70081967-c1",
+     "name": "東京キャンパス",
+     "name_ja": "青森大学 東京キャンパス",
+     "lat": 35.6551278,
+     "lng": 139.8574716,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": null,
+     "osm_type": "way",
+     "osm_id": 70081967,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-120030909",
+   "name": "駒沢女子大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-120030909-c1",
+     "name": "メインキャンパス",
+     "name_ja": "駒沢女子大学",
+     "lat": 35.6280977,
+     "lng": 139.4943532,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q6428231",
+     "osm_type": "way",
+     "osm_id": 120030909,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420800110",
+   "name": "駒沢女子短期大学",
+   "name_en": null,
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420800110-c1",
+     "name": "メインキャンパス",
+     "name_ja": "駒沢女子短期大学",
+     "lat": 35.6278523,
+     "lng": 139.4935168,
+     "prefecture": "東京都",
+     "city": null,
+     "website": null,
+     "wikidata": "Q6428230",
+     "osm_type": "node",
+     "osm_id": 1420800110,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-40271759",
+   "name": "高千穂大学",
+   "name_en": "Takachiho University",
+   "prefecture": "東京都",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-40271759-c1",
+     "name": "メインキャンパス",
+     "name_ja": "高千穂大学",
+     "lat": 35.6827116,
+     "lng": 139.6381913,
+     "prefecture": "東京都",
+     "city": null,
+     "website": "https://www.takachiho.jp/",
+     "wikidata": "Q7676991",
+     "osm_type": "way",
+     "osm_id": 40271759,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-relation-18950099",
+   "name": "鶴見大学",
+   "name_en": "Tsurumi University",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-relation-18950099-c1",
+     "name": "メインキャンパス",
+     "name_ja": "鶴見大学",
+     "lat": 35.5054651,
+     "lng": 139.6728961,
+     "prefecture": "神奈川県",
+     "city": "横浜市",
+     "website": "https://www.tsurumi-u.ac.jp/",
+     "wikidata": "Q7850294",
+     "osm_type": "relation",
+     "osm_id": 18950099,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-node-1420834719",
+   "name": "鶴見大学短期大学部",
+   "name_en": null,
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "junior_college",
+   "campuses": [
+    {
+     "campusId": "osm-node-1420834719-c1",
+     "name": "メインキャンパス",
+     "name_ja": "鶴見大学短期大学部",
+     "lat": 35.504926,
+     "lng": 139.673226,
+     "prefecture": "神奈川県",
+     "city": null,
+     "website": null,
+     "wikidata": "Q11676146",
+     "osm_type": "node",
+     "osm_id": 1420834719,
+     "amenity": "college"
+    }
+   ],
+   "source": "OpenStreetMap"
+  },
+  {
+   "id": "osm-way-163691067",
+   "name": "麻布大学",
+   "name_en": "Azabu University",
+   "prefecture": "神奈川県",
+   "region": "関東",
+   "kind": "university",
+   "campuses": [
+    {
+     "campusId": "osm-way-163691067-c1",
+     "name": "メインキャンパス",
+     "name_ja": "麻布大学",
+     "lat": 35.5753386,
+     "lng": 139.3900711,
+     "prefecture": "神奈川県",
+     "city": "相模原市",
+     "website": "https://www.azabu-u.ac.jp/",
+     "wikidata": "Q4832013",
+     "osm_type": "way",
+     "osm_id": 163691067,
+     "amenity": "university"
+    }
+   ],
+   "source": "OpenStreetMap"
+  }
+ ]
+}

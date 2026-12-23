@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>データ出典・ライセンス・再生成手順 | 1限リーチマップ</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: #f8fafc;
+    color: #1e293b;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Meiryo, sans-serif;
+    line-height: 1.8;
+    font-size: 15px;
+  }
+  main {
+    max-width: 920px;
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 24px 28px 32px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  }
+  .back {
+    display: inline-block;
+    margin-bottom: 16px;
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  .back:hover { text-decoration: underline; }
+  h1 { font-size: 1.6rem; margin: 0 0 16px; padding-bottom: 8px; border-bottom: 2px solid #e2e8f0; }
+  h2 { font-size: 1.25rem; margin: 32px 0 12px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0; }
+  h3 { font-size: 1.05rem; margin: 24px 0 8px; }
+  p { margin: 8px 0; overflow-wrap: anywhere; }
+  ul, ol { margin: 8px 0; padding-left: 1.5em; }
+  li { margin: 4px 0; overflow-wrap: anywhere; }
+  li > ul { margin: 4px 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+    background: #f1f5f9;
+    padding: 1px 5px;
+    border-radius: 4px;
+    overflow-wrap: anywhere;
+  }
+  pre {
+    margin: 10px 0;
+    padding: 12px 14px;
+    background: #0f172a;
+    color: #e2e8f0;
+    border-radius: 8px;
+    overflow-x: auto;
+    line-height: 1.6;
+    font-size: 13px;
+  }
+  pre code { background: transparent; padding: 0; color: inherit; white-space: pre; overflow-wrap: normal; }
+  a { color: #2563eb; overflow-wrap: anywhere; }
+  strong { font-weight: 700; }
+  @media (max-width: 480px) {
+    body { padding: 12px 8px 32px; font-size: 14px; }
+    main { padding: 16px 14px 24px; border-radius: 8px; }
+  }
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">← 地図に戻る</a>
+<h1>データ出典・ライセンス・再生成手順</h1>
+<p>最終更新: 2026-12-23</p>
+<p>本アプリは非公式の可視化ツールであり、大学・交通事業者・自治体とは提携・承認関係がありません。掲載内容は公開情報を基に作成していますが、正確性・最新性は保証しません。進学・通学の判断では必ず各公式情報を確認してください。</p>
+<h2>1. 対象範囲</h2>
+<ul>
+<li>大学・キャンパス: 1,016大学 / 1,477キャンパスのカタログ（<code>data/universities.json</code>）のうち、1限時刻を公式情報で確認でき、かつ対象GTFSの停留所から1.5km以内にある156エントリ（99大学）<ul>
+<li>関東圏: 97エントリ（58大学）</li>
+<li>名古屋圏: 59エントリ（41大学）</li>
+</ul>
+</li>
+<li>経路検索対象の鉄道GTFS:<ul>
+<li>関東圏: TokyoGTFS の鉄道GTFS（<code>tokyo_rail.zip</code>）</li>
+<li>名古屋圏: 名古屋市営地下鉄・名鉄・近鉄（鉄道線）・名古屋市営バス・愛知県内の市町村/事業者バス（10フィード）・愛知県内鉄道（愛知環状鉄道・あおなみ線・リニモ・豊橋鉄道・城北線）を統合したGTFS（<code>nagoya_all.zip</code>）</li>
+</ul>
+</li>
+<li>未収録:<ul>
+<li>JR東海（公式サイトの robots.txt が時刻表検索URLを拒否し、公開GTFSも無いため。詳細: <code>docs/jr-central-source-assessment.md</code>）</li>
+<li>名古屋ガイドウェイバス ゆとりーとライン（案内軌条式バス。GTFS未公開・PDF時刻表は系統別で複雑なため今回対象外）</li>
+<li>大阪圏の鉄道（大阪メトロ・JR西日本・阪急・阪神・南海等の公開GTFS未確認）</li>
+<li>1.5km圏外のため未計算: 一宮研伸大学（利用可能な市区町村・事業者バスGTFSを確認できず）</li>
+<li>バス停は1.5km以内だが公式1限時刻未確認のため保留: 愛知教育大学</li>
+<li>バス停は1.5km以内だが鉄道駅と接続しないコミュニティバスのみのため保留: 名古屋学院大学 瀬戸キャンパス</li>
+</ul>
+</li>
+</ul>
+<h2>2. 経路検索エンジン</h2>
+<ul>
+<li>OpenTripPlanner 2.10.0（<code>transit/otp/otp-2.10.0-shaded.jar</code>、ローカル実行）<ul>
+<li>上流: <a href="https://github.com/opentripplanner/OpenTripPlanner" target="_blank" rel="noopener noreferrer">https://github.com/opentripplanner/OpenTripPlanner</a></li>
+</ul>
+</li>
+<li>実行方式:<ul>
+<li>関東圏: ポート 8080、<code>transit/otpdata</code> のグラフ</li>
+<li>名古屋圏: ポート 8081、<code>transit/nagoya-otpdata</code> のグラフ</li>
+</ul>
+</li>
+<li>ライセンスは上流配布物の表示に従ってください。</li>
+</ul>
+<h2>3. 時刻表・GTFSデータ</h2>
+<h3>3.1 関東圏: TokyoGTFS <code>tokyo_rail.zip</code></h3>
+<ul>
+<li>ファイル: <code>transit/gtfs/tokyo_rail.zip</code></li>
+<li>出典: TokyoGTFS（<a href="https://github.com/MKuranowski/TokyoGTFS" target="_blank" rel="noopener noreferrer">https://github.com/MKuranowski/TokyoGTFS</a>）の鉄道GTFS</li>
+<li>元データ: mini-tokyo-3d（<a href="https://github.com/nagix/mini-tokyo-3d" target="_blank" rel="noopener noreferrer">https://github.com/nagix/mini-tokyo-3d</a>）<ul>
+<li>ライセンス: MIT License、<code>Copyright (c) 2019-2025 Akihiko Kusanagi</code></li>
+</ul>
+</li>
+<li>TokyoGTFS 本体のライセンス: GNU GPL v3 or later、<code>© Copyright 2025-2026 Mikołaj Kuranowski</code></li>
+<li>扱い: 上記帰属表示を保持したまま利用。アプリ内フッター・本ドキュメントに記載。</li>
+</ul>
+<h3>3.2 名古屋市営地下鉄GTFS</h3>
+<ul>
+<li>生成物: <code>transit/gtfs/nagoya_subway.zip</code>（展開元 <code>transit/gtfs/nagoya_subway/</code>）</li>
+<li>元データ: 名古屋市オープンデータ「地下鉄駅別ポケット時刻表」<ul>
+<li>ライセンス: クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）</li>
+<li>ライセンス文: <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener noreferrer">https://creativecommons.org/licenses/by/4.0/deed.ja</a></li>
+</ul>
+</li>
+<li>派生元JSON: <a href="https://magnel-san.github.io/nagoya-subway-timetable-data/v1/timetable-2026-10-03.json" target="_blank" rel="noopener noreferrer">https://magnel-san.github.io/nagoya-subway-timetable-data/v1/timetable-2026-10-03.json</a>（2026-10-03版）</li>
+<li>改変内容: 駅時刻表データを GTFS（stops / routes / trips / stop_times / calendar 等）に変換、駅座標を OpenStreetMap から付与</li>
+<li>注意: このデータは名古屋市が作成したものではなく、名古屋市による内容の保証・推奨を示すものではありません（生成物内 <code>ATTRIBUTION.txt</code> にも明記）</li>
+<li>成果物の概要: 6路線・100駅・2,908列車・65,209 stop_times</li>
+<li>生成スクリプト: <code>scripts/build-nagoya-subway-gtfs.mjs</code><ul>
+<li>入力: <code>transit/nagoya/raw/nagoya-subway.json</code>、<code>transit/nagoya/osm-stations.json</code></li>
+</ul>
+</li>
+</ul>
+<h3>3.3 名鉄GTFS</h3>
+<ul>
+<li>生成物: <code>transit/gtfs/meitetsu.zip</code>（展開元 <code>transit/gtfs/meitetsu/</code>）</li>
+<li>出典: 名古屋鉄道公式サイト「路線別時刻表」<a href="https://www.meitetsu.co.jp/train/timetable/" target="_blank" rel="noopener noreferrer">https://www.meitetsu.co.jp/train/timetable/</a><ul>
+<li>対象改正: 2026年3月14日改正</li>
+<li>取得日: 2026-12-18（60 PDF ＋ <code>manifest.json</code> を <code>transit/nagoya/raw/meitetsu/</code> に保存）</li>
+</ul>
+</li>
+<li>ライセンス・条件: 名鉄の公式公開時刻表情報を解析・GTFS化した非公式データです。名鉄による承認・提携はありません。時刻表情報の権利は名古屋鉄道に帰属します。再配布・公開時は出典元の利用条件を確認してください。</li>
+<li>成果物の概要: 14路線・295駅・7,662列車・100,925 stop_times</li>
+<li>PDF抽出改善（2026-12-23）: 続き表（知多新線 富貴→内海など、9行程度の短い表）で複数列の時刻が1セルに連結していた問題を、時刻数字グリフの x 座標クラスタから列を復元する方式で修正。<code>meitetsu-pdf-extract.py</code> に列再構成を追加し、<code>build-meitetsu-gtfs.mjs</code> は内部列キー <code>AUTO:</code> と行先矢印（↓↑）の補完に対応。全60PDF（<code>manifest.json</code>）を再抽出</li>
+<li>直通列車の結合: 既存の安全条件（同一路線・運転日・方向、境界駅一致、時刻連続0〜3分、停車駅重複なし、相互一意）で <strong>12件</strong> を結合。名鉄名古屋→内海が1トリップでつながる便は8本。全トリップ時刻単調性違反0・重複停車0・stop_sequence連番を確認。検証詳細は <code>scripts/qa-reports/meitetsu-through-merge.md</code></li>
+<li>生成スクリプト:<ul>
+<li>収集: <code>scripts/scrape-meitetsu.mjs</code></li>
+<li>PDF解析: <code>scripts/meitetsu-pdf-extract.py</code>（Python 3 + <code>pypdf</code>）</li>
+<li>GTFS化: <code>scripts/build-meitetsu-gtfs.mjs</code></li>
+<li>抽出キャッシュ: <code>transit/nagoya/raw/meitetsu/extracted/*.json</code></li>
+</ul>
+</li>
+</ul>
+<h3>3.4 近鉄GTFS（鉄道線ネットワーク）</h3>
+<ul>
+<li>生成物: <code>transit/gtfs/kintetsu.zip</code>（展開元 <code>transit/gtfs/kintetsu/</code>）</li>
+<li>出典: 近畿日本鉄道公式サイト<ul>
+<li>時刻表インデックス: <a href="https://www.kintetsu.co.jp/tetsudo/zenekijikoku.html" target="_blank" rel="noopener noreferrer">https://www.kintetsu.co.jp/tetsudo/zenekijikoku.html</a></li>
+<li>時刻表メタデータJSON: <a href="https://www.kintetsu.co.jp/common/rn/json/kttimetable.json?250714" target="_blank" rel="noopener noreferrer">https://www.kintetsu.co.jp/common/rn/json/kttimetable.json?250714</a></li>
+<li>駅時刻表ページ（T5）: <code>https://eki.kintetsu.co.jp/norikae/T5?USR=PC&amp;slCode=&lt;slCode&gt;&amp;d=&lt;d&gt;&amp;dw=&lt;0|1&gt;</code></li>
+<li>取得日: 2026-12-18</li>
+</ul>
+</li>
+<li>対象: 近鉄の鉄道線20路線（路線コード 349,350,351,352,353,354,355,356,357,358,359,360,361,373,409,413,415,452,453,454）<ul>
+<li>南大阪線・難波線/奈良線・道明寺線・けいはんな線・田原本線・天理線・長野線・大阪線・生駒線・信貴線・御所線・京都線・橿原線・吉野線・湯の山線・名古屋線・鈴鹿線・山田線・鳥羽線・志摩線</li>
+<li>生駒ケーブル（665）・西信貴ケーブル（666）・葛城山ロープウェイ（667）は鉄道線から除外</li>
+</ul>
+</li>
+<li>取得方法: <code>kttimetable.json</code> から路線・駅・方面・T5 URL一覧を生成し、全ユニークT5ページ（1,138ページ）を取得。各駅の発車時刻（tx列車ID）を路線横断で集約して列車ごとの停車時刻を再構成（T7詳細の大量取得は不要）<ul>
+<li>リクエスト数: 累計2,229回（上限5,000、以前の名古屋線取得分1,263回を含む）、失敗0件</li>
+<li>HTMLキャッシュ: <code>transit/nagoya/raw/kintetsu/cache/</code>（Shift_JIS）</li>
+<li>路線別生データ: <code>transit/nagoya/raw/kintetsu/lines/&lt;code&gt;.json</code>、集約: <code>kintetsu-raw.json</code>、路線一覧: <code>lines.json</code></li>
+</ul>
+</li>
+<li>ライセンス・条件: 近鉄の公式公開時刻表情報を解析・GTFS化した非公式データです。近鉄による承認・提携はありません。時刻表情報の権利は近畿日本鉄道に帰属します。再配布・公開時は出典元の利用条件を確認してください。</li>
+<li>実装上の注意: 参考にした外部実装 <code>localhouse-jp/mon-API</code> はライセンス未確認のため、コードの流用は行っていません。</li>
+<li>成果物の概要: 20路線・281駅・8,816列車・102,936 stop_times</li>
+<li>生成スクリプト:<ul>
+<li>収集: <code>scripts/scrape-kintetsu.mjs</code>（引数なしで全20路線。<code>KINTETSU_LINES=349,350</code> で路線指定、<code>KINTETSU_FORCE=1</code> で再取得。ルートIDは <code>KT_&lt;路線コード&gt;</code>）</li>
+<li>GTFS化: <code>scripts/build-kintetsu-gtfs.mjs</code></li>
+</ul>
+</li>
+</ul>
+<h3>3.5 名古屋市営バスGTFS（GTFS-JP）</h3>
+<ul>
+<li>生成物: <code>transit/gtfs/nagoya_bus.zip</code>（展開元 <code>transit/gtfs/nagoya_bus/</code>）</li>
+<li>出典: 名古屋市オープンデータ「市バスGTFS-JPデータ」<ul>
+<li>データセット: <a href="https://data.bodik.jp/dataset/231002_7109030000_bus-gtfs-jp" target="_blank" rel="noopener noreferrer">https://data.bodik.jp/dataset/231002_7109030000_bus-gtfs-jp</a></li>
+<li>CKAN API: <code>https://data.bodik.jp/api/3/action/package_show?id=231002_7109030000_bus-gtfs-jp</code></li>
+<li>使用リソース: 2026年3月28日改正 ZIP（2026-12-18取得）</li>
+</ul>
+</li>
+<li>ライセンス: CC BY 4.0（<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener noreferrer">https://creativecommons.org/licenses/by/4.0/deed.ja</a>）</li>
+<li>成果物の概要: 185系統・3,886停留所・30,417便・592,164 stop_times（feed_info: 20260328〜20270430）</li>
+<li>取得スクリプト: <code>scripts/fetch-nagoya-bus-gtfs.mjs</code>（最新リソースを自動選択、旧リソースへのフォールバックあり。出典情報を <code>transit/nagoya/raw/nagoya_bus/SOURCE.json</code> に保存）</li>
+<li>扱い: 停留所・系統・便・カレンダーを統合GTFSへ追加。起点駅は鉄道駅のみとし、バス停は最寄り停留所・経路検索の宛先として利用</li>
+</ul>
+<h3>3.6 愛知県内の市町村・事業者バスGTFS（10フィード）</h3>
+<p>1.5km圏外キャンパスの救済のため、以下のオープンライセンスGTFSを追加（すべてクエリ日 2026-12-18 をカレンダーに含むことを検証済み）。</p>
+<p>| フィード | 提供者 | 取得元 | ライセンス | 停留所/路線/便/stop_times | |---|---|---|---|---:| | <code>nagakute_nbus</code> | 長久手市N-バス | GTFSデータリポジトリ | CC BY 4.0 | 164 / 8 / 74 / 2,396 | | <code>kariya_karimaru</code> | 刈谷市コミュニティバス「かりまる」 | GTFSデータリポジトリ | CC BY 4.0 | 227 / 15 / 276 / 6,600 | | <code>aoi_kotsu</code> | あおい交通 | GTFSデータリポジトリ | CC BY 4.0 | 87 / 5 / 190 / 3,285 | | <code>miyoshi_sansanbus</code> | みよし市さんさんバス | GTFSデータリポジトリ | CC0 1.0 | 137 / 3 / 92 / 3,002 | | <code>kasugai_citybus</code> | かすがいシティバス | GTFSデータリポジトリ | CC0 1.0 | 263 / 8 / 55 / 2,085 | | <code>seto_citybus</code> | 瀬戸市コミュニティバス | GTFSデータリポジトリ | CC BY 4.0 | 231 / 19 / 104 / 1,693 | | <code>owariasahi_asapy</code> | 尾張旭市あさぴー号 | GTFSデータリポジトリ | CC BY 4.0 | 169 / 4 / 76 / 3,599 | | <code>toyota_chiikibus</code> | 豊田市 地域バス | GTFSデータリポジトリ | CC BY 4.0 | 499 / 31 / 264 / 6,115 | | <code>okazaki_bus</code> | 岡崎市 GTFS-JP | BODIK（<code>232025_gtfs</code>） | CC BY 4.0 | 100 / 4 / 24 / 410 | | <code>toyotetsu_bus</code> | 豊鉄バス | 豊鉄Bus-Vision | CC BY 4.0 | 1,216 / 216 / 3,062 / 67,891 |</p>
+<ul>
+<li>取得元URL: GTFSデータリポジトリ <a href="https://gtfs-data.jp/" target="_blank" rel="noopener noreferrer">https://gtfs-data.jp/</a>（組織別フィードAPI）、岡崎市 <a href="https://data.bodik.jp/dataset/232025_gtfs" target="_blank" rel="noopener noreferrer">https://data.bodik.jp/dataset/232025_gtfs</a>、豊鉄バス <a href="https://bus-viewer.jp/toyotetsu/view/opendataToyotetsu.html" target="_blank" rel="noopener noreferrer">https://bus-viewer.jp/toyotetsu/view/opendataToyotetsu.html</a>。各フィードの直URL・出典ページ・ハッシュは <code>transit/nagoya/raw/aichi-bus/&lt;name&gt;/SOURCE.json</code> と <code>scripts/qa-reports/aichi-bus/REPORT.json</code> に保存</li>
+<li>取得スクリプト: <code>scripts/fetch-aichi-bus-gtfs.mjs</code>（<code>QUERY_DATE</code> 環境変数で検証日変更可）、定義: <code>scripts/aichi-bus/feeds.mjs</code>、共通処理: <code>scripts/aichi-bus/gtfs-lib.mjs</code>、手順: <code>scripts/aichi-bus/NOTES.md</code></li>
+<li>成果物内の帰属: 展開先の <code>ATTRIBUTION.txt</code> と <code>SOURCE.json</code></li>
+<li>カバー結果: 対象12大学のうち11大学のキャンパスが1.5km圏内に。うち1限時刻と鉄道駅からの接続を確認できた9キャンパスをエントリ追加（愛知医科大学・愛知文教大学・岡崎大学・岡崎短期大学・桜花学園大学・中部大学・日本赤十字豊田看護大学・豊橋技術科学大学・名古屋商科大学。最寄り停留所はすべてバス停で、直線距離188〜1,038m、徒歩6〜33分）。愛知教育大学は642mで圏内だが公式1限時刻未確認のため保留。名古屋学院大学 瀬戸キャンパスは233mにコミュニティバス停があるが、その路線は鉄道駅と接続しないため到達1駅のみとなり保留。一宮研伸大学は利用可能なGTFSを確認できず対象外</li>
+</ul>
+<h3>3.7 愛知県内の鉄道GTFS（名鉄・近鉄・地下鉄以外）</h3>
+<ul>
+<li>愛知環状鉄道（<code>transit/gtfs/aikan.zip</code>: 23駅・326列車・6,113 stop_times）<ul>
+<li>出典: 公式時刻表PDF <a href="https://www.aikanrailway.co.jp/pdf/timetable/timetable_UD260314.pdf" target="_blank" rel="noopener noreferrer">https://www.aikanrailway.co.jp/pdf/timetable/timetable_UD260314.pdf</a>（令和8年3月14日改正、取得日 2026-12-18）</li>
+<li>生成: <code>scripts/aichi-rail/aikan.mjs</code> + <code>scripts/aichi-rail/parse_aikan_pdf.py</code>（pypdf座標解析）。平日・土休の運転区分は両数欄から判定</li>
+<li>非公式・非提携。時刻表の権利は愛知環状鉄道に帰属</li>
+</ul>
+</li>
+<li>あおなみ線（<code>transit/gtfs/aonami.zip</code>: 11駅・304列車・3,334 stop_times）<ul>
+<li>出典: 公式駅時刻表ページ <a href="https://www.aonamiline.co.jp/train" target="_blank" rel="noopener noreferrer">https://www.aonamiline.co.jp/train</a>（取得日 2026-12-18）</li>
+<li>生成: <code>scripts/aichi-rail/aonami.mjs</code>。稲永始発・終着の短縮列車を含む</li>
+<li>非公式・非提携。権利は名古屋臨海高速鉄道に帰属</li>
+</ul>
+</li>
+<li>リニモ（<code>transit/gtfs/linimo.zip</code>: 9駅・521列車・4,685 stop_times）<ul>
+<li>出典: 公式駅時刻表ページ <a href="http://www.linimo.jp/" target="_blank" rel="noopener noreferrer">http://www.linimo.jp/</a>（取得日 2026-12-18）</li>
+<li>生成: <code>scripts/aichi-rail/linimo.mjs</code>。土休日・学校休業期間の「オレンジ時刻」を休日ダイヤとして収録</li>
+<li>非公式・非提携。権利は愛知高速交通に帰属</li>
+</ul>
+</li>
+<li>豊橋鉄道（<code>transit/gtfs/toyotetsu.zip</code>: 2路線・41停留所・1,133便・15,837 stop_times）<ul>
+<li>出典: 豊鉄Bus-Vision オープンデータ（渥美線・市内線）<a href="https://bus-viewer.jp/toyotetsu/view/opendataToyotetsu.html" target="_blank" rel="noopener noreferrer">https://bus-viewer.jp/toyotetsu/view/opendataToyotetsu.html</a></li>
+<li>フィードURL: <code>https://loc.bus-vision.jp/gtfs_v2/toyohashitetsudo/gtfsFeed</code>（feed_version 20260108_20261218）</li>
+<li>ライセンス: CC BY 4.0。提供: 豊橋鉄道</li>
+<li>生成: <code>scripts/aichi-rail/toyotetsu.mjs</code>（ダウンロード・検証・出典保存）</li>
+</ul>
+</li>
+<li>城北線（<code>transit/gtfs/johoku.zip</code>: 6駅・88列車・528 stop_times）<ul>
+<li>出典: JR東海交通事業公式「城北線 時刻表・運賃」駅別時刻表PDF <a href="https://tkj-i.co.jp/johoku-line/timetable/" target="_blank" rel="noopener noreferrer">https://tkj-i.co.jp/johoku-line/timetable/</a>（2025.3.15改正、取得日 2026-12-18）</li>
+<li>生成: <code>scripts/aichi-rail/tkj.mjs</code> + <code>scripts/aichi-rail/parse_tkj_pdf.py</code></li>
+<li>非公式・非提携。権利はJR東海交通事業に帰属</li>
+</ul>
+</li>
+<li>共通: 駅座標は <code>transit/nagoya/osm-stations.json</code>（OSM ODbL）、生成物内に <code>ATTRIBUTION.txt</code> を保存</li>
+</ul>
+<h3>3.8 名古屋圏 統合GTFS</h3>
+<ul>
+<li>生成物: <code>transit/gtfs/nagoya_all.zip</code>（展開元 <code>transit/gtfs/nagoya_all/</code>）</li>
+<li>構成: 名古屋市営地下鉄・名鉄・近鉄（鉄道線）・名古屋市営バス・市町村/事業者バス10フィード・豊橋鉄道・あおなみ線・リニモ・愛知環状鉄道・城北線の19フィードを1フィードに統合<ul>
+<li>同名・500m以内の停留所は1つの正規化stopsへ統合（2,456クラスタが複数停留所を統合し、3,926停留所に集約）</li>
+<li>駅座標・停留所座標は各フィードおよび OSM 由来のものを使用</li>
+<li>鉄道駅のみを抽出したサイドカー <code>transit/gtfs/nagoya_all.rail-stops.json</code>（714駅）を出力（経路検索の起点に使用）</li>
+</ul>
+</li>
+<li>成果物の概要: 3,926停留所（うち鉄道714）・544路線・56,392列車・988,807 stop_times</li>
+<li>生成スクリプト: <code>scripts/build-nagoya-combined-gtfs.mjs</code></li>
+<li>ID衝突対策: 各フィードの停留所・路線・便・サービス・事業者IDは統合時に <code>feed名__元ID</code> へ名前空間化（フィード間で同じ連番IDが衝突しても取り違えない）</li>
+<li>カレンダー例外: 各フィードの <code>calendar_dates.txt</code> も名前空間化して統合（日付限定サービス・運休日の例外を保持）</li>
+<li>生成物内の帰属: <code>ATTRIBUTION.txt</code></li>
+</ul>
+<h2>4. 地図・道路・駅座標・大学データ</h2>
+<h3>4.1 OpenStreetMap / Geofabrik</h3>
+<ul>
+<li>地図タイル（アプリ表示）: OpenStreetMap 標準タイル <code>https://tile.openstreetmap.org/{z}/{x}/{y}.png</code><ul>
+<li>帰属: © OpenStreetMap contributors</li>
+<li>ライセンス: ODbL 1.0（<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">https://www.openstreetmap.org/copyright</a>）</li>
+<li>連続・大量アクセス時は OSM Foundation のタイル利用ポリシー（<a href="https://operations.osmfoundation.org/policies/tiles/" target="_blank" rel="noopener noreferrer">https://operations.osmfoundation.org/policies/tiles/</a>）に従うこと</li>
+</ul>
+</li>
+<li>経路計算用OSM抽出: Geofabrik Japan（<a href="https://download.geofabrik.de/asia/japan.html" target="_blank" rel="noopener noreferrer">https://download.geofabrik.de/asia/japan.html</a>）<ul>
+<li><code>transit/osm/kanto-latest.osm.pbf</code>（関東圏OTPグラフ用）</li>
+<li><code>transit/osm/chubu-latest.osm.pbf</code>・<code>transit/osm/kansai-latest.osm.pbf</code>（名古屋圏OTPグラフ用）</li>
+</ul>
+</li>
+<li>駅座標抽出: <code>transit/nagoya/extract_osm_stations.py</code>（<code>pyosmium</code> 使用）→ <code>transit/nagoya/osm-stations.json</code><ul>
+<li>名古屋圏GTFSの駅座標に利用</li>
+</ul>
+</li>
+<li>ライセンス: © OpenStreetMap contributors, ODbL 1.0</li>
+</ul>
+<h3>4.2 大学・キャンパスカタログ</h3>
+<ul>
+<li>ファイル: <code>data/universities.json</code> / <code>data/universities.js</code>、読み仮名は <code>data/university-kana.json</code></li>
+<li>出典: OpenStreetMap via Overpass API（ODbL）+ 手動補正</li>
+<li>読み仮名: <code>data/university-kana.json</code> に1,016大学のひらがな読みを保存し、<code>merge-universities.mjs</code> が各大学の <code>name_kana</code> に埋め込む。<code>app.js</code> は <code>name_kana</code> による五十音順ソートと、ひらがな・カタカナ読みの検索に対応（漢字の照合順序ではなく実際の読みで並べる）<ul>
+<li>日本語Wikipedia各大学記事の冒頭記載を候補とし、旧称・別記事・難読校（東京藝術大学・國學院大學・白百合女子大学・愛知学泉大学など）は大学公式サイト等で個別確認</li>
+<li>大学名の公式表記（東京藝術大学・國學院大學・駒澤大学などの旧字体を含む）は維持し、読みを別フィールドで管理</li>
+<li><code>merge-universities.mjs</code> は読みの欠落・ひらがな/長音以外の文字を検出した場合にエラー終了し、<code>qa:universities</code> でも件数を検証</li>
+<li>補正データ: <code>data/university-overrides.json</code>、<code>data/university-name-overrides.json</code>、<code>data/campus-name-overrides.json</code>、<code>data/campus-drop-overrides.json</code></li>
+<li>生成: <code>npm run merge:universities</code>（<code>scripts/merge-universities.mjs</code>）→ <code>npm run qa:universities</code>（<code>scripts/qa-universities.mjs</code>）</li>
+</ul>
+</li>
+<li>規模: 1,016大学・1,477キャンパス（大学775・短期大学241を含む）</li>
+<li>ライセンス: ODbL 1.0</li>
+<li>大学名の公式補正・重複統合: <code>data/university-name-overrides.json</code> の <code>renames</code> に旧称・略称・誤記から公式名称への変更履歴を記録（2026-12-23に大学名26件を修正）。旧称・重複レコードはキャンパス単位で統合（近畿福祉大学→神戸医療未来大学、女子栄養大学→日本栄養大学、東京文化短期大学→新渡戸文化短期大学、佐野日本大学→佐野日本大学短期大学、松陰大学→松蔭大学、LEC系2件→LEC東京リーガルマインド大学院大学）。1,022→1,016大学（6件減）。公式現行名称を確認できなかった茨城県立産業技術短期大学は <code>skipped</code> に理由を記録して保留</li>
+<li>注意: キャンパス位置・名称は OSM 由来のため、実際と異なる場合があります。</li>
+</ul>
+<h3>4.3 1限（時限）情報</h3>
+<ul>
+<li>定義ファイル: <code>scripts/station-times.mjs</code><ul>
+<li>各エントリに <code>firstPeriod</code>（<code>start</code> / <code>end</code> / <code>sourceLabel</code> / <code>sourceUrl</code> / <code>fetchedAt</code>）を記録</li>
+<li>根拠は各大学の公式サイト・公式PDFのみ</li>
+</ul>
+</li>
+<li>調査レポート:<ul>
+<li><code>scripts/qa-reports/research/first-period/</code>（第1弾）</li>
+<li><code>scripts/qa-reports/research/first-period-wave2/</code>（第2弾）</li>
+<li><code>scripts/qa-reports/research/first-period-nagoya/</code>（名古屋圏。<code>supplemental-sources.md</code> に大学独自確認分を記載）</li>
+<li><code>scripts/qa-reports/research/aichi-all/batch-1.json〜batch-9.json</code>（愛知県全大学・全キャンパス調査。サブエージェント9本＋直接確認）</li>
+<li><code>scripts/qa-reports/aichi-all/targets.json</code>（愛知県61大学・93キャンパスの対象一覧）、<code>batches.json</code>、<code>confirmed-entries.json</code></li>
+</ul>
+</li>
+<li>愛知県調査の結果: 45大学・56キャンパスを調査対象とし、第1回で24キャンパス、追加調査（Wave 2）で10キャンパスを追加（累計34キャンパス）。さらに市町村・事業者バスGTFS追加（Wave 3）により1.5km圏外だった11大学のキャンパスを圏内化し、うち公式1限時刻と鉄道駅からの接続を確認できた9キャンパスを追加（累計43キャンパス）。内訳は <code>scripts/qa-reports/aichi-all/confirmed-entries.json</code>・<code>confirmed-entries-wave2.json</code>・<code>station-times.mjs</code>。一宮研伸大学（GTFS未確認）、愛知教育大学（バス停642mだが公式時限時刻未確認）、名古屋学院大学 瀬戸キャンパス（バス停233mだが鉄道駅と接続しないコミュニティバスのみ）、公式時限表を確認できなかった残り22キャンパスは保留（準備中）。追加調査の記録は <code>wave2-batch-W1.json</code>〜<code>W5.json</code> と <code>scripts/qa-reports/aichi-bus/REPORT.json</code>。</li>
+<li>既知の備考:<ul>
+<li>一橋大学: 経済学部ページのみで確認</li>
+<li>東京農工大学: 2027年度から100分授業へ移行予定</li>
+<li>日本大学: 理工学部基準</li>
+<li>名古屋市立大学: 経済学部の2026年度前期時間割PDF基準</li>
+<li>中京大学: 名古屋キャンパスは経済学部の2026年度時間割PDF基準、豊田キャンパスは公式「授業について」のキャンパス別時限表による</li>
+<li>愛知学院大学 名城公園キャンパス: 公式ページのキャンパス別時限表による（日進キャンパスとは時限が異なる）</li>
+<li>金城学院大学: 2023年度版の教育情報公表資料PDF基準</li>
+<li>愛知大学 豊橋キャンパス・「愛知大学」キャンパス: 既存の短期大学部ページ（全キャンパス共通1限9:15〜10:45）と全学統一告知を根拠</li>
+<li>日本福祉大学 美浜キャンパス: 公式規程PDFの別表1による</li>
+<li>愛知工科大学: 2026年度学生便覧の授業時間表による</li>
+<li>名古屋市立大学 滝子・田辺通・北千種キャンパス: 教養教育履修要項（2022年度）の授業時間表による</li>
+<li>愛知学院大学: 歯学部公式資料に1限8:40〜10:10の記載があるが、末盛・楠元キャンパスと薬学部への適用範囲が公式に特定できないため保留</li>
+<li>星城大学 東海・名古屋丸の内キャンパス: 2026年度学生生活のしおり（各学部）の授業時間表による</li>
+<li>愛知みずほ大学: 履修の手引き2026内の履修規程 第10条による</li>
+<li>名古屋文理大学・同短期大学部: 2026年度履修の手引／学生便覧の授業時間による</li>
+<li>名古屋造形大学: 公式「授業について」の時間割（1限 9:00-10:30）による</li>
+<li>愛知学泉短期大学: 公式在学生ページの授業時間帯による</li>
+<li>愛知医科大学: 2026年度1年次授業時間割PDF（1限 8:50〜10:00）による</li>
+<li>愛知文教大学: 第2章教務関係（学生便覧より抜粋）2-5授業（1限 9:20〜10:50）による</li>
+<li>岡崎大学・岡崎短期大学: キャンパスライフQ&amp;A（1限 9:00〜10:30）による</li>
+<li>桜花学園大学: 2026履修の手引き 5.授業時間（第1時限 9:00〜10:30）による</li>
+<li>中部大学: 学生生活「授業」授業時間と時限（1・2時限 9:30〜11:00）による</li>
+<li>日本赤十字豊田看護大学: 入試情報FAQ（1時限 9:00〜10:30）による</li>
+<li>豊橋技術科学大学: 2026年度時間割（第1時限 8:50〜10:20）による</li>
+<li>名古屋商科大学: 履修制度「授業期間 / 時間割」授業時間（1限 9:20〜11:00）による</li>
+<li>愛知教育大学: バス停が642mと圏内になったが、公開資料で公式の時限時刻を確認できず保留</li>
+<li>名古屋学院大学 瀬戸キャンパス: 1限 9:00〜10:30は2025年度時間割表（名古屋・瀬戸）で確認できるが、最寄り233mの瀬戸市コミュニティバス停は鉄道駅と接続せず到達駅が実質1駅のため保留</li>
+</ul>
+</li>
+</ul>
+<h2>5. 帰属表示文（再配布・引用時）</h2>
+<p>フッターおよび生成物内の <code>ATTRIBUTION.txt</code> に以下の趣旨を記載しています。再配布時はこれらを保持してください。</p>
+<ul>
+<li>地図タイル・OSMデータ・駅座標: <code>© OpenStreetMap contributors</code>（ODbL）</li>
+<li>関東圏GTFS: <code>TokyoGTFS</code> / <code>mini-tokyo-3d (MIT, Copyright (c) 2019-2025 Akihiko Kusanagi)</code>。TokyoGTFS本体は GPL-3.0-or-later。</li>
+<li>名古屋市営地下鉄GTFS: 名古屋市オープンデータ「地下鉄駅別ポケット時刻表」（CC BY 4.0）を改変したデータ。派生元JSON: <code>https://magnel-san.github.io/nagoya-subway-timetable-data/v1/timetable-2026-10-03.json</code>。名古屋市が作成したものではない。</li>
+<li>名鉄GTFS: 名古屋鉄道公式「路線別時刻表」（2026年3月14日改正）を変換した非公式データ。</li>
+<li>近鉄GTFS: 近畿日本鉄道公式時刻表ページを変換した非公式データ（鉄道線20路線。鋼索線・ロープウェイ除く）。</li>
+<li>名古屋市営バスGTFS: 名古屋市オープンデータ「市バスGTFS-JPデータ」（CC BY 4.0、2026年3月28日改正）を利用。提供: 名古屋市交通局。</li>
+<li>名鉄GTFS（直通列車結合・抽出改善）: 2026-12-23に続き表の時刻セルを座標ベースで列分割し、安全条件で直通列車12件を結合。詳細は <code>scripts/qa-reports/meitetsu-through-merge.md</code> を参照。</li>
+<li>愛知県内の市町村・事業者バスGTFS: 長久手市N-バス・刈谷市コミュニティバス「かりまる」・あおい交通・みよし市さんさんバス・かすがいシティバス・瀬戸市コミュニティバス・尾張旭市あさぴー号・豊田市地域バス・岡崎市GTFS-JP・豊鉄バス。各フィードの表示（CC BY 4.0 / CC0 1.0）に従う。詳細は3.6を参照。</li>
+<li>愛知県内の鉄道GTFS: 各社公式サイトの公開時刻表（愛知環状鉄道・あおなみ線・リニモ・城北線）を変換した非公式データ、および豊橋鉄道の豊鉄Bus-Visionオープンデータ（CC BY 4.0）。詳細は3.7を参照。</li>
+<li>時限情報: 各大学の公式サイト（取得日は <code>scripts/station-times.mjs</code> を参照）。</li>
+</ul>
+<h2>6. 再生成手順</h2>
+<h3>6.1 前提</h3>
+<ul>
+<li>Node.js（ES Modules）</li>
+<li>Python 3 + <code>pypdf</code>（名鉄PDF抽出に使用）</li>
+<li><code>zip</code> / <code>unzip</code> コマンド</li>
+<li>Java（macOS同梱: <code>transit/java/Contents/Home/bin/java</code>。他OSでは適宜読み替え）</li>
+<li>OTP JAR: <code>transit/otp/otp-2.10.0-shaded.jar</code></li>
+<li>ネットワークアクセス（初回のGTFS/OSM取得時）</li>
+<li><code>transit/</code> は <code>.gitignore</code> 対象のため、上記ファイルおよび生データはローカルで取得・生成する</li>
+</ul>
+<h3>6.2 名古屋圏GTFSの再生成</h3>
+<pre><code class="language-bash">cd map-site
+
+# 0) OSM PBF（Geofabrik）と駅座標
+curl -L -o transit/osm/chubu-latest.osm.pbf  https://download.geofabrik.de/asia/japan/chubu-latest.osm.pbf
+curl -L -o transit/osm/kansai-latest.osm.pbf https://download.geofabrik.de/asia/japan/kansai-latest.osm.pbf
+python3 transit/nagoya/extract_osm_stations.py chubu-latest.osm.pbf kansai-latest.osm.pbf
+#   -&gt; transit/nagoya/osm-stations.json
+
+# 1) 名古屋市営地下鉄（派生JSONを取得）
+curl -L -o transit/nagoya/raw/nagoya-subway.json \
+  https://magnel-san.github.io/nagoya-subway-timetable-data/v1/timetable-2026-10-03.json
+node scripts/build-nagoya-subway-gtfs.mjs
+#   -&gt; transit/gtfs/nagoya_subway.zip
+
+# 2) 名鉄（公式PDF 60件を取得して解析・GTFS化）
+node scripts/scrape-meitetsu.mjs
+node scripts/build-meitetsu-gtfs.mjs
+#   -&gt; transit/gtfs/meitetsu.zip
+#   * 初回は scripts/meitetsu-pdf-extract.py がPDFから表を抽出（pypdf 必須）
+
+# 3) 近鉄（全鉄道線20路線。T5駅時刻表を取得してGTFS化）
+node scripts/scrape-kintetsu.mjs
+node scripts/build-kintetsu-gtfs.mjs
+#   -&gt; transit/gtfs/kintetsu.zip
+#   * 路線指定: node scripts/scrape-kintetsu.mjs 349 350
+#   * 取得上限は KINTETSU_MAX_REQUESTS 環境変数（既定5000）、KINTETSU_FORCE=1 で再取得
+#   * 生データ: transit/nagoya/raw/kintetsu/lines/&lt;code&gt;.json → kintetsu-raw.json
+
+# 4) 名古屋市営バス（BODIKの最新リソースを取得）
+node scripts/fetch-nagoya-bus-gtfs.mjs
+#   -&gt; transit/gtfs/nagoya_bus.zip
+
+# 5) 愛知県内の残り鉄道
+node scripts/aichi-rail/toyotetsu.mjs
+node scripts/aichi-rail/aonami.mjs
+node scripts/aichi-rail/linimo.mjs
+node scripts/aichi-rail/aikan.mjs
+node scripts/aichi-rail/tkj.mjs
+#   -&gt; toyotetsu.zip / aonami.zip / linimo.zip / aikan.zip / johoku.zip
+
+# 6) 愛知県内の市町村・事業者バス（10フィード）
+node scripts/fetch-aichi-bus-gtfs.mjs
+#   -&gt; nagakute_nbus.zip / kariya_karimaru.zip / aoi_kotsu.zip / miyoshi_sansanbus.zip /
+#      kasugai_citybus.zip / seto_citybus.zip / owariasahi_asapy.zip / toyota_chiikibus.zip /
+#      okazaki_bus.zip / toyotetsu_bus.zip
+
+# 7) 全フィードを統合
+node scripts/build-nagoya-combined-gtfs.mjs
+#   -&gt; transit/gtfs/nagoya_all.zip（3,926停留所・544路線）</code></pre>
+<h3>6.3 OTPグラフの再構築</h3>
+<p>関東圏（<code>transit/otpdata/</code>）:</p>
+<pre><code class="language-bash">cp transit/gtfs/tokyo_rail.zip transit/otpdata/tokyo_rail.gtfs.zip
+cp transit/osm/kanto-latest.osm.pbf transit/otpdata/kanto.osm.pbf
+# build-config.json は transit/otpdata/build-config.json に配置済み
+transit/java/Contents/Home/bin/java -Xmx3g -jar transit/otp/otp-2.10.0-shaded.jar \
+  --build --save transit/otpdata</code></pre>
+<p>名古屋圏（<code>transit/nagoya-otpdata/</code>）:</p>
+<pre><code class="language-bash">mkdir -p transit/nagoya-otpdata
+cp transit/gtfs/nagoya_all.zip transit/nagoya-otpdata/nagoya_all.gtfs.zip
+cat &gt; transit/nagoya-otpdata/build-config.json &lt;&lt;'EOF'
+{
+  &quot;transitServiceStart&quot;: &quot;2026-12-01&quot;,
+  &quot;transitServiceEnd&quot;: &quot;2027-12-31&quot;,
+  &quot;maxStopToShapeSnapDistance&quot;: 350,
+  &quot;osm&quot;: [
+    {&quot;source&quot;: &quot;../osm/chubu-latest.osm.pbf&quot;},
+    {&quot;source&quot;: &quot;../osm/kansai-latest.osm.pbf&quot;}
+  ]
+}
+EOF
+transit/java/Contents/Home/bin/java -Xmx8g -jar transit/otp/otp-2.10.0-shaded.jar \
+  --build --save transit/nagoya-otpdata</code></pre>
+<p>補足:</p>
+<ul>
+<li>OTPグラフは <code>graph.obj</code> として保存されます。</li>
+<li>名古屋圏は OSM が2ファイル必要なため <code>build-config.json</code> の <code>osm</code> 配列で指定します。</li>
+<li>GTFSのサービス期間（<code>transitServiceStart</code> / <code>transitServiceEnd</code>）はカレンダー（2026-01-01〜2027-12-31）の範囲内に設定します。</li>
+</ul>
+<h3>6.4 経路検索とデータ生成</h3>
+<pre><code class="language-bash">cd map-site
+
+# 再計算対象だけ確認（OTP不要・出力は変更しない）
+DRY_RUN=1 npm run compute:reachability
+
+# GTFSハッシュ・入力指紋で差分を自動判定し、変更分だけ計算
+npm run compute:reachability
+
+# 並列度を調整（既定: OTP 16 / 大学 2）
+OTP_CONCURRENCY=16 UNIVERSITY_CONCURRENCY=2 npm run compute:reachability
+
+# 既存分も含めて全件再計算する場合
+FORCE_RECOMPUTE=1 npm run compute:reachability
+
+# 地域限定・ID指定で再計算する場合
+FORCE_RECOMPUTE_REGION=nagoya npm run compute:reachability
+RECOMPUTE_IDS=nagoya-u,meijo npm run compute:reachability
+
+# data.js / data/routes / data/stations / data/station-index.json を生成
+npm run build:data
+
+# 単体テスト・公開用静的サイト（dist/）生成
+npm test
+npm run build:site
+
+# 確認用の静的サーバ
+python3 -m http.server 8765 --bind 127.0.0.1</code></pre>
+<p><code>compute-reachability.mjs</code> の挙動:</p>
+<ul>
+<li>未保存の <code>region</code> は <code>kanto</code> 扱い。<code>region: 'nagoya'</code> のエントリは名古屋圏OTP（8081）を使用</li>
+<li>OTPサーバが起動していなければ自動で起動します（kanto=8080 / nagoya=8081）</li>
+<li>ポート変更: <code>KANTO_OTP_PORT</code> / <code>NAGOYA_OTP_PORT</code></li>
+<li><strong>増分キャッシュ</strong>: <code>scripts/reachability-cache.mjs</code> が地域GTFS（<code>tokyo_rail.zip</code> / <code>nagoya_all.zip</code> と <code>nagoya_all.rail-stops.json</code>）のSHA-256と、大学ごとの入力（ID・名称・キャンパス・座標・1限開始・地域）＋計算条件（<code>QUERY_DATE</code>・<code>searchWindow: PT6H</code>・徒歩半径・候補距離・OTP版・キャッシュ版）から指紋を作成。<code>reachability.json</code> の <code>cache</code> と各エントリの <code>cacheKey</code>、<code>routes.json</code> の <code>cacheKey</code> が一致する場合だけ再利用します</li>
+<li>GTFSが変更された地域のエントリ、入力（1限時刻・座標・名称等）が変更された大学、共通条件が変更された全エントリだけが再計算対象になります。旧出力（<code>cacheKey</code> なし）は初回のみ全件再計算（<code>legacy-cache</code>）され、以後は差分のみです。<code>FORCE_RECOMPUTE=1</code> / <code>FORCE_RECOMPUTE_REGION</code> / <code>RECOMPUTE_IDS</code> は従来どおりキャッシュを無視する強制再計算として使えます</li>
+<li><code>DRY_RUN=1</code> または <code>--dry-run</code> で、再計算対象と理由（<code>legacy-cache</code> / <code>cache-miss</code> / <code>new</code> など）を表示し、OTP起動やファイル更新を行わずに確認できます</li>
+<li><code>scripts/reachability.json</code> と <code>scripts/routes.json</code> はローカル中間生成物で <code>.gitignore</code> 対象です。存在する場合は <code>npm run validate</code> が件数整合を検証し、存在しない場合（CIのクリーンクローン等）は該当チェックをスキップします</li>
+<li><strong>並列化</strong>: OTP HTTPリクエストは全体で <code>OTP_CONCURRENCY</code>（既定16）に制限し、同一地域内の大学は <code>UNIVERSITY_CONCURRENCY</code>（既定2）で並列処理。最寄り駅候補の徒歩判定も並列化しています</li>
+<li>名古屋圏の起点候補は <code>nagoya_all.rail-stops.json</code> の鉄道駅のみ（714駅）。最寄り停留所は鉄道＋バス停の全停留所から徒歩上位25件を判定し、<code>nearestStation.kind</code> に <code>rail</code> / <code>bus</code> を出力します</li>
+<li>OTP検索は <code>searchWindow: PT6H</code> を指定し、知多新線や地方路線など運転間隔が長い路線でも直前の便を見落とさないようにしています</li>
+<li>キャンパスから1.5km以内にGTFS停留所が無い場合、<code>findNearestStation</code> で失敗します。事前に <code>data/universities.json</code> の座標と対象GTFS停留所の距離を確認してください</li>
+</ul>
+<h3>6.5 大学・キャンパスの追加</h3>
+<ol>
+<li><code>data/universities.json</code> から大学名・キャンパス名・座標を確認（表記一致必須）</li>
+<li><code>scripts/station-times.mjs</code> にエントリを追加:
+<pre><code class="language-js">{
+  id: 'nagoya-u',
+  name: '名古屋大学',
+  campus: '東山キャンパス',
+  lat: 35.1533217,
+  lng: 136.9675059,
+  region: 'nagoya', // 関東圏は省略可
+  firstPeriod: {
+    start: '08:45',
+    end: '10:15',
+    sourceLabel: '2026 全学教育科目授業時間割（名古屋大学）',
+    sourceUrl: 'https://…',
+    fetchedAt: '2026-12-18',
+  },
+  color: '#xxxxxx',
+},</code></pre>
+</li>
+<li><code>npm run compute:reachability</code> → <code>npm run build:data</code></li>
+<li>調査結果は <code>scripts/qa-reports/research/</code> 配下に保存し、<code>sourceUrl</code> を公式情報のURLにする</li>
+</ol>
+<h2>7. 検証・QAレポート</h2>
+<ul>
+<li>大学カタログQA: <code>npm run qa:universities</code>（<code>scripts/qa-reports/</code>）。読み仮名は全1,016大学で欠落0・不正文字0を確認。2026-12-23に大学名の旧称・略称・誤記26件を公式名称へ修正し、旧称・重複レコード6件をキャンパス単位で統合（<code>data/university-name-overrides.json</code>）</li>
+<li>自動検証: <code>npm run validate</code>（<code>scripts/validate.mjs</code>）。必須ファイル、大学カタログ・読み仮名、全156エントリ・route/station・station-index、docs同期、<code>index.html</code> 版数、統合/名鉄GTFSの構造（<code>calendar_dates</code>・時刻単調性・参照整合）を検証</li>
+<li>単体テスト: <code>npm test</code>（<code>scripts/reachability-cache.test.mjs</code>）。キャッシュ指紋の安定性・GTFS/入力変更時の失効・再利用判定・並列リミッタを検証</li>
+<li>CI/CD: <code>.github/workflows/ci-cd.yml</code>。Pull Request / main push で <code>npm test</code> → <code>npm run validate</code> → <code>npm run qa:universities</code> → <code>npm run build:site</code> を実行し、main push 時は検証成功後に <code>dist/</code> を GitHub Pages へデプロイ。初回はリポジトリの Settings → Pages → Build and deployment → Source を「GitHub Actions」に設定する</li>
+<li>時限調査: <code>scripts/qa-reports/research/</code> 配下の JSON（第1弾・第2弾・名古屋圏・愛知県全大学 <code>aichi-all/batch-1〜9.json</code>）。愛知県の集計と保留理由は <code>scripts/qa-reports/aichi-all/RESEARCH-SUMMARY.md</code></li>
+<li>旧画面検証（名古屋圏16エントリ時点）: ヘッドレスChrome＋CDPでフィルタ件数（69校）、名古屋大学の駅取得・駅クリック経路表示、名城大学のキャンパス切替、愛知学院大学/愛知淑徳大学の「準備中」案内、愛知大学の2キャンパス、駅逆引き検索「名古屋」、都道府県フィルタ（愛知県）、1440/390/320pxの横溢れ、console error/404なしを確認済み</li>
+<li>Phase 1〜3＋愛知県追加調査（Wave 2）＋市町村バスGTFS追加・名鉄直通結合（Wave 3）更新後の検証（2026-12-23）:<ul>
+<li>全156エントリ（99大学）の <code>routeFile</code> / <code>stationFile</code> 存在・JSON整合・<code>stationCount</code> 一致、<code>station-index.json</code>（2,496駅・195,917到達エントリ・156大学）の整合を確認。孤立した瀬戸キャンパスの旧ファイルなし</li>
+<li>ローカルHTTP（127.0.0.1:8765）で <code>/</code>、<code>/docs/data-sources.html</code>、<code>/data.js</code>、新規キャンパスの <code>/data/stations/*.json</code>・<code>/data/routes/*.json</code> が200、HTMLがUTF-8で日本語表示可能なことを確認</li>
+<li>市町村・事業者バス10フィード追加で統合GTFSは19フィード（3,926停留所・うち鉄道714、544路線、56,392便、988,807 stop_times）。フィード間ID衝突を <code>feed名__元ID</code> の名前空間化で解消し、元フィード合計と件数一致を確認</li>
+<li>新規9キャンパス（愛知医科大学・愛知文教大学・岡崎大学・岡崎短期大学・桜花学園大学・中部大学・日本赤十字豊田看護大学・豊橋技術科学大学・名古屋商科大学）は最寄りがバス停（徒歩6〜33分）で、到達駅数372〜479。名古屋学院大学 瀬戸キャンパスはコミュニティバス停が鉄道駅と接続せず到達1駅のためエントリ追加を見送り</li>
+<li>名鉄PDFの続き表を座標ベースで列分割する抽出改善を実施（全60PDF再抽出）。直通結合12件（すべて富貴境界・行先内海・接続差0分）、名鉄名古屋→内海が1トリップでつながる便8本を確認。trips 7,662・stop_times 100,925、全トリップ時刻単調性違反0・重複停車0・stop_sequence連番</li>
+<li>大学名の公式名称修正26件と旧称・重複レコードの統合6件を反映し、1,016大学・重複なし・読み仮名欠落0・不正文字0を確認</li>
+<li>経路再計算は名古屋圏59エントリすべて成功（エラー0）、OTPグラフは修正後の統合GTFSで再構築。名鉄抽出改善後の経路で到達エントリは195,831→195,917に増加</li>
+<li>バス最寄り（例: 名古屋工業大学 曙町一丁目、愛知淑徳大学 長久手 猪高緑地、名古屋市立大学 滝子・田辺通・北千種）・バス経路区間を確認</li>
+<li>OTP <code>searchWindow: PT6H</code> 修正により、日本福祉大学 美浜キャンパスの到達が3駅→344駅に改善することを確認</li>
+<li><code>agent-browser</code> CLIが環境に未導入のため、今回追加分のブラウザ対話操作テストは未実施（静的チェックとデータ整合性は確認済み）</li>
+</ul>
+</li>
+</ul>
+</main>
+</body>
+</html>

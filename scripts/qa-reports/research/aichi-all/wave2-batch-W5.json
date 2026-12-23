@@ -1,0 +1,85 @@
+{
+  "batch": "W5",
+  "generatedAt": "2026-12-18",
+  "universities": [
+    {
+      "name": "名古屋短期大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋短期大学",
+          "reason": "公式「授業計画と履修の手引き」ページ（https://www.nagoyacollege.ac.jp/outline/information/course_guide/ ）を取得し、履修の手引きPDF群のリンク構成を確認。同ページのPDF「大学の授業」（https://www.nagoyacollege.ac.jp/image/syllabus/2026/202202.pdf ）を取得したが、PDF本文から抽出できた記載は「大学の授業（3）」の表題のみで、1時限の開始・終了時刻の記載は確認できなかった（ページ内容は画像ベースのPDFと判断）。在学生ページ（https://www.nagoyacollege.ac.jp/students/ ）も取得したが、「履修の手引きとシラバス」「学生生活支援」「キャンパスマップ」等へのリンクのみで時限時刻の記載はなかった。ドメイン nagoyacollege.ac.jp に限定したWeb検索（時限・授業時間・1時限・開始・終了）は結果0件。未取得の候補として履修の手引き「履修」（202204.pdf）、「学則」（202205.pdf）、「学修に関する規程等、教育保育実習について」（202206.pdf）、学生生活支援ページ（https://www.nagoyacollege.ac.jp/campuslife/ ）を残した。本バッチのweb検索・web取得の合計上限12回に到達したため未確認。",
+          "candidateUrls": [
+            "https://www.nagoyacollege.ac.jp/campuslife/",
+            "https://www.nagoyacollege.ac.jp/image/syllabus/2026/202204.pdf",
+            "https://www.nagoyacollege.ac.jp/image/syllabus/2026/202205.pdf",
+            "https://www.nagoyacollege.ac.jp/image/syllabus/2026/202206.pdf",
+            "https://www.nagoyacollege.ac.jp/outline/information/course_guide/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "名古屋文化短期大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋文化短期大学",
+          "reason": "公式サイト（nfcc-nagoya.com）内の公開情報を今回確認した。在学生ページ（https://www.nfcc-nagoya.com/member/ ）はログイン必須のため本文取得不可。ドメイン nfcc-nagoya.com に限定したWeb検索（時限・授業時間・学生便覧・時間割）は結果0件。前回調査で確認済みの公式PDF「便覧P.51.pdf」（https://www.nfcc-nagoya.com/wordpress/wp-content/uploads/2026/06/便覧P.51.pdf ）は休講基準のみで時限表なし。学生便覧はページ分割PDF（便覧P.○○.pdf、2026/06アップロード）で公開されているが、時限表が掲載されたページPDFのURLを特定できなかった。情報公表ページ（https://www.yamadagakuen.ac.jp/nfcc_info_202506.html ）と本学のご紹介（https://www.nfcc-nagoya.com/outline/ ）は今回未取得。web検索・web取得の合計上限12回に到達したため未確認。",
+          "candidateUrls": [
+            "https://www.nfcc-nagoya.com/member/",
+            "https://www.yamadagakuen.ac.jp/nfcc_info_202506.html",
+            "https://www.nfcc-nagoya.com/outline/",
+            "https://www.nfcc-nagoya.com/wordpress/wp-content/uploads/2026/06/便覧P.51.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "名古屋文理大学",
+      "campuses": [
+        {
+          "campus": "名古屋文理大学",
+          "start": "09:00",
+          "end": "10:30",
+          "scope": "university-wide",
+          "sourceLabel": "名古屋文理大学 履修の手引【2026年度入学者用】（Ⅱ．授業 1．授業 (1) 授業時間 通常授業時間割 p.97）",
+          "sourceUrl": "https://www.nagoya-bunri.ac.jp/wp/wp-content/uploads/2026/04/R8履修の手引き.pdf",
+          "fetchedAt": "2026-12-18",
+          "notes": "同PDF「Ⅱ．授業・試験・成績評価 1．授業（1）授業時間」（ページ表記 -97-）に「授業時間は1時限（1コマ）90分を原則とし、1日5時限（5コマ）です。」と記載があり、「通常授業時間割」表の第1時限が「9:00～10:30」と明記（第2時限10:40～12:10、第3時限13:00～14:30、第4時限14:40～16:10、第5時限16:20～17:50。他に「第6時限18:00～19:30」が開講されることがある旨の記載）。同PDFには定期試験の時間割が別表（第1時限9:30～10:30等）で通常授業と異なる旨も明記。前回は学生便覧側で時限表を確認できなかったが、今回「履修の手引」PDFの授業時間の節で確認できた。大学は稲沢キャンパスの単一キャンパス（愛知県稲沢市）で全学共通の時限表と判断。"
+        }
+      ],
+      "needsReview": []
+    },
+    {
+      "name": "名古屋文理大学短期大学部",
+      "campuses": [
+        {
+          "campus": "名古屋文理大学短期大学部",
+          "start": "09:00",
+          "end": "10:30",
+          "scope": "university-wide",
+          "sourceLabel": "名古屋文理大学短期大学部 学生便覧 令和8年度入学者用（6．授業 1）授業時間 通常授業時間 p.24）",
+          "sourceUrl": "https://www.nagoya-bunri.ac.jp/COL/wp/wp-content/uploads/2026/03/binran-col2026.pdf",
+          "fetchedAt": "2026-12-18",
+          "notes": "同便覧「6．授業 1）授業時間」（ページ表記 -24-）に「授業時間は1時限（1コマ）90分を原則として1日5時限（5コマ）です。」と記載があり、「通常授業時間」表の第1時限が「9:00～10:30」と明記（第2時限10:40～12:10、第3時限13:00～14:30、第4時限14:40～16:10、第5時限16:20～17:50）。定期試験の時間割は別表（第1時限9:30～10:30等）で通常授業と異なる旨も明記。短期大学部は名古屋市西区（地下鉄庄内通駅）の独自キャンパスで大学（稲沢市）とは別所在地だが、本学の全学生に適用される授業時間表と判断。同内容は名古屋文理大学の履修の手引（2026年度入学者用、1時限9:00～10:30）とも一致。"
+        }
+      ],
+      "needsReview": []
+    },
+    {
+      "name": "名古屋柳城短期大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋柳城短期大学",
+          "reason": "公式在学生ページ（https://www.ryujo.ac.jp/tostudents/ ）の取得を2回試行したが、いずれも「504 upstream error: Request timed out」で応答が得られなかった。ドメイン ryujo.ac.jp に限定したWeb検索（時限・授業時間・1限・学生便覧・履修要項）は結果0件。公式サイト（https://www.ryujo.ac.jp/ ）自体も未取得（前回調査時は検索結果がbotチャレンジで取得不可）。時限時刻を明記した公式ページ・PDF（学生便覧／履修要項／学則）のURLを特定できず、1限時刻は未確認。web検索・web取得の合計上限12回に到達したため中断。",
+          "candidateUrls": [
+            "https://www.ryujo.ac.jp/tostudents/",
+            "https://www.ryujo.ac.jp/"
+          ]
+        }
+      ]
+    }
+  ]
+}

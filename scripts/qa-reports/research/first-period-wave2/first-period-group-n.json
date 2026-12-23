@@ -1,0 +1,107 @@
+{
+  "group": "N",
+  "universities": [
+    {
+      "name": "千葉大学",
+      "campus": "西千葉キャンパス",
+      "start": "08:50",
+      "end": "10:20",
+      "scope": "university-wide",
+      "sourceLabel": "Guidance 2026（2026年度 千葉大学普遍教育 履修案内）「授業時間」",
+      "sourceUrl": "https://www.cphe.chiba-u.jp/ge/for_student/guidance/pdf/guidance2026.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "普遍教育（全学教育センター）の履修要項に「1日の授業は、次のような時限区分によって行われます」として1時限 8:50～10:20の記載。全学の普遍教育科目・共通専門基礎科目に適用される。学部専門科目の時限は各学部の履修案内による。"
+    },
+    {
+      "name": "千葉大学",
+      "campus": "亥鼻キャンパス",
+      "start": "08:50",
+      "end": "10:20",
+      "scope": "campus-specific",
+      "sourceLabel": "PCインフォメーション 2.亥鼻キャンパス（千葉大学情報戦略機構）",
+      "sourceUrl": "https://cupcinf1.chiba-u.jp/pc/list/inohana",
+      "fetchedAt": "2026-12-18",
+      "notes": "公式のPC教室予約ページに表示される時限区分（1時限 08:50～10:20）。西千葉の普遍教育時限と同一。"
+    },
+    {
+      "name": "千葉大学",
+      "campus": "松戸キャンパス",
+      "start": "08:50",
+      "end": "10:20",
+      "scope": "campus-specific",
+      "sourceLabel": "PCインフォメーション 3.松戸キャンパス（千葉大学情報戦略機構）",
+      "sourceUrl": "https://cupcinf1.chiba-u.jp/pc/list/matsudo",
+      "fetchedAt": "2026-12-18",
+      "notes": "公式のPC教室予約ページに表示される時限区分（1時限 08:50～10:20）。西千葉の普遍教育時限と同一。"
+    },
+    {
+      "name": "埼玉大学",
+      "campus": "さいたまキャンパス（本校）",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "授業実施時間 | 埼玉大学",
+      "sourceUrl": "https://www.saitama-u.ac.jp/student/classtimetable.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "埼玉大学本校 月～金曜日の1時限 9:00～10:30。土曜日の1時限は表で「－」（実施なし）。"
+    },
+    {
+      "name": "埼玉大学",
+      "campus": "東京ステーションカレッジ",
+      "start": "09:10",
+      "end": "10:40",
+      "scope": "campus-specific",
+      "sourceLabel": "授業実施時間 | 埼玉大学",
+      "sourceUrl": "https://www.saitama-u.ac.jp/student/classtimetable.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "東京ステーションカレッジの1時限 9:10～10:40。注記に「東京ステーションカレッジでは月～金曜日の1～5時限及び土曜日の6・7時限は授業は行われません」とあり、1時限は土曜日実施扱い。"
+    },
+    {
+      "name": "成蹊大学",
+      "campus": "武蔵野キャンパス",
+      "start": "08:45",
+      "end": "10:25",
+      "scope": "university-wide",
+      "sourceLabel": "授業時間（2026年度～）［学部・大学院］",
+      "sourceUrl": "https://www.seikei.ac.jp/university/pdf/Ujyugyoujikann.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "2026年度からの授業時間。学部・大学院の1時限は8:45～10:25。法科大学院は別時間割（別資料に「法科大学院の時間割は異なります」の記載あり）。"
+    },
+    {
+      "name": "成城大学",
+      "campus": "世田谷キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "授業時間帯 | 成城大学",
+      "sourceUrl": "https://www.seijo.ac.jp/students/univ-system/schedule/index.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "月～金曜日の1時限 9:00－10:30。ページには月～金の表のみ掲載（土曜は記載なし）。"
+    },
+    {
+      "name": "東京経済大学",
+      "campus": "国分寺キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "東京経済大学 2026年度科目聴講開講科目一覧",
+      "sourceUrl": "https://www.tku.ac.jp/upload/media/pdf/kamoku_2026.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "2026年度版の公式一覧に「授業時間 1時限 9:00～10:30」と明記。国分寺キャンパスの授業時限。"
+    }
+  ],
+  "needsReview": [
+    {
+      "name": "千葉大学",
+      "campus": "柏の葉キャンパス",
+      "reason": "公式サイトで柏の葉キャンパス固有の1限時刻・時限表を確認できず（PCインフォメーションの対象キャンパスは西千葉・亥鼻・松戸のみ）。",
+      "sourceUrl": "https://cupcinf1.chiba-u.jp/pc/top"
+    },
+    {
+      "name": "東京経済大学",
+      "campus": "武蔵村山キャンパス",
+      "reason": "公式サイトで武蔵村山キャンパス固有の1限時刻・時限表を確認できず（キャンパスページは施設・スクールバス案内のみ）。",
+      "sourceUrl": "https://www.tku.ac.jp/campus/institution/musashimurayama/"
+    }
+  ]
+}

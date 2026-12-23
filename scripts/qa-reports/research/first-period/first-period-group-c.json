@@ -1,0 +1,36 @@
+{
+  "group": "C",
+  "universities": [
+    {
+      "name": "専修大学",
+      "campus": "神田キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "sourceLabel": "授業時間｜専修大学",
+      "sourceUrl": "https://www.senshu-u.ac.jp/campuslife/course/schedule.html",
+      "fetchedAt": "2026-12-17",
+      "notes": "公式の授業時間表で1時限＝9時00分～10時30分（月～金・土とも同じ）。同ページは全学共通の時間割でキャンパス別記載はないが、専修大学のメインキャンパスは神田キャンパス（東京都千代田区神田神保町3-8、他の生田キャンパスは川崎市）。2時限は10:45～12:15。本学は90分授業。"
+    },
+    {
+      "name": "駒澤大学",
+      "campus": "駒沢キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "sourceLabel": "授業時間 | 学生生活・就職 | 駒澤大学",
+      "sourceUrl": "https://www.komazawa-u.ac.jp/campuslife/studies/undergraduate/lesson/timetable.html",
+      "fetchedAt": "2026-12-17",
+      "notes": "公式ページ「授業時間について（学部生対象）」で1時限＝9：00～10：30。駒沢キャンパスは全学部・大学院の学生が学ぶメインキャンパス（東京都世田谷区、駒沢大学駅から徒歩約10分）。2時限は10:40～12:10。定期試験期間中は試験用の時間帯に変更される旨の注記あり。対象は学部生（大学院は別途要確認）。"
+    },
+    {
+      "name": "芝浦工業大学",
+      "campus": "豊洲キャンパス",
+      "start": "09:00",
+      "end": "10:40",
+      "sourceLabel": "授業｜芝浦工業大学",
+      "sourceUrl": "https://www.shibaura-it.ac.jp/campus_life/class/schedule.html",
+      "fetchedAt": "2026-12-17",
+      "notes": "公式ページの授業時間表で1限＝9:00～10:40（2限は10:50～12:30、100分授業）。同ページは全学共通の時間割でキャンパス別記載はないが、豊洲キャンパスがメインキャンパス（東京都江東区豊洲3-7-5、学生課・大学院課も豊洲に所在）。他に大宮・芝浦キャンパスがある。"
+    }
+  ],
+  "needsReview": []
+}

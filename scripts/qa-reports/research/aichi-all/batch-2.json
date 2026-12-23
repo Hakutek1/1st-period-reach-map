@@ -1,0 +1,88 @@
+{
+  "batch": 2,
+  "generatedAt": "2026-12-18",
+  "universities": [
+    {
+      "name": "愛知学泉短期大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "愛知学泉短期大学",
+          "reason": "公式サイト（大学ドメイン）を特定できず、1限の開始・終了時刻を公式情報で確認できませんでした。batches.json の website 欄が空で、site:aichi-gakusen.ac.jp に対する検索は upstream error（502）で結果が得られず、以降のweb検索・取得回数（全体上限12回）を他大学の確認に充当したため、再調査が必要です。"
+        }
+      ]
+    },
+    {
+      "name": "愛知県立芸術大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "愛知県立芸術大学",
+          "reason": "公式サイト（aichi-fam-u.ac.jp）は「site:aichi-fam-u.ac.jp 時限」の検索で時限表ページに到達できず、ヒットしたのは学事暦（https://www.aichi-fam-u.ac.jp/guide/support/01.html および学事暦PDF gakujireki_art2025.pdf / gakujireki_a_2026.pdf）と入試関連PDFのみで、1限の時刻記載を確認できませんでした。時限時刻は学生便覧・履修要項等のPDFにある可能性があり、web取得回数の上限（12回）到達のため未取得です。再調査が必要です。"
+        }
+      ]
+    },
+    {
+      "name": "愛知県立大学",
+      "campuses": [
+        {
+          "campus": "長久手キャンパス",
+          "start": "08:50",
+          "end": "10:20",
+          "scope": "campus-specific",
+          "sourceLabel": "授業時間帯｜学生生活｜愛知県立大学",
+          "sourceUrl": "https://www.aichi-pu.ac.jp/campus_life/schedule.html",
+          "fetchedAt": "2026-12-18",
+          "notes": "公式ページ「授業時間帯」の表にキャンパス別の時限が明記：長久手キャンパス（昼間）1時限 8:50～10:20／2時限 10:30～12:00／3時限 12:50～14:20／4時限 14:30～16:00／5時限 16:10～17:40（夜間6時限 17:50～19:20、7時限 19:30～21:00）。守山キャンパスは別時刻（1時限 9:00～10:30）のため campus-specific。長久手キャンパス＝外国語学部・日本文化学部・教育福祉学部・情報科学部。"
+        },
+        {
+          "campus": "守山キャンパス",
+          "start": "09:00",
+          "end": "10:30",
+          "scope": "campus-specific",
+          "sourceLabel": "授業時間帯｜学生生活｜愛知県立大学",
+          "sourceUrl": "https://www.aichi-pu.ac.jp/campus_life/schedule.html",
+          "fetchedAt": "2026-12-18",
+          "notes": "同上「授業時間帯」ページの守山キャンパス列：1時限 9:00～10:30／2時限 10:40～12:10／3時限 13:00～14:30／4時限 14:40～16:10／5時限 16:20～17:50（夜間時限の記載なし）。公式ページの所在地表示では守山キャンパスは看護学部（名古屋市守山区上志段味東谷）。長久手キャンパス（1時限 8:50～10:20）とは異なる時刻のため campus-specific。"
+        }
+      ],
+      "needsReview": []
+    },
+    {
+      "name": "愛知工科大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "愛知工科大学",
+          "reason": "公式サイト「授業時間割・定期試験日程」（https://www.aut.ac.jp/campuslife/class/）を取得したが、本文は「学生ポータルサイトで配信」とのみで時限時刻の記載なし。時限表を含む可能性がある公式PDF「2026年度 学生便覧・講義概要」（https://www.aut.ac.jp/cms/wp-content/uploads/2026/05/2026univ_studenthandbook.pdf）は取得が504 upstream error（タイムアウト）となり、ここでweb検索・取得の合計上限12回に到達したため未確認。再調査が必要です。"
+        }
+      ]
+    },
+    {
+      "name": "愛知工業大学",
+      "campuses": [
+        {
+          "campus": "八草キャンパス",
+          "start": "09:00",
+          "end": "10:30",
+          "scope": "university-wide",
+          "sourceLabel": "授業・試験時間｜学生生活｜愛知工業大学",
+          "sourceUrl": "https://www.ait.ac.jp/campuslife/schedule/",
+          "fetchedAt": "2026-12-18",
+          "notes": "公式ページ「授業・試験時間」の表：1時限目 9:00～10:30（授業90分）／2時限目 10:40～12:10／3時限目 13:00～14:30／4時限目 14:40～16:10／5時限目 16:20～17:50／6時限目 18:00～19:30。期末試験期間の60分時限では1時限目 9:00～10:00。ページはキャンパス別の区別を設けていない大学共通の時限表（教務グループ所在地は八草キャンパス）。"
+        },
+        {
+          "campus": "本山キャンパス",
+          "start": "09:00",
+          "end": "10:30",
+          "scope": "university-wide",
+          "sourceLabel": "授業・試験時間｜学生生活｜愛知工業大学",
+          "sourceUrl": "https://www.ait.ac.jp/campuslife/schedule/",
+          "fetchedAt": "2026-12-18",
+          "notes": "本山キャンパスは公式サイトのキャンパス一覧に含まれるキャンパスだが、公式の時限表「授業・試験時間」は大学共通の1種類のみ（1時限目 9:00～10:30、2時限目 10:40～12:10…）で、本山キャンパス固有の別時限表は掲載されていない。したがって大学共通（university-wide）の時限を適用と判断。"
+        }
+      ],
+      "needsReview": []
+    }
+  ]
+}

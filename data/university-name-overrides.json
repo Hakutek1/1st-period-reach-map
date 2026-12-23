@@ -1,0 +1,294 @@
+{
+  "updatedAt": "2026-12-23",
+  "renames": [
+    {
+      "from": "常葉学園短期大学",
+      "to": "常葉大学短期大学部",
+      "sourceLabel": "大学公式サイト（常葉大学短期大学部）",
+      "sourceUrl": "https://www.tokoha-u.ac.jp/junior-college/",
+      "checkedAt": "2026-12-17",
+      "reason": "旧称の記録。公式サイトは「常葉大学短期大学部」（保育科・日本語日本文学科等）を案内し、大学本体は常葉大学。データの大学名「常葉学園短期大学」は旧称のため現行名称「常葉大学短期大学部」へ変更。公式ページ上で所在地・座標は今回未検証のため lat/lng は現行値を据え置き（座標の妥当性は別途要確認）。"
+    },
+    {
+      "from": "神戸医療福祉大学",
+      "to": "神戸医療未来大学",
+      "sourceLabel": "大学公式サイト",
+      "sourceUrl": "https://www.kinwu.ac.jp/about/",
+      "checkedAt": "2026-12-17",
+      "reason": "2022年4月の改称により現行校名は「神戸医療未来大学」（公式サイトの校名・アクセスページで確認）。旧名「神戸医療福祉大学」の大学レコードを改名する。"
+    },
+    {
+      "from": "桐生大学",
+      "to": "ぐんま未来大学",
+      "sourceLabel": "ぐんま未来大学・ぐんま未来大学短期大学部公式『2026年度からの校名変更について』／公式アクセス／公式英語サイト GUNMA MIRAI UNIVERSITY",
+      "sourceUrl": "https://www.gmu.ac.jp/english/",
+      "checkedAt": "2026-12-17",
+      "reason": "公式告知『2026年4月より大学名を「桐生大学・桐生大学短期大学部」から「ぐんま未来大学・ぐんま未来大学短期大学部」へ名称変更』。公式ドメイン kiryu-u.ac.jp は gmu.ac.jp へリダイレクトし、現行サイト名は『ぐんま未来大学・ぐんま未来大学短期大学部』。公式アクセスは『みどりキャンパス 〒379-2392 群馬県みどり市笠懸町阿左美606-7』。座標 36.3781878,139.2959771 は逆ジオコーディング『笠懸町阿左美』と一致。旧 name_en『Kiryu University』も要更新（公式英語名は未確認）。 公式英語サイトの名称は GUNMA MIRAI UNIVERSITY。",
+      "name_en": "Gunma Mirai University"
+    },
+    {
+      "from": "京都光華女子大学",
+      "to": "京都光華大学",
+      "sourceLabel": "日本語Wikipedia「京都光華大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%85%89%E8%8F%AF%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "九州造形短期大学",
+      "to": "九州産業大学造形短期大学部",
+      "sourceLabel": "日本語Wikipedia「九州産業大学造形短期大学部」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%B7%9E%E7%94%A3%E6%A5%AD%E5%A4%A7%E5%AD%A6%E9%80%A0%E5%BD%A2%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6%E9%83%A8",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "光塩学園女子短期大学",
+      "to": "光塩学園短期大学",
+      "sourceLabel": "光塩学園短期大学 公式サイト",
+      "sourceUrl": "http://tandai.koen.ac.jp/",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "国連大学",
+      "to": "国際連合大学",
+      "sourceLabel": "国際連合大学 公式サイト",
+      "sourceUrl": "https://unu.edu/",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "作陽音楽短期大学",
+      "to": "作陽短期大学",
+      "sourceLabel": "日本語Wikipedia「作陽短期大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E4%BD%9C%E9%99%BD%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "三重短期大学",
+      "to": "津市立三重短期大学",
+      "sourceLabel": "日本語Wikipedia「津市立三重短期大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B8%82%E7%AB%8B%E4%B8%89%E9%87%8D%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "山口東京理科大学",
+      "to": "山陽小野田市立山口東京理科大学",
+      "sourceLabel": "日本語Wikipedia「山陽小野田市立山口東京理科大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%99%BD%E5%B0%8F%E9%87%8E%E7%94%B0%E5%B8%82%E7%AB%8B%E5%B1%B1%E5%8F%A3%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "事業創造大学院大学",
+      "to": "開志創造大学",
+      "sourceLabel": "日本語Wikipedia「開志創造大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E9%96%8B%E5%BF%97%E5%89%B5%E9%80%A0%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "鹿児島純心女子大学",
+      "to": "鹿児島純心大学",
+      "sourceLabel": "日本語Wikipedia「鹿児島純心大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E7%B4%94%E5%BF%83%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "上田女子短期大学",
+      "to": "上田短期大学",
+      "sourceLabel": "日本語Wikipedia「上田短期大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "常磐会学園大学",
+      "to": "大阪常磐会大学",
+      "sourceLabel": "日本語Wikipedia「大阪常磐会大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%B8%E7%A3%90%E4%BC%9A%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "星稜女子短期大学",
+      "to": "金沢星稜大学女子短期大学部",
+      "sourceLabel": "日本語Wikipedia「金沢星稜大学女子短期大学部」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%B2%A2%E6%98%9F%E7%A8%9C%E5%A4%A7%E5%AD%A6%E5%A5%B3%E5%AD%90%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6%E9%83%A8",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "千葉敬愛短期大学",
+      "to": "敬愛短期大学",
+      "sourceLabel": "日本語Wikipedia「敬愛短期大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E6%95%AC%E6%84%9B%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "大阪河崎リハビリテーション大学",
+      "to": "和泉大学",
+      "sourceLabel": "日本語Wikipedia「和泉大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%B3%89%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "大阪城南女子短期大学",
+      "to": "大阪総合保育大学短期大学部",
+      "sourceLabel": "大阪総合保育大学短期大学部 公式サイト",
+      "sourceUrl": "https://tandai.jonan.jp/",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "大阪信愛女学院短期大学",
+      "to": "大阪信愛学院短期大学",
+      "sourceLabel": "日本語Wikipedia「大阪信愛学院短期大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E4%BF%A1%E6%84%9B%E5%AD%A6%E9%99%A2%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "八戸学院短期大学",
+      "to": "八戸学院大学短期大学部",
+      "sourceLabel": "日本語Wikipedia「八戸学院大学短期大学部」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%88%B8%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6%E9%83%A8",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "福岡女子短期大学",
+      "to": "福岡短期大学",
+      "sourceLabel": "日本語Wikipedia「福岡短期大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "北陸学院短期大学",
+      "to": "北陸学院大学短期大学部",
+      "sourceLabel": "日本語Wikipedia「北陸学院大学短期大学部」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%99%B8%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6%E9%83%A8",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "和歌山信愛女子短期大学",
+      "to": "和歌山信愛短期大学",
+      "sourceLabel": "日本語Wikipedia「和歌山信愛短期大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E5%B1%B1%E4%BF%A1%E6%84%9B%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "国際ファション専門職大学",
+      "to": "国際ファッション専門職大学",
+      "sourceLabel": "日本語Wikipedia「国際ファッション専門職大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E5%B0%82%E9%96%80%E8%81%B7%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "国立福島大学",
+      "to": "福島大学",
+      "sourceLabel": "福島大学 公式サイト",
+      "sourceUrl": "https://www.fukushima-u.ac.jp/",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "四天王寺短期大学",
+      "to": "四天王寺大学短期大学部",
+      "sourceLabel": "日本語Wikipedia「四天王寺大学短期大学部」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%A4%A9%E7%8E%8B%E5%AF%BA%E5%A4%A7%E5%AD%A6%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6%E9%83%A8",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "米沢女子短期大学",
+      "to": "山形県立米沢女子短期大学",
+      "sourceLabel": "日本語Wikipedia「山形県立米沢女子短期大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A2%E7%9C%8C%E7%AB%8B%E7%B1%B3%E6%B2%A2%E5%A5%B3%E5%AD%90%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "愛知みずほ大学短期大学部",
+      "to": "愛知みずほ短期大学",
+      "sourceLabel": "愛知みずほ短期大学 公式サイト",
+      "sourceUrl": "https://www.mizuho-c.ac.jp/",
+      "checkedAt": "2026-12-23",
+      "reason": "2026-12-23の大学名点検で現行の公式名称への変更（旧称・略称・誤記）を確認し、カタログ名を修正。読み仮名も現行名称に合わせて更新。"
+    },
+    {
+      "from": "LEC東京リーガルマインド大学",
+      "to": "LEC東京リーガルマインド大学院大学",
+      "sourceLabel": "LEC東京リーガルマインド大学院大学 公式サイト／日本語Wikipedia「LEC東京リーガルマインド大学院大学」",
+      "sourceUrl": "https://www.lec.ac.jp/",
+      "checkedAt": "2026-12-23",
+      "reason": "学部時代の旧称レコードを現行の大学院大学名へ変更（大学院大学の既存レコードは未収録のためこちらを統合先とする）。"
+    },
+    {
+      "from": "LEC大学",
+      "to": "LEC東京リーガルマインド大学院大学",
+      "sourceLabel": "日本語Wikipedia「LEC東京リーガルマインド大学院大学」",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/LEC%E6%9D%B1%E4%BA%AC%E3%83%AA%E3%83%BC%E3%82%AC%E3%83%AB%E3%83%9E%E3%82%A4%E3%83%B3%E3%83%89%E5%A4%A7%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-23",
+      "reason": "「LEC大学」はLEC東京リーガルマインド大学（現：大学院大学）の通称。重複レコードを大学院大学レコードへキャンパス統合。"
+    },
+    {
+      "from": "近畿福祉大学",
+      "to": "神戸医療未来大学",
+      "sourceLabel": "神戸医療未来大学 公式サイト アクセス",
+      "sourceUrl": "https://www.kinwu.ac.jp/about/access/",
+      "checkedAt": "2026-12-23",
+      "reason": "近畿福祉大学は神戸医療未来大学の旧称。既存の神戸医療未来大学レコードへキャンパス統合（姫路キャンパスは座標一致で重複排除）。"
+    },
+    {
+      "from": "女子栄養大学",
+      "to": "日本栄養大学",
+      "sourceLabel": "日本栄養大学 公式サイト アクセス",
+      "sourceUrl": "https://www.eiyo.ac.jp/access/",
+      "checkedAt": "2026-12-23",
+      "reason": "女子栄養大学は日本栄養大学（女子栄養大学）の旧称。駒込・坂戸の両キャンパスを持つ既存の日本栄養大学レコードへ統合。"
+    },
+    {
+      "from": "東京文化短期大学",
+      "to": "新渡戸文化短期大学",
+      "sourceLabel": "新渡戸文化短期大学 公式サイト アクセス",
+      "sourceUrl": "https://www.nitobebunka.jp/about/access/",
+      "checkedAt": "2026-12-23",
+      "reason": "東京文化短期大学は新渡戸文化短期大学の旧称。公式の2キャンパス（東高円寺・中野臨検）に対応するよう既存レコードへキャンパス統合。"
+    },
+    {
+      "from": "佐野日本大学",
+      "to": "佐野日本大学短期大学",
+      "sourceLabel": "佐野日本大学短期大学 公式サイト 大学概要",
+      "sourceUrl": "https://sanotan.jp/outline",
+      "checkedAt": "2026-12-23",
+      "reason": "同一OSM wayに重複登録されていた佐野日本大学（kind: university）を正規の佐野日本大学短期大学レコードへ統合。",
+      "kind": "junior_college"
+    },
+    {
+      "from": "松陰大学",
+      "to": "松蔭大学",
+      "sourceLabel": "松蔭大学 公式サイト アクセス",
+      "sourceUrl": "https://www.shoin-u.ac.jp/access/",
+      "checkedAt": "2026-12-23",
+      "reason": "「松陰大学」は松蔭大学の誤記。公式の厚木森の里・厚木ステーションの両キャンパスを持つ既存レコードへキャンパス統合。"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "茨城県立産業技術短期大学",
+      "officialName": "",
+      "reason": "公式現行名称を今回確認できず保留"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "SBI大学院大学",
+  "name_en": "SBI Graduate School",
+  "kind": "university",
+  "prefecture": "東京都",
+  "region": "関東",
+  "website": "https://www.sbi-u.ac.jp/",
+  "campuses": [
+    {
+      "name": "東京キャンパス",
+      "name_ja": "SBI大学院大学",
+      "address": "〒106-6021 東京都港区六本木1-6-1 泉ガーデンタワー21階",
+      "lat": 35.6645172,
+      "lng": 139.7396659,
+      "prefecture": "東京都",
+      "city": "港区",
+      "website": "https://www.sbi-u.ac.jp/access",
+      "sourceLabel": "大学公式サイト（所在地/アクセス）",
+      "sourceUrl": "https://www.sbi-u.ac.jp/access",
+      "coordinateSourceLabel": "国土地理院 住所検索API（AddressSearch）＋ OpenStreetMap（建物ポリゴン「泉ガーデンタワー」way 148788622 の重心 / Nominatim）",
+      "coordinateSourceUrl": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=東京都港区六本木1-6-1",
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "notes": "■ 名称・英名：公式日本語サイトの表記は「SBI大学院大学」（https://www.sbi-u.ac.jp/ ）。公式英語ページ「About SBI Graduate School」（https://www.sbi-u.ac.jp/sbiuniv_eng ）に「Name | SBI Graduate School」「Established by | Educational Corporation of SBI Graduate School」とあり、name_en は公式英語名「SBI Graduate School」を採用（Wikidata Q7388954 の英語ラベル、ja.wikipedia の英語名表記も同一）。専門職大学院（通信教育）で、研究科は経営管理研究科 アントレプレナー専攻、学位は経営管理修士（専門職）（MBA）。\n■ 所在地・現在のキャンパス：公式アクセスページ（https://www.sbi-u.ac.jp/access ）に「〒106-6021 東京都港区六本木1-6-1 泉ガーデンタワー21階／東京メトロ南北線「六本木一丁目」駅直結…」。公式「大学院の概要」（https://www.sbi-u.ac.jp/outline ）の住所も同一。公式英語ページの住所も「Izumi Garden Tower 21F, 1-6-1 Roppongi, Minato-ku, Tokyo, 106-6021, JAPAN」。文部科学省 学校コード検索（https://edu-data.jp/school/56765 、令和8年5月1日時点）でも「ＳＢＩ大学院大学」は本校・東京都・〒106-6021 東京都港区六本木１－６－１ 泉ガーデンタワー２１階（学校コード F113310104081）。文科省「全国大学一覧」を基にした statresearch.jp（https://statresearch.jp/school/university/private_F113310104081.html ）の学部・研究科所在地もキャンパス1件（キャンパス名「－」、所在地 東京都港区六本木1-6-1、設置者 学校法人ＳＢＩ大学）。\n■ キャンパス数・実キャンパスの有無：現在の学位授与キャンパスは六本木の1拠点のみ。公式英語ページは「SBI Graduate School has a campus in Tokyo as well as an interactive learning hub…」「Face-to-face classes are mainly held in seminar rooms at SBI Holdings…」と記し、通信制（オンライン）中心ながら対面授業・イベント用の実キャンパスが現存する。公式ブログ 2021-03-24「新キャンパスのご紹介」（https://www.sbi-u.ac.jp/back-number/34813 ）は「4月よりキャンパスが移転…六本木一丁目 泉ガーデンタワー21階」「教室も…」と説明。2026-12-17 開催の公式イベント「次世代金融システムセミナー」（https://www.sbi-u.ac.jp/event/next-gen-finance ）の現地会場も「東京都港区六本木1-6-1 泉ガーデンタワー22階 大会議室C」で、同ビル内での現地開催を明記（キャンパス事務局は21階）。サテライトキャンパス・他都市キャンパスは公式サイト・文科省データともに確認できず。\n■ 沿革・「横浜キャンパス」：公式「概要」の沿革は「2008年4月 SBI大学院大学 開校（神奈川県・横浜）」「2016年4月 キャンパス移転（東京都・丸の内）」「2021年4月 キャンパス移転（東京都・六本木）」。現行の「横浜キャンパス」は存在しない。旧横浜キャンパスは Wayback Machine の公式アクセスページ 2015-03-31 版（http://web.archive.org/web/20150331155630/http://www.sbi-u.ac.jp/access ）に「SBI大学院大学事務局（横浜・関内） 〒231-0011 神奈川県横浜市中区太田町2-23 横浜メディアビジネスセンター6F」とあり、ja.wikipedia「太田町 (横浜市)」の横浜メディア・ビジネスセンター入居者記載とも整合（ただし旧所在地は公式沿革に住所の記載がなく、アーカイブ・第三者情報による）。旧丸の内キャンパスは 2017-11-06 版の公式アクセスページ（http://web.archive.org/web/20171106012239/http://www.sbi-u.ac.jp/access ）に「SBI大学院大学 東京キャンパス 〒100-6209 東京都千代田区丸の内1-11-1 パシフィックセンチュリープレイス丸の内9階」とあり、当時から呼称は「東京キャンパス」。検索エンジンのスニペットには現在も旧丸の内住所やゼンリン its-mo の古い「SBI大学院大学 (みなとみらい)」データが残るが、いずれも現行所在地ではない。\n■ キャンパス名：公式アクセスページ自体は固有の見出しを「アクセス」としているが、公式ブログ・イベント案内は「SBI大学院大学 東京キャンパス」と表記（例 https://www.sbi-u.ac.jp/back-number/54070 、2017年当時の公式アクセスページの見出しも「SBI大学院大学 東京キャンパス」）。これに基づき name を「東京キャンパス」とした（「六本木キャンパス」という公式呼称は確認できず）。name_ja は大学名「SBI大学院大学」。キャンパスは泉ガーデンタワー21階で、イベント時は同ビル22階の会議室を使用することがある。建物は SBIホールディングス本社等が入る泉ガーデンタワー（地上43階・2002年竣工・Wikidata Q3275660）。\n■ 座標の検証（採用値 lat=35.6645172, lng=139.7396659）：\n ① OpenStreetMap：建物ポリゴン way 148788622（building=office、name=泉ガーデンタワー、name:en=Izumi Garden Tower、building:levels=43、height=201、wikidata=Q3275660）。27頂点から算出した図形重心が 35.6645172, 139.7396659（bbox 35.6639686–35.6649638 / 139.7391175–139.7399208）。Nominatim 検索「泉ガーデンタワー」の way 中心は 35.6645054, 139.7395009（表示住所 Roppongi 1, Minato, Tokyo, 106-0032）。本レポートは建物重心を採用。 https://www.openstreetmap.org/way/148788622\n ② 国土地理院 住所検索API（AddressSearch）：「東京都港区六本木1-6-1」→ 35.664543, 139.739487（タイトル「東京都港区六本木一丁目６番」、街区単位）。「東京都港区六本木1丁目6番1号」でも同一値。採用値との差は約17mで、OSM建物ポリゴンのbbox内。\n ③ 泉ガーデン公式アクセスページ（https://izumigarden.jp/access/ ）の「googlemapで見る」リンクは https://maps.google.com/?q=35.6646308,139.7394723 （建物入口付近）。採用値と約20m。\n ④ Wikidata Q3275660（泉ガーデンタワー）の座標は 35.66467, 139.73938（建物西側、bbox内）。\n ⑤ 最寄駅でないこと：六本木一丁目駅の OSM ノード（node 6227812514）は 35.6649728, 139.7388490 で、採用地点は北西約90mのビル内。公式アクセスページは「六本木一丁目駅直結」とする。\n → 採用座標は最寄駅ではなく、大学が21階に入居する泉ガーデンタワー建物の位置。OSM・国土地理院・ビル公式地図リンク・Wikidata が半径約25m以内で一致。\n■ 旧座標に関する注意：ja.wikipedia「SBI大学院大学」および Wikidata Q7388954 の P625 は 35.6780556, 139.7668861 だが、OSM の Pacific Century Place Marunouchi（way 95274368、35.6779792, 139.7669386、千代田区丸の内1）とほぼ一致し、2016–2021年の旧丸の内キャンパス（パシフィックセンチュリープレイス丸の内9階）を示したものと判断。現行の六本木とは約4km離れており採用しなかった。\n■ 不確実な点：キャンパス名「東京キャンパス」は公式アクセスページの見出しではなく、公式ブログ・イベント案内および旧公式ページの呼称。座標は建物（泉ガーデンタワー）の代表点で、21階の区画そのものの点ではない（同一ビル内のため実用上問題なし）。国土地理院の住所検索は街区（六本木一丁目6番）レベルで、番地・号までの精度ではない。旧横浜キャンパスの住所・階数は公式沿革には記載がなく、Wayback Machine の旧公式ページと ja.wikipedia 太田町記事による補足情報。"
+}

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>1限リーチマップ</title>
+    <meta
+      name="description"
+      content="大学を選ぶと、1限の開始時刻に公共交通機関で間に合う範囲をOpenStreetMapで確認できるサイトです。"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230f766e'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23fffdf9'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css?v=20261223-dedupe" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="rail" aria-label="大学の選択と情報">
+        <header class="masthead">
+          <h1>1限リーチマップ</h1>
+          <p class="lede">
+            全国の大学から選べます。時刻表データがある大学では、1限に間に合う駅を地図で確認できます。
+          </p>
+        </header>
+
+        <section class="picker" aria-labelledby="picker-label">
+          <label id="picker-label" class="field-label" for="university-search">
+            大学を検索
+          </label>
+          <input
+            id="university-search"
+            type="search"
+            placeholder="大学名・読み・都道府県で絞り込み"
+            autocomplete="off"
+          />
+          <div class="picker-row">
+            <div class="picker-field region-field">
+              <label class="field-label" for="region-filter">都道府県</label>
+              <select id="region-filter"></select>
+            </div>
+            <div class="picker-field picker-field-wide">
+              <label class="field-label" for="university-select">大学を選ぶ</label>
+              <select id="university-select" name="university"></select>
+            </div>
+          </div>
+          <div id="campus-picker" class="picker-field" hidden>
+            <label class="field-label" for="campus-select">キャンパスを選ぶ(任意)</label>
+            <select id="campus-select"></select>
+          </div>
+          <button id="reachability-filter" class="filter-toggle" type="button" aria-pressed="false">
+            通学圏のある大学のみ
+          </button>
+          <p id="search-status" class="search-status" role="status"></p>
+          <div class="station-search" id="station-search-box">
+            <label class="field-label" for="station-search">駅から大学を探す</label>
+            <input
+              id="station-search"
+              type="search"
+              placeholder="駅名を入力(例: 新宿)"
+              autocomplete="off"
+              aria-controls="station-suggestions"
+              aria-expanded="false"
+            />
+            <div id="station-suggestions" class="station-suggestions" role="listbox" hidden></div>
+            <p id="station-search-status" class="search-status" role="status"></p>
+          </div>
+        </section>
+
+        <section id="empty-state" class="empty-state">
+          <p>大学を選ぶと、キャンパスの位置と通学圏を地図で確認できます。</p>
+          <ol class="steps">
+            <li>大学名や地域で検索する</li>
+            <li>一覧から大学を選ぶ</li>
+            <li>複数キャンパスの大学は、必要に応じてキャンパスを選ぶ</li>
+          </ol>
+        </section>
+
+        <section id="result" class="result" aria-live="polite" hidden></section>
+
+        <section id="station-result" class="result station-result" aria-live="polite" hidden></section>
+
+        <section class="legend" aria-label="地図の凡例">
+          <h2 class="legend-title">凡例: 大学までの通学時間</h2>
+          <ul class="legend-list legend-bands" id="time-legend"></ul>
+          <ul class="legend-list">
+            <li>
+              <span class="key key-university" aria-hidden="true"></span>
+              大学キャンパス
+            </li>
+          </ul>
+        </section>
+
+        <p class="method-note">
+          2026年12月18日(金)の平日ダイヤで経路検索しています。最寄り駅・バス停到着期限は「1限開始時刻 − 最寄り駅・バス停から大学までの徒歩所要時間」です。地点の色は大学までの通学時間(30分〜4時間の7段階)を示します。地点を選ぶと大学までの経路を表示します。GTFSの時刻表とOpenTripPlannerで計算しており、実際の遅延・運休は反映していません。名古屋圏は名古屋市営地下鉄・名鉄・近鉄（鉄道線）・名古屋市営バス・愛知環状鉄道・あおなみ線・リニモ・豊橋鉄道・城北線の公式時刻表データを対象としています（JR東海は未収録）。
+        </p>
+
+        <footer class="colophon">
+          <p>
+            地図:
+            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">
+              &copy; OpenStreetMap contributors
+            </a>
+          </p>
+          <p>大学一覧・キャンパス位置: OpenStreetMap contributors (ODbL)</p>
+          <p>時刻表: TokyoGTFS / mini-tokyo-3d (MIT)・OpenTripPlanner / 名古屋市オープンデータ(CC BY 4.0)・名鉄・近鉄・愛知県内鉄道 公式時刻表 / 豊橋鉄道 豊鉄Bus-Vision(CC BY 4.0)</p>
+          <p>時限情報: 各大学の公式サイト(取得日は各エントリ参照)</p>
+          <p><a href="docs/data-sources.html">データ出典・ライセンス・再生成手順</a></p>
+        </footer>
+      </aside>
+
+      <main class="map-wrap">
+        <div id="map" role="region" aria-label="大学と通学圏の地図"></div>
+        <div id="map-status" class="map-status" role="status">地図を読み込んでいます…</div>
+      </main>
+    </div>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="data.js?v=20261223-dedupe"></script>
+    <script src="data/universities.js?v=20261223-dedupe"></script>
+    <script src="app.js?v=20261223-dedupe"></script>
+  </body>
+</html>

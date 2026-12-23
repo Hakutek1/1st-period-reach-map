@@ -1,0 +1,587 @@
+{
+ "region": "中国・四国",
+ "prefectures": [
+  "鳥取県",
+  "島根県",
+  "岡山県",
+  "広島県",
+  "山口県",
+  "徳島県",
+  "香川県",
+  "愛媛県",
+  "高知県"
+ ],
+ "universitiesAudited": 95,
+ "campuses": [
+  {
+   "university": "エリザベト音楽大学",
+   "universityId": "osm-node-1423627462",
+   "osm_type": "node",
+   "osm_id": 1423627462,
+   "currentName": "エリザベト音楽大学",
+   "name": "幟町キャンパス",
+   "isMain": true,
+   "sourceLabel": "大学公式サイト 施設案内・アクセス",
+   "sourceUrl": "https://www.eum.ac.jp/facilities_access/noboricho_campus/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "エリザベト音楽大学",
+   "universityId": "osm-node-1423627462",
+   "osm_type": "way",
+   "osm_id": 1217683760,
+   "currentName": "西条キャンパス",
+   "name": "西条キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト 施設案内・アクセス",
+   "sourceUrl": "https://www.eum.ac.jp/facilities_access/saijo_campus/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "岡山大学",
+   "universityId": "osm-relation-6605128",
+   "osm_type": "relation",
+   "osm_id": 6605128,
+   "currentName": "津島キャンパス",
+   "name": "津島キャンパス",
+   "isMain": true,
+   "sourceLabel": "大学公式サイト 交通アクセス",
+   "sourceUrl": "https://www.okayama-u.ac.jp/tp/access/index.html",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "岡山大学",
+   "universityId": "osm-relation-6605128",
+   "osm_type": "way",
+   "osm_id": 518721655,
+   "currentName": "鹿田キャンパス",
+   "name": "鹿田キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト 交通アクセス",
+   "sourceUrl": "https://www.okayama-u.ac.jp/tp/access/index.html",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "岡山理科大学",
+   "universityId": "osm-way-1313125030",
+   "osm_type": "way",
+   "osm_id": 1313125030,
+   "currentName": "岡山理科大学",
+   "name": "岡山キャンパス",
+   "isMain": true,
+   "sourceLabel": "大学公式サイト アクセス・キャンパスマップ",
+   "sourceUrl": "https://www.ous.ac.jp/access/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "岡山理科大学",
+   "universityId": "osm-way-1313125030",
+   "osm_type": "way",
+   "osm_id": 881806231,
+   "currentName": "今治キャンパス",
+   "name": "今治キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト アクセス・キャンパスマップ",
+   "sourceUrl": "https://www.ous.ac.jp/access/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "環太平洋大学",
+   "universityId": "osm-way-400743324",
+   "osm_type": "way",
+   "osm_id": 400743324,
+   "currentName": "環太平洋大学",
+   "name": "岡山駅前グローバルキャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト アクセス",
+   "sourceUrl": "https://ipu-japan.ac.jp/access/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "環太平洋大学",
+   "universityId": "osm-way-400743324",
+   "osm_type": "relation",
+   "osm_id": 20597369,
+   "currentName": "第1キャンバス",
+   "name": "第1キャンパス",
+   "isMain": true,
+   "sourceLabel": "大学公式サイト アクセス",
+   "sourceUrl": "https://ipu-japan.ac.jp/access/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "環太平洋大学",
+   "universityId": "osm-way-400743324",
+   "osm_type": "way",
+   "osm_id": 506955784,
+   "currentName": "第2キャンパス",
+   "name": "第2キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト アクセス",
+   "sourceUrl": "https://ipu-japan.ac.jp/access/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "吉備国際大学",
+   "universityId": "osm-way-847564537",
+   "osm_type": "way",
+   "osm_id": 847564537,
+   "currentName": "南あわじ志知キャンパス",
+   "name": "南あわじ志知キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト キャンパス紹介",
+   "sourceUrl": "https://kiui.jp/campus/minamiawaji/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "吉備国際大学",
+   "universityId": "osm-way-847564537",
+   "osm_type": "node",
+   "osm_id": 9913505598,
+   "currentName": "吉備国際大学",
+   "name": "岡山キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト キャンパス紹介",
+   "sourceUrl": "https://www.kiui.jp/campus/okayama/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "吉備国際大学",
+   "universityId": "osm-way-847564537",
+   "osm_type": "node",
+   "osm_id": 12570416042,
+   "currentName": "吉備国際大学（岡山県）",
+   "name": "岡山駅前キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト キャンパス紹介",
+   "sourceUrl": "https://kiui.jp/campus/okaeki/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "吉備国際大学",
+   "universityId": "osm-way-847564537",
+   "osm_type": "way",
+   "osm_id": 1336404712,
+   "currentName": "吉備国際大学（第4キャンパス）",
+   "name": "高梁キャンパス",
+   "isMain": true,
+   "sourceLabel": "大学公式サイト キャンパス紹介",
+   "sourceUrl": "https://www.kiui.jp/campus/takahashi/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "県立広島大学",
+   "universityId": "osm-relation-1669466",
+   "osm_type": "relation",
+   "osm_id": 1669466,
+   "currentName": "県立広島大学",
+   "name": "広島キャンパス",
+   "isMain": true,
+   "sourceLabel": "大学公式サイト アクセス",
+   "sourceUrl": "https://www.pu-hiroshima.ac.jp/soshiki/47/access.html",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "県立広島大学",
+   "universityId": "osm-relation-1669466",
+   "osm_type": "way",
+   "osm_id": 361421515,
+   "currentName": "三原キャンパス",
+   "name": "三原キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト アクセス",
+   "sourceUrl": "https://www.pu-hiroshima.ac.jp/soshiki/47/access.html",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "広島大学",
+   "universityId": "osm-relation-13235606",
+   "osm_type": "relation",
+   "osm_id": 13235606,
+   "currentName": "広島大学",
+   "name": "東広島キャンパス",
+   "isMain": true,
+   "sourceLabel": "大学公式サイト 交通アクセス・地図",
+   "sourceUrl": "https://www.hiroshima-u.ac.jp/access",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "広島大学",
+   "universityId": "osm-relation-13235606",
+   "osm_type": "node",
+   "osm_id": 1423635949,
+   "currentName": "東千田キャンパス",
+   "name": "東千田キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト 交通アクセス・地図",
+   "sourceUrl": "https://www.hiroshima-u.ac.jp/access",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "広島大学",
+   "universityId": "osm-relation-13235606",
+   "osm_type": "way",
+   "osm_id": 249344220,
+   "currentName": "霞キャンパス",
+   "name": "霞キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト 交通アクセス・地図",
+   "sourceUrl": "https://www.hiroshima-u.ac.jp/access",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "広島文化学園大学",
+   "universityId": "osm-node-1423629671",
+   "osm_type": "node",
+   "osm_id": 1423629671,
+   "currentName": "広島文化学園大学",
+   "name": "呉 郷原キャンパス",
+   "isMain": true,
+   "sourceLabel": "大学公式サイト キャンパス地図",
+   "sourceUrl": "https://www.hbg.ac.jp/life/compusmap.html",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "広島文化学園大学",
+   "universityId": "osm-node-1423629671",
+   "osm_type": "node",
+   "osm_id": 13261732789,
+   "currentName": "広島文化学園大学（広島県）",
+   "name": "広島 長束キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト キャンパス地図",
+   "sourceUrl": "https://www.hbg.ac.jp/life/compusmap.html",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "広島文化学園大学",
+   "universityId": "osm-node-1423629671",
+   "osm_type": "node",
+   "osm_id": 1423629670,
+   "currentName": "呉阿賀キャンパス",
+   "name": "呉 阿賀キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト キャンパス地図",
+   "sourceUrl": "https://www.hbg.ac.jp/life/compusmap.html",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "高知大学",
+   "universityId": "osm-relation-14946540",
+   "osm_type": "relation",
+   "osm_id": 14946540,
+   "currentName": "高知大学",
+   "name": "朝倉キャンパス",
+   "isMain": true,
+   "sourceLabel": "大学公式サイト アクセス",
+   "sourceUrl": "https://www.kochi-u.ac.jp/access/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "高知大学",
+   "universityId": "osm-relation-14946540",
+   "osm_type": "relation",
+   "osm_id": 15016337,
+   "currentName": "岡豊キャンパス",
+   "name": "岡豊キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト アクセス",
+   "sourceUrl": "https://www.kochi-u.ac.jp/access/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "高知大学",
+   "universityId": "osm-relation-14946540",
+   "osm_type": "way",
+   "osm_id": 1247310005,
+   "currentName": "物部キャンパス",
+   "name": "物部キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト アクセス",
+   "sourceUrl": "https://www.kochi-u.ac.jp/access/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "山口大学",
+   "universityId": "osm-way-407958771",
+   "osm_type": "way",
+   "osm_id": 407958771,
+   "currentName": "山口大学",
+   "name": "吉田キャンパス",
+   "isMain": true,
+   "sourceLabel": "大学公式サイト 交通アクセス",
+   "sourceUrl": "https://www.yamaguchi-u.ac.jp/info/campus_map/traffic_access/index.html",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "山口大学",
+   "universityId": "osm-way-407958771",
+   "osm_type": "way",
+   "osm_id": 287417862,
+   "currentName": "小串キャンパス",
+   "name": "小串キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト 交通アクセス",
+   "sourceUrl": "https://www.yamaguchi-u.ac.jp/info/campus_map/traffic_access/index.html",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "松山大学",
+   "universityId": "osm-way-353011759",
+   "osm_type": "way",
+   "osm_id": 353011759,
+   "currentName": "松山大学",
+   "name": "御幸キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト キャンパス紹介・アクセス",
+   "sourceUrl": "https://www.matsuyama-u.ac.jp/guide/campus/access/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "松山大学",
+   "universityId": "osm-way-353011759",
+   "osm_type": "way",
+   "osm_id": 353011760,
+   "currentName": "松山大学（愛媛県）",
+   "name": "文京キャンパス",
+   "isMain": true,
+   "sourceLabel": "大学公式サイト キャンパス紹介",
+   "sourceUrl": "https://www.matsuyama-u.ac.jp/guide/campus/bunkyo/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "松山大学",
+   "universityId": "osm-way-353011759",
+   "osm_type": "way",
+   "osm_id": 514391651,
+   "currentName": "樋又キャンパスあ",
+   "name": "樋又キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト キャンパス紹介",
+   "sourceUrl": "https://www.matsuyama-u.ac.jp/guide/campus/guide-206304/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "鳥取大学",
+   "universityId": "osm-way-382133497",
+   "osm_type": "way",
+   "osm_id": 382133497,
+   "currentName": "鳥取キャンパス",
+   "name": "鳥取キャンパス",
+   "isMain": true,
+   "sourceLabel": "大学公式サイト 交通アクセス・キャンパスマップ",
+   "sourceUrl": "https://www.tottori-u.ac.jp/access/map/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "島根県立大学",
+   "universityId": "osm-way-565467445",
+   "osm_type": "way",
+   "osm_id": 565467445,
+   "currentName": "島根県立大学",
+   "name": "松江キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト 交通アクセス",
+   "sourceUrl": "https://www.u-shimane.ac.jp/access/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "島根県立大学",
+   "universityId": "osm-way-565467445",
+   "osm_type": "node",
+   "osm_id": 1423611769,
+   "currentName": "出雲キャンパス",
+   "name": "出雲キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト 交通アクセス",
+   "sourceUrl": "https://www.u-shimane.ac.jp/access/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "徳島大学",
+   "universityId": "osm-way-225194690",
+   "osm_type": "way",
+   "osm_id": 225194690,
+   "currentName": "常三島キャンパス",
+   "name": "常三島キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト 交通アクセス",
+   "sourceUrl": "https://www.tokushima-u.ac.jp/access/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "徳島大学",
+   "universityId": "osm-way-225194690",
+   "osm_type": "way",
+   "osm_id": 310476111,
+   "currentName": "蔵本キャンパス",
+   "name": "蔵本キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト 交通アクセス",
+   "sourceUrl": "https://www.tokushima-u.ac.jp/access/",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "徳島文理大学",
+   "universityId": "osm-way-311872938",
+   "osm_type": "way",
+   "osm_id": 311872938,
+   "currentName": "徳島文理大学",
+   "name": "徳島キャンパス",
+   "isMain": true,
+   "sourceLabel": "大学公式サイト 交通アクセス",
+   "sourceUrl": "https://www.bunri-u.ac.jp/access.html",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  },
+  {
+   "university": "徳島文理大学",
+   "universityId": "osm-way-311872938",
+   "osm_type": "way",
+   "osm_id": 311872940,
+   "currentName": "徳島文理大学（徳島県）",
+   "name": "徳島キャンパス",
+   "isMain": false,
+   "sourceLabel": "大学公式サイト 交通アクセス",
+   "sourceUrl": "https://www.bunri-u.ac.jp/access.html",
+   "checkedAt": "2026-12-17",
+   "confidence": "verified"
+  }
+ ],
+ "needsReview": [
+  {
+   "university": "広島大学",
+   "universityId": "osm-relation-13235606",
+   "campus": {
+    "name": "Graduate School of Biosphere Science 広島大学",
+    "osm_type": "node",
+    "osm_id": 1423635975
+   },
+   "reason": "東広島キャンパス内の生物圏科学研究科・生物生産学部の施設ノードで、独立したキャンパスではなく東広島キャンパス本体と重複する。公式のキャンパス一覧は東広島・霞・東千田の3キャンパスのみ。メインの一意性確認が必要。",
+   "sourceUrl": "https://www.hiroshima-u.ac.jp/access"
+  },
+  {
+   "university": "山陽女子短期大学",
+   "universityId": "osm-node-1423632385",
+   "campus": {
+    "name": "山陽女子短期大学",
+    "osm_type": "node",
+    "osm_id": 1423632385
+   },
+   "reason": "公式サイトは所在地（廿日市市佐方本町1-1）とアクセスのみで固有のキャンパス名を掲載していない。OSMは単一キャンパスをnodeとwayで二重登録しており、公式キャンパス名・メインを確定できない。",
+   "sourceUrl": "https://www.sanyo.ac.jp/guidance/access/"
+  },
+  {
+   "university": "山陽女子短期大学",
+   "universityId": "osm-node-1423632385",
+   "campus": {
+    "name": "山陽女子短期大学（広島県）",
+    "osm_type": "way",
+    "osm_id": 390230233
+   },
+   "reason": "公式サイトは所在地（廿日市市佐方本町1-1）とアクセスのみで固有のキャンパス名を掲載していない。OSMは単一キャンパスをnodeとwayで二重登録しており（node 1423632385と同一敷地）、公式キャンパス名・メインを確定できない。",
+   "sourceUrl": "https://www.sanyo.ac.jp/guidance/access/"
+  },
+  {
+   "university": "鳥取大学",
+   "universityId": "osm-way-382133497",
+   "campus": {
+    "name": "鳥取大学",
+    "osm_type": "way",
+    "osm_id": 762773910
+   },
+   "reason": "OSMオブジェクトは「鳥取大学学生寄宿舎」でキャンパスではない。公式キャンパスは鳥取キャンパスと米子キャンパス（米子はOSMデータに未収録）で、この位置に対応する公式キャンパス名は確認できない。",
+   "sourceUrl": "https://www.tottori-u.ac.jp/access/map/"
+  },
+  {
+   "university": "島根県立大学",
+   "universityId": "osm-way-565467445",
+   "campus": {
+    "name": "島根県立大学",
+    "osm_type": "way",
+    "osm_id": 565467445
+   },
+   "reason": "公式の本部キャンパスは浜田キャンパス（本部棟・事務局、浜田市野原町2433-2）だが、OSMデータに存在しない。データの2件（松江キャンパス・出雲キャンパス）は公式名をcampusesに記載済みだが、本部キャンパスがデータに無いため本データ内でメインを特定できない。",
+   "sourceUrl": "https://www.u-shimane.ac.jp/access/"
+  },
+  {
+   "university": "徳島大学",
+   "universityId": "osm-way-225194690",
+   "campus": {
+    "name": "常三島キャンパス",
+    "osm_type": "way",
+    "osm_id": 225194690
+   },
+   "reason": "公式の本部（事務局）は新蔵地区（徳島市新蔵町2丁目24番地）だが、OSMデータに存在しない。データの2件（常三島キャンパス・蔵本キャンパス）は公式名をcampusesに記載済みだが、本部がデータに無いため本データ内でメインを特定できない。",
+   "sourceUrl": "https://www.tokushima-u.ac.jp/inquiry/location.html"
+  },
+  {
+   "university": "鳴門教育大学",
+   "universityId": "osm-way-313200246",
+   "campus": {
+    "name": "鳴門教育大学",
+    "osm_type": "way",
+    "osm_id": 313200246
+   },
+   "reason": "公式サイト（アクセス・キャンパスマップ）に固有のキャンパス名称の記載がなく、鳴門市鳴門町高島字中島748の単一キャンパス。OSMは同一キャンパスを3ポリゴン（way 313200246・313200247・313200248）に分割しており、公式キャンパス名・メインを確定できない。",
+   "sourceUrl": "https://www.naruto-u.ac.jp/about/access/"
+  },
+  {
+   "university": "鳴門教育大学",
+   "universityId": "osm-way-313200246",
+   "campus": {
+    "name": "鳴門教育大学（鳴門市）",
+    "osm_type": "way",
+    "osm_id": 313200247
+   },
+   "reason": "公式サイト（アクセス・キャンパスマップ）に固有のキャンパス名称の記載がなく、鳴門市鳴門町高島字中島748の単一キャンパス。OSMは同一キャンパスを3ポリゴン（way 313200246・313200247・313200248）に分割しており、公式キャンパス名・メインを確定できない。",
+   "sourceUrl": "https://www.naruto-u.ac.jp/about/access/"
+  },
+  {
+   "university": "鳴門教育大学",
+   "universityId": "osm-way-313200246",
+   "campus": {
+    "name": "鳴門教育大学（徳島県）",
+    "osm_type": "way",
+    "osm_id": 313200248
+   },
+   "reason": "公式サイト（アクセス・キャンパスマップ）に固有のキャンパス名称の記載がなく、鳴門市鳴門町高島字中島748の単一キャンパス。OSMは同一キャンパスを3ポリゴン（way 313200246・313200247・313200248）に分割しており、公式キャンパス名・メインを確定できない。",
+   "sourceUrl": "https://www.naruto-u.ac.jp/about/access/"
+  }
+ ],
+ "summary": "中国・四国9県の大学等95件（短期大学含む）のうち、複数キャンパスを持つ17大学・43キャンパス物件を公式サイト（キャンパス一覧・交通アクセス・キャンパスマップ）で監査した（調査中にデータが再生成されたため generatedAt=2026-12-17T11:23:22.538Z を読み直し、universityId＋osm_type/osm_id で照合、currentName は最新値）。汎用名称（大学名等）を公式のキャンパス名に置換し、各大学の本部（大学本部／法人本部）を基準に13大学で isMain:true を1物件のみ付与（環太平洋大学＝第1、吉備国際大学＝高梁、松山大学＝文京 など自動判定の誤りを修正）。needsReviewは9件：公式の本部がOSMデータに無くメイン未特定の島根県立大学（浜田キャンパス）と徳島大学（新蔵地区）、公式キャンパス名の記載が無く単一キャンパスを3分割する鳴門教育大学（3件）、広島大学の東広島キャンパス内重複ノード、鳥取大学の学生寄宿舎、公式キャンパス名の無い山陽女子短期大学の二重登録2件。OSM未収録の公式キャンパス：県立広島大学の庄原、山口大学の常盤、鳥取大学の米子、広島文化学園大学の広島 坂、徳島文理大学の高松駅。"
+}

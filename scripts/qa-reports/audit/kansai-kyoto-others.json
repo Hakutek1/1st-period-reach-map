@@ -1,0 +1,837 @@
+{
+  "region": "近畿",
+  "scope": "京都他",
+  "prefectures": [
+    "京都府",
+    "三重県",
+    "滋賀県",
+    "奈良県",
+    "和歌山県"
+  ],
+  "universitiesAudited": 71,
+  "findings": {
+    "missingWatchlist": [
+      {
+        "name": "青森公立大学",
+        "prefecture": "青森県",
+        "inScope": false,
+        "status": "missing-global",
+        "note": "ベースラインqa-report.jsonのwatchlist。青森県のため近畿・京都他スコープ外（本スライス対象外）。全データでも未登録。"
+      },
+      {
+        "name": "茨城県立医療大学",
+        "prefecture": "茨城県",
+        "inScope": false,
+        "status": "missing-global",
+        "note": "ベースラインqa-report.jsonのwatchlist。茨城県のため近畿・京都他スコープ外。全データでも未登録。"
+      },
+      {
+        "name": "SBI大学院大学",
+        "prefecture": "東京都",
+        "inScope": false,
+        "status": "missing-global",
+        "note": "ベースラインqa-report.jsonのwatchlist。東京都のため近畿・京都他スコープ外。全データでも未登録。"
+      }
+    ],
+    "nameEnMissing": [
+      {
+        "id": "osm-way-631265852-2",
+        "name": "びわこ学院大学",
+        "prefecture": "滋賀県"
+      },
+      {
+        "id": "osm-node-1422940026-2",
+        "name": "びわこ成蹊スポーツ大学",
+        "prefecture": "滋賀県"
+      },
+      {
+        "id": "osm-way-1459310622",
+        "name": "ユマニテク短期大学",
+        "prefecture": "三重県"
+      },
+      {
+        "id": "osm-node-1422971805",
+        "name": "花園大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-node-7353348222",
+        "name": "華頂短期大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-node-1422960158",
+        "name": "京都医療科学大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-way-171608736",
+        "name": "京都華頂大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-way-159817422",
+        "name": "京都外国語大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-node-1422960538",
+        "name": "京都外国語短期大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-node-1422961567",
+        "name": "京都橘大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-way-222776746-2",
+        "name": "京都教育大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-node-1422961749",
+        "name": "京都経済短期大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-way-187411170",
+        "name": "京都光華女子大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-relation-8387621",
+        "name": "京都工芸繊維大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-relation-16454680",
+        "name": "京都市立芸術大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-relation-10151992",
+        "name": "京都女子大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-node-1422961528",
+        "name": "京都情報大学院大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-node-1422961697-2",
+        "name": "京都精華大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-node-1422961835",
+        "name": "京都西山短期大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-way-1148623003",
+        "name": "京都府立医科大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-way-159586165",
+        "name": "京都府立大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-way-262989967",
+        "name": "京都文教短期大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-node-1422960944",
+        "name": "嵯峨美術大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-node-1422960942",
+        "name": "嵯峨美術短期大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-node-1420975940-2",
+        "name": "三重県立看護大学",
+        "prefecture": "三重県"
+      },
+      {
+        "id": "osm-way-26365904",
+        "name": "三重大学",
+        "prefecture": "三重県"
+      },
+      {
+        "id": "osm-node-1420975954",
+        "name": "三重短期大学",
+        "prefecture": "三重県"
+      },
+      {
+        "id": "osm-way-546386701",
+        "name": "四日市大学",
+        "prefecture": "三重県"
+      },
+      {
+        "id": "osm-node-1422943822-2",
+        "name": "滋賀医科大学",
+        "prefecture": "滋賀県"
+      },
+      {
+        "id": "osm-node-3819128806",
+        "name": "滋賀県立大学",
+        "prefecture": "滋賀県"
+      },
+      {
+        "id": "osm-way-467342827",
+        "name": "滋賀大学",
+        "prefecture": "滋賀県"
+      },
+      {
+        "id": "osm-way-42236787",
+        "name": "滋賀文教短期大学",
+        "prefecture": "滋賀県"
+      },
+      {
+        "id": "osm-way-265935951-2",
+        "name": "種智院大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-node-1422944507-2",
+        "name": "聖泉大学",
+        "prefecture": "滋賀県"
+      },
+      {
+        "id": "osm-way-42236785",
+        "name": "長浜バイオ大学",
+        "prefecture": "滋賀県"
+      },
+      {
+        "id": "osm-node-710456871",
+        "name": "帝塚山大学",
+        "prefecture": "奈良県"
+      },
+      {
+        "id": "osm-way-790834221",
+        "name": "同志社女子大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-node-1423058425",
+        "name": "奈良学園大学",
+        "prefecture": "奈良県"
+      },
+      {
+        "id": "osm-node-1423058415",
+        "name": "奈良教育大学",
+        "prefecture": "奈良県"
+      },
+      {
+        "id": "osm-way-194230337",
+        "name": "奈良佐保短期大学",
+        "prefecture": "奈良県"
+      },
+      {
+        "id": "osm-node-1422965287",
+        "name": "明治国際医療大学",
+        "prefecture": "京都府"
+      },
+      {
+        "id": "osm-way-387528560",
+        "name": "鈴鹿医療科学大学",
+        "prefecture": "三重県"
+      },
+      {
+        "id": "osm-way-444282448",
+        "name": "鈴鹿大学",
+        "prefecture": "三重県"
+      },
+      {
+        "id": "osm-node-1423056129",
+        "name": "和歌山信愛女子短期大学",
+        "prefecture": "和歌山県"
+      }
+    ],
+    "genericCampusNames": [
+      {
+        "id": "osm-node-1422971805",
+        "name": "花園大学",
+        "prefecture": "京都府",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "ratio": 1,
+        "allCampusesGeneric": true
+      },
+      {
+        "id": "osm-way-171608736",
+        "name": "京都華頂大学",
+        "prefecture": "京都府",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "ratio": 1,
+        "allCampusesGeneric": true
+      },
+      {
+        "id": "osm-relation-15531378",
+        "name": "京都芸術大学",
+        "prefecture": "京都府",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "ratio": 1,
+        "allCampusesGeneric": true
+      },
+      {
+        "id": "osm-relation-14137552",
+        "name": "京都産業大学",
+        "prefecture": "京都府",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "ratio": 1,
+        "allCampusesGeneric": true
+      },
+      {
+        "id": "osm-relation-10151992",
+        "name": "京都女子大学",
+        "prefecture": "京都府",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "ratio": 1,
+        "allCampusesGeneric": true
+      },
+      {
+        "id": "osm-way-219715622",
+        "name": "京都先端科学大学",
+        "prefecture": "京都府",
+        "campuses": 3,
+        "genericCampuses": 2,
+        "ratio": 0.67,
+        "allCampusesGeneric": false
+      },
+      {
+        "id": "osm-node-3819128806",
+        "name": "滋賀県立大学",
+        "prefecture": "滋賀県",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "ratio": 1,
+        "allCampusesGeneric": true
+      },
+      {
+        "id": "osm-way-467342827",
+        "name": "滋賀大学",
+        "prefecture": "滋賀県",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "ratio": 1,
+        "allCampusesGeneric": true
+      },
+      {
+        "id": "osm-way-42236785",
+        "name": "長浜バイオ大学",
+        "prefecture": "滋賀県",
+        "campuses": 3,
+        "genericCampuses": 2,
+        "ratio": 0.67,
+        "allCampusesGeneric": false
+      },
+      {
+        "id": "osm-node-1423058425",
+        "name": "奈良学園大学",
+        "prefecture": "奈良県",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "ratio": 1,
+        "allCampusesGeneric": true
+      },
+      {
+        "id": "osm-relation-5351297",
+        "name": "奈良女子大学",
+        "prefecture": "奈良県",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "ratio": 1,
+        "allCampusesGeneric": true
+      },
+      {
+        "id": "osm-way-387528560",
+        "name": "鈴鹿医療科学大学",
+        "prefecture": "三重県",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "ratio": 1,
+        "allCampusesGeneric": true
+      }
+    ],
+    "missingMainCampusSuspects": [
+      {
+        "university": "びわこ学院大学",
+        "id": "osm-way-631265852-2",
+        "prefecture": "滋賀県",
+        "suspectLevel": "high",
+        "suspect": "唯一のキャンパス記録が「びわこ学院大学グラウンド」（name_ja, OSM way/631265852, 35.0858516,136.1873349）で、校舎キャンパス本体が未収録の疑い。",
+        "officialEvidence": {
+          "homepage": "https://www.biwakogakuin.ac.jp/",
+          "campusMap": "https://www.biwakogakuin.ac.jp/campuslife/map",
+          "officialAddress": "〒527-8533 滋賀県東近江市布施町29（大学公式サイト）"
+        },
+        "note": "びわこ学院大学短期大学部は別レコード（35.08811,136.185259、約400m）。グラウンド座標をメインキャンパス代表点にしており、地図上の大学位置が運動場になる。座標は未検証のためoverrideに含めない。"
+      },
+      {
+        "university": "京都府立医科大学",
+        "id": "osm-way-1148623003",
+        "prefecture": "京都府",
+        "suspectLevel": "high",
+        "suspect": "公式は「河原町キャンパス」と「広小路キャンパス」の2キャンパスだが、データは河原町キャンパスのみ。",
+        "officialEvidence": {
+          "url": "https://www.kpu-m.ac.jp/doc/about/access.html",
+          "kamigyoCampus": "河原町キャンパス（附属病院）〒602-8566 京都市上京区河原町通広小路上る梶井町465番地",
+          "hirokojiCampus": "広小路キャンパス 〒602-0857 京都市上京区清和院口寺町東入中御霊町410番地"
+        },
+        "note": "raw OSMには「京都府立医科大学 花園校舎」way/230224410 (35.0230193,135.7277309) もあるが公式の広小路キャンパスとの対応は未確認。座標未検証。"
+      },
+      {
+        "university": "龍谷大学",
+        "id": "osm-node-13860011101",
+        "prefecture": "京都府",
+        "suspectLevel": "high",
+        "suspect": "公式の「大宮キャンパス」が未収録（収録は瀬田学舎・深草キャンパス×3・町家キャンパスのみ）。",
+        "officialEvidence": {
+          "url": "https://www.ryukoku.ac.jp/about/campus_traffic/omiya.html",
+          "officialAddress": "〒600-8268 京都市下京区七条通大宮東入大工町125-1"
+        },
+        "note": "raw OSMの「龍谷大学（文学部）」way/1217541492 (34.9897602,135.7500495) が大宮キャンパスに相当する可能性があるが、座標は公式未検証のためoverrideに含めない。"
+      },
+      {
+        "university": "京都工芸繊維大学",
+        "id": "osm-relation-8387621",
+        "prefecture": "京都府",
+        "suspectLevel": "high",
+        "suspect": "公式の現行キャンパス一覧は松ヶ崎キャンパス・嵯峨キャンパス（＋綾部地域連携室）だが、データは「メインキャンパス（松ヶ崎）」＋「福知山キャンパス」。嵯峨キャンパスが未収録で、福知山キャンパスは現行公式一覧に無い。",
+        "officialEvidence": {
+          "url": "https://www.kit.ac.jp/uni_index/access/",
+          "listedCampuses": "松ヶ崎キャンパス／嵯峨キャンパス／綾部地域連携室"
+        },
+        "note": "福知山キャンパス(way/569840372, 35.2838055,135.126037)は福知山公立大学(35.2835527,135.1281505)と約194m。旧キャンパス施設の残存タグの疑い。嵯峨キャンパスは座標未検証。"
+      },
+      {
+        "university": "京都芸術大学",
+        "id": "osm-relation-15531378",
+        "prefecture": "京都府",
+        "suspectLevel": "high",
+        "suspect": "公式キャンパスは瓜生山キャンパス（京都市左京区北白川瓜生山2-116）と高原校舎（京都市左京区田中高原町25、瓜生山から徒歩約5分）。高原校舎に相当する至近の記録が無く、第2「メインキャンパス」は19.4km北の座標。",
+        "officialEvidence": {
+          "campusMap": "https://www.kyoto-art.ac.jp/info/campusmap/",
+          "takahara": "https://air-u.kyoto-art.ac.jp/gakusha/footer/contact",
+          "takaharaAddress": "〒606-6842 京都府京都市左京区田中高原町25（学校法人瓜生山学園京都芸術大学高原校舎）"
+        },
+        "note": "19.4km北の記録(way/1193442206, 35.2038289,135.7300262)はOSMタグが name=京都芸術大学 のみでキャンパス名なし。公式所在地と整合せず要確認。座標未検証。"
+      }
+    ],
+    "prefectureRegionIssues": [
+      {
+        "type": "crossRegionCampusInSlice",
+        "university": "京都大学",
+        "id": "osm-node-311765944",
+        "detail": "university.region=近畿 / prefecture=京都府 だが、キャンパス「地球熱学研究施設」(33.2843235,131.4858153) は prefecture=大分県・region=九州・沖縄。prefectures=[\"京都府\",\"大分県\"] で、近畿スライスに九州・沖縄のキャンパスが混入し、京都府大学の115キャンパス集計に含まれる。",
+        "evidence": [
+          "map-site/data/universities.json（campuses[7]: 地球熱学研究施設 / 大分県 / region 九州・沖縄）"
+        ],
+        "recommendation": "近畿スライスの集計・地図表示からは当該キャンパスを除外するか、cross-region フラグを付与。"
+      },
+      {
+        "type": "primaryPrefectureMisassignment",
+        "university": "立命館大学",
+        "id": "osm-way-202367297",
+        "detail": "prefecture=大阪府（大阪いばらきキャンパス）だが prefectures=[\"大阪府\",\"滋賀県\",\"京都府\"]。衣笠キャンパス（京都府 35.0352154,135.7244316）・びわこ・くさつキャンパス（滋賀県 34.9813092,135.9625208）を含むため、本来は京都他スライスの対象大学だが、主県が大阪府のため本スライスに出現しない。",
+        "evidence": [
+          "https://www.ritsumei.ac.jp/campusmap/",
+          "https://www.ritsumei.ac.jp/accessmap/bkc/",
+          "map-site/data/osm-clean/kinki-kyoto-others.json（統合前は京都府/滋賀県に存在）"
+        ],
+        "note": "raw OSMには「立命館朱雀キャンパス」way/99499583 (35.0091727,135.7421306, 京都府) も存在するが大学のcampusesに未収録（公式確認未実施）。"
+      },
+      {
+        "type": "primaryPrefectureMisassignment",
+        "university": "平安女学院大学",
+        "id": "osm-way-790996615",
+        "detail": "prefecture=大阪府（高槻キャンパス）だが、京都キャンパス×2（京都府 35.0195297,135.7577472 / 35.020235,135.7588968）を含み prefectures=[\"大阪府\",\"京都府\"]。本スライスには出現しない。",
+        "evidence": [
+          "map-site/data/osm-clean/kinki-kyoto-others.json（京都府として収録）",
+          "map-site/data/osm-clean/kinki-osaka-hyogo.json（大阪府として収録）",
+          "map-site/data/universities.json（osm-way-790996615）"
+        ]
+      },
+      {
+        "type": "prefectureOverrideHidesCampuses",
+        "university": "近畿大学",
+        "id": "osm-node-7073987979",
+        "detail": "merge-universities.mjs の UNIVERSITY_PREFECTURE_OVERRIDES で prefecture=大阪府に固定。prefectures=[\"東京都\",\"大阪府\",\"奈良県\"] で、奈良キャンパス（奈良県 34.6716061,135.7326263）は近畿だが本スライス外。raw OSMには近畿大学（生物理工学部）（和歌山県 34.287602,135.337406）・近畿大学湯浅農場（和歌山県）もあるが prefectures に和歌山県が無い。",
+        "evidence": [
+          "map-site/scripts/merge-universities.mjs（UNIVERSITY_PREFECTURE_OVERRIDES）",
+          "map-site/data/osm-regions/kinki.json（近畿大学奈良キャンパス/近畿大学（生物理工学部）/近畿大学湯浅農場）"
+        ]
+      },
+      {
+        "type": "systemicSliceAllocation",
+        "detail": "地域スライスは大学の単一 prefecture のみで抽出されるため、複数県にキャンパスを持つ大学（立命館大・平安女学院大・近畿大・京都大など）は主県のスライスに一括計上されるか、他県キャンパスがスライスから落ちる。京都他スライスでは立命館大・平安女学院大・近畿大（奈良/和歌山）・テンプル大（京都府）・総合研究大学院大学（京都府）が欠落し、逆に京都大の大分県キャンパスが混入している。",
+        "evidence": [
+          "map-site/scripts/merge-universities.mjs（prefecture/region 算出・UNIVERSITY_PREFECTURE_OVERRIDES）"
+        ]
+      }
+    ],
+    "duplicateOrCoordIssues": [
+      {
+        "type": "duplicateSameNameCampus",
+        "university": "同志社大学",
+        "id": "osm-way-790824448",
+        "detail": "新町キャンパス×3（osm-way-219782289 / way-219782296 / way-220210558、109–324m）、京田辺キャンパス×2（way/790834226・790834227、613m）、「メインキャンパス」(35.0297648,135.7628408) は今出川キャンパス(35.0305138,135.7608684)と約198mで重複の疑い。10キャンパス中4件が重複。",
+        "severity": "high"
+      },
+      {
+        "type": "duplicateSameNameCampus",
+        "university": "龍谷大学",
+        "id": "osm-node-13860011101",
+        "detail": "深草キャンパス×3（way/197488988・way/201593651・way/440745055、138–371m）。",
+        "severity": "high"
+      },
+      {
+        "type": "duplicateSameNameCampus",
+        "university": "京都大学",
+        "id": "osm-node-311765944",
+        "detail": "メインキャンパス×3（35.0234513,135.7798129 / 35.0229299,135.777149 / 35.0269127,135.7814796、249–593m）が同一吉田キャンパス内で重複。北部構内・西部構内も同区域内の別レコード。",
+        "severity": "medium"
+      },
+      {
+        "type": "duplicateSameNameCampus",
+        "university": "京都女子大学",
+        "id": "osm-relation-10151992",
+        "detail": "メインキャンパス×2（34.9895176,135.7794018 / 34.9867145,135.7797524、313m）。",
+        "severity": "medium"
+      },
+      {
+        "type": "duplicateSameNameCampus",
+        "university": "花園大学",
+        "id": "osm-node-1422971805",
+        "detail": "メインキャンパス×2（35.0164332,135.7265482 / 35.0183263,135.7273525、223m）。",
+        "severity": "medium"
+      },
+      {
+        "type": "duplicateSameNameCampus",
+        "university": "京都華頂大学",
+        "id": "osm-way-171608736",
+        "detail": "メインキャンパス×2（35.0069005,135.7798968 / 35.0059438,135.7789913、135m）。",
+        "severity": "medium"
+      },
+      {
+        "type": "duplicateSameNameCampus",
+        "university": "滋賀県立大学",
+        "id": "osm-node-3819128806",
+        "detail": "メインキャンパス×2（35.2594897,136.218609 / 35.2584337,136.2187278、118m）。",
+        "severity": "medium"
+      },
+      {
+        "type": "duplicateSameNameCampus",
+        "university": "奈良女子大学",
+        "id": "osm-relation-5351297",
+        "detail": "メインキャンパス×2（34.6880893,135.8278846 / 34.6888213,135.8301958、226m）。",
+        "severity": "medium"
+      },
+      {
+        "type": "duplicateSameNameCampus",
+        "university": "長浜バイオ大学",
+        "id": "osm-way-42236785",
+        "detail": "メインキャンパス×2（35.3579753,136.2800815 / 35.356981,136.2805774、119m）。",
+        "severity": "medium"
+      },
+      {
+        "type": "genericNameAndSpacingSuspect",
+        "university": "鈴鹿医療科学大学",
+        "id": "osm-way-387528560",
+        "detail": "「メインキャンパス」×2が1.43km離隔（34.8511822,136.5864567 / 34.858693,136.599159）。別キャンパス（千代崎/白子等）の可能性があるが固有名称が無く判別不能。",
+        "severity": "medium"
+      },
+      {
+        "type": "duplicateOrStaleCampus",
+        "university": "京都先端科学大学",
+        "id": "osm-way-219715622",
+        "detail": "「京都亀岡キャンパス」(way/1217795085, 34.9933727,135.552525) と「メインキャンパス（name_ja=京都学園大学（バイオ環境学部））」(node/1422960837, 34.995862,135.553486) が約290mで同一亀岡キャンパス内の重複・旧称。公式は京都太秦キャンパス（京都市右京区山ノ内五反田町18）＋亀岡の2拠点。",
+        "severity": "medium",
+        "officialEvidence": "https://www.kuas.ac.jp/campus/access/"
+      },
+      {
+        "type": "dubiousRelationCenterCoordinate",
+        "university": "京都産業大学",
+        "id": "osm-relation-14137552",
+        "detail": "第1「メインキャンパス」(35.0506582,135.7566894) は OSM relation/14137552（multipolygon）の中心値で、実キャンパス way/203468364 (35.0752753,135.7617355) から2.78km南。公式所在地は京都市北区上賀茂本山の一拠点大学であり、35.0507地点はキャンパス外の可能性が高い。",
+        "severity": "high",
+        "officialEvidence": "https://www.kyoto-su.ac.jp/campus/cam_map/",
+        "osmEvidence": "https://api.openstreetmap.org/api/0.6/relation/14137552.json（outerに way/203468364 を含む）"
+      },
+      {
+        "type": "distantUnverifiedCampusCoordinate",
+        "university": "京都芸術大学",
+        "id": "osm-relation-15531378",
+        "detail": "第2「メインキャンパス」(way/1193442206, 35.2038289,135.7300262) は主キャンパスから約19.4km北。OSMタグは name=京都芸術大学 のみ。公式の瓜生山キャンパス・高原校舎（ともに左京区、徒歩約5分）と整合しない。",
+        "severity": "high",
+        "officialEvidence": "https://www.kyoto-art.ac.jp/info/campusmap/"
+      },
+      {
+        "type": "staleCampusAcrossUniversities",
+        "university": "京都工芸繊維大学 / 福知山公立大学",
+        "id": "osm-relation-8387621",
+        "detail": "京都工芸繊維大学「福知山キャンパス」(way/569840372, 35.2838055,135.126037) と福知山公立大学 メイン(35.2835527,135.1281505) が約194m。公式の京都工芸繊維大学キャンパス一覧に福知山は無く、旧施設タグの疑い。",
+        "severity": "medium",
+        "officialEvidence": "https://www.kit.ac.jp/uni_index/access/"
+      },
+      {
+        "type": "nearDuplicateAcrossUniversities",
+        "university": "京都府立医科大学 / 長浜バイオ大学",
+        "detail": "京都府立医科大学 河原町キャンパス(35.0242906,135.7692071) と長浜バイオ大学 京都キャンパス「河原町学者」(35.024703,135.7690356) が約48m。キャンパス名「河原町学者」は表記不自然（河原町学舎等の誤記の疑い）。同一地区の別施設の可能性もあるため要確認。",
+        "severity": "medium"
+      },
+      {
+        "type": "nearDuplicateSameSiteLegitimate",
+        "detail": "100m未満の異なる大学間近接ペアのうち、嵯峨美術大学/嵯峨美術短期大学 5m、華頂短期大学/京都華頂大学 29m、京都外国語大学/京都外国語短期大学 83m は同一キャンパスの併設校で妥当。基準qa-report.jsonの同一大学内<100m重複0件と整合（同一大学内の最短は同志社大 新町109m）。",
+        "severity": "info"
+      },
+      {
+        "type": "coordinateSanity",
+        "detail": "スライス内に緯度経度の完全一致重複はなし。日本国外・異常範囲の座標なし（基準QAのabnormalCoordinates=0と整合）。",
+        "severity": "info"
+      }
+    ],
+    "unrecordedUniversityCandidates": [
+      {
+        "name": "大和大学白鳳短期大学部",
+        "kind": "junior_college",
+        "prefecture": "奈良県",
+        "status": "droppedInMerge",
+        "confidence": "high",
+        "evidence": [
+          "https://www.hakuho.ac.jp/about/access/",
+          "map-site/data/osm-clean/kinki-kyoto-others.json（osm-node-1423077226, 34.590211,135.713089, 奈良県, junior_college として収録）",
+          "map-site/data/osm-regions/kinki.json（大和大学白鳳短期大学部）"
+        ],
+        "note": "cleanスライスには存在したが、merge-universities.mjs の連結名称ルール（大和大学＋白鳳短期大学部→親の大和大学が既存のため空文字化）で最終データから欠落。"
+      },
+      {
+        "name": "京都文教大学",
+        "kind": "university",
+        "prefecture": "京都府",
+        "status": "notRecorded",
+        "confidence": "high",
+        "evidence": [
+          "https://www.kbu.ac.jp/kbu/intro/acess.html",
+          "https://www.kbu.ac.jp/kbu/intro/campusmap.html"
+        ],
+        "note": "宇治市槇島町の4年制大学。データには京都文教短期大学のみ収録。"
+      },
+      {
+        "name": "京都看護大学",
+        "kind": "university",
+        "prefecture": "京都府",
+        "status": "notRecorded",
+        "confidence": "high",
+        "evidence": [
+          "https://www.kyotokango.ac.jp/access/"
+        ],
+        "note": "京都市中京区壬生東高田町1-21。京都府内唯一の看護系単科大学。"
+      },
+      {
+        "name": "滋賀短期大学",
+        "kind": "junior_college",
+        "prefecture": "滋賀県",
+        "status": "notRecorded",
+        "confidence": "high",
+        "evidence": [
+          "https://tandai.sumire.ac.jp/"
+        ],
+        "note": "滋賀県大津市の短期大学。"
+      },
+      {
+        "name": "高田短期大学",
+        "kind": "junior_college",
+        "prefecture": "三重県",
+        "status": "notRecorded",
+        "confidence": "high",
+        "evidence": [
+          "https://www.takada-jc.ac.jp/",
+          "https://www.takada-jc.ac.jp/access/"
+        ],
+        "note": "三重県津市一身田豊野195（公式サイト・マピオン電話帳）。"
+      },
+      {
+        "name": "四日市看護医療大学",
+        "kind": "university",
+        "prefecture": "三重県",
+        "status": "notRecorded",
+        "confidence": "high",
+        "evidence": [
+          "https://www.y-nm.ac.jp/",
+          "https://www.y-nm.ac.jp/access/"
+        ],
+        "note": "三重県四日市市の看護医療系大学。"
+      },
+      {
+        "name": "立命館大学",
+        "kind": "university",
+        "prefecture": "京都府",
+        "status": "recordedOutsideScope",
+        "confidence": "high",
+        "evidence": [
+          "https://www.ritsumei.ac.jp/campusmap/",
+          "https://www.ritsumei.ac.jp/accessmap/bkc/",
+          "map-site/data/universities.json（osm-way-202367297, prefecture=大阪府）"
+        ],
+        "note": "衣笠（京都府）・びわこ・くさつ（滋賀県）・大阪いばらき（大阪府）の3キャンパス＋朱雀。主県が大阪府のため京都他スライスには出ない。"
+      },
+      {
+        "name": "平安女学院大学",
+        "kind": "university",
+        "prefecture": "京都府",
+        "status": "recordedOutsideScope",
+        "confidence": "medium",
+        "evidence": [
+          "map-site/data/osm-clean/kinki-kyoto-others.json（京都府として収録）",
+          "map-site/data/universities.json（osm-way-790996615, prefecture=大阪府）"
+        ],
+        "note": "京都キャンパス×2（京都府）と高槻キャンパス（大阪府）。主県が大阪府のため本スライス外。公式確認は未実施。"
+      },
+      {
+        "name": "近畿大学",
+        "kind": "university",
+        "prefecture": "奈良県",
+        "status": "recordedOutsideScope",
+        "confidence": "medium",
+        "evidence": [
+          "map-site/data/universities.json（osm-node-7073987979, prefecture=大阪府, 奈良キャンパスあり）",
+          "map-site/data/osm-regions/kinki.json（近畿大学奈良キャンパス/近畿大学（生物理工学部・和歌山県））",
+          "map-site/scripts/merge-universities.mjs（UNIVERSITY_PREFECTURE_OVERRIDES）"
+        ],
+        "note": "奈良県・和歌山県にキャンパスがあるが主県を大阪府に固定しているため京都他スライス外。"
+      },
+      {
+        "name": "テンプル大学",
+        "kind": "university",
+        "prefecture": "京都府",
+        "status": "recordedOutsideScope",
+        "confidence": "low",
+        "evidence": [
+          "map-site/data/osm-clean/kinki-kyoto-others.json（統合前は京都府に存在）",
+          "map-site/data/universities.json（prefecture=東京都）"
+        ],
+        "note": "京都府にキャンパスを持つが主県が東京都のため本スライス外（優先度低）。"
+      },
+      {
+        "name": "総合研究大学院大学",
+        "kind": "university",
+        "prefecture": "京都府",
+        "status": "recordedOutsideScope",
+        "confidence": "low",
+        "evidence": [
+          "map-site/data/osm-clean/kinki-kyoto-others.json（統合前は京都府に存在）",
+          "map-site/data/universities.json（prefecture=東京都）"
+        ],
+        "note": "京都府にキャンパスを持つが主県が東京都のため本スライス外（優先度低）。"
+      }
+    ]
+  },
+  "highConfidenceOverrides": [
+    {
+      "name": "立命館大学",
+      "id": "osm-way-202367297",
+      "confidence": "high",
+      "changes": [
+        {
+          "field": "prefecture",
+          "from": "大阪府",
+          "to": "京都府"
+        },
+        {
+          "field": "name_en",
+          "from": "Ritsumeikan University, Osaka Ibaraki Campus",
+          "to": "Ritsumeikan University"
+        }
+      ],
+      "evidence": [
+        "https://www.ritsumei.ac.jp/campusmap/",
+        "https://www.ritsumei.ac.jp/accessmap/bkc/"
+      ],
+      "note": "公式キャンパスは衣笠（京都府京都市北区）・びわこ・くさつ（滋賀県草津市）・大阪いばらき（大阪府茨木市）。主県を大阪府にすると京都府/滋賀県キャンパスが京都他スライスから落ちるため京都府へ。name_enはキャンパス名混入のため学名に修正。朱雀キャンパス（raw OSM way/99499583, 京都府）の追加は座標未検証のため保留。"
+    },
+    {
+      "name": "畿央大学",
+      "id": "osm-way-137598577",
+      "confidence": "high",
+      "changes": [
+        {
+          "field": "name_en",
+          "from": "Kio Univesity",
+          "to": "Kio University"
+        }
+      ],
+      "evidence": [
+        "https://www.kio.ac.jp/"
+      ],
+      "note": "明白な誤綴り（Univesity→University）。公式サイトドメインはデータ内website（https://www.kio.ac.jp/）と一致。"
+    },
+    {
+      "name": "大和大学白鳳短期大学部",
+      "id": "osm-node-1423077226",
+      "confidence": "high",
+      "changes": [
+        {
+          "field": "(missing university)",
+          "action": "restore",
+          "entry": {
+            "name": "大和大学白鳳短期大学部",
+            "name_en": "",
+            "kind": "junior_college",
+            "prefecture": "奈良県",
+            "region": "近畿",
+            "campuses": [
+              {
+                "name": "メインキャンパス",
+                "name_ja": "大和大学白鳳短期大学部",
+                "lat": 34.590211,
+                "lng": 135.713089,
+                "prefecture": "奈良県",
+                "wikidata": "Q1057707",
+                "osm_type": "node",
+                "osm_id": 1423077226
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        "https://www.hakuho.ac.jp/about/access/",
+        "map-site/data/osm-clean/kinki-kyoto-others.json（osm-node-1423077226）",
+        "map-site/data/osm-regions/kinki.json"
+      ],
+      "note": "cleanスライスに存在したがマージの連結名称ルールで消滅。座標はリポジトリ内OSMノードの値（推測なし）。公式住所の取得は未実施。"
+    },
+    {
+      "name": "京都工芸繊維大学",
+      "id": "osm-relation-8387621",
+      "confidence": "high",
+      "changes": [
+        {
+          "field": "campuses",
+          "action": "remove",
+          "campusId": "osm-relation-8387621-c2",
+          "campusName": "福知山キャンパス",
+          "reason": "現行公式キャンパス一覧に福知山キャンパスは無く、松ヶ崎キャンパス・嵯峨キャンパス・綾部地域連携室のみ"
+        }
+      ],
+      "evidence": [
+        "https://www.kit.ac.jp/uni_index/access/"
+      ],
+      "note": "嵯峨キャンパスの追加は座標未検証のため保留。福知山の座標は福知山公立大学と約194mで旧施設タグの疑い。"
+    }
+  ],
+  "summary": "近畿・京都他（京都府37・滋賀県10・三重県8・奈良県11・和歌山県5）の71大学・115キャンパスを監査。基準qa-report.jsonのwatchlist 3件（青森公立大学・茨城県立医療大学・SBI大学院大学）はすべて県外で本スライス対象外（全データでも未登録）。name_en欠落は44/71（62%）。「メインキャンパス」は78/115キャンパス（67.8%）・64大学に存在し、基準のgenericMainCampus判定では12大学が該当（花園大・京都華頂大・京都芸術大・京都産業大・京都女子大・京都先端科学大・滋賀県立大・滋賀大・長浜バイオ大・奈良学園大・奈良女子大・鈴鹿医療科学大）、うち10大学は全キャンパスがgeneric。重複は同志社大（新町×3・京田辺×2・メイン/今出川重複）、龍谷大（深草×3）、京都大（メイン×3）、京都女子大・花園大・京都華頂大・滋賀県立大・奈良女子大・長浜バイオ大（各×2）など。京都産業大の第1「メインキャンパス」はOSM relation中心値で実キャンパスから2.78km南、京都芸術大の第2「メインキャンパス」は19.4km北で公式（瓜生山・高原校舎）と不整合のため要確認。欠落キャンパス疑い: びわこ学院大（記録がグラウンドのみ）、京都府立医科大 広小路キャンパス、龍谷大 大宮キャンパス、京都工芸繊維大 嵯峨キャンパス（福知山は現行公式一覧に無し）、京都芸術大 高原校舎。県・地域: 京都大の地球熱学研究施設（大分県・九州・沖縄）が近畿スライスに混入。立命館大・平安女学院大・近畿大は主県が大阪府のため京都他スライスから欠落（複数県大学を単一prefectureで割り当てる構造）。未収録候補: 大和大学白鳳短期大学部（clean入力に存在したがマージで消滅）、京都文教大、京都看護大、滋賀短大、高田短大、四日市看護医療大、および他スライス計上の立命館大・平安女学院大・近畿大等。公式確認済みの高信頼overrideは立命館大（prefecture/name_en）、畿央大（name_en誤記）、大和大学白鳳短期大学部の復元、京都工芸繊維大 福知山キャンパスの削除。name_enの内容不備（天理大「Tenri University Bessho Campus」、高野山大「Koyasan University Graduate School」、和歌山県立医科大「Wakayama Medical University, Mikazura Campus」、びわこ学院大短大部「Biwako-Gakuin University」）は未検証のためoverrideに含めていない。"
+}

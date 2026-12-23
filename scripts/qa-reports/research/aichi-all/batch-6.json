@@ -1,0 +1,56 @@
+{
+  "batch": 6,
+  "generatedAt": "2026-12-18",
+  "universities": [
+    {
+      "name": "藤田医科大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "藤田医科大学",
+          "reason": "公式サイト（fujita-hu.ac.jp）内で1限の開始・終了時刻を明記したページ／PDFを確認できなかった。公式シラバス（syllabus.fujita-hu.ac.jp の「時間割確認」画面）は「1限〜8限」の列見出しのみで時刻の表記なし。履修案内（/students/completion/medical-department.html、medical-science.html、health-sciences_.html）は出席要件・単位数の記載のみ。医学部学生ポータル（www-st.med.fujita-hu.ac.jp）は学外からの時間割閲覧不可の告知あり。学生便覧・学年暦等の公式PDFの所在を特定できないまま、本バッチのweb検索・web取得の合計上限（12回）に到達したため確認未了。"
+        }
+      ]
+    },
+    {
+      "name": "同朋大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "同朋大学",
+          "reason": "公式サイト（doho.ac.jp）の「授業関係」ページ（https://www.doho.ac.jp/campuslife/class/ ）を取得して確認したが、配下は「卒業・学位論文について」「授業・試験を欠席する場合」「緊急時の授業・出校等に関する措置」のみで時限時刻の記載なし。校域内検索で「時限」「授業時間」「1限目」を調査しても公式の時限表・時間割ページはヒットせず、在学生向け履修要項／時間割PDFの所在も特定できなかった（検索でヒットするのは非公式の空き教室検索サイトのみで根拠に使用不可）。本バッチのweb検索・web取得の合計上限（12回）に到達したため確認未了。"
+        }
+      ]
+    },
+    {
+      "name": "日本福祉大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "美浜キャンパス",
+          "reason": "公式ドメイン（n-fukushi.ac.jp）内に『日本福祉大学キャンパス別授業時間帯及び休講基準を定める規程』PDF（https://www.n-fukushi.ac.jp/about/outline/regulation/pdf/kyukou.pdf、大学規程集 第2編大学 第3章教務）の存在を確認した。キャンパス別の授業時間帯を定める規程であり、美浜キャンパスの1限時刻は同PDFで確認できる見込みだが、PDF本文の取得は本バッチのweb検索・web取得の合計上限（12回）に到達したため未実施。参考候補：大学院 医療・福祉マネジメント研究科「授業時間帯・履修パターン」（https://www.n-fukushi.ac.jp/gs/divisions/hssm/research/curr_schedule.html、研究科固有の記載のため学部への適用は要確認）。"
+        }
+      ]
+    },
+    {
+      "name": "豊橋創造大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "豊橋創造大学",
+          "reason": "batches.json の website 欄は空だが、公式サイトは sozo.ac.jp（豊橋創造大学・豊橋創造大学短期大学部の共用サイト、所在地は愛知県豊橋市牛川町松下20-1）。「履修案内/シラバス/カリキュラムマップ等」（https://www.sozo.ac.jp/outline/course-study_syllabus ）を取得したが、同ページはPDFへのリンク集で時限時刻の記載はなかった。掲載PDFのうち履修案内2026（大学：https://www.sozo.ac.jp/file/pdf_file/2026-univ-rishu.pdf ）や学年暦2026（例：https://www.sozo.ac.jp/file/pdf_file/2026-ba-reki.pdf ）の本文に時限表が含まれる可能性が高いが、PDF本文の取得は本バッチのweb検索・web取得の合計上限（12回）に到達したため未実施。"
+        }
+      ]
+    },
+    {
+      "name": "豊橋創造大学短期大学部",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "豊橋創造大学短期大学部",
+          "reason": "同上。公式サイト sozo.ac.jp の「履修案内/シラバス/カリキュラムマップ等」（https://www.sozo.ac.jp/outline/course-study_syllabus ）に短期大学部の履修案内2026（幼児教育・保育科／キャリアプランニング科：https://www.sozo.ac.jp/file/pdf_file/2026-jc-rishu.pdf ）および学年暦2026（例：https://www.sozo.ac.jp/file/pdf_file/2026-ie-reki.pdf ）のリンクを確認したが、ページ上に時限時刻の記載はなく、PDF本文の取得は本バッチのweb検索・web取得の合計上限（12回）に到達したため未実施。短期大学部は豊橋創造大学と同一キャンパス（豊橋市牛川町松下20-1）に所在し、共用サイトのため、大学側の時限表が短期大学部にも適用されるかは要確認。"
+        }
+      ]
+    }
+  ]
+}

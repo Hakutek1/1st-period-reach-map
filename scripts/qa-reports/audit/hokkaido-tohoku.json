@@ -1,0 +1,242 @@
+{
+  "region": "北海道・東北",
+  "prefectures": ["北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県"],
+  "universitiesAudited": 103,
+  "findings": {
+    "missingWatchlist": [],
+    "nameEnMissing": [
+      {"name": "医療創生大学", "prefecture": "福島県", "website": "https://www.isu.ac.jp"},
+      {"name": "羽陽学園短期大学", "prefecture": "山形県", "website": ""},
+      {"name": "会津大学短期大学部", "prefecture": "福島県", "website": ""},
+      {"name": "岩手医科大学", "prefecture": "岩手県", "website": "https://www.iwate-med.ac.jp/"},
+      {"name": "岩手看護短期大学", "prefecture": "岩手県", "website": ""},
+      {"name": "岩手保健医療大学", "prefecture": "岩手県", "website": ""},
+      {"name": "弘前医療福祉大学", "prefecture": "青森県", "website": ""},
+      {"name": "弘前医療福祉大学短期大学部", "prefecture": "青森県", "website": ""},
+      {"name": "札幌国際大学短期大学部", "prefecture": "北海道", "website": ""},
+      {"name": "札幌保健医療大学", "prefecture": "北海道", "website": "https://www.sapporo-hokeniryou-u.ac.jp/"},
+      {"name": "修紅短期大学", "prefecture": "岩手県", "website": ""},
+      {"name": "秋田看護福祉大学", "prefecture": "秋田県", "website": ""},
+      {"name": "盛岡大学", "prefecture": "岩手県", "website": ""},
+      {"name": "聖園学園短期大学", "prefecture": "秋田県", "website": ""},
+      {"name": "青森中央短期大学", "prefecture": "青森県", "website": ""},
+      {"name": "青森明の星短期大学", "prefecture": "青森県", "website": ""},
+      {"name": "日本医療大学", "prefecture": "北海道", "website": "https://www.jhu.ac.jp/"},
+      {"name": "八戸学院短期大学", "prefecture": "青森県", "website": ""},
+      {"name": "福島学院大学", "prefecture": "福島県", "website": ""},
+      {"name": "米沢女子短期大学", "prefecture": "山形県", "website": ""},
+      {"name": "北海道科学大学", "prefecture": "北海道", "website": "https://www.hus.ac.jp/"},
+      {"name": "北翔大学短期大学部", "prefecture": "北海道", "website": "https://www.hokusho-u.ac.jp/"}
+    ],
+    "genericCampusNames": [
+      {"name": "弘前大学", "campusCount": 3, "note": "3件すべて『メインキャンパス』で区別不能。座標は約1.4km/2.8km離れた3地点。"},
+      {"name": "旭川医科大学", "campusCount": 2, "note": "『メインキャンパス』2件が約143m。同一キャンパスの重複分割の疑い。"},
+      {"name": "光塩学園女子短期大学", "campusCount": 2, "note": "『メインキャンパス』2件が約1.6km離れ。重複か別拠点か不明。"},
+      {"name": "札幌学院大学", "campusCount": 2, "note": "『メインキャンパス』2件が約679m（website同一 https://www.sgu.ac.jp/）。重複分割の疑い。"},
+      {"name": "仙台青葉学院短期大学", "campusCount": 3, "note": "『メインキャンパス』2件＋『中央キャンパス』。五橋の1件は仙台青葉学院大学『五橋キャンパス』と約15mで重複。"},
+      {"name": "山形大学", "campusCount": 3, "note": "mainが『メインキャンパス』（実体は小白川）、『鶴岡キャンパス』2件重複、飯田・米沢が欠落。"},
+      {"name": "秋田県立大学", "campusCount": 5, "note": "『メインキャンパス』2件＋秋田キャンパス/大潟キャンパス＋『セミナーハウス』（非キャンパス施設）。"},
+      {"name": "北海道教育大学", "campusCount": 5, "note": "mainが『メインキャンパス』（実体は札幌校）。他4件は岩見沢校/旭川校/釧路校/函館校で固有名称あり。"},
+      {"name": "北海道大学", "campusCount": 5, "note": "main以外の4件は研究拠点・研究林・宿泊施設でキャンパスではない（函館キャンパスは欠落）。"},
+      {"name": "岩手医科大学", "campusCount": 4, "note": "main=『メインキャンパス』1件＋内丸/本町/矢巾キャンパス。"},
+      {"name": "公立千歳科学技術大学", "campusCount": 2, "note": "キャンパス名が建物名『研究 実験棟』『本部棟』（本来は単一の千歳キャンパス）。"},
+      {"name": "星槎道都大学", "campusCount": 2, "note": "『メインキャンパス』『第2キャンパス』とも固有名称なし。"},
+      {"name": "青森中央学院大学", "campusCount": 2, "note": "『メインキャンパス』『サテライトキャンパス』とも固有名称なし。"},
+      {"name": "室蘭工業大学", "campusCount": 2, "note": "『三笠未利用石炭エネルギー研究施設』は研究施設でキャンパスではない。"},
+      {"name": "東北大学", "campusCount": 8, "note": "『漕艇部』がキャンパスとして混入（他7件は固有キャンパス名）。"},
+      {"name": "仙台大学", "campusCount": 3, "note": "『漕艇部 漕門館』『第二球場』は部活動施設でキャンパスではない。"},
+      {"name": "医療創生大学", "campusCount": 2, "note": "mainが『メインキャンパス』（実体は福島/いわき）、柏キャンパス。"},
+      {"name": "青森大学", "campusCount": 2, "note": "mainが『メインキャンパス』、東京キャンパス。"},
+      {"name": "北海学園大学", "campusCount": 2, "note": "mainが『メインキャンパス』、山鼻キャンパス。"},
+      {"name": "北海道医療大学", "campusCount": 2, "note": "mainが『メインキャンパス』（当別）、あいの里キャンパス。"},
+      {"name": "北海道科学大学", "campusCount": 2, "note": "mainが『メインキャンパス』、桂岡キャンパス。"}
+    ],
+    "missingMainCampusSuspects": [
+      {
+        "name": "山形大学",
+        "currentCampuses": ["メインキャンパス", "鶴岡キャンパス", "鶴岡キャンパス"],
+        "reason": "公式は4キャンパス（小白川・飯田・米沢・鶴岡）。医学部の飯田キャンパスと工学部の米沢キャンパスが欠落し、鶴岡が2重登録。",
+        "officialUrl": "https://www.yamagata-u.ac.jp/jp/access/",
+        "evidence": "公式アクセスページ（2026-12-17確認）: 小白川キャンパス 〒990-8560 山形市小白川町一丁目4-12／飯田キャンパス 〒990-9585 山形市飯田西二丁目2-2（医学部・附属病院）／米沢キャンパス 〒992-8510 米沢市城南四丁目3-16（工学部）／鶴岡キャンパス 〒997-8555 鶴岡市若葉町1-23（農学部）。"
+      },
+      {
+        "name": "秋田大学",
+        "currentCampuses": ["手形キャンパス"],
+        "reason": "公式は手形・本道・保戸野の3キャンパス。医学部・附属病院のある本道キャンパスと保戸野キャンパスが欠落。",
+        "officialUrl": "https://www.akita-u.ac.jp/honbu/info/in_cp_facility.html",
+        "evidence": "公式キャンパスマップ（2026-12-17確認）: 『秋田大学は、手形・本道・保戸野の3つのキャンパスからなり…』。手形 〒010-8502 秋田市手形学園町1番1号／本道 〒010-8543 秋田市本道1丁目1の1／保戸野 〒010-0904 秋田市保戸野原の町。"
+      },
+      {
+        "name": "北海道大学",
+        "currentCampuses": ["メインキャンパス", "化学反応創成研究拠点", "苫小牧研究林", "外国人研究者等宿泊施設", "檜山研究林庁舎"],
+        "reason": "登録5件のうちmain以外は研究拠点・研究林・宿泊施設で、函館キャンパス（水産学部）が欠落。",
+        "officialUrl": "https://www.hokudai.ac.jp/bureau/property/fish/access/",
+        "evidence": "公式水産学部アクセス（2026-12-17確認）: 函館キャンパス 〒041-8611 函館市港町3-1-1（https://www2.fish.hokudai.ac.jp/department-graduate-school/access.html にも所在地記載）。"
+      },
+      {
+        "name": "札幌市立大学",
+        "currentCampuses": ["メインキャンパス"],
+        "reason": "芸術の森キャンパスのみ登録。看護学部の桑園キャンパスとサテライトキャンパスが欠落。",
+        "officialUrl": "https://www.scu.ac.jp/access/",
+        "evidence": "公式アクセスページ（2026-12-17確認）: 芸術の森キャンパス 〒005-0864 札幌市南区芸術の森1丁目（大学本部・デザイン学部）／桑園キャンパス 〒060-0011 札幌市中央区北11条西13丁目（看護学部・看護学研究科）／サテライトキャンパス 〒060-0004 札幌市中央区北4条西5丁目 アスティ45 12階。"
+      },
+      {
+        "name": "岩手県立大学",
+        "currentCampuses": ["メインキャンパス"],
+        "reason": "滝沢キャンパスのみ登録。公式は宮古キャンパス（宮古短期大学部）・盛岡短期大学部・アイーナキャンパスを案内。",
+        "officialUrl": "https://www.iwate-pu.ac.jp/access/",
+        "evidence": "公式アクセス（2026-12-17確認）に『盛岡短期大学部 アクセスマップ／宮古キャンパス アクセスマップ／アイーナキャンパス アクセスマップ』。公式構内案内図（https://www.iwate-pu.ac.jp/information/about/campus）: 滝沢キャンパス 〒020-0693 岩手県滝沢市巣子152-52。宮古短期大学部所在地は岩手県宮古市河南1丁目5-1。"
+      }
+    ],
+    "prefectureRegionIssues": [
+      {
+        "name": "国立福島大学",
+        "issue": "名称に『国立』接頭辞（公式名は『福島大学』）",
+        "evidence": "dataset name='国立福島大学'、name_en='Fukushima University'、website https://www.fukushima-u.ac.jp/。OSMのnameタグ由来の非標準表記と推定。"
+      },
+      {
+        "name": "医療創生大学",
+        "issue": "複数region大学（北海道・東北＋関東）",
+        "evidence": "prefecture=福島県/region=北海道・東北だが、prefectures=[福島県,千葉県], regions=[北海道・東北,関東]。柏キャンパスは千葉県/関東。地域集計時は二重計上に注意。"
+      },
+      {
+        "name": "青森大学",
+        "issue": "複数region大学（北海道・東北＋関東）",
+        "evidence": "prefecture=青森県/region=北海道・東北だが、prefectures=[青森県,東京都], regions=[北海道・東北,関東]。東京キャンパスは東京都/関東。"
+      },
+      {
+        "name": "（参考）region=関東だが域内7県にキャンパスを持つ大学 8件",
+        "issue": "cross-region（本スライス103校には不含）",
+        "evidence": "慶應義塾大学（山形県 鶴岡タウンキャンパス、name_en='Tsuruoka Town Campus of Keio'）、事業構想大学院大学（宮城県 仙台校）、東海大学（北海道 札幌キャンパス、name_en='Tokai University Sapporo Campus'）、東京農業大学（北海道 メインキャンパス＝オホーツク、東京都も『メインキャンパス』）、東京理科大学（北海道 長万部キャンパス、name_en='Tokyo University of Science Kagurazaka Campus'）、日本国際学園大学（宮城県 仙台キャンパス、name_en='Japan International University Sendai Campus'）、放送大学（北海道 旭川サテライトスペース、他地域も『メインキャンパス』）、北里大学（青森県 十和田キャンパス/メインキャンパス、name_en='Kitasato University, Sagamihara Campus'）。いずれも大学regionは関東のため関東側で監査要。"
+      },
+      {
+        "name": "山形県の収録バランス",
+        "issue": "prefecture coverage（収録3件のみ）",
+        "evidence": "region=北海道・東北で山形県に属するのは山形大学・羽陽学園短期大学・米沢女子短期大学の3件のみ（大学1校）。公式確認できた未収録大学が5校以上ある（下記 unrecordedUniversityCandidates 参照）。"
+      }
+    ],
+    "duplicateOrCoordIssues": [
+      {
+        "name": "柴田学園大学 / 柴田学園大学短期大学部",
+        "issue": "完全同一座標・キャンパス情報の混同",
+        "evidence": "両者 lat=40.600834, lng=140.4767319 が完全一致。柴田学園大学側の campus name_ja が『柴田学園大学短期大学部』、website が https://jc.shibata.ac.jp/（短期大学部）、name_en が『Shibata Gakuen University Junior College』。大学公式は https://univ.shibata.ac.jp/（2021年に東北女子大学から改称）。"
+      },
+      {
+        "name": "山形大学",
+        "issue": "鶴岡キャンパスの重複",
+        "evidence": "『鶴岡キャンパス』2件: 38.7353172,139.8278782 と 38.7371477,139.8281110（約205m）。"
+      },
+      {
+        "name": "旭川医科大学",
+        "issue": "同一キャンパス重複の疑い",
+        "evidence": "『メインキャンパス』2件: 43.7272533,142.3854445 と 43.7284797,142.3859681（約143m）。"
+      },
+      {
+        "name": "札幌学院大学",
+        "issue": "同一キャンパス重複/分割の疑い",
+        "evidence": "『メインキャンパス』2件: 43.0608067,141.4911465 と 43.0663653,141.494593（約679m、website同一 https://www.sgu.ac.jp/）。"
+      },
+      {
+        "name": "光塩学園女子短期大学",
+        "issue": "重複または別キャンパス不明",
+        "evidence": "『メインキャンパス』2件: 42.9888432,141.3687535 と 42.9976384,141.3534222（約1.6km）。"
+      },
+      {
+        "name": "仙台青葉学院大学 / 仙台青葉学院短期大学",
+        "issue": "同一五橋地点での重複",
+        "evidence": "仙台青葉学院大学『五橋キャンパス』38.2534693,140.8838933 と 仙台青葉学院短期大学『メインキャンパス』38.2534535,140.8837176 が約15m。短期大学は他に『メインキャンパス』38.229957,140.8816342 と『中央キャンパス』38.2576136,140.8780533。"
+      },
+      {
+        "name": "併設短大との近接重複（親大学＋短期大学部）",
+        "issue": "near-duplicate coordinates",
+        "evidence": "青森中央学院大学⇔青森中央短期大学 約18m、弘前医療福祉大学⇔同短期大学部 約37m、札幌国際大学⇔同短期大学部 約85m、北翔大学⇔北翔大学短期大学部 約139m。同一敷地の併設校で座標自体は妥当だが、地図上でマーカーが重なる。"
+      }
+    ],
+    "unrecordedUniversityCandidates": [
+      {
+        "name": "山形県立保健医療大学",
+        "prefecture": "山形県",
+        "evidenceUrl": "https://www.yachts.ac.jp/",
+        "notes": "dataset全件の名称検索で該当なし（exact/部分とも）。山形県立の保健医療系大学。"
+      },
+      {
+        "name": "山形県立米沢栄養大学",
+        "prefecture": "山形県",
+        "evidenceUrl": "https://www.u.yone.ac.jp/",
+        "notes": "datasetに該当なし。山形県公立大学法人（米沢女子短期大学と同法人）。"
+      },
+      {
+        "name": "東北芸術工科大学",
+        "prefecture": "山形県",
+        "evidenceUrl": "https://www.tuad.ac.jp/",
+        "notes": "datasetに該当なし。山形市の芸術・デザイン系大学。"
+      },
+      {
+        "name": "東北公益文科大学",
+        "prefecture": "山形県",
+        "evidenceUrl": "https://www.koeki-u.ac.jp/",
+        "notes": "datasetに該当なし。酒田市の大学（公式ページに『酒田キャンパス』表記）。"
+      },
+      {
+        "name": "東北文教大学",
+        "prefecture": "山形県",
+        "evidenceUrl": "https://www.t-bunkyo.ac.jp/",
+        "notes": "datasetに該当なし（存在するのは東京都の『文教大学』で別法人・別大学）。短期大学部『東北文教大学短期大学部』も未収録。"
+      },
+      {
+        "name": "仙台白百合女子大学",
+        "prefecture": "宮城県",
+        "evidenceUrl": "https://sendai-shirayuri.ac.jp/",
+        "notes": "datasetに該当なし（東京都の『白百合女子大学』は別大学）。2027年4月共学化（仙台白百合大学）予定。"
+      },
+      {
+        "name": "東北文化学園大学",
+        "prefecture": "宮城県",
+        "evidenceUrl": "https://www.tbgu.ac.jp/",
+        "notes": "datasetに該当なし（東京都の『文化学園大学』は別大学）。"
+      },
+      {
+        "name": "郡山女子大学",
+        "prefecture": "福島県",
+        "evidenceUrl": "https://www.koriyama-kgc.ac.jp/",
+        "notes": "datasetに該当なし。公式サイトに〒963-8503 福島県郡山市開成三丁目25番2号。同サイトは『郡山女子大学短期大学部』も掲載しており、短期大学部も未収録。"
+      },
+      {
+        "name": "東北生活文化大学短期大学部",
+        "prefecture": "宮城県",
+        "evidenceUrl": "",
+        "notes": "datasetに該当なし（親大学『東北生活文化大学』は収録済み）。公式URL未検証のため evidenceUrl 空欄。"
+      },
+      {
+        "name": "福島学院大学短期大学部",
+        "prefecture": "福島県",
+        "evidenceUrl": "",
+        "notes": "datasetに該当なし（親大学『福島学院大学』は収録済み）。公式URL未検証のため evidenceUrl 空欄。"
+      }
+    ]
+  },
+  "highConfidenceOverrides": [
+    {"name": "岩手県立大学", "name_en": "Iwate Prefectural University", "note": "既存 'Iwate Prefectural Uiversity' の誤記修正（公式英名）。"},
+    {"name": "東北福祉大学", "name_en": "Tohoku Fukushi University", "note": "既存 'Tohoku Fukushi Univercity Station Campus' は Univercity 誤記＋キャンパス名混入。大学英名に修正。"},
+    {"name": "弘前大学", "name_en": "Hirosaki University", "note": "既存 'Hirosaki University Gakuen-cho Campus' からキャンパス名を除去。"},
+    {"name": "山形大学", "name_en": "Yamagata University", "note": "既存 'Yamagata University Kojirakawa Campus' からキャンパス名を除去。"},
+    {"name": "秋田大学", "name_en": "Akita University", "note": "既存 'Akita University Tegata Campus' からキャンパス名を除去。"},
+    {"name": "秋田県立大学", "name_en": "Akita Prefectural University", "note": "既存 'Akita Prefectural University Honjo Campus' からキャンパス名を除去。"},
+    {"name": "宮城大学", "name_en": "Miyagi University", "note": "既存 'Miyagi University Taihaku Campus' からキャンパス名を除去。"},
+    {"name": "公立千歳科学技術大学", "name_en": "Chitose Institute of Science and Technology", "note": "既存 'Chitose Institute of Science and Technology - Research Campus' は建物単位OSM由来。大学英名に修正。"},
+    {"name": "東北大学", "name_en": "Tohoku University", "note": "既存 'Tohoku University Seiryo Campus' からキャンパス名を除去。"},
+    {"name": "東北学院大学", "name_en": "Tohoku Gakuin University", "note": "既存 'Tohoku Gakuin University Tsuchitoi Campus' からキャンパス名を除去。"},
+    {"name": "東北工業大学", "name_en": "Tohoku Institute of Technology", "note": "既存 'Tohoku Institute of Technology Nagamachi Campus' からキャンパス名を除去。"},
+    {"name": "東北医科薬科大学", "name_en": "Tohoku Medical and Pharmaceutical University", "note": "既存 '...Komatsushima Campus' からキャンパス名を除去。"},
+    {"name": "仙台大学", "name_en": "Sendai University", "note": "既存 'Sendai University Funaoka Campus' からキャンパス名を除去。"},
+    {"name": "仙台青葉学院大学", "name_en": "Sendai Seiyo Gakuin University", "note": "既存 'Sendai Seiyo Gakuin University Itsutsubashi Campus' からキャンパス名を除去（公式英語表記は要最終確認）。"},
+    {"name": "北海道文教大学", "name_en": "Hokkaido Bunkyo University", "note": "既存 'Hokkaido Bunkyo University Eniwa Campus' からキャンパス名を除去。"},
+    {"name": "柴田学園大学", "name_en": "Shibata Gakuen University", "note": "既存 'Shibata Gakuen University Junior College' は短期大学部と混同。公式 https://univ.shibata.ac.jp/ およびWikipedia英語表記『Shibata Gakuen University』。"},
+    {"name": "北海商科大学", "name_en": "Hokkai School of Commerce", "note": "既存 'Hokkai School of commerce' の大小文字修正。"},
+    {"name": "札幌大谷大学", "name_en": "Sapporo Otani University", "note": "既存 'Sapporo Otani University & Junior college' から短大部併記を除去。"},
+    {"name": "酪農学園大学", "name_en": "Rakuno Gakuen University", "note": "既存 'Rakunou Gakuen University' を公式英名表記に修正。"},
+    {"name": "岩手医科大学", "name_en": "Iwate Medical University", "note": "name_en空欄。公式英語表記（Iwate Medical University）を補完。"},
+    {"name": "北海道科学大学", "name_en": "Hokkaido University of Science", "note": "name_en空欄。公式英語表記（Hokkaido University of Science）を補完。"}
+  ],
+  "summary": "監査基準: universities.json generatedAt 2026-12-17T07:34:34Z のスナップショット（全1008大学/1447キャンパス、region=北海道・東北は103件=大学81・短期大学22、キャンパス156）。監査中にファイルが1005大学版(16:25)から1008大学版(16:34)へ更新され、青森公立大学（Aomori Public University, 青森キャンパス）が手動overrideで追加された。現行 qa-report.json（07:34:43Z）でも missingWatchlist は0件で、茨城県立医療大学・SBI大学院大学は関東regionのため本スライス対象外。よって missingWatchlist は空。\n主な所見: (1) name_en欠落22件（うち岩手医科大学・北海道科学大学は公式英名で補完可能）。(2) 総称『メインキャンパス』は96キャンパス/75大学（71大学は単一キャンパス）。複数キャンパスなのに全て総称は旭川医科大学・光塩学園女子短期大学・弘前大学・札幌学院大学の4校。(3) 公式サイトで確認した主要欠落キャンパス5件: 山形大学（飯田・米沢欠落＋鶴岡重複）、秋田大学（本道・保戸野欠落）、北海道大学（函館欠落、他4件は研究施設）、札幌市立大学（桑園・サテライト欠落）、岩手県立大学（宮古・盛岡短期大学部・アイーナ欠落）。(4) 未収録大学候補: 山形県の東北芸術工科大学・東北公益文科大学・東北文教大学・山形県立保健医療大学・山形県立米沢栄養大学、宮城県の仙台白百合女子大学・東北文化学園大学、福島県の郡山女子大学の8校（＋未収録短期大学部）。山形県は収録3件（大学1校）のみで著しく不足。(5) 重複/座標: 柴田学園大学と短期大学部が完全同一座標かつ大学側キャンパス名・website・name_enが短期大学部のまま、山形大学鶴岡×2（約205m）、旭川医科大学×2（約143m）、札幌学院大学×2（約679m）、光塩学園女子短期大学×2（約1.6km）、仙台青葉学院大学/短大の五橋重複（約15m）。座標の異常値・都道府県bbox外・大学prefectureとcampusesの不整合は検出なし。(6) name_enのキャンパス名混入・誤記（Uiversity/Univercity等）が多く、21件の高確度overrideを提案。"
+}

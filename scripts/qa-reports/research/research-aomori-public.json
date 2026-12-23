@@ -1,0 +1,26 @@
+{
+  "name": "青森公立大学",
+  "name_en": "Aomori Public University",
+  "kind": "university",
+  "prefecture": "青森県",
+  "region": "北海道・東北",
+  "website": "https://www.nebuta.ac.jp/",
+  "campuses": [
+    {
+      "name": "青森キャンパス",
+      "name_ja": "青森公立大学",
+      "address": "〒030-0196 青森県青森市大字合子沢字山崎153番地4",
+      "lat": 40.7525658,
+      "lng": 140.7723077,
+      "prefecture": "青森県",
+      "city": "青森市",
+      "website": "https://www.nebuta.ac.jp/",
+      "sourceLabel": "大学公式サイト（所在地/アクセス）",
+      "sourceUrl": "https://www.nebuta.ac.jp/university-information/facility-information/surrounding-map",
+      "coordinateSourceLabel": "OpenStreetMap（建物ポリゴン「青森公立大学」 way 654467183 の中心 / Nominatim 検索結果）",
+      "coordinateSourceUrl": "https://www.openstreetmap.org/way/654467183",
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "notes": "■ 名称・英名：公式サイト日本語版トップ（https://www.nebuta.ac.jp/）の表記は「青森公立大学」、英語版（https://www.nebuta.ac.jp/en および https://www.nebuta.ac.jp/en/en-university-overview-outline/en-university-outline）の公式英語名は「Aomori Public University」。2013年4月に英語名を Aomori Public College から変更（ja.wikipedia 記載）。\n■ 所在地：公式英語版 University Outline に「153-4, Yamazaki, Goshizawa, Aomori City, Aomori Prefecture. Japan. Postal Code: 030-0196」。公式サイト全ページのフッターおよび交通アクセスページ（上記 sourceUrl）に「〒030-0196 青森市大字合子沢字山崎153番地4 / TEL:017-764-1555(代) FAX:017-764-1544」。大学ポートレート（https://portraits.niad.ac.jp/univ/outline/1112/1112.html）の本部所在地も同一（青森県青森市大字合子沢字山崎153-4）。\n■ キャンパス数：公式サイト（大学案内 > アクセス・大学施設 > キャンパスマップ／交通アクセス）および英語版 Campus Map に複数キャンパスの記載はなく、教育研究棟・図書館・講堂・体育館等が同一敷地に集約された単一キャンパス（八甲田山系モヤヒルズ山麓）。学科・研究科（経営経済学部、大学院経営経済学研究科）も同所。なお附属・関連施設として「国際芸術センター青森 (ACAC)」と「まちなかラボ（青森駅前再開発ビル「アウガ」6階）」があるが、いずれも学位を授与するキャンパスではなく教育・研究・地域連携の施設のため campuses には含めていない。\n■ キャンパス名：公式サイトはキャンパスに固有の名称（例「青森キャンパス」）を明示していない（「キャンパスマップ」とのみ表記）。スキーマの例に合わせて name を「青森キャンパス」としたが、これは公式名称ではなく慣例的な呼称。\n■ 座標の検証：\n (1) OpenStreetMap: 建物ポリゴン way 654467183 に name=青森公立大学（building=school）が付与されており、その中心（Nominatim の lat/lon）= 40.7525658, 140.7723077。bbox は 40.7510124–40.7539807 / 140.7704200–140.7732379（約330m×240m の教育研究棟・校舎群）。https://api.openstreetmap.org/api/0.6/way/654467183.json でタグを直接確認。Nominatim 逆ジオコーディングでは青森市山吹・郵便番号030-0142近辺と出力され、OSM側の地区名/郵便番号属性は公式所在地（大字合子沢字山崎、030-0196）と完全には一致しない（OSMのポリゴン属性由来のため）。\n (2) Yahoo!マップ（GeoTechnologies提供データ、施設「青森公立大学」ページ https://map.yahoo.co.jp/v3/place/L0Q9ljMgwrA/map の埋め込みデータ）= 40.7519813, 140.7715809。\n (3) ja.wikipedia「青森公立大学」記事の座標 = 北緯40度45分7.11秒 東経140度46分17.7秒 = 40.751975, 140.771583（(2)とほぼ一致）。\n → (1) と (2)(3) は約89m 離れるが、(2)(3)の点は (1) の建物ポリゴン bbox 内に収まっており、いずれもキャンパス敷地上の点。差は「建物ポリゴン中心」対「地図サービスの施設代表点（正門付近）」の違いと解釈。最寄駅（青森市営バス「青森公立大学前」バス停、JR筒井駅は直線約5.9km）ではなく大学敷地内の座標であることを確認。\n■ 不確実な点：国土地理院の住所検索API（msearch.gsi.go.jp/address-search/AddressSearch）は本セッションからは HTTP 521 で応答が得られず、同APIによる裏取りは未実施。上記の通り OSM と地図サービス系座標で 90m 程度の差があるため、代表点を厳密に1点に決める必要がある用途では ±100m 程度の誤差を想定されたい。採用値は OSM 建物ポリゴン中心（40.7525658, 140.7723077）、代替値として 40.7519813, 140.7715809（Yahoo!マップ/ja.wikipedia 系）を記録する。\n■ その他の参考：Mapion 電話帳（https://www.mapion.co.jp/phonebook/M11001/02201/ILSP0000035317_ipclm/）住所「青森県青森市大字合子沢字山崎１５３-４」、標高133m、マップコード 99 288 842*78。公式交通アクセスページでは青森駅前バス乗場から市営バス/JRバス東北「青森公立大学・モヤヒルズ行」約40分・560円「青森公立大学前」下車、自動車で青森駅から約30分・青森空港から約20分。"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "茨城県立医療大学",
+  "name_en": "Ibaraki Prefectural University of Health Sciences",
+  "kind": "university",
+  "prefecture": "茨城県",
+  "region": "関東",
+  "website": "https://www.ipu.ac.jp/",
+  "campuses": [
+    {
+      "name": "茨城県立医療大学キャンパス（阿見町）",
+      "name_ja": "茨城県立医療大学",
+      "address": "〒300-0394 茨城県稲敷郡阿見町阿見4669-2",
+      "lat": 36.02691,
+      "lng": 140.21095,
+      "prefecture": "茨城県",
+      "city": "稲敷郡阿見町",
+      "website": "https://www.ipu.ac.jp/about/overview/page000074.html",
+      "sourceLabel": "大学公式サイト（所在地/アクセス）",
+      "sourceUrl": "https://www.ipu.ac.jp/about/overview/page000074.html",
+      "coordinateSourceLabel": "国土地理院 住所検索API（AddressSearch）および OpenStreetMap（Nominatim、way 325694530）",
+      "coordinateSourceUrl": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=茨城県稲敷郡阿見町阿見4669-2",
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "notes": "【公式確認】大学公式サイトの交通アクセスページ（https://www.ipu.ac.jp/about/overview/page000074.html、更新日2026年7月13日）に「所在地 茨城県立医療大学 〒300-0394 茨城県稲敷郡阿見町阿見4669-2」とあり、住所・郵便番号をこれで確認。英語名称は同公式サイトのフッター表記「IBARAKI PREFECTURAL UNIVERSITY OF HEALTH SCIENCES」、大学案内PDFおよびWikipedia英語版の「Ibaraki Prefectural University of Health Sciences」で一致を確認。大学ポートレート（https://portraits.niad.ac.jp/faculty/campus-facilities/1132/1132-1M25-01-01.html）でも所在地は「茨城県稲敷郡阿見町」と一致。【キャンパス構成】単一キャンパス。公式サイトには「阿見キャンパス」のような副名称の記載はなく、所在地は「茨城県立医療大学」、施設名は「キャンパス（マップ）」とのみ表記されるため、キャンパス名は「茨城県立医療大学キャンパス（阿見町）」と表記した（「阿見キャンパス」は茨城大学のものなので混同注意）。附属病院（https://www.hosp.ipu.ac.jp/ ）は同一地区の阿見町阿見4733に所在するが、学位授与のキャンパスではなく大学本体の所在地は4669-2のため、キャンパス一覧は1件のみ。【座標の検証】①国土地理院 住所検索APIで「茨城県稲敷郡阿見町阿見4669-2」→ 36.026962, 140.210724（「茨城県阿見町阿見４６６９番地」）。②同APIで「茨城県立医療大学」→ 36.02730452, 140.21000754（地名等データ）。③OpenStreetMap Nominatimで「茨城県立医療大学」→ way 325694530（amenity=school, name=茨城県立医療大学）、中心 36.0269085, 140.2109531、bbox 36.0246464–36.0292603, 140.2084420–140.2136112。本レポートの座標はOSMのキャンパス外形（way 325694530）の中心点 36.02691, 140.21095 を採用し、国土地理院の2点（いずれも同bbox内）と約50〜100mの差で一致することを確認した。最寄駅（土浦・荒川沖）ではなく、キャンパス敷地内の点であることを確認済み。【不確実な点・補足】Wikipedia日本語版のInfobox座標 36.0266222, 140.208361 は北緯/東経がやや西寄りで敷地外縁付近の値のため採用しなかった。OSMのwayは敷地を囲む外形ではなく学校用地ポリゴンだが、年1回程度の更新で、公式住所・国土地理院地点と整合する。より正確な建物代表点が必要な場合は国土地理院 地点情報（36.0273, 140.2100）を使用するのが望ましい。座標精度はおおよそ数十m程度。"
+}

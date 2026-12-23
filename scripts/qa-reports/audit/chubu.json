@@ -1,0 +1,4256 @@
+{
+  "region": "中部",
+  "prefectures": [
+    "新潟県",
+    "富山県",
+    "石川県",
+    "福井県",
+    "山梨県",
+    "長野県",
+    "岐阜県",
+    "静岡県",
+    "愛知県"
+  ],
+  "universitiesAudited": 172,
+  "findings": {
+    "missingWatchlist": [
+      {
+        "name": "青森公立大学",
+        "expectedPrefecture": "青森県",
+        "expectedRegion": "北海道・東北",
+        "inChubuSlice": false,
+        "presentInDataset": true,
+        "datasetId": "manual-edd26050",
+        "datasetPrefecture": "青森県",
+        "datasetRegion": "北海道・東北",
+        "baselineStatus": "baseline qa-report.json (generatedAt 2026-12-17T07:25:43.215Z) では missingWatchlist=3（未収録）",
+        "currentStatus": "present-in-current-dataset (manual-* 追加エントリ。データは現在1008大学・1447キャンパスで baseline の1005大学・1444から増加)",
+        "chubuWatchlistViolations": 0,
+        "note": "中部9県に該当するwatchlist項目は0件。3件はいずれも他地域（青森県/茨城県/東京都）に所在し、現データでは manual-* として収録済み。ベースラインの missingWatchlist=3 は再生成前の状態。"
+      },
+      {
+        "name": "茨城県立医療大学",
+        "expectedPrefecture": "茨城県",
+        "expectedRegion": "関東",
+        "inChubuSlice": false,
+        "presentInDataset": true,
+        "datasetId": "manual-7fd073fa",
+        "datasetPrefecture": "茨城県",
+        "datasetRegion": "関東",
+        "baselineStatus": "baseline qa-report.json (generatedAt 2026-12-17T07:25:43.215Z) では missingWatchlist=3（未収録）",
+        "currentStatus": "present-in-current-dataset (manual-* 追加エントリ。データは現在1008大学・1447キャンパスで baseline の1005大学・1444から増加)",
+        "chubuWatchlistViolations": 0,
+        "note": "中部9県に該当するwatchlist項目は0件。3件はいずれも他地域（青森県/茨城県/東京都）に所在し、現データでは manual-* として収録済み。ベースラインの missingWatchlist=3 は再生成前の状態。"
+      },
+      {
+        "name": "SBI大学院大学",
+        "expectedPrefecture": "東京都",
+        "expectedRegion": "関東",
+        "inChubuSlice": false,
+        "presentInDataset": true,
+        "datasetId": "manual-50c7e766",
+        "datasetPrefecture": "東京都",
+        "datasetRegion": "関東",
+        "baselineStatus": "baseline qa-report.json (generatedAt 2026-12-17T07:25:43.215Z) では missingWatchlist=3（未収録）",
+        "currentStatus": "present-in-current-dataset (manual-* 追加エントリ。データは現在1008大学・1447キャンパスで baseline の1005大学・1444から増加)",
+        "chubuWatchlistViolations": 0,
+        "note": "中部9県に該当するwatchlist項目は0件。3件はいずれも他地域（青森県/茨城県/東京都）に所在し、現データでは manual-* として収録済み。ベースラインの missingWatchlist=3 は再生成前の状態。"
+      }
+    ],
+    "nameEnMissing": [
+      {
+        "id": "osm-node-1421003342",
+        "name": "LEC大学",
+        "prefecture": "静岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-relation-18053889",
+        "name": "愛知みずほ大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423985867",
+        "name": "愛知みずほ大学短期大学部",
+        "prefecture": "愛知県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-12364143930",
+        "name": "愛知学院大学短期大学部",
+        "prefecture": "愛知県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423985929-2",
+        "name": "愛知学泉大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423985931",
+        "name": "愛知学泉短期大学",
+        "prefecture": "愛知県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-547467694",
+        "name": "愛知教育大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-1486438907",
+        "name": "愛知県立芸術大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-232877374",
+        "name": "愛知県立大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423985946-2",
+        "name": "愛知工科大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423985980-3",
+        "name": "愛知産業大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423985980-2",
+        "name": "愛知産業大学短期大学",
+        "prefecture": "愛知県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-1333188410",
+        "name": "愛知文教女子短期大学",
+        "prefecture": "愛知県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1423985849",
+        "name": "一宮研伸大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-464677229",
+        "name": "岡崎大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423979707",
+        "name": "岡崎短期大学",
+        "prefecture": "愛知県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-232601874",
+        "name": "岐阜医療科学大学",
+        "prefecture": "岐阜県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420982277",
+        "name": "岐阜医療技術短期大学",
+        "prefecture": "岐阜県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1420982546-2",
+        "name": "岐阜県立看護大学",
+        "prefecture": "岐阜県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-1505790388",
+        "name": "岐阜市立女子短期大学",
+        "prefecture": "岐阜県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-1506935209",
+        "name": "岐阜聖徳学園大学",
+        "prefecture": "岐阜県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-relation-20607114",
+        "name": "岐阜保健大学",
+        "prefecture": "岐阜県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-1503589952",
+        "name": "岐阜薬科大学",
+        "prefecture": "岐阜県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-545008029",
+        "name": "桐朋学園大学院大学",
+        "prefecture": "富山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420935119-3",
+        "name": "金城大学",
+        "prefecture": "石川県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420935119-2",
+        "name": "金城大学短期大学部",
+        "prefecture": "石川県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1420935327-2",
+        "name": "金沢医科大学",
+        "prefecture": "石川県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420935388-2",
+        "name": "金沢学院大学",
+        "prefecture": "石川県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420935391",
+        "name": "金沢学院短期大学",
+        "prefecture": "石川県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-1427089753-2",
+        "name": "金沢星稜大学",
+        "prefecture": "石川県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-837504516",
+        "name": "金沢大学",
+        "prefecture": "石川県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420935612-2",
+        "name": "金沢美術工芸大学",
+        "prefecture": "石川県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-1230487246",
+        "name": "敬和学園大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-1417687409",
+        "name": "健康科学大学",
+        "prefecture": "山梨県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420977587",
+        "name": "光産業創成大学院大学",
+        "prefecture": "静岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420929712",
+        "name": "公立小松大学",
+        "prefecture": "石川県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-1222687401",
+        "name": "公立諏訪東京理科大学",
+        "prefecture": "長野県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420917840-2",
+        "name": "高岡法科大学",
+        "prefecture": "富山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1416000470",
+        "name": "高山自動車短期大学",
+        "prefecture": "岐阜県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-relation-21456282",
+        "name": "国際大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-690124361",
+        "name": "佐久大学",
+        "prefecture": "長野県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423989283-2",
+        "name": "桜花学園大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-1192806034",
+        "name": "三条市立大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-875457889-2",
+        "name": "山梨英和大学",
+        "prefecture": "山梨県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-relation-13542226",
+        "name": "山梨学院大学",
+        "prefecture": "山梨県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-165713570",
+        "name": "山梨県立大学",
+        "prefecture": "山梨県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-166330407",
+        "name": "山梨大学",
+        "prefecture": "山梨県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-564853990",
+        "name": "事業創造大学院大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-375689471",
+        "name": "松本歯科大学",
+        "prefecture": "長野県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-727259769",
+        "name": "松本大学",
+        "prefecture": "長野県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-350710683",
+        "name": "上越教育大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-785343516",
+        "name": "上田女子短期大学",
+        "prefecture": "長野県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1420988240",
+        "name": "常葉学園短期大学",
+        "prefecture": "静岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-261223346",
+        "name": "常葉大学",
+        "prefecture": "静岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-13540002504",
+        "name": "情報科学芸術大学院大学",
+        "prefecture": "岐阜県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-8166239129",
+        "name": "信州大学",
+        "prefecture": "長野県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-555452788",
+        "name": "信州豊南短期大学",
+        "prefecture": "長野県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-344192483",
+        "name": "新潟リハビリテーション大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-362868248",
+        "name": "新潟経営大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-340214588",
+        "name": "新潟県立大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-348453448",
+        "name": "新潟工科大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-338241109",
+        "name": "新潟工業短期大学",
+        "prefecture": "新潟県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-338729941",
+        "name": "新潟国際情報大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-348450393",
+        "name": "新潟産業大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-5376997600",
+        "name": "新潟食料農業大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-331955309",
+        "name": "新潟青陵大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-711629865",
+        "name": "新潟大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-362868000",
+        "name": "新潟中央短期大学",
+        "prefecture": "新潟県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1420934658-2",
+        "name": "身延山大学",
+        "prefecture": "山梨県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-472273414-2",
+        "name": "人間環境大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420945153",
+        "name": "仁愛女子短期大学",
+        "prefecture": "福井県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-312449036",
+        "name": "椙山女学園大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423987110",
+        "name": "星城大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420932157",
+        "name": "星稜女子短期大学",
+        "prefecture": "石川県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-relation-20081605",
+        "name": "正眼短期大学",
+        "prefecture": "岐阜県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-656139770-2",
+        "name": "清泉大学",
+        "prefecture": "長野県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420999789-2",
+        "name": "聖隷クリストファー大学",
+        "prefecture": "静岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-4431725713",
+        "name": "製麺大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1421002584-3",
+        "name": "静岡英和学院大学",
+        "prefecture": "静岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1421002584-2",
+        "name": "静岡英和学院大学短期大学部",
+        "prefecture": "静岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1421002504-2",
+        "name": "静岡県立大学",
+        "prefecture": "静岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-221685793",
+        "name": "静岡県立大学短期大学部",
+        "prefecture": "静岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1421002427-2",
+        "name": "静岡産業大学",
+        "prefecture": "静岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1421002572-2",
+        "name": "静岡福祉大学",
+        "prefecture": "静岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-176777291",
+        "name": "静岡文化芸術大学",
+        "prefecture": "静岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1421002426-2",
+        "name": "静岡理工科大学",
+        "prefecture": "静岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-318072906",
+        "name": "石川県立看護大学",
+        "prefecture": "石川県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420933465-2",
+        "name": "石川県立大学",
+        "prefecture": "石川県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-849870689",
+        "name": "大垣女子短期大学",
+        "prefecture": "岐阜県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-261994458",
+        "name": "大月短期大学",
+        "prefecture": "山梨県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1420976354-2",
+        "name": "中京学院大学",
+        "prefecture": "岐阜県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420976361",
+        "name": "中京短期大学",
+        "prefecture": "岐阜県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1420976544",
+        "name": "中日本自動車短期大学",
+        "prefecture": "岐阜県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1420976672-3",
+        "name": "中部学院大学",
+        "prefecture": "岐阜県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420976672-2",
+        "name": "中部学院大学短期大学部",
+        "prefecture": "岐阜県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-559134394",
+        "name": "朝日大学",
+        "prefecture": "岐阜県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-360645157",
+        "name": "長岡大学",
+        "prefecture": "新潟県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-280006744",
+        "name": "長野大学",
+        "prefecture": "長野県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420931989",
+        "name": "帝京学園短期大学",
+        "prefecture": "山梨県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1420989550",
+        "name": "東海学院大学短期大学部",
+        "prefecture": "岐阜県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-194580887",
+        "name": "東海学園大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-1211967408",
+        "name": "敦賀市立看護大学",
+        "prefecture": "福井県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423986966-2",
+        "name": "日本赤十字豊田看護大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420989087",
+        "name": "日本大学短期大学部",
+        "prefecture": "静岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-260268211",
+        "name": "浜松医科大学",
+        "prefecture": "静岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420992405-3",
+        "name": "浜松学院大学",
+        "prefecture": "静岡県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420992405-2",
+        "name": "浜松学院大学短期大学部",
+        "prefecture": "静岡県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-1119601691",
+        "name": "富山県立大学",
+        "prefecture": "富山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-547602397",
+        "name": "富山国際大学",
+        "prefecture": "富山県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420915094",
+        "name": "富山短期大学",
+        "prefecture": "富山県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-531221021",
+        "name": "富山福祉短期大学",
+        "prefecture": "富山県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-1156825602",
+        "name": "福井県立大学",
+        "prefecture": "福井県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-relation-20587782",
+        "name": "平成医療短期大学",
+        "prefecture": "岐阜県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-250738252",
+        "name": "豊橋創造大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1424000245",
+        "name": "豊橋創造大学短期大学部",
+        "prefecture": "愛知県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-49554518",
+        "name": "豊田工業大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1420926879",
+        "name": "北陸学院短期大学",
+        "prefecture": "石川県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-node-1420926850-2",
+        "name": "北陸大学",
+        "prefecture": "石川県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-way-340412587-2",
+        "name": "名古屋産業大学",
+        "prefecture": "愛知県",
+        "kind": "university"
+      },
+      {
+        "id": "osm-node-1423951062",
+        "name": "名古屋短期大学",
+        "prefecture": "愛知県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-194043024",
+        "name": "名古屋文化短期大学",
+        "prefecture": "愛知県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-relation-18754783",
+        "name": "名古屋文理大学短期大学部",
+        "prefecture": "愛知県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-relation-18057187",
+        "name": "名古屋柳城短期大学",
+        "prefecture": "愛知県",
+        "kind": "junior_college"
+      },
+      {
+        "id": "osm-way-338241116",
+        "name": "明倫短期大学",
+        "prefecture": "新潟県",
+        "kind": "junior_college"
+      }
+    ],
+    "genericCampusNames": [
+      {
+        "id": "osm-node-1421003342",
+        "name": "LEC大学",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1421003342-c1@34.974951,138.386077"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-18053889",
+        "name": "愛知みずほ大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-18053889-c1@35.1275008,136.9215251"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1423985867",
+        "name": "愛知みずほ大学短期大学部",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1423985867-c1@35.127679,136.921185"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-336855839",
+        "name": "愛知医科大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-336855839-c1@35.1922591,137.0506009"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-302009841",
+        "name": "愛知学院大学",
+        "prefecture": "愛知県",
+        "campuses": 4,
+        "genericCampuses": 2,
+        "genericRatio": 0.5,
+        "baselineFlag": true,
+        "genericCampusNames": [
+          "osm-way-302009841-c1@35.1878118,136.9053345",
+          "osm-way-302009841-c2@35.1618649,137.0468542"
+        ],
+        "notes": [
+          "c1=日進キャンパス(35.1878118,136.9053345)、c2=豊田キャンパス(35.1618649,137.0468542)。両方「メインキャンパス」。"
+        ]
+      },
+      {
+        "id": "osm-node-12364143930",
+        "name": "愛知学院大学短期大学部",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-12364143930-c1@35.1671419,136.9617932"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1423985929-2",
+        "name": "愛知学泉大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1423985929-2-c1@34.9729227,137.1433614"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1423985931",
+        "name": "愛知学泉短期大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1423985931-c1@34.9729315,137.1435907"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-547467694",
+        "name": "愛知教育大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-547467694-c1@35.0523474,137.0497884"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-1486438907",
+        "name": "愛知県立芸術大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-1486438907-c1@35.1683835,137.0695677"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-232877374",
+        "name": "愛知県立大学",
+        "prefecture": "愛知県",
+        "campuses": 2,
+        "genericCampuses": 1,
+        "genericRatio": 0.5,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-232877374-c1@35.1812675,137.0883203"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1423985946-2",
+        "name": "愛知工科大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1423985946-2-c1@34.8321583,137.1931345"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-336855838",
+        "name": "愛知工業大学",
+        "prefecture": "愛知県",
+        "campuses": 2,
+        "genericCampuses": 1,
+        "genericRatio": 0.5,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-336855838-c1@35.1832168,137.1146195"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1423985980-3",
+        "name": "愛知産業大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1423985980-3-c1@34.92050766666667,137.22243566666666"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1423985980-2",
+        "name": "愛知産業大学短期大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1423985980-2-c1@34.920989,137.222547"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-452930094",
+        "name": "愛知淑徳大学",
+        "prefecture": "愛知県",
+        "campuses": 2,
+        "genericCampuses": 1,
+        "genericRatio": 0.5,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-452930094-c1@35.157985,137.0321627"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-248958916",
+        "name": "愛知大学",
+        "prefecture": "愛知県",
+        "campuses": 4,
+        "genericCampuses": 2,
+        "genericRatio": 0.5,
+        "baselineFlag": true,
+        "genericCampusNames": [
+          "osm-way-248958916-c1@34.7419173,137.3874659",
+          "osm-way-248958916-c2@34.746539,137.3907678"
+        ],
+        "notes": [
+          "c1/c2は約560m離れた「メインキャンパス」2件（豊橋キャンパス周辺）。重複の疑い。"
+        ]
+      },
+      {
+        "id": "osm-way-1336731736",
+        "name": "愛知東邦大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-1336731736-c1@35.169908,136.9868115"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-1333188410",
+        "name": "愛知文教女子短期大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-1333188410-c1@35.2554408,136.788661"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-603666860-2",
+        "name": "愛知文教大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-603666860-2-c1@35.2999795,137.0073719"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1423985849",
+        "name": "一宮研伸大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1423985849-c1@35.316837,136.810964"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-464677229",
+        "name": "岡崎大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-464677229-c1@34.9549141,137.1853454"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1423979707",
+        "name": "岡崎短期大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1423979707-c1@34.9547427,137.1852321"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420982277",
+        "name": "岐阜医療技術短期大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420982277-c1@35.491858,136.95128"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-357017839",
+        "name": "岐阜協立大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-357017839-c1@35.3942668,136.6210456"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420982546-2",
+        "name": "岐阜県立看護大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420982546-2-c1@35.305682,136.68554"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-1505790388",
+        "name": "岐阜市立女子短期大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-1505790388-c1@35.4260946,136.716536"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-1502767615",
+        "name": "岐阜女子大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-1502767615-c1@35.501033,136.8071518"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-1506935209",
+        "name": "岐阜聖徳学園大学",
+        "prefecture": "岐阜県",
+        "campuses": 2,
+        "genericCampuses": 1,
+        "genericRatio": 0.5,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-1506935209-c1@35.3871084,136.7362515"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-159506018",
+        "name": "岐阜大学",
+        "prefecture": "岐阜県",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "genericRatio": 1,
+        "baselineFlag": true,
+        "genericCampusNames": [
+          "osm-way-159506018-c1@35.4651127,136.7373895",
+          "osm-way-159506018-c2@35.4116466,136.7542394"
+        ],
+        "notes": [
+          "c1(35.4651127,136.7373895)とc2(35.4116466,136.7542394)は約6.1km離れており、同一「メインキャンパス」名。c2は柳戸キャンパス外（岐阜駅至近）の別地点の可能性。"
+        ]
+      },
+      {
+        "id": "osm-relation-20607114",
+        "name": "岐阜保健大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-20607114-c1@35.384844,136.7396157"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-545008029",
+        "name": "桐朋学園大学院大学",
+        "prefecture": "富山県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-545008029-c1@36.7179265,137.1651011"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-8624988",
+        "name": "金城学院大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-8624988-c1@35.211527,136.9948375"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420935119-3",
+        "name": "金城大学",
+        "prefecture": "石川県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420935119-3-c1@36.50894485,136.52951445000002"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420935119-2",
+        "name": "金城大学短期大学部",
+        "prefecture": "石川県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420935119-2-c1@36.508587,136.53047"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420935327-2",
+        "name": "金沢医科大学",
+        "prefecture": "石川県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420935327-2-c1@36.655431,136.646483"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420935388-2",
+        "name": "金沢学院大学",
+        "prefecture": "石川県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420935388-2-c1@36.517688,136.69486300000003"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420935391",
+        "name": "金沢学院短期大学",
+        "prefecture": "石川県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420935391-c1@36.517625,136.694853"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-295949646",
+        "name": "金沢工業大学",
+        "prefecture": "石川県",
+        "campuses": 4,
+        "genericCampuses": 1,
+        "genericRatio": 0.25,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-295949646-c1@36.5309077,136.6275948"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-1427089753-2",
+        "name": "金沢星稜大学",
+        "prefecture": "石川県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-1427089753-2-c1@36.5836722,136.6823017"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420935612-2",
+        "name": "金沢美術工芸大学",
+        "prefecture": "石川県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420935612-2-c1@36.5480439,136.6813606"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-1230487246",
+        "name": "敬和学園大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-1230487246-c1@37.9560909,139.2930921"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420977587",
+        "name": "光産業創成大学院大学",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420977587-c1@34.7777631,137.6281055"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-1222687401",
+        "name": "公立諏訪東京理科大学",
+        "prefecture": "長野県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-1222687401-c1@36.0078817,138.1832403"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420917840-2",
+        "name": "高岡法科大学",
+        "prefecture": "富山県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420917840-2-c1@36.670023,137.001587"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1416000470",
+        "name": "高山自動車短期大学",
+        "prefecture": "岐阜県",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "genericRatio": 1,
+        "baselineFlag": true,
+        "genericCampusNames": [
+          "osm-node-1416000470-c1@36.1461862,137.2340993",
+          "osm-node-1416000470-c2@36.14737,137.234513"
+        ],
+        "notes": [
+          "2件の「メインキャンパス」は137m離れ、かつ別OSM node(1416000470/1421002945)。同一キャンパスの重複の疑い。"
+        ]
+      },
+      {
+        "id": "osm-relation-21456282",
+        "name": "国際大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-21456282-c1@37.1484823,138.9450135"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-690124361",
+        "name": "佐久大学",
+        "prefecture": "長野県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-690124361-c1@36.2654844,138.4634694"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1423989283-2",
+        "name": "桜花学園大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1423989283-2-c1@35.097774,137.113337"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-1192806034",
+        "name": "三条市立大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-1192806034-c1@37.6433966,138.9315672"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-875457889-2",
+        "name": "山梨英和大学",
+        "prefecture": "山梨県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-875457889-2-c1@35.6615262,138.613561"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-13542226",
+        "name": "山梨学院大学",
+        "prefecture": "山梨県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-13542226-c1@35.6561024,138.6002375"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-165713570",
+        "name": "山梨県立大学",
+        "prefecture": "山梨県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-165713570-c1@35.6715838,138.5460599"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-166330407",
+        "name": "山梨大学",
+        "prefecture": "山梨県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-166330407-c1@35.6780631,138.5743974"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1423948174",
+        "name": "至学館大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1423948174-c1@35.030634,136.971125"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-564853990",
+        "name": "事業創造大学院大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-564853990-c1@37.9079668,139.061875"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-104247011",
+        "name": "修文大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-104247011-c1@35.301285,136.7818434"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-375689471",
+        "name": "松本歯科大学",
+        "prefecture": "長野県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-375689471-c1@36.1279264,137.9402071"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-727259769",
+        "name": "松本大学",
+        "prefecture": "長野県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-727259769-c1@36.2201085,137.9112998"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-350710683",
+        "name": "上越教育大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-350710683-c1@37.1353321,138.2234227"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-785343516",
+        "name": "上田女子短期大学",
+        "prefecture": "長野県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-785343516-c1@36.3699599,138.2205505"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420988240",
+        "name": "常葉学園短期大学",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420988240-c1@35.013596,138.418352"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-261223346",
+        "name": "常葉大学",
+        "prefecture": "静岡県",
+        "campuses": 3,
+        "genericCampuses": 1,
+        "genericRatio": 0.33,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-261223346-c3@35.013569,138.426185"
+        ],
+        "notes": [
+          "c3(メインキャンパス)は「常葉学園大学（外国語学部）」(35.013569,138.426185)で、静岡キャンパス（旧校名）と推定。"
+        ]
+      },
+      {
+        "id": "osm-node-13540002504",
+        "name": "情報科学芸術大学院大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-13540002504-c1@35.3675284,136.6392508"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-8166239129",
+        "name": "信州大学",
+        "prefecture": "長野県",
+        "campuses": 2,
+        "genericCampuses": 1,
+        "genericRatio": 0.5,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-8166239129-c1@35.5369402,137.8641247"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-555452788",
+        "name": "信州豊南短期大学",
+        "prefecture": "長野県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-555452788-c1@35.9729081,138.0026328"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-344192483",
+        "name": "新潟リハビリテーション大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-344192483-c1@38.1856705,139.440284"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-392709971",
+        "name": "新潟医療福祉大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-392709971-c1@37.9658268,139.1874523"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-362868248",
+        "name": "新潟経営大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-362868248-c1@37.6714433,139.0639722"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-340214588",
+        "name": "新潟県立大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-340214588-c1@37.9233435,139.1270382"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-348453448",
+        "name": "新潟工科大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-348453448-c1@37.3393315,138.5784233"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-338241109",
+        "name": "新潟工業短期大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-338241109-c1@37.883319,138.9622641"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-338729941",
+        "name": "新潟国際情報大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-338729941-c1@37.8168108,138.9009793"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-348450393",
+        "name": "新潟産業大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-348450393-c1@37.3348936,138.5922508"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-331955309",
+        "name": "新潟青陵大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-331955309-c1@37.921025,139.0252539"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-711629865",
+        "name": "新潟大学",
+        "prefecture": "新潟県",
+        "campuses": 4,
+        "genericCampuses": 2,
+        "genericRatio": 0.5,
+        "baselineFlag": true,
+        "genericCampusNames": [
+          "osm-node-711629865-c1@37.8677696,138.9437629",
+          "osm-node-711629865-c4@37.9202231,139.0368247"
+        ],
+        "notes": [
+          "c1(五十嵐 37.8677696,138.9437629)とc3(五十嵐キャンパス)が重複、c4「国立新潟大学医学部」(37.9202231,139.0368247)は旭町キャンパス(c2)と183mで重複。"
+        ]
+      },
+      {
+        "id": "osm-way-362868000",
+        "name": "新潟中央短期大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-362868000-c1@37.6742525,139.0591221"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-297475534",
+        "name": "新潟薬科大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-297475534-c1@37.7739392,139.1226452"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420934658-2",
+        "name": "身延山大学",
+        "prefecture": "山梨県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420934658-2-c1@35.381587,138.427443"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-472273414-2",
+        "name": "人間環境大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-472273414-2-c1@34.8973116,137.2644024"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420945153",
+        "name": "仁愛女子短期大学",
+        "prefecture": "福井県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420945153-c1@36.103379,136.217542"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420945150-2",
+        "name": "仁愛大学",
+        "prefecture": "福井県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420945150-2-c1@35.8926197,136.2112872"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-312449036",
+        "name": "椙山女学園大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-312449036-c1@35.1599207,136.9879471"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1423987110",
+        "name": "星城大学",
+        "prefecture": "愛知県",
+        "campuses": 2,
+        "genericCampuses": 1,
+        "genericRatio": 0.5,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1423987110-c1@35.033365,136.901199"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420932157",
+        "name": "星稜女子短期大学",
+        "prefecture": "石川県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420932157-c1@36.579609,136.691954"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-20081605",
+        "name": "正眼短期大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-20081605-c1@35.5041418,137.0043719"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-656139770-2",
+        "name": "清泉大学",
+        "prefecture": "長野県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-656139770-2-c1@36.6433144,138.1907082"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420999789-2",
+        "name": "聖隷クリストファー大学",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420999789-2-c1@34.79233983333333,137.69256256666665"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-4431725713",
+        "name": "製麺大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-4431725713-c1@35.1313855,137.042371"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1421002584-3",
+        "name": "静岡英和学院大学",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1421002584-3-c1@34.9832385,138.436906"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1421002584-2",
+        "name": "静岡英和学院大学短期大学部",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1421002584-2-c1@34.983017,138.436768"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1421002504-2",
+        "name": "静岡県立大学",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1421002504-2-c1@34.99519788,138.4457434"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-221685793",
+        "name": "静岡県立大学短期大学部",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-221685793-c1@34.974638,138.417282"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1421002427-2",
+        "name": "静岡産業大学",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1421002427-2-c1@34.860988,138.228718"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-168706961",
+        "name": "静岡大学",
+        "prefecture": "静岡県",
+        "campuses": 4,
+        "genericCampuses": 2,
+        "genericRatio": 0.5,
+        "baselineFlag": true,
+        "genericCampusNames": [
+          "osm-way-168706961-c1@34.7249617,137.7175517",
+          "osm-way-168706961-c2@34.9647349,138.429058"
+        ],
+        "notes": [
+          "c2/c3/c4はいずれも静岡キャンパス（大谷）で、c2=メイン、c3/c4=大谷キャンパスの重複。"
+        ]
+      },
+      {
+        "id": "osm-node-1421002572-2",
+        "name": "静岡福祉大学",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1421002572-2-c1@34.829526,138.296875"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-176777291",
+        "name": "静岡文化芸術大学",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-176777291-c1@34.712611,137.7392156"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1421002426-2",
+        "name": "静岡理工科大学",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1421002426-2-c1@34.7385431,137.960913"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-318072906",
+        "name": "石川県立看護大学",
+        "prefecture": "石川県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-318072906-c1@36.7803304,136.7336713"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420933465-2",
+        "name": "石川県立大学",
+        "prefecture": "石川県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420933465-2-c1@36.5069024,136.5965051"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-849870689",
+        "name": "大垣女子短期大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-849870689-c1@35.386702,136.6079233"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-261994458",
+        "name": "大月短期大学",
+        "prefecture": "山梨県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-261994458-c1@35.6128936,138.9471769"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-17785540",
+        "name": "大同大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-17785540-c1@35.0804034,136.9064181"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420976354-2",
+        "name": "中京学院大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420976354-2-c1@35.468019,137.489232"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-18057056",
+        "name": "中京大学",
+        "prefecture": "愛知県",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "genericRatio": 1,
+        "baselineFlag": true,
+        "genericCampusNames": [
+          "osm-relation-18057056-c1@35.1400942,136.9648401",
+          "osm-relation-18057056-c2@35.1385313,137.1496054"
+        ],
+        "notes": [
+          "c1=名古屋キャンパス(35.1400942,136.9648401)、c2=豊田キャンパス(35.1385313,137.1496054)。両方「メインキャンパス」で区別不能。"
+        ]
+      },
+      {
+        "id": "osm-node-1420976361",
+        "name": "中京短期大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420976361-c1@35.384577,137.264226"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420976544",
+        "name": "中日本自動車短期大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420976544-c1@35.444864,136.969113"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420976672-3",
+        "name": "中部学院大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420976672-3-c1@35.4583739,136.8982885"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420976672-2",
+        "name": "中部学院大学短期大学部",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420976672-2-c1@35.458138,136.898175"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-50897097",
+        "name": "中部大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-50897097-c1@35.2742283,137.0130109"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-559134394",
+        "name": "朝日大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-559134394-c1@35.380807,136.6899088"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-83499067",
+        "name": "長岡技術科学大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-83499067-c1@37.4235699,138.7781551"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-387217845",
+        "name": "長岡造形大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-387217845-c1@37.4668025,138.8313471"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-360645157",
+        "name": "長岡大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-360645157-c1@37.4310208,138.8786779"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-927104037",
+        "name": "長野県立大学",
+        "prefecture": "長野県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-927104037-c1@35.7459195,137.9333317"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-280006744",
+        "name": "長野大学",
+        "prefecture": "長野県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-280006744-c1@36.3698324,138.2242399"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1210204842",
+        "name": "長野保健医療大学",
+        "prefecture": "長野県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1210204842-c1@36.5938221,138.1451531"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420931989",
+        "name": "帝京学園短期大学",
+        "prefecture": "山梨県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420931989-c1@35.868601,138.322144"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-262152892",
+        "name": "都留文科大学",
+        "prefecture": "山梨県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-262152892-c1@35.5386739,138.8967377"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420989547",
+        "name": "東海学院大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420989547-c1@35.4239437,136.8184581"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420989550",
+        "name": "東海学院大学短期大学部",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420989550-c1@35.424085,136.816628"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-20212403",
+        "name": "藤田医科大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-20212403-c1@35.0713365,137.0027238"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-230452574",
+        "name": "同朋大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-230452574-c1@35.1637133,136.8433107"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-1211967408",
+        "name": "敦賀市立看護大学",
+        "prefecture": "福井県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-1211967408-c1@35.6460407,136.0347263"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-193943741",
+        "name": "南山大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-193943741-c1@35.1493093,136.9623792"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1423986966-2",
+        "name": "日本赤十字豊田看護大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1423986966-2-c1@35.103199,137.119488"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420989087",
+        "name": "日本大学短期大学部",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420989087-c1@35.131121,138.914887"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-341217561",
+        "name": "日本福祉大学",
+        "prefecture": "愛知県",
+        "campuses": 2,
+        "genericCampuses": 1,
+        "genericRatio": 0.5,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-341217561-c1@34.7833639,136.8693303"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-260268211",
+        "name": "浜松医科大学",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-260268211-c1@34.7697345,137.7418682"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420992405-3",
+        "name": "浜松学院大学",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420992405-3-c1@34.7280405,137.7270572"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420992405-2",
+        "name": "浜松学院大学短期大学部",
+        "prefecture": "静岡県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420992405-2-c1@34.7280405,137.7270572"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-1119601691",
+        "name": "富山県立大学",
+        "prefecture": "富山県",
+        "campuses": 6,
+        "genericCampuses": 4,
+        "genericRatio": 0.67,
+        "baselineFlag": true,
+        "genericCampusNames": [
+          "osm-way-1119601691-c1@36.7062769,137.1000176",
+          "osm-way-1119601691-c2@36.7078368,137.100003",
+          "osm-way-1119601691-c3@36.7093766,137.1012703",
+          "osm-way-1119601691-c4@36.7081189,137.1023267"
+        ],
+        "notes": [
+          "メインキャンパス4件(c1〜c4)は射水キャンパス(c5)と同一敷地内（相互170〜330m）。"
+        ]
+      },
+      {
+        "id": "osm-way-547602397",
+        "name": "富山国際大学",
+        "prefecture": "富山県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-547602397-c1@36.6000298,137.2741247"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-182797557",
+        "name": "富山大学",
+        "prefecture": "富山県",
+        "campuses": 4,
+        "genericCampuses": 1,
+        "genericRatio": 0.25,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-182797557-c4@36.681246,137.143683"
+        ],
+        "notes": [
+          "c4(メインキャンパス)は「富山医科薬科大学（薬学部）」(36.681246,137.143683)=公式の杉谷キャンパス相当。c1/c2は五福キャンパスの重複。"
+        ]
+      },
+      {
+        "id": "osm-node-1420915094",
+        "name": "富山短期大学",
+        "prefecture": "富山県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420915094-c1@36.721239,137.139525"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-531221021",
+        "name": "富山福祉短期大学",
+        "prefecture": "富山県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-531221021-c1@36.7263603,137.0960282"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-353250497-2",
+        "name": "福井工業大学",
+        "prefecture": "福井県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-353250497-2-c1@36.2643744,136.2365302"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-20587782",
+        "name": "平成医療短期大学",
+        "prefecture": "岐阜県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-20587782-c1@35.4594951,136.7258655"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-82098568",
+        "name": "豊橋技術科学大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-82098568-c1@34.7012379,137.4088694"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-250738252",
+        "name": "豊橋創造大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-250738252-c1@34.77663,137.4095411"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1424000245",
+        "name": "豊橋創造大学短期大学部",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1424000245-c1@34.77654,137.409952"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-49554518",
+        "name": "豊田工業大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-49554518-c1@35.1065434,136.9823713"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420926879",
+        "name": "北陸学院短期大学",
+        "prefecture": "石川県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420926879-c1@36.517811,136.670624"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-436763266",
+        "name": "北陸先端科学技術大学院大学",
+        "prefecture": "石川県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-436763266-c1@36.4436663,136.5930245"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-1420926850-2",
+        "name": "北陸大学",
+        "prefecture": "石川県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1420926850-2-c1@36.525087,136.7075625"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-18053888",
+        "name": "名古屋葵大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-18053888-c1@35.1316285,136.9379088"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-node-5549634811",
+        "name": "名古屋外国語大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-5549634811-c1@35.1578791,137.0422614"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-340287808",
+        "name": "名古屋学院大学",
+        "prefecture": "愛知県",
+        "campuses": 4,
+        "genericCampuses": 2,
+        "genericRatio": 0.5,
+        "baselineFlag": true,
+        "genericCampusNames": [
+          "osm-way-340287808-c1@35.1285945,136.8992875",
+          "osm-way-340287808-c2@35.1322633,136.8933244"
+        ],
+        "notes": [
+          "c1(35.1285945,136.8992875)とc3(名古屋キャンパスたいほう 35.129616,136.8959548)が近接。c2は「名古屋学院大学」ノードの重複(amenity=college)。"
+        ]
+      },
+      {
+        "id": "osm-way-340632281",
+        "name": "名古屋学芸大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-340632281-c1@35.1574005,137.0416755"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-7259129",
+        "name": "名古屋経済大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-7259129-c1@35.3185584,136.9570531"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-51560706",
+        "name": "名古屋工業大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-51560706-c1@35.157278,136.925168"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-340412587-2",
+        "name": "名古屋産業大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-340412587-2-c1@35.2197083,137.0315639"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-7454036",
+        "name": "名古屋商科大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-7454036-c1@35.152459,137.0951894"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-144866408",
+        "name": "名古屋大学",
+        "prefecture": "愛知県",
+        "campuses": 3,
+        "genericCampuses": 2,
+        "genericRatio": 0.67,
+        "baselineFlag": true,
+        "genericCampusNames": [
+          "osm-way-144866408-c1@35.1533217,136.9675059",
+          "osm-way-144866408-c3@34.838664,137.3674957"
+        ],
+        "notes": [
+          "c3(メインキャンパス)は「国立名古屋大学 宇宙地球環境研究所」(豊川市 34.838664,137.3674957)で、キャンパスではなく研究施設。c1(東山)・c2(鶴舞)とは別物。"
+        ]
+      },
+      {
+        "id": "osm-node-1423951062",
+        "name": "名古屋短期大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-node-1423951062-c1@35.059688,136.975375"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-194043024",
+        "name": "名古屋文化短期大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-194043024-c1@35.1715516,136.920775"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-way-340137853",
+        "name": "名古屋文理大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-340137853-c1@35.2482113,136.7912215"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-18754783",
+        "name": "名古屋文理大学短期大学部",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-18754783-c1@35.1991218,136.8825285"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-18057187",
+        "name": "名古屋柳城短期大学",
+        "prefecture": "愛知県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-relation-18057187-c1@35.1465389,136.9325051"
+        ],
+        "notes": []
+      },
+      {
+        "id": "osm-relation-18057087",
+        "name": "名城大学",
+        "prefecture": "愛知県",
+        "campuses": 2,
+        "genericCampuses": 2,
+        "genericRatio": 1,
+        "baselineFlag": true,
+        "genericCampusNames": [
+          "osm-relation-18057087-c1@35.1383058,136.9755905",
+          "osm-relation-18057087-c2@35.1370776,136.9680406"
+        ],
+        "notes": [
+          "c1/c2は双方wikidata Q847117・約700mで、いずれも天白キャンパス（同一キャンパスの重複の疑い）。公式は天白キャンパス（農学部も天白キャンパス）https://www.meijo-u.ac.jp/about/campus/tempaku.html"
+        ]
+      },
+      {
+        "id": "osm-way-338241116",
+        "name": "明倫短期大学",
+        "prefecture": "新潟県",
+        "campuses": 1,
+        "genericCampuses": 1,
+        "genericRatio": 1,
+        "baselineFlag": false,
+        "genericCampusNames": [
+          "osm-way-338241116-c1@37.89399,138.9820892"
+        ],
+        "notes": []
+      }
+    ],
+    "missingMainCampusSuspects": [
+      {
+        "university": {
+          "id": "osm-way-837504516",
+          "name": "金沢大学",
+          "prefecture": "石川県"
+        },
+        "recordedCampuses": [
+          "宝町キャンパス (36.5564447,136.6735551)",
+          "鶴間キャンパス (36.554838,136.6773)"
+        ],
+        "missingSuspect": "角間キャンパス（金沢市角間町・本部/主キャンパス）",
+        "evidence": "金沢大学公式キャンパスマップは「角間キャンパス」と「宝町・鶴間キャンパス」の2区分。データは宝町・鶴間のみで角間が欠落。",
+        "officialUrl": "https://www.kanazawa-u.ac.jp/university/campus-guidance/map",
+        "verification": "verified-official (web_search)",
+        "proposedCoordinates": null,
+        "note": "座標は未取得のため推測しない。OSM生データ(chubu)にも角間キャンパス相当の \"金沢大学…\" エントリは無し。"
+      },
+      {
+        "university": {
+          "id": "osm-way-353250505",
+          "name": "福井大学",
+          "prefecture": "福井県"
+        },
+        "recordedCampuses": [
+          "文京キャンパス (36.0758922,136.2127564)"
+        ],
+        "missingSuspect": "松岡キャンパス（医学部／福井県吉田郡永平寺町松岡下合月）",
+        "evidence": "福井大学公式キャンパスマップ: 文京キャンパス（教育学部・工学部・国際地域学部）／松岡キャンパス（医学部）。データは文京のみ。OSM生データ(chubu)に「福井大学（医学部）」36.1093306,136.2934207 が存在。",
+        "officialUrl": "https://www.u-fukui.ac.jp/cont_about/data/campus/",
+        "verification": "verified-official (web_search) + OSM raw",
+        "proposedCoordinates": {
+          "lat": 36.1093306,
+          "lng": 136.2934207,
+          "source": "data/osm-regions/chubu.json の「福井大学（医学部）」"
+        }
+      },
+      {
+        "university": {
+          "id": "osm-node-8166239129",
+          "name": "信州大学",
+          "prefecture": "長野県"
+        },
+        "recordedCampuses": [
+          "メインキャンパス (35.5369402,137.8641247)",
+          "松本キャンパス (36.2510026,137.9791342)"
+        ],
+        "missingSuspect": "上田キャンパス(繊維学部)／長野キャンパス(教育学部・工学部)／伊那キャンパス(農学部)",
+        "evidence": "信州大学公式アクセスは松本・上田・長野・伊那の各キャンパスを案内。OSM生データ(chubu): 信州大学 繊維学部 36.3916937,138.2629941 / 信州大学教育学部 36.6573838,138.1812026 / 信州大学（工学部）36.6302645,138.1891036 / 信州大学 農学部 35.8649184,137.9361032。また c1「メインキャンパス」(35.5369402,137.8641247)は公式4キャンパスのいずれとも一致しない飯田市付近の座標で、キャンパス座標として不自然。",
+        "officialUrl": "https://www.shinshu-u.ac.jp/access/",
+        "verification": "verified-official (web_search) + OSM raw",
+        "proposedCoordinates": [
+          {
+            "campusName": "上田キャンパス",
+            "lat": 36.3916937,
+            "lng": 138.2629941,
+            "source": "OSM raw 信州大学 繊維学部"
+          },
+          {
+            "campusName": "長野キャンパス(教育学部)",
+            "lat": 36.6573838,
+            "lng": 138.1812026,
+            "source": "OSM raw 信州大学教育学部"
+          },
+          {
+            "campusName": "長野キャンパス(工学部)",
+            "lat": 36.6302645,
+            "lng": 138.1891036,
+            "source": "OSM raw 信州大学（工学部）"
+          },
+          {
+            "campusName": "伊那キャンパス",
+            "lat": 35.8649184,
+            "lng": 137.9361032,
+            "source": "OSM raw 信州大学 農学部"
+          }
+        ],
+        "coordinateSuspect": "osm-node-8166239129-c1 (メインキャンパス) 35.5369402,137.8641247 は松本・上田・長野・伊那のいずれでもなく飯田市付近。要確認。"
+      },
+      {
+        "university": {
+          "id": "osm-way-194580887",
+          "name": "東海学園大学",
+          "prefecture": "愛知県"
+        },
+        "recordedCampuses": [
+          "名古屋キャンパス (35.1172796,136.9973548)"
+        ],
+        "missingSuspect": "三好キャンパス（愛知県みよし市福谷町・本部）",
+        "evidence": "東海学園大学公式アクセスに 三好キャンパス / 名古屋キャンパス の両方を掲載。OSM生データ(chubu)に「東海学園大学（経営学部）」35.12649,137.102333（みよし市）が存在。",
+        "officialUrl": "https://www.tokaigakuen-u.ac.jp/about_us/access/",
+        "verification": "verified-official (web_search) + OSM raw",
+        "proposedCoordinates": {
+          "lat": 35.12649,
+          "lng": 137.102333,
+          "source": "OSM raw 東海学園大学（経営学部）"
+        }
+      },
+      {
+        "university": {
+          "id": "osm-way-353250497-2",
+          "name": "福井工業大学",
+          "prefecture": "福井県"
+        },
+        "recordedCampuses": [
+          "メインキャンパス (36.2643744,136.2365302)"
+        ],
+        "missingSuspect": "福井キャンパス（福井市文京）",
+        "evidence": "記録されている単一キャンパス(36.2643744,136.2365302)は福井市ではなくあわら市側の座標（OSM raw「福井工業大学（工学部）」36.2643744,136.2365302 と一致）。OSM raw には別地点「福井工業大学（工学部）」36.069493,136.195433（福井市文京）も存在し、こちらが主キャンパスと推定。name_en も \"Fukui University of Technology Avara Campus\"（Awaraの誤記＋キャンパス名混入）。",
+        "officialUrl": null,
+        "verification": "suspect (OSM raw + name_en); 公式未確認",
+        "proposedCoordinates": {
+          "lat": 36.069493,
+          "lng": 136.195433,
+          "source": "OSM raw 福井工業大学（工学部）福井市側",
+          "confidence": "suspect"
+        }
+      },
+      {
+        "university": {
+          "id": "osm-way-166330407",
+          "name": "山梨大学",
+          "prefecture": "山梨県"
+        },
+        "recordedCampuses": [
+          "メインキャンパス (35.6780631,138.5743974)"
+        ],
+        "missingSuspect": "医学部キャンパス（中央市下河東）",
+        "evidence": "OSM生データ(chubu)に「山梨大学（医学部）」35.6089771,138.537739 が甲府キャンパス(35.6780631,138.5743974)と約8km離れて存在。データは甲府側1件のみ。",
+        "officialUrl": null,
+        "verification": "suspect (OSM raw); 公式未確認",
+        "proposedCoordinates": {
+          "lat": 35.6089771,
+          "lng": 138.537739,
+          "source": "OSM raw 山梨大学（医学部）",
+          "confidence": "suspect"
+        }
+      },
+      {
+        "university": {
+          "id": "osm-way-44315363",
+          "name": "名古屋市立大学",
+          "prefecture": "愛知県"
+        },
+        "recordedCampuses": [
+          "山の畑キャンパス",
+          "桜山(川澄)キャンパス",
+          "田辺通キャンパス"
+        ],
+        "missingSuspect": "芸術工学部キャンパス（北千種／名古屋市千種区北千種）",
+        "evidence": "OSM生データ(chubu)に「名古屋市立大学（芸術工学部）」35.181363,136.9477605 が他3キャンパスと別地点で存在。",
+        "officialUrl": null,
+        "verification": "suspect (OSM raw); 公式未確認",
+        "proposedCoordinates": {
+          "lat": 35.181363,
+          "lng": 136.9477605,
+          "source": "OSM raw 名古屋市立大学（芸術工学部）",
+          "confidence": "suspect"
+        }
+      },
+      {
+        "university": {
+          "id": "osm-way-144866408",
+          "name": "名古屋大学",
+          "prefecture": "愛知県"
+        },
+        "recordedCampuses": [
+          "メインキャンパス(東山 35.1533217,136.9675059)",
+          "鶴舞キャンパス (35.158164,136.9211843)",
+          "メインキャンパス(宇宙地球環境研究所 34.838664,137.3674957)"
+        ],
+        "missingSuspect": "大幸キャンパス（医学部保健学科／名古屋市東区大幸南）",
+        "evidence": "OSM生データ(chubu)に「名古屋大学（医学部保健学科）」35.189252,136.950361 が存在。公式キャンパスマップに大幸の記載があるが、web_search のスニペットでは東山・鶴舞のみ確認。",
+        "officialUrl": "https://www.nagoya-u.ac.jp/contact/map.html",
+        "verification": "suspect (OSM raw + 公式キャンパスマップURL)",
+        "proposedCoordinates": {
+          "lat": 35.189252,
+          "lng": 136.950361,
+          "source": "OSM raw 名古屋大学（医学部保健学科）",
+          "confidence": "suspect"
+        }
+      },
+      {
+        "university": {
+          "id": "osm-way-182797557",
+          "name": "富山大学",
+          "prefecture": "富山県"
+        },
+        "recordedCampuses": [
+          "五福キャンパス ×2",
+          "高岡キャンパス",
+          "メインキャンパス(旧富山医科薬科大学 薬学部 36.681246,137.143683)"
+        ],
+        "missingSuspect": "杉谷キャンパス（医学部・薬学部／富山市杉谷）の名称欠落（座標は「メインキャンパス」として存在）",
+        "evidence": "OSM生データ(chubu)に「富山大学（医学部）」36.681246,137.143683 /「富山大学（薬学部）」36.680135,137.142935。公式アクセスは五福・杉谷・高岡の3キャンパス構成。",
+        "officialUrl": "https://www.u-toyama.ac.jp/access/campus-access/gofuku/",
+        "verification": "suspect (公式は五福ページのみ確認、杉谷は OSM raw と未確認公式情報)",
+        "proposedCoordinates": {
+          "lat": 36.681246,
+          "lng": 137.143683,
+          "source": "OSM raw 富山大学（医学部）",
+          "confidence": "suspect"
+        }
+      },
+      {
+        "university": {
+          "id": "osm-way-165713570",
+          "name": "山梨県立大学",
+          "prefecture": "山梨県"
+        },
+        "recordedCampuses": [
+          "メインキャンパス (35.6715838,138.5460599)"
+        ],
+        "missingSuspect": "池田キャンパス（国際政策学部・人間福祉学部）または飯田キャンパス（看護学部）の欠落",
+        "evidence": "OSM生データ(chubu)に 山梨県立大学(35.6715838,138.5460599) と 山梨県立大学（人間福祉学部）35.663628,138.55597 /（国際政策学部）35.663713,138.55619 の2地点。データは1件のみ。",
+        "officialUrl": null,
+        "verification": "suspect (OSM raw); 公式未確認",
+        "proposedCoordinates": {
+          "lat": 35.664,
+          "lng": 138.556,
+          "source": "OSM raw 山梨県立大学（国際政策学部/人間福祉学部）",
+          "confidence": "suspect"
+        }
+      },
+      {
+        "university": {
+          "id": "osm-way-656139770-2",
+          "name": "清泉大学",
+          "prefecture": "長野県"
+        },
+        "recordedCampuses": [
+          "メインキャンパス (36.6433144,138.1907082) = 看護学部"
+        ],
+        "missingSuspect": "清泉大学短期大学部／大学本体キャンパス（長野市三輪）の欠落",
+        "evidence": "OSM生データ(chubu)に「清泉大学・清泉大学短期大学部」36.6864325,138.2364666（wikidata Q7446924）が存在。記録済み座標は「看護学部」のもの(36.6433144,138.1907082)で約5km離れる。",
+        "officialUrl": null,
+        "verification": "suspect (OSM raw)",
+        "proposedCoordinates": {
+          "lat": 36.6864325,
+          "lng": 138.2364666,
+          "source": "OSM raw 清泉大学・清泉大学短期大学部",
+          "confidence": "suspect"
+        }
+      },
+      {
+        "university": {
+          "id": "osm-way-312449036",
+          "name": "椙山女学園大学",
+          "prefecture": "愛知県"
+        },
+        "recordedCampuses": [
+          "メインキャンパス (35.1599207,136.9879471) = 星が丘"
+        ],
+        "missingSuspect": "日進キャンパス（人間関係学部等）",
+        "evidence": "OSM生データ(chubu)に「椙山女学園大学（人間関係学部）」35.153321,137.034729 が星が丘(35.1599207,136.9879471)と約4.5km離れて存在。",
+        "officialUrl": null,
+        "verification": "suspect (OSM raw); 公式未確認",
+        "proposedCoordinates": {
+          "lat": 35.153321,
+          "lng": 137.034729,
+          "source": "OSM raw 椙山女学園大学（人間関係学部）",
+          "confidence": "suspect"
+        }
+      },
+      {
+        "university": {
+          "id": "osm-node-1423989283-2",
+          "name": "桜花学園大学",
+          "prefecture": "愛知県"
+        },
+        "recordedCampuses": [
+          "メインキャンパス (35.097774,137.113337)"
+        ],
+        "missingSuspect": "第2キャンパス（保育学部側）",
+        "evidence": "OSM生データ(chubu)に「桜花学園大学（人文学部）」35.097774,137.113337 と「桜花学園大学（保育学部）」35.05958,136.975264 が約15km離れて存在。データは1件のみ。",
+        "officialUrl": null,
+        "verification": "suspect (OSM raw); 公式未確認",
+        "proposedCoordinates": {
+          "lat": 35.05958,
+          "lng": 136.975264,
+          "source": "OSM raw 桜花学園大学（保育学部）",
+          "confidence": "suspect"
+        }
+      },
+      {
+        "university": {
+          "id": "osm-way-1417687409",
+          "name": "健康科学大学",
+          "prefecture": "山梨県"
+        },
+        "recordedCampuses": [
+          "桂川キャンパス (35.5732209,138.9179262)"
+        ],
+        "missingSuspect": "健康科学部キャンパス（別地点）",
+        "evidence": "OSM生データ(chubu)に「健康科学大学（健康科学部）」35.464093,138.743305 が桂川キャンパスと約20km離れて存在。",
+        "officialUrl": null,
+        "verification": "suspect (OSM raw); 公式未確認",
+        "proposedCoordinates": {
+          "lat": 35.464093,
+          "lng": 138.743305,
+          "source": "OSM raw 健康科学大学（健康科学部）",
+          "confidence": "suspect"
+        }
+      },
+      {
+        "university": {
+          "id": "osm-way-295949646",
+          "name": "金沢工業大学",
+          "prefecture": "石川県"
+        },
+        "recordedCampuses": [
+          "メインキャンパス(扇が丘 36.5309077,136.6275948)",
+          "白山麓キャンパス (36.2886453,136.6511116)",
+          "やつかほキャンパス ×2"
+        ],
+        "missingSuspect": "（欠落ではなく重複）やつかほキャンパスが2件、約370m離れて重複",
+        "evidence": "osm way/517274441 (36.4840299,136.5724024) と way/517274444 (36.4870126,136.5716286)。",
+        "officialUrl": null,
+        "verification": "suspect (data internal)",
+        "proposedCoordinates": null
+      }
+    ],
+    "prefectureRegionIssues": [
+      {
+        "type": "regionMappingCheckSummary",
+        "expectedMapping": {
+          "新潟県": "中部",
+          "富山県": "中部",
+          "石川県": "中部",
+          "福井県": "中部",
+          "山梨県": "中部",
+          "長野県": "中部",
+          "岐阜県": "中部",
+          "静岡県": "中部",
+          "愛知県": "中部"
+        },
+        "checkedUniversities": 172,
+        "regionMismatches": 0,
+        "prefectureOutsideChubu": 0,
+        "universitiesWhosePrefectureNotInAnyCampus": 0,
+        "campusesWithRegionMismatch": 0,
+        "campusesOutsideOwnPrefectureBBox": 0,
+        "note": "region=中部 の172大学すべてで region/regions=\"中部\"、prefecture/prefectures が上記9県内、全キャンパスの prefecture が大学の prefecture と一致、campus.region も「中部」。prefecture≠campusPrefecture のケースは0。baseline の regionMismatch=0 / prefectureNotInCampuses=0 と整合。"
+      },
+      {
+        "type": "crossRegionUniversityCarryingChubuCampuses",
+        "university": {
+          "id": "osm-way-136169375",
+          "name": "昭和医科大学",
+          "headPrefecture": "東京都",
+          "region": "関東"
+        },
+        "chubuCampuses": [
+          {
+            "name": "富士吉田キャンパス",
+            "name_ja": "昭和医科大学 富士吉田キャンパス",
+            "prefecture": "山梨県",
+            "lat": 35.473908,
+            "lng": 138.775643
+          }
+        ],
+        "assessment": "本社/本部所在地の region（関東）で計上されるため「中部」region スライスには含まれないが、中部9県にキャンパスを持つ。地域別集計・県別集計で二重計上/取りこぼしが起きないか要確認（データ仕様上は妥当）。"
+      },
+      {
+        "type": "crossRegionUniversityCarryingChubuCampuses",
+        "university": {
+          "id": "osm-node-1420795952",
+          "name": "総合研究大学院大学",
+          "headPrefecture": "東京都",
+          "region": "関東"
+        },
+        "chubuCampuses": [
+          {
+            "name": "メインキャンパス",
+            "name_ja": "総合研究大学院大学",
+            "prefecture": "岐阜県",
+            "lat": 35.325975,
+            "lng": 137.168975
+          },
+          {
+            "name": "メインキャンパス",
+            "name_ja": "総合研究大学院大学",
+            "prefecture": "愛知県",
+            "lat": 34.9484996,
+            "lng": 137.1661804
+          },
+          {
+            "name": "メインキャンパス",
+            "name_ja": "総合研究大学院大学",
+            "prefecture": "静岡県",
+            "lat": 35.117785,
+            "lng": 138.93841
+          }
+        ],
+        "assessment": "本社/本部所在地の region（関東）で計上されるため「中部」region スライスには含まれないが、中部9県にキャンパスを持つ。地域別集計・県別集計で二重計上/取りこぼしが起きないか要確認（データ仕様上は妥当）。"
+      },
+      {
+        "type": "crossRegionUniversityCarryingChubuCampuses",
+        "university": {
+          "id": "osm-way-710288343",
+          "name": "帝京科学大学",
+          "headPrefecture": "東京都",
+          "region": "関東"
+        },
+        "chubuCampuses": [
+          {
+            "name": "東京西キャンパス",
+            "name_ja": "帝京科学大学東京西キャンパス",
+            "prefecture": "山梨県",
+            "lat": 35.6247193,
+            "lng": 139.096849
+          }
+        ],
+        "assessment": "本社/本部所在地の region（関東）で計上されるため「中部」region スライスには含まれないが、中部9県にキャンパスを持つ。地域別集計・県別集計で二重計上/取りこぼしが起きないか要確認（データ仕様上は妥当）。"
+      },
+      {
+        "type": "crossRegionUniversityCarryingChubuCampuses",
+        "university": {
+          "id": "osm-relation-14134747",
+          "name": "東京女子医科大学",
+          "headPrefecture": "東京都",
+          "region": "関東"
+        },
+        "chubuCampuses": [
+          {
+            "name": "大東キャンパス",
+            "name_ja": "東京女子医科大学 大東キャンパス",
+            "prefecture": "静岡県",
+            "lat": 34.7085575,
+            "lng": 138.0479224
+          }
+        ],
+        "assessment": "本社/本部所在地の region（関東）で計上されるため「中部」region スライスには含まれないが、中部9県にキャンパスを持つ。地域別集計・県別集計で二重計上/取りこぼしが起きないか要確認（データ仕様上は妥当）。"
+      },
+      {
+        "type": "crossRegionUniversityCarryingChubuCampuses",
+        "university": {
+          "id": "osm-way-179573972-2",
+          "name": "日本歯科大学",
+          "headPrefecture": "東京都",
+          "region": "関東"
+        },
+        "chubuCampuses": [
+          {
+            "name": "メインキャンパス",
+            "name_ja": "私立日本歯科大学新潟生命歯学部 日本歯科大学新潟短期大学",
+            "prefecture": "新潟県",
+            "lat": 37.9118218,
+            "lng": 139.0109407
+          }
+        ],
+        "assessment": "本社/本部所在地の region（関東）で計上されるため「中部」region スライスには含まれないが、中部9県にキャンパスを持つ。地域別集計・県別集計で二重計上/取りこぼしが起きないか要確認（データ仕様上は妥当）。"
+      },
+      {
+        "type": "crossRegionUniversityCarryingChubuCampuses",
+        "university": {
+          "id": "osm-node-5654851233",
+          "name": "放送大学",
+          "headPrefecture": "千葉県",
+          "region": "関東"
+        },
+        "chubuCampuses": [
+          {
+            "name": "メインキャンパス",
+            "name_ja": "放送大学",
+            "prefecture": "静岡県",
+            "lat": 35.1285546,
+            "lng": 138.91167
+          }
+        ],
+        "assessment": "本社/本部所在地の region（関東）で計上されるため「中部」region スライスには含まれないが、中部9県にキャンパスを持つ。地域別集計・県別集計で二重計上/取りこぼしが起きないか要確認（データ仕様上は妥当）。"
+      },
+      {
+        "type": "crossRegionMissingCampus",
+        "university": {
+          "name": "順天堂大学",
+          "headPrefecture": "東京都",
+          "region": "関東"
+        },
+        "missingCampus": "保健看護学部キャンパス（静岡県三島市）",
+        "evidence": "OSM生データ(chubu)に「順天堂大学 保健看護学部」35.1256738,138.9187605（静岡県）。data/universities.json の順天堂大学には静岡県キャンパスが無い。",
+        "officialUrl": null,
+        "verification": "suspect (OSM raw)",
+        "proposedCoordinates": {
+          "lat": 35.1256738,
+          "lng": 138.9187605,
+          "source": "OSM raw chubu 順天堂大学 保健看護学部",
+          "confidence": "suspect"
+        }
+      }
+    ],
+    "duplicateOrCoordIssues": [
+      {
+        "type": "crossUniversityNearDuplicateCampus",
+        "distanceMeters": 36.7,
+        "universityA": {
+          "id": "osm-relation-18053889",
+          "name": "愛知みずほ大学",
+          "campusId": "osm-relation-18053889-c1",
+          "campusName": "メインキャンパス",
+          "lat": 35.1275008,
+          "lng": 136.9215251
+        },
+        "universityB": {
+          "id": "osm-node-1423985867",
+          "name": "愛知みずほ大学短期大学部",
+          "campusId": "osm-node-1423985867-c1",
+          "campusName": "メインキャンパス",
+          "lat": 35.127679,
+          "lng": 136.921185
+        },
+        "assessment": "同一学校法人の併設短大等、同一敷地に別法人格・別OSMオブジェクトが存在するケース。座標自体は妥当だがマーカー重なり・baseline の nearDuplicate 検査（同一大学内のみ）では検出されない点に注意。",
+        "severity": "near-duplicate"
+      },
+      {
+        "type": "crossUniversityNearDuplicateCampus",
+        "distanceMeters": 83.3,
+        "universityA": {
+          "id": "osm-way-302009841",
+          "name": "愛知学院大学",
+          "campusId": "osm-way-302009841-c4",
+          "campusName": "楠元キャンパス",
+          "lat": 35.1678225,
+          "lng": 136.9614097
+        },
+        "universityB": {
+          "id": "osm-node-12364143930",
+          "name": "愛知学院大学短期大学部",
+          "campusId": "osm-node-12364143930-c1",
+          "campusName": "メインキャンパス",
+          "lat": 35.1671419,
+          "lng": 136.9617932
+        },
+        "assessment": "同一学校法人の併設短大等、同一敷地に別法人格・別OSMオブジェクトが存在するケース。座標自体は妥当だがマーカー重なり・baseline の nearDuplicate 検査（同一大学内のみ）では検出されない点に注意。",
+        "severity": "near-duplicate"
+      },
+      {
+        "type": "crossUniversityNearDuplicateCampus",
+        "distanceMeters": 20.9,
+        "universityA": {
+          "id": "osm-node-1423985929-2",
+          "name": "愛知学泉大学",
+          "campusId": "osm-node-1423985929-2-c1",
+          "campusName": "メインキャンパス",
+          "lat": 34.9729227,
+          "lng": 137.1433614
+        },
+        "universityB": {
+          "id": "osm-node-1423985931",
+          "name": "愛知学泉短期大学",
+          "campusId": "osm-node-1423985931-c1",
+          "campusName": "メインキャンパス",
+          "lat": 34.9729315,
+          "lng": 137.1435907
+        },
+        "assessment": "同一学校法人の併設短大等、同一敷地に別法人格・別OSMオブジェクトが存在するケース。座標自体は妥当だがマーカー重なり・baseline の nearDuplicate 検査（同一大学内のみ）では検出されない点に注意。",
+        "severity": "near-duplicate"
+      },
+      {
+        "type": "crossUniversityNearDuplicateCampus",
+        "distanceMeters": 54.5,
+        "universityA": {
+          "id": "osm-node-1423985980-3",
+          "name": "愛知産業大学",
+          "campusId": "osm-node-1423985980-3-c1",
+          "campusName": "メインキャンパス",
+          "lat": 34.92050766666667,
+          "lng": 137.22243566666666
+        },
+        "universityB": {
+          "id": "osm-node-1423985980-2",
+          "name": "愛知産業大学短期大学",
+          "campusId": "osm-node-1423985980-2-c1",
+          "campusName": "メインキャンパス",
+          "lat": 34.920989,
+          "lng": 137.222547
+        },
+        "assessment": "同一学校法人の併設短大等、同一敷地に別法人格・別OSMオブジェクトが存在するケース。座標自体は妥当だがマーカー重なり・baseline の nearDuplicate 検査（同一大学内のみ）では検出されない点に注意。",
+        "severity": "near-duplicate"
+      },
+      {
+        "type": "crossUniversityNearDuplicateCampus",
+        "distanceMeters": 21.7,
+        "universityA": {
+          "id": "osm-way-464677229",
+          "name": "岡崎大学",
+          "campusId": "osm-way-464677229-c1",
+          "campusName": "メインキャンパス",
+          "lat": 34.9549141,
+          "lng": 137.1853454
+        },
+        "universityB": {
+          "id": "osm-node-1423979707",
+          "name": "岡崎短期大学",
+          "campusId": "osm-node-1423979707-c1",
+          "campusName": "メインキャンパス",
+          "lat": 34.9547427,
+          "lng": 137.1852321
+        },
+        "assessment": "同一学校法人の併設短大等、同一敷地に別法人格・別OSMオブジェクトが存在するケース。座標自体は妥当だがマーカー重なり・baseline の nearDuplicate 検査（同一大学内のみ）では検出されない点に注意。",
+        "severity": "near-duplicate"
+      },
+      {
+        "type": "crossUniversityNearDuplicateCampus",
+        "distanceMeters": 94.2,
+        "universityA": {
+          "id": "osm-node-1420935119-3",
+          "name": "金城大学",
+          "campusId": "osm-node-1420935119-3-c1",
+          "campusName": "メインキャンパス",
+          "lat": 36.50894485,
+          "lng": 136.52951445000002
+        },
+        "universityB": {
+          "id": "osm-node-1420935119-2",
+          "name": "金城大学短期大学部",
+          "campusId": "osm-node-1420935119-2-c1",
+          "campusName": "メインキャンパス",
+          "lat": 36.508587,
+          "lng": 136.53047
+        },
+        "assessment": "同一学校法人の併設短大等、同一敷地に別法人格・別OSMオブジェクトが存在するケース。座標自体は妥当だがマーカー重なり・baseline の nearDuplicate 検査（同一大学内のみ）では検出されない点に注意。",
+        "severity": "near-duplicate"
+      },
+      {
+        "type": "crossUniversityNearDuplicateCampus",
+        "distanceMeters": 7.1,
+        "universityA": {
+          "id": "osm-node-1420935388-2",
+          "name": "金沢学院大学",
+          "campusId": "osm-node-1420935388-2-c1",
+          "campusName": "メインキャンパス",
+          "lat": 36.517688,
+          "lng": 136.69486300000003
+        },
+        "universityB": {
+          "id": "osm-node-1420935391",
+          "name": "金沢学院短期大学",
+          "campusId": "osm-node-1420935391-c1",
+          "campusName": "メインキャンパス",
+          "lat": 36.517625,
+          "lng": 136.694853
+        },
+        "assessment": "同一学校法人の併設短大等、同一敷地に別法人格・別OSMオブジェクトが存在するケース。座標自体は妥当だがマーカー重なり・baseline の nearDuplicate 検査（同一大学内のみ）では検出されない点に注意。",
+        "severity": "near-duplicate"
+      },
+      {
+        "type": "crossUniversityNearDuplicateCampus",
+        "distanceMeters": 27.7,
+        "universityA": {
+          "id": "osm-node-1421002584-3",
+          "name": "静岡英和学院大学",
+          "campusId": "osm-node-1421002584-3-c1",
+          "campusName": "メインキャンパス",
+          "lat": 34.9832385,
+          "lng": 138.436906
+        },
+        "universityB": {
+          "id": "osm-node-1421002584-2",
+          "name": "静岡英和学院大学短期大学部",
+          "campusId": "osm-node-1421002584-2-c1",
+          "campusName": "メインキャンパス",
+          "lat": 34.983017,
+          "lng": 138.436768
+        },
+        "assessment": "同一学校法人の併設短大等、同一敷地に別法人格・別OSMオブジェクトが存在するケース。座標自体は妥当だがマーカー重なり・baseline の nearDuplicate 検査（同一大学内のみ）では検出されない点に注意。",
+        "severity": "near-duplicate"
+      },
+      {
+        "type": "crossUniversityNearDuplicateCampus",
+        "distanceMeters": 28.2,
+        "universityA": {
+          "id": "osm-node-1420976672-3",
+          "name": "中部学院大学",
+          "campusId": "osm-node-1420976672-3-c1",
+          "campusName": "メインキャンパス",
+          "lat": 35.4583739,
+          "lng": 136.8982885
+        },
+        "universityB": {
+          "id": "osm-node-1420976672-2",
+          "name": "中部学院大学短期大学部",
+          "campusId": "osm-node-1420976672-2-c1",
+          "campusName": "メインキャンパス",
+          "lat": 35.458138,
+          "lng": 136.898175
+        },
+        "assessment": "同一学校法人の併設短大等、同一敷地に別法人格・別OSMオブジェクトが存在するケース。座標自体は妥当だがマーカー重なり・baseline の nearDuplicate 検査（同一大学内のみ）では検出されない点に注意。",
+        "severity": "near-duplicate"
+      },
+      {
+        "type": "crossUniversityNearDuplicateCampus",
+        "distanceMeters": 166.6,
+        "universityA": {
+          "id": "osm-node-1420989547",
+          "name": "東海学院大学",
+          "campusId": "osm-node-1420989547-c1",
+          "campusName": "メインキャンパス",
+          "lat": 35.4239437,
+          "lng": 136.8184581
+        },
+        "universityB": {
+          "id": "osm-node-1420989550",
+          "name": "東海学院大学短期大学部",
+          "campusId": "osm-node-1420989550-c1",
+          "campusName": "メインキャンパス",
+          "lat": 35.424085,
+          "lng": 136.816628
+        },
+        "assessment": "同一学校法人の併設短大等、同一敷地に別法人格・別OSMオブジェクトが存在するケース。座標自体は妥当だがマーカー重なり・baseline の nearDuplicate 検査（同一大学内のみ）では検出されない点に注意。",
+        "severity": "near-duplicate"
+      },
+      {
+        "type": "crossUniversityNearDuplicateCampus",
+        "distanceMeters": 0,
+        "universityA": {
+          "id": "osm-node-1420992405-3",
+          "name": "浜松学院大学",
+          "campusId": "osm-node-1420992405-3-c1",
+          "campusName": "メインキャンパス",
+          "lat": 34.7280405,
+          "lng": 137.7270572
+        },
+        "universityB": {
+          "id": "osm-node-1420992405-2",
+          "name": "浜松学院大学短期大学部",
+          "campusId": "osm-node-1420992405-2-c1",
+          "campusName": "メインキャンパス",
+          "lat": 34.7280405,
+          "lng": 137.7270572
+        },
+        "assessment": "同一学校法人の併設短大等、同一敷地に別法人格・別OSMオブジェクトが存在するケース。座標自体は妥当だがマーカー重なり・baseline の nearDuplicate 検査（同一大学内のみ）では検出されない点に注意。",
+        "severity": "identical-coordinates"
+      },
+      {
+        "type": "crossUniversityNearDuplicateCampus",
+        "distanceMeters": 38.8,
+        "universityA": {
+          "id": "osm-way-250738252",
+          "name": "豊橋創造大学",
+          "campusId": "osm-way-250738252-c1",
+          "campusName": "メインキャンパス",
+          "lat": 34.77663,
+          "lng": 137.4095411
+        },
+        "universityB": {
+          "id": "osm-node-1424000245",
+          "name": "豊橋創造大学短期大学部",
+          "campusId": "osm-node-1424000245-c1",
+          "campusName": "メインキャンパス",
+          "lat": 34.77654,
+          "lng": 137.409952
+        },
+        "assessment": "同一学校法人の併設短大等、同一敷地に別法人格・別OSMオブジェクトが存在するケース。座標自体は妥当だがマーカー重なり・baseline の nearDuplicate 検査（同一大学内のみ）では検出されない点に注意。",
+        "severity": "near-duplicate"
+      },
+      {
+        "type": "crossUniversityNearDuplicateCampus",
+        "distanceMeters": 75.3,
+        "universityA": {
+          "id": "osm-node-5549634811",
+          "name": "名古屋外国語大学",
+          "campusId": "osm-node-5549634811-c1",
+          "campusName": "メインキャンパス",
+          "lat": 35.1578791,
+          "lng": 137.0422614
+        },
+        "universityB": {
+          "id": "osm-way-340632281",
+          "name": "名古屋学芸大学",
+          "campusId": "osm-way-340632281-c1",
+          "campusName": "メインキャンパス",
+          "lat": 35.1574005,
+          "lng": 137.0416755
+        },
+        "assessment": "同一学校法人の併設短大等、同一敷地に別法人格・別OSMオブジェクトが存在するケース。座標自体は妥当だがマーカー重なり・baseline の nearDuplicate 検査（同一大学内のみ）では検出されない点に注意。",
+        "severity": "near-duplicate"
+      },
+      {
+        "type": "withinUniversityNearDuplicateCampus",
+        "distanceMeters": 136.8,
+        "university": {
+          "id": "osm-node-1416000470",
+          "name": "高山自動車短期大学",
+          "prefecture": "岐阜県"
+        },
+        "campusA": {
+          "campusId": "osm-node-1416000470-c1",
+          "name": "メインキャンパス",
+          "name_ja": "高山自動車短期大学",
+          "lat": 36.1461862,
+          "lng": 137.2340993,
+          "osm": "node/1416000470"
+        },
+        "campusB": {
+          "campusId": "osm-node-1416000470-c2",
+          "name": "メインキャンパス",
+          "name_ja": "高山自動車短期大学",
+          "lat": 36.14737,
+          "lng": 137.234513,
+          "osm": "node/1421002945"
+        },
+        "assessment": "同一大学内の重複キャンパス（baseline は <100m のみ検査し 0件と報告。100〜200m の重複は未検出）。",
+        "severity": "near-duplicate-not-detected-by-baseline"
+      },
+      {
+        "type": "withinUniversityNearDuplicateCampus",
+        "distanceMeters": 181.7,
+        "university": {
+          "id": "osm-node-711629865",
+          "name": "新潟大学",
+          "prefecture": "新潟県"
+        },
+        "campusA": {
+          "campusId": "osm-node-711629865-c2",
+          "name": "旭町キャンパス",
+          "name_ja": "新潟大学 旭町キャンパス",
+          "lat": 37.920274,
+          "lng": 139.0347546,
+          "osm": "relation/14639600"
+        },
+        "campusB": {
+          "campusId": "osm-node-711629865-c4",
+          "name": "メインキャンパス",
+          "name_ja": "国立新潟大学医学部",
+          "lat": 37.9202231,
+          "lng": 139.0368247,
+          "osm": "way/347054606"
+        },
+        "assessment": "同一大学内の重複キャンパス（baseline は <100m のみ検査し 0件と報告。100〜200m の重複は未検出）。",
+        "severity": "near-duplicate-not-detected-by-baseline"
+      },
+      {
+        "type": "withinUniversityNearDuplicateCampus",
+        "distanceMeters": 158.2,
+        "university": {
+          "id": "osm-way-168706961",
+          "name": "静岡大学",
+          "prefecture": "静岡県"
+        },
+        "campusA": {
+          "campusId": "osm-way-168706961-c2",
+          "name": "メインキャンパス",
+          "name_ja": "静岡大学",
+          "lat": 34.9647349,
+          "lng": 138.429058,
+          "osm": "node/2582067340"
+        },
+        "campusB": {
+          "campusId": "osm-way-168706961-c4",
+          "name": "大谷キャンパス",
+          "name_ja": "静岡大学　大谷キャンパス",
+          "lat": 34.9656711,
+          "lng": 138.4303657,
+          "osm": "node/1926839846"
+        },
+        "assessment": "同一大学内の重複キャンパス（baseline は <100m のみ検査し 0件と報告。100〜200m の重複は未検出）。",
+        "severity": "near-duplicate-not-detected-by-baseline"
+      },
+      {
+        "type": "withinUniversityNearDuplicateCampus",
+        "distanceMeters": 173.5,
+        "university": {
+          "id": "osm-way-1119601691",
+          "name": "富山県立大学",
+          "prefecture": "富山県"
+        },
+        "campusA": {
+          "campusId": "osm-way-1119601691-c1",
+          "name": "メインキャンパス",
+          "name_ja": "富山県立大学",
+          "lat": 36.7062769,
+          "lng": 137.1000176,
+          "osm": "way/1119601691"
+        },
+        "campusB": {
+          "campusId": "osm-way-1119601691-c2",
+          "name": "メインキャンパス",
+          "name_ja": "富山県立大学",
+          "lat": 36.7078368,
+          "lng": 137.100003,
+          "osm": "way/1119601692"
+        },
+        "assessment": "同一大学内の重複キャンパス（baseline は <100m のみ検査し 0件と報告。100〜200m の重複は未検出）。",
+        "severity": "near-duplicate-not-detected-by-baseline"
+      },
+      {
+        "type": "withinUniversityNearDuplicateCampus",
+        "distanceMeters": 168.6,
+        "university": {
+          "id": "osm-way-1119601691",
+          "name": "富山県立大学",
+          "prefecture": "富山県"
+        },
+        "campusA": {
+          "campusId": "osm-way-1119601691-c3",
+          "name": "メインキャンパス",
+          "name_ja": "富山県立大学",
+          "lat": 36.7093766,
+          "lng": 137.1012703,
+          "osm": "way/1119601693"
+        },
+        "campusB": {
+          "campusId": "osm-way-1119601691-c4",
+          "name": "メインキャンパス",
+          "name_ja": "富山県立大学",
+          "lat": 36.7081189,
+          "lng": 137.1023267,
+          "osm": "way/1119601699"
+        },
+        "assessment": "同一大学内の重複キャンパス（baseline は <100m のみ検査し 0件と報告。100〜200m の重複は未検出）。",
+        "severity": "near-duplicate-not-detected-by-baseline"
+      },
+      {
+        "type": "genericOrMislabeledCampus",
+        "university": {
+          "id": "osm-way-144866408",
+          "name": "名古屋大学",
+          "prefecture": "愛知県"
+        },
+        "issue": "国立名古屋大学 宇宙地球環境研究所（豊川市）が「メインキャンパス」として登録。キャンパスではなく研究施設。大学公式キャンパスマップは東山・鶴舞を案内（大幸キャンパスはデータ未収録）。",
+        "officialUrl": "https://www.nagoya-u.ac.jp/contact/map.html",
+        "status": "suspect"
+      },
+      {
+        "type": "genericOrMislabeledCampus",
+        "university": {
+          "id": "osm-way-182797557",
+          "name": "富山大学",
+          "prefecture": "富山県"
+        },
+        "issue": "「メインキャンパス」= 富山医科薬科大学（薬学部）(36.681246,137.143683)。公式の杉谷キャンパス相当だが名称が汎用。五福キャンパスは2件重複。",
+        "officialUrl": "https://www.u-toyama.ac.jp/access/campus-access/gofuku/",
+        "status": "suspect"
+      },
+      {
+        "type": "genericOrMislabeledCampus",
+        "university": {
+          "id": "osm-way-261223346",
+          "name": "常葉大学",
+          "prefecture": "静岡県"
+        },
+        "issue": "「メインキャンパス」= 常葉学園大学（外国語学部）(35.013569,138.426185)。旧校名のキャンパスが汎用名で登録。",
+        "officialUrl": null,
+        "status": "suspect"
+      },
+      {
+        "type": "genericOrMislabeledCampus",
+        "university": {
+          "id": "osm-way-159506018",
+          "name": "岐阜大学",
+          "prefecture": "岐阜県"
+        },
+        "issue": "同一「メインキャンパス」2件が約6.1km離れている(c2は岐阜駅至近)。c2は satellite/other 施設の可能性。",
+        "officialUrl": null,
+        "status": "suspect"
+      },
+      {
+        "type": "genericOrMislabeledCampus",
+        "university": {
+          "id": "osm-relation-18057087",
+          "name": "名城大学",
+          "prefecture": "愛知県"
+        },
+        "issue": "「メインキャンパス」2件が約700m・同一wikidata Q847117。公式は天白キャンパス（農学部も天白キャンパス）。同一キャンパスの重複の疑い。",
+        "officialUrl": "https://www.meijo-u.ac.jp/about/campus/tempaku.html",
+        "status": "suspect"
+      },
+      {
+        "type": "institutionSplitAcrossPrefectures",
+        "universityA": {
+          "id": "osm-node-1421003342",
+          "name": "LEC大学",
+          "prefecture": "静岡県",
+          "region": "中部",
+          "lat": 34.974951,
+          "lng": 138.386077
+        },
+        "universityB": {
+          "id": "osm-node-1420743970-2",
+          "name": "LEC東京リーガルマインド大学",
+          "prefecture": "千葉県",
+          "region": "関東",
+          "lat": 35.611947,
+          "lng": 140.116135
+        },
+        "issue": "同一設置者（LEC）の大学が校名表記違いで別大学として二重登録されている疑い（静岡キャンパス / 千葉キャンパス）。名称の正規化または1大学+複数キャンパスへの統合を検討。",
+        "officialUrl": null,
+        "status": "suspect"
+      },
+      {
+        "type": "falsePositiveNotAUniversity",
+        "university": {
+          "id": "osm-node-4431725713",
+          "name": "製麺大学",
+          "prefecture": "愛知県",
+          "kind": "university",
+          "lat": 35.1313855,
+          "lng": 137.042371
+        },
+        "issue": "「製麺大学」は和食麺処サガミ（株式会社サガミホールディングス）の飲食業態ブランド名。大学・短期大学ではない（OSM amenity=university 誤タグ）。削除候補。",
+        "officialUrl": "https://www.sagami.co.jp/category/seimendaigaku/",
+        "officialUrl2": "https://www.sagami-holdings.co.jp/brand_list/seimendaigaku/",
+        "status": "verified: not a university (official brand page)"
+      },
+      {
+        "type": "coordinateSanityCheck",
+        "checkedCampuses": 222,
+        "nonFiniteOrOutOfJapanBounds": 0,
+        "outsideOwnPrefectureBBox": 0,
+        "identicalCoordinateCampuses": 1,
+        "note": "全222キャンパス: 緯度経度は有限かつ日本範囲内(20〜46/122〜154)、かつ各キャンパスの prefecture の外接矩形内。同一座標の完全一致は 浜松学院大学と浜松学院大学短期大学部(34.7280405,137.7270572) の1組。座標の誤りを確定できる証拠はなし（推測による修正は行わない）。"
+      }
+    ],
+    "unrecordedUniversityCandidates": [
+      {
+        "name": "名古屋造形大学",
+        "prefecture": "愛知県",
+        "city": "名古屋市北区名城2-4-1（名城公園キャンパス）",
+        "kind": "university",
+        "evidence": "data/universities.json（全1005件）に存在せず、OSM生データ(chubu/全region)にも該当なし。公式サイト確認済み。",
+        "officialUrl": "https://www.nzu.ac.jp/",
+        "verification": "verified-official (web_search)"
+      },
+      {
+        "name": "福井医療大学",
+        "prefecture": "福井県",
+        "city": "福井市",
+        "kind": "university",
+        "evidence": "データ・OSM生データとも未収録。公式サイト確認済み（旧 福井医療短期大学）。",
+        "officialUrl": "https://www.fukui-hsu.ac.jp/",
+        "verification": "verified-official (web_search)"
+      },
+      {
+        "name": "長岡崇徳大学",
+        "prefecture": "新潟県",
+        "city": "長岡市",
+        "kind": "university",
+        "evidence": "データ・OSM生データとも未収録。公式サイト（sutoku-u.ac.jp）および学校法人悠久崇徳学園サイトで2019年4月開学を確認。",
+        "officialUrl": "https://sutoku-u.ac.jp/",
+        "officialUrl2": "http://www.yukyusutoku.jp/",
+        "verification": "verified-official (web_search)"
+      },
+      {
+        "name": "名古屋女子大学短期大学部（2025年4月以降 名古屋葵大学短期大学部）",
+        "prefecture": "愛知県",
+        "city": "名古屋市瑞穂区汐路町3-40（汐路学舎）",
+        "kind": "junior_college",
+        "evidence": "データには「名古屋葵大学」（osm-relation-18053888, 35.1316285,136.9379088）のみで短期大学部が無い。公式サイトのページタイトルが「名古屋女子大学短期大学部 - 名古屋葵大学」。なお「名古屋女子大学」は現行名「名古屋葵大学」として収録済み（旧名での重複なし）。",
+        "officialUrl": "https://www.nagoya-aoi.ac.jp/about/campus.php",
+        "verification": "verified-official (web_search)"
+      },
+      {
+        "name": "長岡崇徳短期大学",
+        "prefecture": "新潟県",
+        "city": "長岡市",
+        "kind": "junior_college",
+        "evidence": "データ・OSM生データに無し。長岡崇徳大学を運営する学校法人悠久崇徳学園の系列。",
+        "officialUrl": "http://www.yukyusutoku.jp/",
+        "verification": "suspect (未確認・公式サイト要確認)"
+      },
+      {
+        "name": "開志専門職大学",
+        "prefecture": "新潟県",
+        "city": "新潟市中央区",
+        "kind": "university",
+        "evidence": "データ・OSM生データに無し。2020年開学の専門職大学。",
+        "officialUrl": null,
+        "verification": "suspect (未確認・公式サイト要確認)"
+      },
+      {
+        "name": "飯田女子短期大学",
+        "prefecture": "長野県",
+        "city": "飯田市",
+        "kind": "junior_college",
+        "evidence": "データ・OSM生データに無し。",
+        "officialUrl": null,
+        "verification": "suspect (未確認・公式サイト要確認)"
+      },
+      {
+        "name": "清泉大学短期大学部（旧 清泉女学院短期大学）",
+        "prefecture": "長野県",
+        "city": "長野市三輪",
+        "kind": "junior_college",
+        "evidence": "OSM生データ(chubu)に「清泉大学・清泉大学短期大学部」36.6864325,138.2364666 が存在するが、データには短期大学部が無く、清泉大学も看護学部地点のみ。",
+        "officialUrl": null,
+        "verification": "suspect (OSM raw)"
+      },
+      {
+        "name": "佐久大学信州短期大学部",
+        "prefecture": "長野県",
+        "city": "佐久市",
+        "kind": "junior_college",
+        "evidence": "データには「佐久大学」のみ。OSM生データにも短期大学部の記載なし。",
+        "officialUrl": null,
+        "verification": "suspect (未確認・公式サイト要確認)"
+      },
+      {
+        "name": "愛知工科大学自動車短期大学",
+        "prefecture": "愛知県",
+        "city": "蒲郡市",
+        "kind": "junior_college",
+        "evidence": "OSM生データ(chubu)に「愛知工科大学自動車短期大学」34.832166,137.194303 が存在するが、データには「愛知工科大学」のみで短期大学は未収録。",
+        "officialUrl": null,
+        "verification": "suspect (OSM raw)"
+      },
+      {
+        "name": "公立小松大学短期大学部（旧 小松短期大学）",
+        "prefecture": "石川県",
+        "city": "小松市",
+        "kind": "junior_college",
+        "evidence": "データ・OSM生データに短期大学部/小松短期大学の記載なし（公立小松大学の3キャンパスのみ収録）。",
+        "officialUrl": null,
+        "verification": "suspect (未確認・公式サイト要確認)"
+      },
+      {
+        "name": "山梨学院短期大学",
+        "prefecture": "山梨県",
+        "city": "甲府市",
+        "kind": "junior_college",
+        "evidence": "データ・OSM生データに無し（山梨学院大学のみ収録）。廃止済みの可能性もあり要確認。",
+        "officialUrl": null,
+        "verification": "suspect (低確度・要確認)"
+      },
+      {
+        "name": "常葉大学短期大学部（旧 常葉学園短期大学）",
+        "prefecture": "静岡県",
+        "city": "静岡市",
+        "kind": "junior_college",
+        "evidence": "データは旧名「常葉学園短期大学」(osm-node-1420988240, 35.013596,138.418352) で収録。大学名「常葉大学」は収録済みだが短期大学部の現行名称ではない。名称更新の要確認。",
+        "officialUrl": null,
+        "verification": "suspect (名称の現行性のみ要確認)"
+      }
+    ]
+  },
+  "highConfidenceOverrides": [
+    {
+      "action": "remove",
+      "target": "university",
+      "id": "osm-node-4431725713",
+      "currentName": "製麺大学",
+      "prefecture": "愛知県",
+      "reason": "大学・短期大学ではない。和食麺処サガミ（株式会社サガミホールディングス）の飲食業態ブランド「製麺大学」であり、OSM amenity=university の誤タグ。県別/地域別大学数から除外すべき。",
+      "evidence": [
+        "https://www.sagami-holdings.co.jp/brand_list/seimendaigaku/",
+        "https://www.sagami.co.jp/category/seimendaigaku/"
+      ],
+      "verifiedBy": "web_search (official brand pages)"
+    },
+    {
+      "action": "addCampus",
+      "universityId": "osm-way-837504516",
+      "universityName": "金沢大学",
+      "campusName": "角間キャンパス",
+      "prefecture": "石川県",
+      "lat": null,
+      "lng": null,
+      "reason": "公式キャンパスマップは「角間キャンパス」（金沢市角間町・本部）と「宝町・鶴間キャンパス」を案内。データは宝町・鶴間のみ。",
+      "evidence": [
+        "https://www.kanazawa-u.ac.jp/university/campus-guidance/map"
+      ],
+      "verifiedBy": "web_search (official)",
+      "note": "座標は未取得（推測禁止）。要ジオコーディング。"
+    },
+    {
+      "action": "addCampus",
+      "universityId": "osm-way-353250505",
+      "universityName": "福井大学",
+      "campusName": "松岡キャンパス（医学部）",
+      "prefecture": "福井県",
+      "lat": 36.1093306,
+      "lng": 136.2934207,
+      "coordinateSource": "data/osm-regions/chubu.json 「福井大学（医学部）」",
+      "reason": "公式キャンパスマップ: 文京キャンパス（教育・工学・国際地域学部）／松岡キャンパス（医学部）。データは文京のみ。",
+      "evidence": [
+        "https://www.u-fukui.ac.jp/cont_about/data/campus/"
+      ],
+      "verifiedBy": "web_search (official) + OSM raw"
+    },
+    {
+      "action": "addCampus",
+      "universityId": "osm-node-8166239129",
+      "universityName": "信州大学",
+      "campusName": "上田キャンパス（繊維学部）",
+      "prefecture": "長野県",
+      "lat": 36.3916937,
+      "lng": 138.2629941,
+      "coordinateSource": "data/osm-regions/chubu.json 「信州大学 繊維学部」",
+      "reason": "公式アクセスは松本・上田・長野・伊那を案内。データは松本と（座標不自然な）メインキャンパスのみ。",
+      "evidence": [
+        "https://www.shinshu-u.ac.jp/access/"
+      ],
+      "verifiedBy": "web_search (official) + OSM raw"
+    },
+    {
+      "action": "addCampus",
+      "universityId": "osm-node-8166239129",
+      "universityName": "信州大学",
+      "campusName": "長野キャンパス（教育学部）",
+      "prefecture": "長野県",
+      "lat": 36.6573838,
+      "lng": 138.1812026,
+      "coordinateSource": "data/osm-regions/chubu.json 「信州大学教育学部」",
+      "reason": "同上",
+      "evidence": [
+        "https://www.shinshu-u.ac.jp/access/"
+      ],
+      "verifiedBy": "web_search (official) + OSM raw"
+    },
+    {
+      "action": "addCampus",
+      "universityId": "osm-node-8166239129",
+      "universityName": "信州大学",
+      "campusName": "長野キャンパス（工学部）",
+      "prefecture": "長野県",
+      "lat": 36.6302645,
+      "lng": 138.1891036,
+      "coordinateSource": "data/osm-regions/chubu.json 「信州大学（工学部）」",
+      "reason": "同上",
+      "evidence": [
+        "https://www.shinshu-u.ac.jp/access/"
+      ],
+      "verifiedBy": "web_search (official) + OSM raw"
+    },
+    {
+      "action": "addCampus",
+      "universityId": "osm-node-8166239129",
+      "universityName": "信州大学",
+      "campusName": "伊那キャンパス（農学部）",
+      "prefecture": "長野県",
+      "lat": 35.8649184,
+      "lng": 137.9361032,
+      "coordinateSource": "data/osm-regions/chubu.json 「信州大学 農学部」",
+      "reason": "同上",
+      "evidence": [
+        "https://www.shinshu-u.ac.jp/access/"
+      ],
+      "verifiedBy": "web_search (official) + OSM raw"
+    },
+    {
+      "action": "addCampus",
+      "universityId": "osm-way-194580887",
+      "universityName": "東海学園大学",
+      "campusName": "三好キャンパス（本部）",
+      "prefecture": "愛知県",
+      "lat": 35.12649,
+      "lng": 137.102333,
+      "coordinateSource": "data/osm-regions/chubu.json 「東海学園大学（経営学部）」",
+      "reason": "公式アクセスに三好キャンパス／名古屋キャンパスの両方を掲載。データは名古屋キャンパスのみ。",
+      "evidence": [
+        "https://www.tokaigakuen-u.ac.jp/about_us/access/"
+      ],
+      "verifiedBy": "web_search (official) + OSM raw"
+    },
+    {
+      "action": "addUniversity",
+      "name": "名古屋造形大学",
+      "prefecture": "愛知県",
+      "kind": "university",
+      "lat": null,
+      "lng": null,
+      "reason": "データ・OSM生データとも未収録。公式サイトで存在確認（名古屋市北区名城2-4-1）。",
+      "evidence": [
+        "https://www.nzu.ac.jp/",
+        "https://www.nzu.ac.jp/about/access/"
+      ],
+      "verifiedBy": "web_search (official)",
+      "note": "座標・キャンパスは未取得（推測禁止）。"
+    },
+    {
+      "action": "addUniversity",
+      "name": "福井医療大学",
+      "prefecture": "福井県",
+      "kind": "university",
+      "lat": null,
+      "lng": null,
+      "reason": "データ・OSM生データとも未収録。公式サイトで存在確認（福井市）。",
+      "evidence": [
+        "https://www.fukui-hsu.ac.jp/"
+      ],
+      "verifiedBy": "web_search (official)",
+      "note": "座標・キャンパスは未取得（推測禁止）。"
+    },
+    {
+      "action": "addUniversity",
+      "name": "長岡崇徳大学",
+      "prefecture": "新潟県",
+      "kind": "university",
+      "lat": null,
+      "lng": null,
+      "reason": "データ・OSM生データとも未収録。公式サイト・学校法人サイトで2019年4月開学を確認（長岡市）。",
+      "evidence": [
+        "https://sutoku-u.ac.jp/",
+        "http://www.yukyusutoku.jp/"
+      ],
+      "verifiedBy": "web_search (official)",
+      "note": "座標・キャンパスは未取得（推測禁止）。"
+    },
+    {
+      "action": "addUniversity",
+      "name": "名古屋葵大学短期大学部（旧 名古屋女子大学短期大学部）",
+      "prefecture": "愛知県",
+      "kind": "junior_college",
+      "lat": null,
+      "lng": null,
+      "parent": "名古屋葵大学 (osm-relation-18053888)",
+      "reason": "公式サイトが「名古屋女子大学短期大学部 - 名古屋葵大学」として短期大学部の存在を示す。データには短期大学部が無い。",
+      "evidence": [
+        "https://www.nagoya-aoi.ac.jp/about/campus.php",
+        "https://www.nagoya-aoi.ac.jp/"
+      ],
+      "verifiedBy": "web_search (official)",
+      "note": "座標・キャンパスは未取得（推測禁止）。汐路学舎（名古屋市瑞穂区汐路町3-40）と同一敷地の可能性。"
+    }
+  ],
+  "summary": "中部9県（region=中部）の172大学・222キャンパスを監査（ベースライン qa-report.json は全1005大学・1444キャンパス、regionMismatch/prefectureNotInCampuses/abnormalCoordinates/duplicateCampuses いずれも0）。prefecture/region の不整合は0件（全172大学で region=中部、県は9県内、全キャンパスが大学の県と一致し県の外接矩形内）。watchlist 3件（青森公立大学 / 茨城県立医療大学 / SBI大学院大学）は現データでは manual-* として収録済み（ベースライン qa-report.json の missingWatchlist=3 は古く、現データは1008大学・1447キャンパス、stats.byRegion も未更新）。3件はいずれも中部9県外で、中部の watchlist 違反は0件。name_en は172大学中124大学が空（72%）。既存 name_en にもキャンパス名混入（愛知学院大学 \"…Meijo Koen Campus\"、富山大学 \"…Gofuku Campus\"、福井大学 \"…Bunkyo Campus\"、名古屋市立大学 \"…Yamanohata Campus\"、名古屋学院大学 \"…Nagoya Campus\"、名古屋芸術大学 \"…East Campus\"）や誤記（福井工業大学 \"Avara\"=Awara、長野県立大学 \"Nagano College of Nursing\" は旧・長野県立看護大学の英語名）が8件あり、正規化が必要。「メインキャンパス」は161大学で使用され、うち11大学が baseline の concentration 条件（2件以上・比率50%以上）に該当（愛知学院大学・愛知大学・岐阜大学・高山自動車短期大学・新潟大学・静岡大学・富山県立大学・中京大学・名古屋学院大学・名古屋大学・名城大学）。単一キャンパス大学で唯一のキャンパス名が「メインキャンパス」なものが140大学あり、名称の情報量が実質ゼロ。メイン/分岐キャンパス欠落の疑い15件（うち公式確認4件: 金沢大学の角間、福井大学の松岡、信州大学の上田・長野・伊那、東海学園大学の三好）。重複・座標系は、baseline が同一大学内<100mのみ検査して0件としているのに対し、100〜200mの同一大学内重複が5組、別大学間の<200m近接（併設短大等）が13組あり、完全一致座標が1組（浜松学院大学／同短期大学部）。全222キャンパスの座標は有限・日本範囲内・自県bbox内で、座標誤りを確定できる証拠はない。「製麺大学」(愛知県 35.1313855,137.042371) はサガミの飲食ブランドで大学ではなく、OSM誤タグの false positive と確認（削除推奨）。未収録大学の候補13件（公式確認4件: 名古屋造形大学、福井医療大学、長岡崇徳大学、名古屋葵大学短期大学部）。関東regionで計上される6大学が中部9県にキャンパスを保有（昭和医科大学・総合研究大学院大学・帝京科学大学・東京女子医科大学・日本歯科大学・放送大学）、逆に順天堂大学の静岡県三島キャンパスはデータ全体から欠落している疑い。highConfidenceOverrides は公式確認できた12件のみ（削除1・キャンパス追加7・大学追加4）。座標は OSM 生データ出典分のみ記載し、未取得は null（推測なし）。"
+}

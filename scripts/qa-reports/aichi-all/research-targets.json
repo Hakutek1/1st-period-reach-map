@@ -1,0 +1,1156 @@
+{
+  "generatedAt": "2026-12-18T23:09:26.877Z",
+  "researchUniversities": [
+    {
+      "name": "愛知みずほ大学",
+      "kind": "university",
+      "website": "https://www.mizuho-c.ac.jp/c/",
+      "campuses": [
+        {
+          "name": "愛知みずほ大学",
+          "lat": 35.1275008,
+          "lng": 136.9215251,
+          "isMain": true,
+          "nearest": "牛巻",
+          "d": 0.14,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "愛知みずほ大学短期大学部",
+      "kind": "junior_college",
+      "website": "",
+      "campuses": [
+        {
+          "name": "愛知みずほ大学短期大学部",
+          "lat": 35.127679,
+          "lng": 136.921185,
+          "isMain": true,
+          "nearest": "牛巻",
+          "d": 0.13,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "愛知学院大学",
+      "kind": "university",
+      "website": "https://www.agu.ac.jp/",
+      "campuses": [
+        {
+          "name": "日進キャンパス",
+          "lat": 35.1618649,
+          "lng": 137.0468542,
+          "isMain": true,
+          "nearest": "長久手古戦場",
+          "d": 1.11,
+          "reachable": true
+        },
+        {
+          "name": "末盛キャンパス",
+          "lat": 35.166898,
+          "lng": 136.9566503,
+          "isMain": false,
+          "nearest": "末盛通二丁目",
+          "d": 0.11,
+          "reachable": true
+        },
+        {
+          "name": "楠元キャンパス",
+          "lat": 35.1678225,
+          "lng": 136.9614097,
+          "isMain": false,
+          "nearest": "楠元町",
+          "d": 0.14,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 3
+    },
+    {
+      "name": "愛知学院大学短期大学部",
+      "kind": "junior_college",
+      "website": "",
+      "campuses": [
+        {
+          "name": "愛知学院大学短期大学部",
+          "lat": 35.1671419,
+          "lng": 136.9617932,
+          "isMain": true,
+          "nearest": "楠元町",
+          "d": 0.07,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "愛知学泉大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "愛知学泉大学",
+          "lat": 34.9729227,
+          "lng": 137.1433614,
+          "isMain": true,
+          "nearest": "北岡崎",
+          "d": 1.32,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "愛知学泉短期大学",
+      "kind": "junior_college",
+      "website": "",
+      "campuses": [
+        {
+          "name": "愛知学泉短期大学",
+          "lat": 34.9729315,
+          "lng": 137.1435907,
+          "isMain": true,
+          "nearest": "北岡崎",
+          "d": 1.29,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "愛知県立芸術大学",
+      "kind": "university",
+      "website": "https://www.aichi-fam-u.ac.jp",
+      "campuses": [
+        {
+          "name": "愛知県立芸術大学",
+          "lat": 35.1683835,
+          "lng": 137.0695677,
+          "isMain": true,
+          "nearest": "芸大通",
+          "d": 0.88,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "愛知県立大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "長久手キャンパス",
+          "lat": 35.1812675,
+          "lng": 137.0883203,
+          "isMain": true,
+          "nearest": "愛・地球博記念公園",
+          "d": 0.41,
+          "reachable": true
+        },
+        {
+          "name": "守山キャンパス",
+          "lat": 35.253428,
+          "lng": 137.0459384,
+          "isMain": false,
+          "nearest": "東谷山フルーツパーク",
+          "d": 0.34,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 2
+    },
+    {
+      "name": "愛知工科大学",
+      "kind": "university",
+      "website": "https://www.aut.ac.jp/",
+      "campuses": [
+        {
+          "name": "愛知工科大学",
+          "lat": 34.8321583,
+          "lng": 137.1931345,
+          "isMain": true,
+          "nearest": "蒲郡競艇場前",
+          "d": 1.1,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "愛知工業大学",
+      "kind": "university",
+      "website": "https://www.ait.ac.jp/",
+      "campuses": [
+        {
+          "name": "八草キャンパス",
+          "lat": 35.1832168,
+          "lng": 137.1146195,
+          "isMain": true,
+          "nearest": "八草",
+          "d": 1.06,
+          "reachable": true
+        },
+        {
+          "name": "本山キャンパス",
+          "lat": 35.1635777,
+          "lng": 136.9633247,
+          "isMain": false,
+          "nearest": "本山",
+          "d": 0.08,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 2
+    },
+    {
+      "name": "愛知産業大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "愛知産業大学",
+          "lat": 34.92050766666667,
+          "lng": 137.22243566666666,
+          "isMain": true,
+          "nearest": "藤川",
+          "d": 0.88,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "愛知産業大学短期大学",
+      "kind": "junior_college",
+      "website": "",
+      "campuses": [
+        {
+          "name": "愛知産業大学短期大学",
+          "lat": 34.920989,
+          "lng": 137.222547,
+          "isMain": true,
+          "nearest": "藤川",
+          "d": 0.93,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "愛知淑徳大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "長久手キャンパス",
+          "lat": 35.157985,
+          "lng": 137.0321627,
+          "isMain": true,
+          "nearest": "猪高緑地",
+          "d": 0.21,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "愛知大学",
+      "kind": "university",
+      "website": "http://www.aichi-u.ac.jp/profile/campus-toyohashi.html#anchor04",
+      "campuses": [
+        {
+          "name": "豊橋キャンパス",
+          "lat": 34.7419173,
+          "lng": 137.3874659,
+          "isMain": false,
+          "nearest": "愛知大学前(渥美線)",
+          "d": 0.17,
+          "reachable": true
+        },
+        {
+          "name": "愛知大学",
+          "lat": 34.746539,
+          "lng": 137.3907678,
+          "isMain": false,
+          "nearest": "小池(渥美線)",
+          "d": 0.37,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 2
+    },
+    {
+      "name": "愛知東邦大学",
+      "kind": "university",
+      "website": "https://www.aichi-toho.ac.jp/",
+      "campuses": [
+        {
+          "name": "愛知東邦大学",
+          "lat": 35.169908,
+          "lng": 136.9868115,
+          "isMain": true,
+          "nearest": "平和が丘三丁目",
+          "d": 0.27,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "愛知文教女子短期大学",
+      "kind": "junior_college",
+      "website": "",
+      "campuses": [
+        {
+          "name": "愛知文教女子短期大学",
+          "lat": 35.2554408,
+          "lng": 136.788661,
+          "isMain": true,
+          "nearest": "国府宮",
+          "d": 1.31,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "金城学院大学",
+      "kind": "university",
+      "website": "https://www.kinjo-u.ac.jp/",
+      "campuses": [
+        {
+          "name": "金城学院大学",
+          "lat": 35.211527,
+          "lng": 136.9948375,
+          "isMain": true,
+          "nearest": "大森・金城学院前",
+          "d": 0.53,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "至学館大学",
+      "kind": "university",
+      "website": "https://www.sgk.ac.jp/",
+      "campuses": [
+        {
+          "name": "至学館大学",
+          "lat": 35.030634,
+          "lng": 136.971125,
+          "isMain": true,
+          "nearest": "有松町口無池",
+          "d": 1.4,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "修文大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "修文大学",
+          "lat": 35.301285,
+          "lng": 136.7818434,
+          "isMain": true,
+          "nearest": "西一宮",
+          "d": 1.16,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "人間環境大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "人間環境大学",
+          "lat": 34.8973116,
+          "lng": 137.2644024,
+          "isMain": true,
+          "nearest": "本宿",
+          "d": 0.62,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "星城大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "東海キャンパス",
+          "lat": 35.033365,
+          "lng": 136.901199,
+          "isMain": true,
+          "nearest": "新日鉄前",
+          "d": 0.24,
+          "reachable": true
+        },
+        {
+          "name": "名古屋丸の内キャンパス",
+          "lat": 35.1767401,
+          "lng": 136.8962166,
+          "isMain": false,
+          "nearest": "四間道",
+          "d": 0.16,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 2
+    },
+    {
+      "name": "総合研究大学院大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "総合研究大学院大学",
+          "lat": 35.675449,
+          "lng": 139.537395,
+          "isMain": false,
+          "nearest": "豊川稲荷",
+          "d": 216.31,
+          "reachable": false
+        },
+        {
+          "name": "総合研究大学院大学（東京都）",
+          "lat": 35.6925179,
+          "lng": 139.7580176,
+          "isMain": false,
+          "nearest": "豊川稲荷",
+          "d": 235.23,
+          "reachable": false
+        },
+        {
+          "name": "総合研究大学院大学（神奈川県）",
+          "lat": 35.55838,
+          "lng": 139.395433,
+          "isMain": false,
+          "nearest": "豊川稲荷",
+          "d": 199.23,
+          "reachable": false
+        },
+        {
+          "name": "葉山キャンパス",
+          "lat": 35.2609489,
+          "lng": 139.6079444,
+          "isMain": true,
+          "nearest": "赤岩口(市内線)",
+          "d": 205.96,
+          "reachable": false
+        },
+        {
+          "name": "総合研究大学院大学（岐阜県）",
+          "lat": 35.325975,
+          "lng": 137.168975,
+          "isMain": false,
+          "nearest": "御嵩",
+          "d": 12.12,
+          "reachable": false
+        },
+        {
+          "name": "総合研究大学院大学（愛知県）",
+          "lat": 34.9484996,
+          "lng": 137.1661804,
+          "isMain": false,
+          "nearest": "東岡崎",
+          "d": 0.4,
+          "reachable": true
+        },
+        {
+          "name": "総合研究大学院大学（静岡県）",
+          "lat": 35.117785,
+          "lng": 138.93841,
+          "isMain": false,
+          "nearest": "赤岩口(市内線)",
+          "d": 143.08,
+          "reachable": false
+        },
+        {
+          "name": "総合研究大学院大学（大阪府）",
+          "lat": 34.8132094,
+          "lng": 135.5290405,
+          "isMain": false,
+          "nearest": "長田",
+          "d": 15.99,
+          "reachable": false
+        },
+        {
+          "name": "総合研究大学院大学（京都府）",
+          "lat": 34.988253,
+          "lng": 135.666747,
+          "isMain": false,
+          "nearest": "東寺",
+          "d": 7.88,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "大同大学",
+      "kind": "university",
+      "website": "https://www.daido-it.ac.jp/",
+      "campuses": [
+        {
+          "name": "大同大学",
+          "lat": 35.0804034,
+          "lng": 136.9064181,
+          "isMain": true,
+          "nearest": "大同町",
+          "d": 0.41,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "中京大学",
+      "kind": "university",
+      "website": "https://www.chukyo-u.ac.jp/",
+      "campuses": [
+        {
+          "name": "豊田キャンパス",
+          "lat": 35.1385313,
+          "lng": 137.1496054,
+          "isMain": false,
+          "nearest": "貝津",
+          "d": 0.62,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "東海学園大学",
+      "kind": "university",
+      "website": "https://www.tokaigakuen-u.ac.jp/",
+      "campuses": [
+        {
+          "name": "名古屋キャンパス",
+          "lat": 35.1172796,
+          "lng": 136.9973548,
+          "isMain": true,
+          "nearest": "平針南住宅",
+          "d": 0.37,
+          "reachable": true
+        },
+        {
+          "name": "三好キャンパス",
+          "lat": 35.1260448,
+          "lng": 137.1016933,
+          "isMain": false,
+          "nearest": "三好ケ丘",
+          "d": 0.86,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 2
+    },
+    {
+      "name": "藤田医科大学",
+      "kind": "university",
+      "website": "https://www.fujita-hu.ac.jp/",
+      "campuses": [
+        {
+          "name": "藤田医科大学",
+          "lat": 35.0713365,
+          "lng": 137.0027238,
+          "isMain": true,
+          "nearest": "藤田医科大学病院",
+          "d": 0.06,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "同朋大学",
+      "kind": "university",
+      "website": "https://www.doho.ac.jp/",
+      "campuses": [
+        {
+          "name": "同朋大学",
+          "lat": 35.1637133,
+          "lng": 136.8433107,
+          "isMain": true,
+          "nearest": "鴨付町",
+          "d": 0.1,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "日本福祉大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "美浜キャンパス",
+          "lat": 34.7833639,
+          "lng": 136.8693303,
+          "isMain": true,
+          "nearest": "知多奥田",
+          "d": 0.62,
+          "reachable": true
+        },
+        {
+          "name": "半田キャンパス",
+          "lat": 34.9279027,
+          "lng": 136.9561502,
+          "isMain": false,
+          "nearest": "高浜港",
+          "d": 3.1,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "豊橋創造大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "豊橋創造大学",
+          "lat": 34.77663,
+          "lng": 137.4095411,
+          "isMain": true,
+          "nearest": "東田坂上(市内線)",
+          "d": 1.22,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "豊橋創造大学短期大学部",
+      "kind": "junior_college",
+      "website": "",
+      "campuses": [
+        {
+          "name": "豊橋創造大学短期大学部",
+          "lat": 34.77654,
+          "lng": 137.409952,
+          "isMain": true,
+          "nearest": "東田坂上(市内線)",
+          "d": 1.21,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "豊田工業大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "豊田工業大学",
+          "lat": 35.1065434,
+          "lng": 136.9823713,
+          "isMain": true,
+          "nearest": "ほら貝",
+          "d": 0.41,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "名古屋葵大学",
+      "kind": "university",
+      "website": "https://www.nagoya-aoi.ac.jp/",
+      "campuses": [
+        {
+          "name": "名古屋葵大学",
+          "lat": 35.1316285,
+          "lng": 136.9379088,
+          "isMain": true,
+          "nearest": "大殿町",
+          "d": 0.18,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "名古屋外国語大学",
+      "kind": "university",
+      "website": "https://www.nufs.ac.jp/",
+      "campuses": [
+        {
+          "name": "名古屋外国語大学",
+          "lat": 35.1578791,
+          "lng": 137.0422614,
+          "isMain": true,
+          "nearest": "猪高緑地",
+          "d": 1,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "名古屋学芸大学",
+      "kind": "university",
+      "website": "http://www.nuas.ac.jp",
+      "campuses": [
+        {
+          "name": "名古屋学芸大学",
+          "lat": 35.1574005,
+          "lng": 137.0416755,
+          "isMain": true,
+          "nearest": "猪高緑地",
+          "d": 0.94,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "名古屋経済大学",
+      "kind": "university",
+      "website": "https://www.nagoya-ku.ac.jp/",
+      "campuses": [
+        {
+          "name": "名古屋経済大学",
+          "lat": 35.3185584,
+          "lng": 136.9570531,
+          "isMain": true,
+          "nearest": "田県神社前",
+          "d": 1.19,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "名古屋芸術大学",
+      "kind": "university",
+      "website": "http://www.nua.ac.jp",
+      "campuses": [
+        {
+          "name": "東キャンパス",
+          "lat": 35.2562734,
+          "lng": 136.8811189,
+          "isMain": true,
+          "nearest": "徳重・名古屋芸大",
+          "d": 0.7,
+          "reachable": true
+        },
+        {
+          "name": "西キャンパス",
+          "lat": 35.2551061,
+          "lng": 136.8621068,
+          "isMain": false,
+          "nearest": "徳重・名古屋芸大",
+          "d": 1.03,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 2
+    },
+    {
+      "name": "名古屋産業大学",
+      "kind": "university",
+      "website": "http://www.nagoya-su.ac.jp",
+      "campuses": [
+        {
+          "name": "名古屋産業大学",
+          "lat": 35.2197083,
+          "lng": 137.0315639,
+          "isMain": true,
+          "nearest": "尾張旭",
+          "d": 0.53,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "名古屋市立大学",
+      "kind": "university",
+      "website": "https://www.nagoya-cu.ac.jp/",
+      "campuses": [
+        {
+          "name": "滝子(山の畑)キャンパス",
+          "lat": 35.138153,
+          "lng": 136.9263366,
+          "isMain": false,
+          "nearest": "滝子",
+          "d": 0.24,
+          "reachable": true
+        },
+        {
+          "name": "田辺通キャンパス",
+          "lat": 35.1303554,
+          "lng": 136.9441334,
+          "isMain": false,
+          "nearest": "市大薬学部",
+          "d": 0.15,
+          "reachable": true
+        },
+        {
+          "name": "北千種キャンパス",
+          "lat": 35.181363,
+          "lng": 136.9477605,
+          "isMain": false,
+          "nearest": "萱場",
+          "d": 0.12,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 3
+    },
+    {
+      "name": "名古屋造形大学",
+      "kind": "university",
+      "website": "https://www.nzu.ac.jp/about/access/index.html",
+      "campuses": [
+        {
+          "name": "名城公園キャンパス",
+          "lat": 35.1905,
+          "lng": 136.9057,
+          "isMain": true,
+          "nearest": "名城公園",
+          "d": 0.15,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "名古屋大学",
+      "kind": "university",
+      "website": "https://www.nagoya-u.ac.jp/",
+      "campuses": [
+        {
+          "name": "鶴舞キャンパス",
+          "lat": 35.158164,
+          "lng": 136.9211843,
+          "isMain": false,
+          "nearest": "名大病院",
+          "d": 0.12,
+          "reachable": true
+        },
+        {
+          "name": "大幸キャンパス",
+          "lat": 35.189252,
+          "lng": 136.950361,
+          "isMain": false,
+          "nearest": "大幸三丁目",
+          "d": 0.06,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 2
+    },
+    {
+      "name": "名古屋短期大学",
+      "kind": "junior_college",
+      "website": "",
+      "campuses": [
+        {
+          "name": "名古屋短期大学",
+          "lat": 35.059688,
+          "lng": 136.975375,
+          "isMain": true,
+          "nearest": "地蔵池",
+          "d": 0.54,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "名古屋文化短期大学",
+      "kind": "junior_college",
+      "website": "https://www.nfcc-nagoya.com/",
+      "campuses": [
+        {
+          "name": "名古屋文化短期大学",
+          "lat": 35.1715516,
+          "lng": 136.920775,
+          "isMain": true,
+          "nearest": "新栄町",
+          "d": 0.2,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "名古屋文理大学",
+      "kind": "university",
+      "website": "http://www.nagoya-bunri.ac.jp",
+      "campuses": [
+        {
+          "name": "名古屋文理大学",
+          "lat": 35.2482113,
+          "lng": 136.7912215,
+          "isMain": true,
+          "nearest": "国府宮",
+          "d": 1.25,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "名古屋文理大学短期大学部",
+      "kind": "junior_college",
+      "website": "https://www.nagoya-bunri.ac.jp/COL/",
+      "campuses": [
+        {
+          "name": "名古屋文理大学短期大学部",
+          "lat": 35.1991218,
+          "lng": 136.8825285,
+          "isMain": true,
+          "nearest": "堀越町",
+          "d": 0.09,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    },
+    {
+      "name": "名古屋柳城短期大学",
+      "kind": "junior_college",
+      "website": "https://www.ryujo.ac.jp/",
+      "campuses": [
+        {
+          "name": "名古屋柳城短期大学",
+          "lat": 35.1465389,
+          "lng": 136.9325051,
+          "isMain": true,
+          "nearest": "恵方町",
+          "d": 0.14,
+          "reachable": true
+        }
+      ],
+      "reachableCount": 1
+    }
+  ],
+  "uncoveredUniversities": [
+    {
+      "name": "愛知医科大学",
+      "kind": "university",
+      "website": "http://www.aichi-med-u.ac.jp/",
+      "campuses": [
+        {
+          "name": "愛知医科大学",
+          "lat": 35.1922591,
+          "lng": 137.0506009,
+          "isMain": true,
+          "nearest": "はなみずき通",
+          "d": 2.14,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 0
+    },
+    {
+      "name": "愛知教育大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "愛知教育大学",
+          "lat": 35.0523474,
+          "lng": 137.0497884,
+          "isMain": true,
+          "nearest": "富士松",
+          "d": 3.95,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 0
+    },
+    {
+      "name": "愛知文教大学",
+      "kind": "university",
+      "website": "https://www.abu.ac.jp/",
+      "campuses": [
+        {
+          "name": "愛知文教大学",
+          "lat": 35.2999795,
+          "lng": 137.0073719,
+          "isMain": true,
+          "nearest": "高蔵寺",
+          "d": 5.17,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 0
+    },
+    {
+      "name": "一宮研伸大学",
+      "kind": "university",
+      "website": "https://www.ikc.ac.jp/",
+      "campuses": [
+        {
+          "name": "一宮研伸大学",
+          "lat": 35.316837,
+          "lng": 136.810964,
+          "isMain": true,
+          "nearest": "今伊勢",
+          "d": 1.96,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 0
+    },
+    {
+      "name": "岡崎大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "岡崎大学",
+          "lat": 34.9549141,
+          "lng": 137.1853454,
+          "isMain": true,
+          "nearest": "東岡崎",
+          "d": 1.66,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 0
+    },
+    {
+      "name": "岡崎短期大学",
+      "kind": "junior_college",
+      "website": "",
+      "campuses": [
+        {
+          "name": "岡崎短期大学",
+          "lat": 34.9547427,
+          "lng": 137.1852321,
+          "isMain": true,
+          "nearest": "東岡崎",
+          "d": 1.65,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 0
+    },
+    {
+      "name": "桜花学園大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "桜花学園大学",
+          "lat": 35.097774,
+          "lng": 137.113337,
+          "isMain": true,
+          "nearest": "三好ケ丘",
+          "d": 3.25,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 0
+    },
+    {
+      "name": "中部大学",
+      "kind": "university",
+      "website": "https://www.chubu.ac.jp/",
+      "campuses": [
+        {
+          "name": "中部大学",
+          "lat": 35.2742283,
+          "lng": 137.0130109,
+          "isMain": true,
+          "nearest": "高蔵寺",
+          "d": 2.99,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 0
+    },
+    {
+      "name": "日本赤十字豊田看護大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "日本赤十字豊田看護大学",
+          "lat": 35.103199,
+          "lng": 137.119488,
+          "isMain": true,
+          "nearest": "浄水",
+          "d": 2.59,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 0
+    },
+    {
+      "name": "豊橋技術科学大学",
+      "kind": "university",
+      "website": "https://www.tut.ac.jp/",
+      "campuses": [
+        {
+          "name": "豊橋技術科学大学",
+          "lat": 34.7012379,
+          "lng": 137.4088694,
+          "isMain": true,
+          "nearest": "芦原(渥美線)",
+          "d": 3.25,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 0
+    },
+    {
+      "name": "名古屋学院大学",
+      "kind": "university",
+      "website": "https://www.ngu.jp/",
+      "campuses": [
+        {
+          "name": "瀬戸キャンパス",
+          "lat": 35.2663606,
+          "lng": 137.1445569,
+          "isMain": false,
+          "nearest": "尾張瀬戸",
+          "d": 6.32,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 0
+    },
+    {
+      "name": "名古屋商科大学",
+      "kind": "university",
+      "website": "",
+      "campuses": [
+        {
+          "name": "名古屋商科大学",
+          "lat": 35.152459,
+          "lng": 137.0951894,
+          "isMain": true,
+          "nearest": "篠原",
+          "d": 2.34,
+          "reachable": false
+        }
+      ],
+      "reachableCount": 0
+    }
+  ]
+}

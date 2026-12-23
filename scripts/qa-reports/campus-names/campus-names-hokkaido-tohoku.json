@@ -1,0 +1,682 @@
+{
+  "region": "北海道・東北",
+  "prefectures": [
+    "北海道",
+    "青森県",
+    "岩手県",
+    "宮城県",
+    "秋田県",
+    "山形県",
+    "福島県"
+  ],
+  "universitiesAudited": 27,
+  "campuses": [
+    {
+      "university": "旭川医科大学",
+      "universityId": "osm-way-267360100",
+      "osm_type": "way",
+      "osm_id": 267360100,
+      "currentName": "メインキャンパス",
+      "isMain": true,
+      "sourceLabel": "旭川医科大学公式サイト 交通アクセス（単一キャンパス：旭川市緑が丘東2条1丁目1番1号。固有のキャンパス名の記載なし）",
+      "sourceUrl": "https://www.asahikawa-med.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "医療創生大学",
+      "universityId": "osm-relation-15052672",
+      "osm_type": "relation",
+      "osm_id": 15052672,
+      "currentName": "メインキャンパス",
+      "name": "いわきキャンパス",
+      "isMain": true,
+      "sourceLabel": "医療創生大学公式サイト キャンパス案内（いわきキャンパス・柏キャンパス）",
+      "sourceUrl": "https://www.isu.ac.jp/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "岩手医科大学",
+      "universityId": "osm-node-9033540806",
+      "osm_type": "node",
+      "osm_id": 9033540806,
+      "currentName": "メインキャンパス",
+      "name": "矢巾キャンパス",
+      "isMain": true,
+      "sourceLabel": "岩手医科大学公式サイト アクセス（矢巾キャンパス・内丸キャンパス）",
+      "sourceUrl": "https://www.iwate-med.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "宮城大学",
+      "universityId": "osm-way-104868503",
+      "osm_type": "way",
+      "osm_id": 104868503,
+      "currentName": "太白キャンパス",
+      "name": "太白キャンパス",
+      "isMain": false,
+      "sourceLabel": "宮城大学公式サイト 交通アクセス（太白キャンパス：食産業学群）",
+      "sourceUrl": "https://www.myu.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "宮城大学",
+      "universityId": "osm-way-104868503",
+      "osm_type": "way",
+      "osm_id": 536519132,
+      "currentName": "大和キャンパス",
+      "name": "大和キャンパス",
+      "isMain": true,
+      "sourceLabel": "宮城大学公式サイト 交通アクセス（大和キャンパス：大学本部）",
+      "sourceUrl": "https://www.myu.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "光塩学園女子短期大学",
+      "universityId": "osm-way-415439650",
+      "osm_type": "way",
+      "osm_id": 415439650,
+      "currentName": "メインキャンパス",
+      "name": "西岡キャンパス",
+      "isMain": false,
+      "sourceLabel": "Wikipedia「光塩学園女子短期大学」キャンパス一覧／Mapion電話帳（西岡キャンパス：札幌市豊平区西岡498-12）",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E5%85%89%E5%A1%A9%E5%AD%A6%E5%9C%92%E5%A5%B3%E5%AD%90%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "光塩学園女子短期大学",
+      "universityId": "osm-way-415439650",
+      "osm_type": "way",
+      "osm_id": 418201480,
+      "currentName": "メインキャンパス",
+      "name": "真駒内キャンパス",
+      "isMain": true,
+      "sourceLabel": "光塩学園女子短期大学公式サイト アクセス（所在地：札幌市南区真駒内上町3丁目1番1号）／Wikipedia「光塩学園女子短期大学」（真駒内キャンパス）",
+      "sourceUrl": "http://tandai.koen.ac.jp/guidance/access.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "公立千歳科学技術大学",
+      "universityId": "osm-way-295383102",
+      "osm_type": "way",
+      "osm_id": 295383102,
+      "currentName": "研究 実験棟",
+      "name": "研究・実験棟",
+      "isMain": false,
+      "sourceLabel": "公立千歳科学技術大学公式サイト 大学施設案内（キャンパスは本部棟と研究・実験棟で構成）",
+      "sourceUrl": "https://www.chitose.ac.jp/info/facilities",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "公立千歳科学技術大学",
+      "universityId": "osm-way-295383102",
+      "osm_type": "relation",
+      "osm_id": 14142749,
+      "currentName": "本部棟",
+      "name": "本部棟",
+      "isMain": true,
+      "sourceLabel": "公立千歳科学技術大学公式サイト 大学施設案内（キャンパスは本部棟と研究・実験棟で構成）",
+      "sourceUrl": "https://www.chitose.ac.jp/info/facilities",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "弘前大学",
+      "universityId": "osm-way-345282544",
+      "osm_type": "way",
+      "osm_id": 345282541,
+      "currentName": "メインキャンパス",
+      "name": "文京町キャンパス",
+      "isMain": true,
+      "sourceLabel": "弘前大学公式サイト キャンパス案内（文京町地区）",
+      "sourceUrl": "https://www.hirosaki-u.ac.jp/info/access/bunkyocho/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "弘前大学",
+      "universityId": "osm-way-345282544",
+      "osm_type": "way",
+      "osm_id": 345282544,
+      "currentName": "メインキャンパス",
+      "name": "学園町キャンパス",
+      "isMain": false,
+      "sourceLabel": "弘前大学公式サイト キャンパス案内（学園町地区）",
+      "sourceUrl": "https://www.hirosaki-u.ac.jp/info/access/gakuencho/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "弘前大学",
+      "universityId": "osm-way-345282544",
+      "osm_type": "way",
+      "osm_id": 345282547,
+      "currentName": "メインキャンパス",
+      "name": "本町キャンパス",
+      "isMain": false,
+      "sourceLabel": "弘前大学公式サイト キャンパス案内（本町地区）",
+      "sourceUrl": "https://www.hirosaki-u.ac.jp/info/access/honcho/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "札幌学院大学",
+      "universityId": "osm-way-327744177",
+      "osm_type": "way",
+      "osm_id": 172091531,
+      "currentName": "メインキャンパス",
+      "name": "江別キャンパス",
+      "isMain": true,
+      "sourceLabel": "札幌学院大学公式サイト 交通アクセス（江別キャンパス［本部］）",
+      "sourceUrl": "https://www.sgu.ac.jp/information/access.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "札幌学院大学",
+      "universityId": "osm-way-327744177",
+      "osm_type": "way",
+      "osm_id": 327744177,
+      "currentName": "メインキャンパス",
+      "name": "総合グラウンド",
+      "isMain": false,
+      "sourceLabel": "札幌学院大学公式サイト 総合グラウンド（江別キャンパスから徒歩10分弱の別敷地）",
+      "sourceUrl": "https://www.sgu.ac.jp/information/ebetsu_campus2.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "山形大学",
+      "universityId": "osm-way-105610315",
+      "osm_type": "way",
+      "osm_id": 105610315,
+      "currentName": "メインキャンパス",
+      "name": "小白川キャンパス",
+      "isMain": true,
+      "sourceLabel": "山形大学公式サイト アクセス（小白川キャンパス：法人本部）",
+      "sourceUrl": "https://www.yamagata-u.ac.jp/jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "室蘭工業大学",
+      "universityId": "osm-relation-14193957",
+      "osm_type": "relation",
+      "osm_id": 14193957,
+      "currentName": "メインキャンパス",
+      "isMain": true,
+      "sourceLabel": "室蘭工業大学公式サイト アクセス（所在地：北海道室蘭市水元町27-1。固有のキャンパス名の記載なし）",
+      "sourceUrl": "https://muroran-it.ac.jp/guidance/about/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "秋田県立大学",
+      "universityId": "osm-way-341477956",
+      "osm_type": "way",
+      "osm_id": 341477955,
+      "currentName": "秋田キャンパス",
+      "name": "秋田キャンパス",
+      "isMain": true,
+      "sourceLabel": "秋田県立大学公式サイト 交通アクセス（秋田キャンパス：本部・生物資源科学部）",
+      "sourceUrl": "https://www.akita-pu.ac.jp/about/access/access",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "秋田県立大学",
+      "universityId": "osm-way-341477956",
+      "osm_type": "way",
+      "osm_id": 341477956,
+      "currentName": "メインキャンパス",
+      "name": "本荘キャンパス",
+      "isMain": false,
+      "sourceLabel": "秋田県立大学公式サイト 交通アクセス（本荘キャンパス：システム科学技術学部）",
+      "sourceUrl": "https://www.akita-pu.ac.jp/about/access/access",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "秋田県立大学",
+      "universityId": "osm-way-341477956",
+      "osm_type": "way",
+      "osm_id": 341477958,
+      "currentName": "メインキャンパス",
+      "name": "木材高度加工研究所",
+      "isMain": false,
+      "sourceLabel": "秋田県立大学公式サイト 交通アクセス（木材高度加工研究所：能代市）",
+      "sourceUrl": "https://www.akita-pu.ac.jp/about/access/access",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "星槎道都大学",
+      "universityId": "osm-relation-14629007",
+      "osm_type": "relation",
+      "osm_id": 14629007,
+      "currentName": "メインキャンパス",
+      "name": "札幌キャンパス",
+      "isMain": true,
+      "sourceLabel": "星槎道都大学公式サイト アクセス（所在地：北広島市中の沢149）／Wikipedia「星槎道都大学」（札幌キャンパス）",
+      "sourceUrl": "https://www.seisadohto.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "青森大学",
+      "universityId": "osm-way-345282532",
+      "osm_type": "way",
+      "osm_id": 345282532,
+      "currentName": "メインキャンパス",
+      "name": "青森キャンパス",
+      "isMain": true,
+      "sourceLabel": "青森大学公式サイト キャンパスマップ・アクセス（青森キャンパス・東京キャンパス）",
+      "sourceUrl": "https://www.aomori-u.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "青森中央学院大学",
+      "universityId": "osm-node-3519677456",
+      "osm_type": "node",
+      "osm_id": 3519677456,
+      "currentName": "メインキャンパス",
+      "isMain": true,
+      "sourceLabel": "青森中央学院大学公式サイト キャンパス紹介（本部棟を有する青森市合子沢のキャンパス。固有の名称なし）",
+      "sourceUrl": "https://www.aomoricgu.ac.jp/college_information/faculty",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "青森中央学院大学",
+      "universityId": "osm-node-3519677456",
+      "osm_type": "node",
+      "osm_id": 12062607633,
+      "currentName": "サテライトキャンパス",
+      "name": "サテライトキャンパス「FRIENDLY WINDOW」",
+      "isMain": false,
+      "sourceLabel": "青森中央学院大学公式サイト キャンパス紹介（サテライトキャンパス「FRIENDLY WINDOW」：青森市新町）",
+      "sourceUrl": "https://www.aomoricgu.ac.jp/college_information/faculty",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "仙台青葉学院短期大学",
+      "universityId": "osm-node-9018678315",
+      "osm_type": "node",
+      "osm_id": 9018678315,
+      "currentName": "メインキャンパス",
+      "name": "長町キャンパス",
+      "isMain": false,
+      "sourceLabel": "仙台青葉学院公式サイト アクセス（長町キャンパス）",
+      "sourceUrl": "https://seiyogakuin.ac.jp/access/nagamachi/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "仙台青葉学院短期大学",
+      "universityId": "osm-node-9018678315",
+      "osm_type": "node",
+      "osm_id": 11801209370,
+      "currentName": "メインキャンパス",
+      "name": "五橋キャンパス",
+      "isMain": true,
+      "sourceLabel": "仙台青葉学院公式サイト アクセス（五橋キャンパス：大学・短期大学本部）",
+      "sourceUrl": "https://seiyogakuin.ac.jp/access/itsutsubashi/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "仙台大学",
+      "universityId": "osm-way-1131941873",
+      "osm_type": "way",
+      "osm_id": 1131941873,
+      "currentName": "船岡キャンパス",
+      "name": "船岡キャンパス",
+      "isMain": true,
+      "sourceLabel": "仙台大学公式サイト アクセス・キャンパスマップ（仙台大学（船岡キャンパス））",
+      "sourceUrl": "https://www.sendaidaigaku.jp/about.html?name=access",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "東北学院大学",
+      "universityId": "osm-way-227925727",
+      "osm_type": "relation",
+      "osm_id": 16205922,
+      "currentName": "土樋キャンパス",
+      "name": "土樋キャンパス",
+      "isMain": true,
+      "sourceLabel": "東北学院大学公式サイト キャンパスマップ（土樋キャンパス）",
+      "sourceUrl": "https://www.tohoku-gakuin.ac.jp/campusmap/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "東北学院大学",
+      "universityId": "osm-way-227925727",
+      "osm_type": "way",
+      "osm_id": 227925727,
+      "currentName": "五橋キャンパス",
+      "name": "五橋キャンパス",
+      "isMain": false,
+      "sourceLabel": "東北学院大学公式サイト キャンパスマップ（五橋キャンパス）",
+      "sourceUrl": "https://www.tohoku-gakuin.ac.jp/campusmap/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "東北工業大学",
+      "universityId": "osm-way-374225687",
+      "osm_type": "way",
+      "osm_id": 104945864,
+      "currentName": "八木山キャンパス",
+      "name": "八木山キャンパス",
+      "isMain": true,
+      "sourceLabel": "東北工業大学公式サイト アクセスマップ（八木山キャンパス）",
+      "sourceUrl": "https://www.tohtech.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "東北工業大学",
+      "universityId": "osm-way-374225687",
+      "osm_type": "way",
+      "osm_id": 374225687,
+      "currentName": "長町キャンパス",
+      "name": "長町キャンパス",
+      "isMain": false,
+      "sourceLabel": "東北工業大学公式サイト アクセスマップ（長町キャンパス）",
+      "sourceUrl": "https://www.tohtech.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "東北大学",
+      "universityId": "osm-relation-9630340",
+      "osm_type": "relation",
+      "osm_id": 16205921,
+      "currentName": "片平キャンパス",
+      "name": "片平キャンパス",
+      "isMain": true,
+      "sourceLabel": "東北大学公式サイト アクセスマップ（片平キャンパス：大学本部）",
+      "sourceUrl": "https://www.tohoku.ac.jp/japanese/profile/campus/01/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "東北大学",
+      "universityId": "osm-relation-9630340",
+      "osm_type": "relation",
+      "osm_id": 9630340,
+      "currentName": "星陵キャンパス",
+      "name": "星陵キャンパス",
+      "isMain": false,
+      "sourceLabel": "東北大学公式サイト アクセスマップ（星陵キャンパス）",
+      "sourceUrl": "https://www.tohoku.ac.jp/japanese/profile/campus/01/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "東北福祉大学",
+      "universityId": "osm-way-225887745",
+      "osm_type": "way",
+      "osm_id": 225886273,
+      "currentName": "国見キャンパス",
+      "name": "国見キャンパス",
+      "isMain": true,
+      "sourceLabel": "東北福祉大学公式サイト アクセス（国見キャンパスを本校地として）",
+      "sourceUrl": "https://www.tfu.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "東北福祉大学",
+      "universityId": "osm-way-225887745",
+      "osm_type": "way",
+      "osm_id": 225887745,
+      "currentName": "ステーションキャンパス",
+      "name": "ステーションキャンパス",
+      "isMain": false,
+      "sourceLabel": "東北福祉大学公式サイト アクセス（ステーションキャンパス）",
+      "sourceUrl": "https://www.tfu.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "藤女子大学",
+      "universityId": "osm-way-170293500",
+      "osm_type": "way",
+      "osm_id": 360268029,
+      "currentName": "北16条キャンパス",
+      "name": "北16条キャンパス",
+      "isMain": true,
+      "sourceLabel": "藤女子大学公式サイト アクセス・キャンパス概要（北16条キャンパス）",
+      "sourceUrl": "https://www.fujijoshi.ac.jp/guide/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "藤女子大学",
+      "universityId": "osm-way-170293500",
+      "osm_type": "way",
+      "osm_id": 170293500,
+      "currentName": "花川キャンパス",
+      "name": "花川キャンパス",
+      "isMain": false,
+      "sourceLabel": "藤女子大学公式サイト アクセス・キャンパス概要（花川キャンパス）",
+      "sourceUrl": "https://www.fujijoshi.ac.jp/guide/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "日本医療大学",
+      "universityId": "osm-way-843382874",
+      "osm_type": "way",
+      "osm_id": 965641603,
+      "currentName": "月寒本キャンパス",
+      "name": "月寒本キャンパス",
+      "isMain": true,
+      "sourceLabel": "日本医療大学公式サイト キャンパスマップ（月寒本キャンパス：保健医療学部・ヒューマンデザイン学部・総合福祉学部）",
+      "sourceUrl": "https://www.jhu.ac.jp/about/page.php?id=32",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "北海学園大学",
+      "universityId": "osm-way-161618450",
+      "osm_type": "way",
+      "osm_id": 161618450,
+      "currentName": "メインキャンパス",
+      "name": "豊平キャンパス",
+      "isMain": true,
+      "sourceLabel": "北海学園大学公式サイト キャンパス・交通アクセス（豊平キャンパス：本部事務局）",
+      "sourceUrl": "https://www.hgu.jp/about/campus-access.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "北海道医療大学",
+      "universityId": "osm-way-189776844",
+      "osm_type": "way",
+      "osm_id": 189776844,
+      "currentName": "メインキャンパス",
+      "name": "当別キャンパス",
+      "isMain": true,
+      "sourceLabel": "北海道医療大学公式サイト 交通アクセス（当別キャンパス・札幌あいの里キャンパス）",
+      "sourceUrl": "https://www.hoku-iryo-u.ac.jp/about/campus/map/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "北海道科学大学",
+      "universityId": "osm-way-169399663",
+      "osm_type": "way",
+      "osm_id": 169399663,
+      "currentName": "メインキャンパス",
+      "name": "前田キャンパス",
+      "isMain": true,
+      "sourceLabel": "北海道科学大学公式サイト 施設紹介・交通アクセス（前田キャンパス）",
+      "sourceUrl": "https://www.hus.ac.jp/about/facility/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "北海道教育大学",
+      "universityId": "osm-way-386389500",
+      "osm_type": "way",
+      "osm_id": 386389500,
+      "currentName": "メインキャンパス",
+      "name": "札幌校",
+      "isMain": true,
+      "sourceLabel": "北海道教育大学公式サイト アクセスマップ（事務局・附属図書館・札幌校：札幌市北区あいの里5条3丁目1番3号）",
+      "sourceUrl": "https://www.hokkyodai.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "北海道大学",
+      "universityId": "osm-way-162657842",
+      "osm_type": "way",
+      "osm_id": 162657842,
+      "currentName": "メインキャンパス",
+      "name": "札幌キャンパス",
+      "isMain": true,
+      "sourceLabel": "北海道大学公式サイト 地図・交通アクセス（札幌キャンパス）",
+      "sourceUrl": "https://www.hokudai.ac.jp/introduction/campus/campusmap/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    }
+  ],
+  "needsReview": [
+    {
+      "university": "旭川医科大学",
+      "universityId": "osm-way-267360100",
+      "campus": {
+        "name": "メインキャンパス",
+        "osm_type": "way",
+        "osm_id": 215369123
+      },
+      "reason": "公式アクセスは単一キャンパス（旭川市緑が丘東2条1丁目1番1号）で固有のキャンパス名なし。本OSMは building=university の建物ポリゴンで、way 267360100 のキャンパス内に包含される同一キャンパスの重複。独立したキャンパスとは認められない。",
+      "sourceUrl": "https://www.asahikawa-med.ac.jp/access/"
+    },
+    {
+      "university": "室蘭工業大学",
+      "universityId": "osm-relation-14193957",
+      "campus": {
+        "name": "三笠未利用石炭エネルギー研究施設",
+        "osm_type": "node",
+        "osm_id": 1986377463
+      },
+      "reason": "三笠市にある研究施設で、公式の大学所在地は室蘭市水元町27-1のみ。キャンパスではない。",
+      "sourceUrl": "https://muroran-it.ac.jp/guidance/about/access/"
+    },
+    {
+      "university": "秋田県立大学",
+      "universityId": "osm-way-341477956",
+      "campus": {
+        "name": "セミナーハウス",
+        "osm_type": "node",
+        "osm_id": 7230873745
+      },
+      "reason": "公式キャンパス一覧（秋田・本荘・大潟の3キャンパス＋木材高度加工研究所）に含まれない研修施設。キャンパスではない。",
+      "sourceUrl": "https://www.akita-pu.ac.jp/about/access/access"
+    },
+    {
+      "university": "仙台大学",
+      "universityId": "osm-way-1131941873",
+      "campus": {
+        "name": "漕艇部 漕門館",
+        "osm_type": "node",
+        "osm_id": 8233342022
+      },
+      "reason": "部活動施設でキャンパスではない。公式のキャンパスは船岡キャンパスのみ（ほかに仙台サテライト拠点（川平キャンパス）・あすと長町サテライトオフィス）。",
+      "sourceUrl": "https://www.sendaidaigaku.jp/about.html?name=access"
+    },
+    {
+      "university": "仙台大学",
+      "universityId": "osm-way-1131941873",
+      "campus": {
+        "name": "第二球場",
+        "osm_type": "node",
+        "osm_id": 8232882219
+      },
+      "reason": "部活動施設（球場）でキャンパスではない。公式のキャンパスは船岡キャンパスのみ。",
+      "sourceUrl": "https://www.sendaidaigaku.jp/about.html?name=access"
+    },
+    {
+      "university": "東北大学",
+      "universityId": "osm-relation-9630340",
+      "campus": {
+        "name": "漕艇部",
+        "osm_type": "way",
+        "osm_id": 780460524
+      },
+      "reason": "部活動施設（漕艇部）でキャンパスではない。公式は仙台市内に片平・川内・青葉山・星陵の4キャンパス。",
+      "sourceUrl": "https://www.tohoku.ac.jp/japanese/profile/campus/01/access/"
+    },
+    {
+      "university": "北海道科学大学",
+      "universityId": "osm-way-169399663",
+      "campus": {
+        "name": "桂岡キャンパス",
+        "osm_type": "way",
+        "osm_id": 665874553
+      },
+      "reason": "公式の現行キャンパスは前田キャンパスのみ。小樽市桂岡の桂岡キャンパスは旧北海道薬科大学のキャンパスで、2015年に薬学部が前田へ移転。公式の薬用植物園ページも2022年に前田キャンパスへ移転したと記載しており、現行キャンパスではない可能性が高い。",
+      "sourceUrl": "https://www.hus.ac.jp/about/facility/botanical/"
+    },
+    {
+      "university": "北海道大学",
+      "universityId": "osm-way-162657842",
+      "campus": {
+        "name": "化学反応創成研究拠点",
+        "osm_type": "node",
+        "osm_id": 11664631996
+      },
+      "reason": "研究拠点（ICReDD）でキャンパスではない。公式のキャンパスは札幌キャンパス・函館キャンパスの2つ。",
+      "sourceUrl": "https://www.hokudai.ac.jp/introduction/campus/"
+    },
+    {
+      "university": "北海道大学",
+      "universityId": "osm-way-162657842",
+      "campus": {
+        "name": "苫小牧研究林",
+        "osm_type": "node",
+        "osm_id": 9979293789
+      },
+      "reason": "研究林でキャンパスではない。",
+      "sourceUrl": "https://www.hokudai.ac.jp/introduction/campus/"
+    },
+    {
+      "university": "北海道大学",
+      "universityId": "osm-way-162657842",
+      "campus": {
+        "name": "外国人研究者等宿泊施設",
+        "osm_type": "way",
+        "osm_id": 324431185
+      },
+      "reason": "外国人研究者等の宿泊施設でキャンパスではない。",
+      "sourceUrl": "https://www.hokudai.ac.jp/introduction/campus/"
+    },
+    {
+      "university": "北海道大学",
+      "universityId": "osm-way-162657842",
+      "campus": {
+        "name": "檜山研究林庁舎",
+        "osm_type": "way",
+        "osm_id": 328373609
+      },
+      "reason": "檜山研究林の庁舎でキャンパスではない。",
+      "sourceUrl": "https://www.hokudai.ac.jp/introduction/campus/"
+    }
+  ],
+  "summary": "北海道・東北（region=北海道・東北）の複数キャンパス大学27件（大学25・短期大学2）を公式のキャンパス・アクセスページで監査した。汎用名「メインキャンパス」25件のうち21件を公式の実名に置換し、11校でOSM・自動推定のisMain誤りを公式の本部所在地に基づき修正した（宮城大学→大和、弘前大学→文京町、札幌学院大学→江別、秋田県立大学→秋田、仙台青葉学院短期大学→五橋、東北学院大学→土樋、東北工業大学→八木山、東北大学→片平、東北福祉大学→国見、藤女子大学→北16条、光塩学園女子短期大学→真駒内）。公式に固有のキャンパス名がない3校（旭川医科大学・室蘭工業大学・青森中央学院大学）はisMainのみ設定して名前は推測補完せず、非キャンパス施設・重複・旧キャンパス等11件はneedsReviewに分類した。監査中にuniversities.jsonが再生成された（generatedAt 2026-12-17T11:23:22.538Z）ため、全件をuniversityId+osm_type/osm_idで照合し、currentNameは開始時点（2026-12-17T08:03:22.088Z）の名称で記載した。region=関東の8校（慶應義塾大学等、域内にキャンパスあり）は大学のregionが関東のため対象外。"
+}

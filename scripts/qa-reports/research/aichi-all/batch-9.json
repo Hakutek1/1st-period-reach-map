@@ -1,0 +1,56 @@
+{
+  "batch": 9,
+  "generatedAt": "2026-12-18",
+  "universities": [
+    {
+      "name": "名古屋短期大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋短期大学",
+          "reason": "既存データでは website が空欄だったため、検索で公式ドメインを特定した（学校法人桜花学園 名古屋短期大学 / https://www.nagoyacollege.ac.jp/ ）。公式「授業計画と履修の手引き」（https://www.nagoyacollege.ac.jp/outline/information/course_guide/ ）および公式PDF「名古屋短期大学履修規程」（https://www.nagoyacollege.ac.jp/image/syllabus/2020/202006.pdf 、本文は単位数の規定に関する記述で時限時刻の記載なし）を検索結果上で確認したが、1限の開始・終了時刻を明記したページまたはPDFのURLを特定できなかった。校域検索（site:nagoyacollege.ac.jp 時限 授業時間割）は検索エンジン側のbotチャレンジ（HTTP 202）で結果を取得できず、代替の検索でも該当ページを特定できなかった。この時点で本バッチのweb検索・web取得の合計上限12回に到達したため未確認。次の確認候補は「授業計画と履修の手引き」ページ配下の履修の手引きPDF（時限表が掲載されている可能性が高い）。"
+        }
+      ]
+    },
+    {
+      "name": "名古屋文化短期大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋文化短期大学",
+          "reason": "公式ドメイン nfcc-nagoya.com 内を「時限 授業時間」で校域検索し、公式PDF「便覧P.51.pdf」（https://www.nfcc-nagoya.com/wordpress/wp-content/uploads/2026/06/便覧P.51.pdf ）を確認。内容は「10 天候異変、大規模地震、交通機関のストライキ等における授業の取り扱いについて」に関する休講基準の記載のみで、1限の開始・終了時刻の記載はなかった。公式シラバス（cpweb.nfcc-nagoya.com の Web Syllabus）は学内向け参照システムで時限時刻の記載を確認できず、公式「本学のご紹介」（https://www.nfcc-nagoya.com/outline/ ）等の一般ページにも時限時刻の記載は見当たらない。学生便覧（分冊PDF、例: 便覧P.51.pdf）の他のページに時限表が掲載されている可能性があるが、本バッチのweb検索・web取得の合計上限12回に到達したため未確認。"
+        }
+      ]
+    },
+    {
+      "name": "名古屋文理大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋文理大学",
+          "reason": "公式ドメイン nagoya-bunri.ac.jp 内を「時限 授業時間割」で校域検索し、学科別の時間割PDF（例: 2026年度後期時間割（健康栄養学科） https://www.nagoya-bunri.ac.jp/wp/wp-content/uploads/2026/08/2026-2kenkou.pdf 、2026年度後期時間割（情報メディア学科） https://www.nagoya-bunri.ac.jp/wp/wp-content/uploads/2026/08/2026-2media2.pdf 、補講時間割表 https://www.nagoya-bunri.ac.jp/wp/wp-content/uploads/2026/11/R8%E5%BE%8C%E6%9C%9F%E8%A3%9C%E8%AC%9B2026.11-1.pdf ）を確認した。実際に取得した健康栄養学科の2026年度後期時間割PDFの本文は「曜日・時限（1〜5）・授業コード・学年クラス・科目名・必選・担当教員・担当教室」の表のみで、1限の開始・終了時刻（時刻表記）は一切掲載されていなかった。学内ポータル UNIVERSAL PASSPORT RX（unipa.nagoya-bunri.ac.jp）はシラバス参照用で公開時限表なし。大学（稲沢キャンパス）の時限時刻を明記した公式ページ／PDF（学生便覧等）のURLを特定できず、本バッチのweb検索・web取得の合計上限12回に到達したため未確認。"
+        }
+      ]
+    },
+    {
+      "name": "名古屋文理大学短期大学部",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋文理大学短期大学部",
+          "reason": "公式「在学生の方へ」（https://www.nagoya-bunri.ac.jp/COL/for_students/ ）を取得して本文を確認した。暴風警報発令時の取扱いに「午前（１・２時限）」「午後（３時限以降）」という時限区分の記載はあるが、各時限の開始・終了時刻は記載されていなかった。同ページには学生便覧PDF（令和8年度入学者用 https://www.nagoya-bunri.ac.jp/COL/wp/wp-content/uploads/2026/03/binran-col2026.pdf 、ほか令和5〜7年度版）へのリンクがあり、時限表は便覧PDF側に掲載されている可能性が高いと判断されるが、本バッチのweb検索・web取得の合計上限12回に到達したため当該PDFの本文取得・確認まで至らず未確認。なお同短大部は名古屋市西区（地下鉄庄内通駅）の独自キャンパスで、大学（稲沢市）とは所在地が別であり、大学の時限表を流用できるかも未確認。"
+        }
+      ]
+    },
+    {
+      "name": "名古屋柳城短期大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋柳城短期大学",
+          "reason": "公式ドメイン ryujo.ac.jp 内を「時限 授業時間」で校域検索しようとしたが、検索エンジン側のbotチャレンジ（HTTP 202）で結果を取得できなかった。代替として検索エンジン（Bing）経由でも試したが日本語クエリが反映されず無関係な結果のみで、時限時刻を明記した公式ページまたは公式PDFのURLを特定できなかった。この時点で本バッチのweb検索・web取得の合計上限12回に到達したため未確認。次の確認候補は公式サイト ryujo.ac.jp の学生生活／教務（履修・時間割）ページおよび学生便覧・履修要項PDF。"
+        }
+      ]
+    }
+  ]
+}

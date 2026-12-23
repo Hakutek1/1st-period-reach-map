@@ -1,0 +1,873 @@
+{
+  "region": "近畿",
+  "scope": "京都他",
+  "prefectures": [
+    "京都府",
+    "三重県",
+    "滋賀県",
+    "奈良県",
+    "和歌山県"
+  ],
+  "universitiesAudited": 24,
+  "campuses": [
+    {
+      "university": "花園大学",
+      "universityId": "osm-node-1422971805",
+      "osm_type": "node",
+      "osm_id": 1422971805,
+      "currentName": "花園大学",
+      "name": "花園大学キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト アクセス・キャンパス紹介",
+      "sourceUrl": "https://www.hanazono.ac.jp/about/access.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "花園大学",
+      "universityId": "osm-node-1422971805",
+      "osm_type": "way",
+      "osm_id": 1150019742,
+      "currentName": "花園大学（京都府）",
+      "name": "花園大学キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト アクセス・キャンパス紹介",
+      "sourceUrl": "https://www.hanazono.ac.jp/about/access.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都芸術大学",
+      "universityId": "osm-relation-15531378",
+      "osm_type": "relation",
+      "osm_id": 15531378,
+      "currentName": "京都芸術大学",
+      "name": "瓜生山キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト アクセスマップ",
+      "sourceUrl": "https://www.kyoto-art.ac.jp/info/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都工芸繊維大学",
+      "universityId": "osm-relation-8387621",
+      "osm_type": "relation",
+      "osm_id": 8387621,
+      "currentName": "京都工芸繊維大学",
+      "name": "松ヶ崎キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト 交通アクセス",
+      "sourceUrl": "https://www.kit.ac.jp/uni_index/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都女子大学",
+      "universityId": "osm-relation-10151992",
+      "osm_type": "relation",
+      "osm_id": 10151992,
+      "currentName": "京都女子大学",
+      "name": "東山キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト キャンパスマップ",
+      "sourceUrl": "https://www.kyoto-wu.ac.jp/student/campus/map/index.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都女子大学",
+      "universityId": "osm-relation-10151992",
+      "osm_type": "way",
+      "osm_id": 724890013,
+      "currentName": "京都女子大学（京都府）",
+      "name": "東山キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパスマップ",
+      "sourceUrl": "https://www.kyoto-wu.ac.jp/student/campus/map/index.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都情報大学院大学",
+      "universityId": "osm-node-1422961528",
+      "osm_type": "node",
+      "osm_id": 1422961528,
+      "currentName": "京都情報大学院大学",
+      "name": "百万遍キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト キャンパス・施設（百万遍キャンパス）",
+      "sourceUrl": "https://www.kcg.edu/facilities/hyakumanben-campus",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都情報大学院大学",
+      "universityId": "osm-node-1422961528",
+      "osm_type": "node",
+      "osm_id": 2617106938,
+      "currentName": "京都駅前サテライト",
+      "name": "京都駅前サテライト",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパス・施設（京都駅前サテライト）",
+      "sourceUrl": "https://www.kcg.edu/facilities/kyoto-ekimae-campus",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都先端科学大学",
+      "universityId": "osm-way-219715622",
+      "osm_type": "way",
+      "osm_id": 219715622,
+      "currentName": "京都先端科学大学",
+      "name": "京都太秦キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト 交通アクセス",
+      "sourceUrl": "https://www.kuas.ac.jp/campus/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都先端科学大学",
+      "universityId": "osm-way-219715622",
+      "osm_type": "way",
+      "osm_id": 1217795085,
+      "currentName": "京都亀岡キャンパス",
+      "name": "京都亀岡キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト 交通アクセス",
+      "sourceUrl": "https://www.kuas.ac.jp/campus/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都先端科学大学",
+      "universityId": "osm-way-219715622",
+      "osm_type": "node",
+      "osm_id": 1422960837,
+      "currentName": "京都学園大学",
+      "name": "京都亀岡キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト 交通アクセス",
+      "sourceUrl": "https://www.kuas.ac.jp/campus/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都大学",
+      "universityId": "osm-node-311765944",
+      "osm_type": "node",
+      "osm_id": 311765944,
+      "currentName": "京都大学",
+      "name": "吉田キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト 各キャンパスについて（吉田・宇治・桂）",
+      "sourceUrl": "https://www.kyoto-u.ac.jp/ja/access/campus",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都大学",
+      "universityId": "osm-node-311765944",
+      "osm_type": "node",
+      "osm_id": 311765949,
+      "currentName": "京都大学（京都府）",
+      "name": "吉田キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト 各キャンパスについて（吉田・宇治・桂）",
+      "sourceUrl": "https://www.kyoto-u.ac.jp/ja/access/campus",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都大学",
+      "universityId": "osm-node-311765944",
+      "osm_type": "way",
+      "osm_id": 163159610,
+      "currentName": "京都大学（Kyoto）",
+      "name": "吉田キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト 各キャンパスについて（吉田・宇治・桂）",
+      "sourceUrl": "https://www.kyoto-u.ac.jp/ja/access/campus",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都大学",
+      "universityId": "osm-node-311765944",
+      "osm_type": "relation",
+      "osm_id": 15536492,
+      "currentName": "北部構内",
+      "name": "北部構内",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト 各キャンパスについて（吉田・宇治・桂）",
+      "sourceUrl": "https://www.kyoto-u.ac.jp/ja/access/campus",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都大学",
+      "universityId": "osm-node-311765944",
+      "osm_type": "relation",
+      "osm_id": 6257491,
+      "currentName": "桂キャンパス",
+      "name": "桂キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト 各キャンパスについて（吉田・宇治・桂）",
+      "sourceUrl": "https://www.kyoto-u.ac.jp/ja/access/campus",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都大学",
+      "universityId": "osm-node-311765944",
+      "osm_type": "way",
+      "osm_id": 165555489,
+      "currentName": "西部構内",
+      "name": "西部構内",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト 各キャンパスについて（吉田・宇治・桂）",
+      "sourceUrl": "https://www.kyoto-u.ac.jp/ja/access/campus",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都大学",
+      "universityId": "osm-node-311765944",
+      "osm_type": "way",
+      "osm_id": 176677535,
+      "currentName": "宇治キャンパス",
+      "name": "宇治キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト 各キャンパスについて（吉田・宇治・桂）",
+      "sourceUrl": "https://www.kyoto-u.ac.jp/ja/access/campus",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都府立大学",
+      "universityId": "osm-way-159586165",
+      "osm_type": "way",
+      "osm_id": 159586165,
+      "currentName": "下鴨キャンパス",
+      "name": "下鴨キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト 交通アクセス",
+      "sourceUrl": "https://www.kpu.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "京都府立大学",
+      "universityId": "osm-way-159586165",
+      "osm_type": "way",
+      "osm_id": 1229753480,
+      "currentName": "精華キャンパス",
+      "name": "精華キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト 交通アクセス",
+      "sourceUrl": "https://www.kpu.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "滋賀大学",
+      "universityId": "osm-way-467342827",
+      "osm_type": "way",
+      "osm_id": 467342827,
+      "currentName": "滋賀大学",
+      "name": "大津キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト 交通アクセス（大津キャンパス）",
+      "sourceUrl": "https://www.shiga-u.ac.jp/access/access-ootsu/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "滋賀大学",
+      "universityId": "osm-way-467342827",
+      "osm_type": "node",
+      "osm_id": 734899391,
+      "currentName": "滋賀大学",
+      "name": "彦根キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト 交通アクセス（彦根キャンパス）",
+      "sourceUrl": "https://www.shiga-u.ac.jp/access/access-hikone/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "長浜バイオ大学",
+      "universityId": "osm-way-42236785",
+      "osm_type": "way",
+      "osm_id": 42236785,
+      "currentName": "長浜バイオ大学",
+      "name": "長浜キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト アクセス／大学ポートレート（本部所在地：長浜キャンパス）",
+      "sourceUrl": "https://www.nagahama-i-bio.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "長浜バイオ大学",
+      "universityId": "osm-way-42236785",
+      "osm_type": "way",
+      "osm_id": 42236786,
+      "currentName": "長浜バイオ大学（滋賀県）",
+      "name": "長浜キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト アクセス／大学ポートレート（本部所在地：長浜キャンパス）",
+      "sourceUrl": "https://www.nagahama-i-bio.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "帝塚山大学",
+      "universityId": "osm-node-710456871",
+      "osm_type": "node",
+      "osm_id": 710456871,
+      "currentName": "奈良・学園前キャンパス",
+      "name": "学園前キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパス紹介",
+      "sourceUrl": "https://www.tezukayama-u.ac.jp/aboutus/campus/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "帝塚山大学",
+      "universityId": "osm-node-710456871",
+      "osm_type": "way",
+      "osm_id": 193630389,
+      "currentName": "奈良・東生駒キャンパス",
+      "name": "東生駒キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト キャンパス紹介",
+      "sourceUrl": "https://www.tezukayama-u.ac.jp/aboutus/campus/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "天理大学",
+      "universityId": "osm-way-249713855",
+      "osm_type": "way",
+      "osm_id": 249713855,
+      "currentName": "別所キャンパス",
+      "name": "別所キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパスとアクセス",
+      "sourceUrl": "https://www.tenri-u.ac.jp/about/campus/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "天理大学",
+      "universityId": "osm-way-249713855",
+      "osm_type": "relation",
+      "osm_id": 20059024,
+      "currentName": "杣之内キャンパス",
+      "name": "杣之内キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト キャンパスとアクセス",
+      "sourceUrl": "https://www.tenri-u.ac.jp/about/campus/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "同志社女子大学",
+      "universityId": "osm-way-790834221",
+      "osm_type": "way",
+      "osm_id": 790834221,
+      "currentName": "京田辺キャンパス",
+      "name": "京田辺キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト アクセス",
+      "sourceUrl": "https://www.dwc.doshisha.ac.jp/access",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "同志社女子大学",
+      "universityId": "osm-way-790834221",
+      "osm_type": "way",
+      "osm_id": 619901915,
+      "currentName": "今出川キャンパス",
+      "name": "今出川キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト アクセス",
+      "sourceUrl": "https://www.dwc.doshisha.ac.jp/access",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "同志社大学",
+      "universityId": "osm-way-790824448",
+      "osm_type": "way",
+      "osm_id": 790824448,
+      "currentName": "同志社大学",
+      "name": "今出川キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパス一覧",
+      "sourceUrl": "https://www.doshisha.ac.jp/information/campus/index.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "同志社大学",
+      "universityId": "osm-way-790824448",
+      "osm_type": "way",
+      "osm_id": 790834226,
+      "currentName": "京田辺キャンパス",
+      "name": "京田辺キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパス一覧",
+      "sourceUrl": "https://www.doshisha.ac.jp/information/campus/index.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "同志社大学",
+      "universityId": "osm-way-790824448",
+      "osm_type": "way",
+      "osm_id": 790834227,
+      "currentName": "京田辺キャンパス",
+      "name": "京田辺キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパス一覧",
+      "sourceUrl": "https://www.doshisha.ac.jp/information/campus/index.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "同志社大学",
+      "universityId": "osm-way-790824448",
+      "osm_type": "way",
+      "osm_id": 344919356,
+      "currentName": "今出川キャンパス",
+      "name": "今出川キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト キャンパス一覧",
+      "sourceUrl": "https://www.doshisha.ac.jp/information/campus/index.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "同志社大学",
+      "universityId": "osm-way-790824448",
+      "osm_type": "way",
+      "osm_id": 219782216,
+      "currentName": "室町キャンパス",
+      "name": "室町キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパス一覧",
+      "sourceUrl": "https://www.doshisha.ac.jp/information/campus/index.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "同志社大学",
+      "universityId": "osm-way-790824448",
+      "osm_type": "way",
+      "osm_id": 219782289,
+      "currentName": "新町キャンパス",
+      "name": "新町キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパス一覧",
+      "sourceUrl": "https://www.doshisha.ac.jp/information/campus/index.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "同志社大学",
+      "universityId": "osm-way-790824448",
+      "osm_type": "way",
+      "osm_id": 219782296,
+      "currentName": "新町キャンパス",
+      "name": "新町キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパス一覧",
+      "sourceUrl": "https://www.doshisha.ac.jp/information/campus/index.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "同志社大学",
+      "universityId": "osm-way-790824448",
+      "osm_type": "way",
+      "osm_id": 220210558,
+      "currentName": "新町キャンパス",
+      "name": "新町キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパス一覧",
+      "sourceUrl": "https://www.doshisha.ac.jp/information/campus/index.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "同志社大学",
+      "universityId": "osm-way-790824448",
+      "osm_type": "way",
+      "osm_id": 202548486,
+      "currentName": "烏丸キャンパス",
+      "name": "烏丸キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパス一覧",
+      "sourceUrl": "https://www.doshisha.ac.jp/information/campus/index.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "奈良学園大学",
+      "universityId": "osm-node-1423058425",
+      "osm_type": "way",
+      "osm_id": 236979483,
+      "currentName": "奈良学園大学（奈良県）",
+      "name": "登美ヶ丘キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト アクセス（登美ヶ丘キャンパス）",
+      "sourceUrl": "https://www.naragakuen-u.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "奈良県立医科大学",
+      "universityId": "osm-node-1423058467",
+      "osm_type": "node",
+      "osm_id": 1423058467,
+      "currentName": "奈良県立医科大学",
+      "name": "四条キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト アクセス",
+      "sourceUrl": "https://www.naramed-u.ac.jp/university/gaiyo/access.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "奈良県立医科大学",
+      "universityId": "osm-node-1423058467",
+      "osm_type": "node",
+      "osm_id": 12592528739,
+      "currentName": "畝傍山キャンパス",
+      "name": "畝傍山キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト アクセス",
+      "sourceUrl": "https://www.naramed-u.ac.jp/university/gaiyo/access.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "龍谷大学",
+      "universityId": "osm-node-13860011101",
+      "osm_type": "node",
+      "osm_id": 13860011101,
+      "currentName": "瀬田学舎",
+      "name": "瀬田キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパスマップ（瀬田キャンパス）",
+      "sourceUrl": "https://www.ryukoku.ac.jp/about/campus_traffic/seta.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "龍谷大学",
+      "universityId": "osm-node-13860011101",
+      "osm_type": "way",
+      "osm_id": 197488988,
+      "currentName": "深草キャンパス",
+      "name": "深草キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト キャンパスマップ（深草キャンパス）",
+      "sourceUrl": "https://www.ryukoku.ac.jp/about/campus_traffic/fukakusa.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "龍谷大学",
+      "universityId": "osm-node-13860011101",
+      "osm_type": "way",
+      "osm_id": 201593651,
+      "currentName": "深草キャンパス",
+      "name": "深草キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパスマップ（深草キャンパス）",
+      "sourceUrl": "https://www.ryukoku.ac.jp/about/campus_traffic/fukakusa.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "龍谷大学",
+      "universityId": "osm-node-13860011101",
+      "osm_type": "way",
+      "osm_id": 440745055,
+      "currentName": "深草キャンパス",
+      "name": "深草キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパスマップ（深草キャンパス）",
+      "sourceUrl": "https://www.ryukoku.ac.jp/about/campus_traffic/fukakusa.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "龍谷大学",
+      "universityId": "osm-node-13860011101",
+      "osm_type": "way",
+      "osm_id": 795299501,
+      "currentName": "町家キャンパス",
+      "name": "深草町家キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト 深草町家キャンパス",
+      "sourceUrl": "https://www.ryukoku.ac.jp/fukakusamachiya/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "鈴鹿医療科学大学",
+      "universityId": "osm-way-387528560",
+      "osm_type": "way",
+      "osm_id": 387528560,
+      "currentName": "鈴鹿医療科学大学",
+      "name": "白子キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト アクセス",
+      "sourceUrl": "https://www.suzuka-u.ac.jp/campuslife/access",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "鈴鹿医療科学大学",
+      "universityId": "osm-way-387528560",
+      "osm_type": "way",
+      "osm_id": 1025722073,
+      "currentName": "鈴鹿医療科学大学（三重県）",
+      "name": "千代崎キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト アクセス",
+      "sourceUrl": "https://www.suzuka-u.ac.jp/campuslife/access",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "和歌山県立医科大学",
+      "universityId": "osm-way-1444276788",
+      "osm_type": "way",
+      "osm_id": 1444276788,
+      "currentName": "三葛キャンパス",
+      "name": "三葛キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパス紹介",
+      "sourceUrl": "https://www.wakayama-med.ac.jp/intro/campus/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "和歌山県立医科大学",
+      "universityId": "osm-way-1444276788",
+      "osm_type": "way",
+      "osm_id": 1278570711,
+      "currentName": "伏虎キャンパス",
+      "name": "伏虎キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト キャンパス紹介",
+      "sourceUrl": "https://www.wakayama-med.ac.jp/intro/campus/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "和歌山県立医科大学",
+      "universityId": "osm-way-1444276788",
+      "osm_type": "way",
+      "osm_id": 1444276798,
+      "currentName": "紀三井寺キャンパス",
+      "name": "紀三井寺キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト キャンパス紹介",
+      "sourceUrl": "https://www.wakayama-med.ac.jp/intro/campus/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "佛教大学",
+      "universityId": "osm-relation-20671096",
+      "osm_type": "relation",
+      "osm_id": 20671096,
+      "currentName": "佛教大学",
+      "name": "紫野キャンパス",
+      "isMain": true,
+      "sourceLabel": "大学公式サイト アクセス・キャンパス一覧",
+      "sourceUrl": "https://www.bukkyo-u.ac.jp/about/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "佛教大学",
+      "universityId": "osm-relation-20671096",
+      "osm_type": "way",
+      "osm_id": 201096024,
+      "currentName": "二条キャンパス",
+      "name": "二条キャンパス",
+      "isMain": false,
+      "sourceLabel": "大学公式サイト アクセス・キャンパス一覧",
+      "sourceUrl": "https://www.bukkyo-u.ac.jp/about/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    }
+  ],
+  "needsReview": [
+    {
+      "university": "京都華頂大学",
+      "universityId": "osm-way-171608736",
+      "campus": {
+        "name": "京都華頂大学",
+        "osm_type": "way",
+        "osm_id": 171608736
+      },
+      "reason": "大学公式のキャンパス案内・交通アクセスは京都市東山区林下町3-456の単一キャンパス（福寿校舎・白川校舎・葵校舎）を案内するのみで、固有のキャンパス名の記載がない。OSMは同一敷地内をway/171608736とway/786434023（約135m）の2ポリゴンに分割しており、公式キャンパス名・メインを確定できない。",
+      "sourceUrl": "https://www.kyotokacho-u.ac.jp/life/map/"
+    },
+    {
+      "university": "京都華頂大学",
+      "universityId": "osm-way-171608736",
+      "campus": {
+        "name": "京都華頂大学（京都府）",
+        "osm_type": "way",
+        "osm_id": 786434023
+      },
+      "reason": "大学公式のキャンパス案内・交通アクセスは京都市東山区林下町3-456の単一キャンパス（福寿校舎・白川校舎・葵校舎）を案内するのみで、固有のキャンパス名の記載がない。OSMは同一敷地内をway/171608736とway/786434023（約135m）の2ポリゴンに分割しており、公式キャンパス名・メインを確定できない。",
+      "sourceUrl": "https://www.kyotokacho-u.ac.jp/life/map/"
+    },
+    {
+      "university": "京都芸術大学",
+      "universityId": "osm-relation-15531378",
+      "campus": {
+        "name": "京都芸術大学（京都府）",
+        "osm_type": "way",
+        "osm_id": 1193442206
+      },
+      "reason": "OSM座標は京都市右京区京北の黒田村アートビレッジ（旧・京都造形芸術大学 黒田アートビレッジ研修棟）に該当し、大学公式のキャンパスマップにある瓜生山キャンパス・高原校舎のいずれとも一致しない。研修施設の可能性が高く、現行の公式キャンパスとして確認できない。",
+      "sourceUrl": "https://www.kyoto-art.ac.jp/info/campusmap/"
+    },
+    {
+      "university": "京都工芸繊維大学",
+      "universityId": "osm-relation-8387621",
+      "campus": {
+        "name": "福知山キャンパス",
+        "osm_type": "way",
+        "osm_id": 569840372
+      },
+      "reason": "大学公式の交通アクセス／キャンパスマップに掲載されているのは松ヶ崎キャンパス・嵯峨キャンパス（および綾部地域連携室）のみで、福知山キャンパスは現行の公式キャンパス一覧にない。京都府福知山市の座標に旧キャンパス／旧施設のOSMタグが残存している可能性がある。",
+      "sourceUrl": "https://www.kit.ac.jp/uni_index/access/"
+    },
+    {
+      "university": "京都産業大学",
+      "universityId": "osm-relation-14137552",
+      "campus": {
+        "name": "京都産業大学",
+        "osm_type": "relation",
+        "osm_id": 14137552
+      },
+      "reason": "OSM relation/14137552 は京都産業大学のmultipolygonで、代表点（35.050658,135.756689）が大学公式の所在地（京都市北区上賀茂本山、字キャンパス中心35.075付近）から約2.8km南の山林内に落ちる。大学公式は一拠点キャンパス（上賀茂本山）のみで、この代表点はキャンパス位置と一致しない。",
+      "sourceUrl": "https://www.kyoto-su.ac.jp/access/"
+    },
+    {
+      "university": "京都産業大学",
+      "universityId": "osm-relation-14137552",
+      "campus": {
+        "name": "京都産業大学（京都府）",
+        "osm_type": "way",
+        "osm_id": 203468364
+      },
+      "reason": "大学公式は京都市北区上賀茂本山の一拠点キャンパス（「ワンキャンパス」）とのみ案内し、固有の公式キャンパス名を確認できない。OSM way/203468364 は公式所在地と外部案内の「京都産業大学キャンパス」表記に整合する実キャンパスとみられるが、公式サイト上に名称の記載がないため、命名・メイン確定は要確認。",
+      "sourceUrl": "https://www.kyoto-su.ac.jp/access/"
+    },
+    {
+      "university": "京都大学",
+      "universityId": "osm-node-311765944",
+      "campus": {
+        "name": "地球熱学研究施設",
+        "osm_type": "node",
+        "osm_id": 14030351401
+      },
+      "reason": "京都大学公式のキャンパスは吉田・宇治・桂の3キャンパス。当該OSMは大分県別府市の京都大学大学院理学研究科附属地球熱学研究施設で、キャンパスではなく本スコープ（京都府）外。公式キャンパス名として扱えない。",
+      "sourceUrl": "https://www.kyoto-u.ac.jp/ja/access/campus"
+    },
+    {
+      "university": "滋賀県立大学",
+      "universityId": "osm-node-3819128806",
+      "campus": {
+        "name": "滋賀県立大学",
+        "osm_type": "node",
+        "osm_id": 3819128806
+      },
+      "reason": "大学公式のキャンパスマップ・アクセスマップは滋賀県彦根市八坂町2500の単一キャンパスを案内するのみで、固有のキャンパス名の記載がない。OSMは同一敷地内をnode/3819128806とway/378493829（約118m）で二重登録しており、公式キャンパス名・メインを確定できない。",
+      "sourceUrl": "https://www.usp.ac.jp/campus/cam_map/"
+    },
+    {
+      "university": "滋賀県立大学",
+      "universityId": "osm-node-3819128806",
+      "campus": {
+        "name": "滋賀県立大学（滋賀県）",
+        "osm_type": "way",
+        "osm_id": 378493829
+      },
+      "reason": "大学公式のキャンパスマップ・アクセスマップは滋賀県彦根市八坂町2500の単一キャンパスを案内するのみで、固有のキャンパス名の記載がない。OSMは同一敷地内をnode/3819128806とway/378493829（約118m）で二重登録しており、公式キャンパス名・メインを確定できない。",
+      "sourceUrl": "https://www.usp.ac.jp/campus/cam_map/"
+    },
+    {
+      "university": "長浜バイオ大学",
+      "universityId": "osm-way-42236785",
+      "campus": {
+        "name": "京都キャンパス河原町学者",
+        "osm_type": "node",
+        "osm_id": 11969497399
+      },
+      "reason": "大学公式のアクセス・キャンパス案内は長浜市田村町の長浜キャンパスのみ。OSM名「京都キャンパス河原町学者」は表記不自然（「河原町学舎」の誤記とみられる）で、外部の施設情報に「京都キャンパス／京都CAMPUS河原町学舎」が見えるものの現行の公式キャンパスとしては確認できず、近年は大学運営から離れたとの情報もある。",
+      "sourceUrl": "https://www.nagahama-i-bio.ac.jp/access/"
+    },
+    {
+      "university": "同志社大学",
+      "universityId": "osm-way-790824448",
+      "campus": {
+        "name": "学研都市キャンパス",
+        "osm_type": "way",
+        "osm_id": 1125000999
+      },
+      "reason": "大学公式のキャンパス一覧には今出川・新町・烏丸・室町・京田辺の各キャンパス（および大阪・東京・EUサテライト等）のみで、「学研都市キャンパス」の記載がない。精華町精華台二丁目の施設は外部の大学案内等に「学部以外設置」と見えるが、現行公式キャンパスとして確認できない。",
+      "sourceUrl": "https://www.doshisha.ac.jp/information/campus/index.html"
+    },
+    {
+      "university": "奈良学園大学",
+      "universityId": "osm-node-1423058425",
+      "campus": {
+        "name": "奈良学園大学",
+        "osm_type": "node",
+        "osm_id": 1423058425
+      },
+      "reason": "大学公式の現行キャンパスは登美ヶ丘キャンパス（奈良市中登美ヶ丘3-15-1）のみ。当該OSMは王寺町明神四丁目付近（旧・三郷キャンパス周辺）に位置し、2022年に閉鎖・移転した旧キャンパスとみられるが、現行公式キャンパスとして確認できない。",
+      "sourceUrl": "https://www.naragakuen-u.jp/access/"
+    },
+    {
+      "university": "奈良女子大学",
+      "universityId": "osm-relation-5351297",
+      "campus": {
+        "name": "奈良女子大学",
+        "osm_type": "relation",
+        "osm_id": 5351297
+      },
+      "reason": "大学公式のキャンパスマップ・交通アクセスは奈良市北魚屋東町（北魚屋西町）の単一キャンパスを案内するのみで、固有のキャンパス名の記載がない。OSMは同一敷地内をrelation/5351297とway/671544248（約226m）で二重登録しており、公式キャンパス名・メインを確定できない。",
+      "sourceUrl": "https://www.nara-wu.ac.jp/nwu/intro/access/campusmap/"
+    },
+    {
+      "university": "奈良女子大学",
+      "universityId": "osm-relation-5351297",
+      "campus": {
+        "name": "奈良女子大学（奈良県）",
+        "osm_type": "way",
+        "osm_id": 671544248
+      },
+      "reason": "大学公式のキャンパスマップ・交通アクセスは奈良市北魚屋東町（北魚屋西町）の単一キャンパスを案内するのみで、固有のキャンパス名の記載がない。OSMは同一敷地内をrelation/5351297とway/671544248（約226m）で二重登録しており、公式キャンパス名・メインを確定できない。",
+      "sourceUrl": "https://www.nara-wu.ac.jp/nwu/intro/access/campusmap/"
+    }
+  ],
+  "summary": "近畿・京都他（京都府・三重県・滋賀県・奈良県・和歌山県）のスコープ全71大学のうち、2キャンパス以上を持つ24大学（対象68 OSMキャンパス）を監査。「メインキャンパス」等の一般名を公式キャンパス名に置換・確認し、54キャンパスをverified、14キャンパスをneedsReviewに分類した。主な確定: 花園大学→花園大学キャンパス、京都女子大学→東山キャンパス、佛教大学→紫野キャンパス、京都大学→吉田キャンパス（メイン）・桂・宇治、同志社大学→今出川キャンパス（本部）、龍谷大学→瀬田キャンパス・深草キャンパス（本部）・深草町家キャンパス、帝塚山大学→東生駒キャンパス（本部）・学園前キャンパス、天理大学→杣之内キャンパス（本部）・別所キャンパス、奈良県立医科大学→四条キャンパス（本部）・畝傍山キャンパス、鈴鹿医療科学大学→千代崎キャンパス（本部）・白子キャンパス、和歌山県立医科大学→紀三井寺キャンパス（本部）・伏虎・三葛、滋賀大学→彦根キャンパス（本部）・大津キャンパス、京都先端科学大学→京都太秦キャンパス（本部）・京都亀岡キャンパス。長浜バイオ大学は大学ポートレートの「長浜キャンパス」表記とした。要確認は14件：京都芸術大学の京北側メイン（黒田村アートビレッジ）、京都工芸繊維大学の福知山キャンパス、京都産業大学のrelation代表点（キャンパス外約2.8km）と実キャンパス（公式名なし）、同志社大学の学研都市キャンパス、奈良学園大学の旧三郷周辺メイン、長浜バイオ大学の京都キャンパス河原町学者、京都大学の地球熱学研究施設（大分県・研究施設）、公式に固有のキャンパス名がない単一キャンパスを2物件で重複登録している京都華頂大学・滋賀県立大学・奈良女子大学（各2件）。龍谷大学の瀬田キャンパスは2026年12月17日時点の現行公式名で記載（2027年4月にびわ湖大津キャンパスへ改称予定の告知あり）。"
+}

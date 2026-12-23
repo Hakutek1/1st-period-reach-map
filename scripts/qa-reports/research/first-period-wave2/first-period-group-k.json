@@ -1,0 +1,72 @@
+{
+  "group": "K",
+  "universities": [
+    {
+      "name": "東京理科大学",
+      "campus": "野田キャンパス",
+      "start": "08:50",
+      "end": "10:20",
+      "scope": "university-wide",
+      "sourceLabel": "東京理科大学「授業実施時間」（TUS LIFE｜年間行事／授業日程）",
+      "sourceUrl": "https://www.tus.ac.jp/tuslife/campuslife/event/timetable/",
+      "fetchedAt": "2026-12-18",
+      "notes": "「全学共通（専門職大学院を除く）」の月～金1時限 8:50～10:20。2022/12/19付「2023年度以降の授業実施時間の変更について」で全学統一され、野田キャンパスは1時限開始を10分繰り上げて8:50開始とした（神楽坂・葛飾とも開始時刻8:50で統一）。"
+    },
+    {
+      "name": "東京理科大学",
+      "campus": "葛飾キャンパス",
+      "start": "08:50",
+      "end": "10:20",
+      "scope": "university-wide",
+      "sourceLabel": "東京理科大学「授業実施時間」（TUS LIFE｜年間行事／授業日程）",
+      "sourceUrl": "https://www.tus.ac.jp/tuslife/campuslife/event/timetable/",
+      "fetchedAt": "2026-12-18",
+      "notes": "「全学共通（専門職大学院を除く）」の月～金1時限 8:50～10:20。2023年度以降全学で実施時間を統一しており（2022/12/19付お知らせ）、葛飾キャンパスは「神楽坂（昼）・葛飾・長万部」グループとして3時限以降を10分繰り下げたが、1時限は全学共通の8:50～10:20。"
+    },
+    {
+      "name": "青山学院大学",
+      "campus": "相模原キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "青山学院大学「授業」（学生生活｜学修について｜授業時間）",
+      "sourceUrl": "https://www.aoyama.ac.jp/life/schooltime/class.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "大学公式の授業時間表で第1時限 9:00～10:30（大学全体）。同ページのキャンパス別注記は「青山キャンパスのみ 夕礼拝」のみ。相模原キャンパスの理工学部「2026年度授業要覧（履修ガイド）」pp.104にも第1時限 9:00～10:30と明記（PDF内で「第1時限 9:00～10:30」を確認）。"
+    },
+    {
+      "name": "法政大学",
+      "campus": "多摩キャンパス",
+      "start": "09:20",
+      "end": "11:00",
+      "scope": "campus-specific",
+      "sourceLabel": "法政大学「時間割（2024年4月1日～）」",
+      "sourceUrl": "https://www.hosei.ac.jp/campuslife/guide/gakuji/jikanwari/",
+      "fetchedAt": "2026-12-18",
+      "notes": "月曜日～金曜日の多摩キャンパス1時限目は 9:20～11:00。キャンパス別に時間割が異なり、市ケ谷 8:50～10:30、小金井 9:00～10:40。土曜日は全キャンパス共通の全学共通時間割（Saturday Timetable）となり1時限目 9:00～10:40。多摩キャンパスは6・7時限目なし。"
+    },
+    {
+      "name": "法政大学",
+      "campus": "小金井キャンパス",
+      "start": "09:00",
+      "end": "10:40",
+      "scope": "campus-specific",
+      "sourceLabel": "法政大学「時間割（2024年4月1日～）」",
+      "sourceUrl": "https://www.hosei.ac.jp/campuslife/guide/gakuji/jikanwari/",
+      "fetchedAt": "2026-12-18",
+      "notes": "月曜日～金曜日の小金井キャンパス1時限目は 9:00～10:40。キャンパス別に時間割が異なり、市ケ谷 8:50～10:30、多摩 9:20～11:00。土曜日は全キャンパス共通の全学共通時間割（Saturday Timetable）で1時限目 9:00～10:40。小金井キャンパスは6・7時限目なし。"
+    },
+    {
+      "name": "立教大学",
+      "campus": "新座キャンパス",
+      "start": "08:50",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "立教大学「2019年度より授業時間を1回100分に変更」",
+      "sourceUrl": "https://www.rikkyo.ac.jp/news/2018/06/mknpps000000jg4q.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "2019年度春学期開講分から「全ての学部・大学院の授業が対象」で1時限 08:50～10:30（100分×14回）に変更。新座キャンパスは観光学部・コミュニティ福祉学部・現代心理学部・スポーツウエルネス学部の所在地で、全学部対象のため同時間を適用。固定の時間割も1st Period 8:50～10:30と確認（立教大学 Student Exchange Program「Academic Calendar」：https://sites.google.com/rikkyo.ac.jp/rikkyouniversitywebsiteforfutu/academics/academic-calendar ）。"
+    }
+  ],
+  "needsReview": []
+}

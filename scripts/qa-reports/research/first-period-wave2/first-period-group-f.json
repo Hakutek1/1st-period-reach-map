@@ -1,0 +1,195 @@
+{
+  "group": "F",
+  "universities": [
+    {
+      "name": "東京科学大学",
+      "campus": "大岡山キャンパス",
+      "start": "08:50",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "学士課程授業時間割表 | 授業・履修 | 在学生の方 | Science Tokyo 旧・東京工業大学",
+      "sourceUrl": "https://www.titech.ac.jp/student/students/life/undergraduate-timetables",
+      "fetchedAt": "2026-12-18",
+      "notes": "2026年度前期・後期の時間割タイムテーブルに「1-2時限 8:50-10:30」と明記。公式は1限・2限を合わせた100分ブロックとして表示しており、1限単独の終了時刻は別記されないため、ブロック終了10:30を1限終了として記録。理工学系（旧・東京工業大学）の全学院共通で、大岡山・横浜・田町で同一。医歯学系（旧・東京医科歯科大学）は別時限（下記参照）。"
+    },
+    {
+      "name": "東京科学大学",
+      "campus": "横浜キャンパス",
+      "start": "08:50",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "学士課程授業時間割表 | 授業・履修 | 在学生の方 | Science Tokyo 旧・東京工業大学",
+      "sourceUrl": "https://www.titech.ac.jp/student/students/life/undergraduate-timetables",
+      "fetchedAt": "2026-12-18",
+      "notes": "横浜キャンパス（すずかけ台）は理工学系。公式の学士課程時間割タイムテーブル「1-2時限 8:50-10:30」を大岡山と共通で使用。キャンパス固有の別時限表は確認されず、大岡山と同一と確認。"
+    },
+    {
+      "name": "東京科学大学",
+      "campus": "田町キャンパス",
+      "start": "08:50",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "学士課程授業時間割表 | 授業・履修 | 在学生の方 | Science Tokyo 旧・東京工業大学",
+      "sourceUrl": "https://www.titech.ac.jp/student/students/life/undergraduate-timetables",
+      "fetchedAt": "2026-12-18",
+      "notes": "田町キャンパスは理工学系（旧・東京工業大学）のキャンパス。公式の学士課程時間割タイムテーブル「1-2時限 8:50-10:30」を大岡山・横浜と共通で使用。キャンパス固有の別時限表は確認されず、同一と確認。"
+    },
+    {
+      "name": "東京科学大学",
+      "campus": "湯島キャンパス（医学部医学科）",
+      "start": "08:50",
+      "end": "10:20",
+      "scope": "campus-specific",
+      "sourceLabel": "2026年度 医学科教育要項 | Science Tokyo 旧・東京医科歯科大学",
+      "sourceUrl": "https://www.tmd.ac.jp/archive-tmdu/gakumukyoumu/2026syllabusv2.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "旧・東京医科歯科大学の医学科教育要項2026の年間授業日程で、時限列の先頭が「8:50〜10:20」（次が10:45〜12:15、13:30〜15:00…）。医歯学系・医学科は理工学系（1-2時限8:50-10:30）と異なる90分時限。1限相当を08:50-10:20として記録。"
+    },
+    {
+      "name": "東京科学大学",
+      "campus": "湯島キャンパス（歯学部歯学科）",
+      "start": "08:50",
+      "end": "09:35",
+      "scope": "campus-specific",
+      "sourceLabel": "2026年度 歯学科教育要項 | Science Tokyo 旧・東京医科歯科大学",
+      "sourceUrl": "https://www.tmd.ac.jp/archive-tmdu/gakumukyoumu/2026%E5%B9%B4%E5%BA%A6%E6%AD%AF%E5%AD%A6%E9%83%A8%E6%AD%AF%E5%AD%A6%E7%A7%91%E6%95%99%E8%82%B2%E8%A6%81%E9%A0%85.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "歯学科教育要項2026では45分授業で、1限08:50-09:35、2限09:45-10:30、3限10:45-11:30…と記載（例：歯学入門・歯学史）。同じ湯島キャンパスでも医学部医学科（90分・8:50-10:20）と異なるため、歯学部歯学科を別エントリとして記録。"
+    },
+    {
+      "name": "東京科学大学",
+      "campus": "国府台キャンパス",
+      "start": "08:50",
+      "end": "09:35",
+      "scope": "campus-specific",
+      "sourceLabel": "東京科学大学リベラルアーツ研究教育院 国府台 履修の手引き 2026（授業時間）",
+      "sourceUrl": "https://www.tmd.ac.jp/files/user/%E5%9B%BD%E5%BA%9C%E5%8F%B0%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D2026.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "国府台キャンパスは医歯学系の1年次教養（リベラルアーツ）を担う。履修の手引き2026「授業時間」に「1講 1限 8:50〜9:35／2限 9:45〜10:30」、以降45分刻みと明記。歯学部歯学科と同じ45分時限。"
+    },
+    {
+      "name": "東京電機大学",
+      "campus": "東京千住キャンパス",
+      "start": "09:20",
+      "end": "10:50",
+      "scope": "university-wide",
+      "sourceLabel": "2026（令和8）年度からの新たな授業時間割（別紙）",
+      "sourceUrl": "https://www.dendai.ac.jp/news/khg6630000000pb4-att/2026.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "2026年度（令和8年度）前期から昼間学部・大学院の授業時間を100分→90分に変更。新時間割で1時限9:20-10:50（2時限11:05-12:35、昼休み70分）。対象は東京千住キャンパスの工学部・未来科学部・システムデザイン工学部・大学院の全在学生（工学部第二部は除く）。2025年度以前は100分・旧時刻で、この値は2026年度以降のもの。発表＝2025.09.25付大学公式お知らせ（https://www.dendai.ac.jp/news/20250925-01.html）。"
+    },
+    {
+      "name": "東京電機大学",
+      "campus": "東京千住キャンパス（工学部第二部）",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "campus-specific",
+      "sourceLabel": "2026（令和8）年度からの新たな授業時間割（別紙・参考欄）",
+      "sourceUrl": "https://www.dendai.ac.jp/news/khg6630000000pb4-att/2026.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "工学部第二部は2026年度の授業時間割変更の対象外（現行どおり）。別紙の参考欄に夜間区分「N1時限 9:00―10:30（90分）（土曜日）」と記載。1限に相当する最初の時限は09:00-10:30。"
+    },
+    {
+      "name": "東京電機大学",
+      "campus": "埼玉鳩山キャンパス",
+      "start": "09:20",
+      "end": "10:50",
+      "scope": "university-wide",
+      "sourceLabel": "2026（令和8）年度からの新たな授業時間割（別紙）",
+      "sourceUrl": "https://www.dendai.ac.jp/news/khg6630000000pb4-att/2026.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "2026年度の変更対象は埼玉鳩山キャンパスの理工学部・大学院の全在学生。東京千住の昼間学部・大学院と同一の新時間割で1時限9:20-10:50。キャンパス固有の別時限表は確認されず、東京千住と同一と確認。"
+    },
+    {
+      "name": "工学院大学",
+      "campus": "新宿キャンパス",
+      "start": "08:30",
+      "end": "10:00",
+      "scope": "university-wide",
+      "sourceLabel": "履修登録・授業時間割 | 授業・学習について | 工学院大学",
+      "sourceUrl": "https://www.kogakuin.ac.jp/student/learning/jikanwari.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "大学公式の「授業時間」表（2026年度）に「1限 8:30-10:00」と明記（2限10:10-11:40、3限12:30-14:00…）。※1限と6限はオンデマンド型の授業で通学不要・空き時間に受講可能（時刻は枠としての表示）。※2・3時限目連続授業の場合も1限は8:30-10:00で変更なし。全学部・両キャンパス共通ページ。"
+    },
+    {
+      "name": "工学院大学",
+      "campus": "八王子キャンパス",
+      "start": "08:30",
+      "end": "10:00",
+      "scope": "university-wide",
+      "sourceLabel": "履修登録・授業時間割 | 授業・学習について | 工学院大学",
+      "sourceUrl": "https://www.kogakuin.ac.jp/student/learning/jikanwari.html",
+      "fetchedAt": "2026-12-18",
+      "notes": "八王子キャンパス固有の別時限表は確認されず、大学公式の「授業時間」表（全学部・両キャンパス共通）を適用。1限8:30-10:00。※1限・6限はオンデマンド型（通学不要）。"
+    },
+    {
+      "name": "東京都市大学",
+      "campus": "世田谷キャンパス",
+      "start": "09:20",
+      "end": "11:00",
+      "scope": "campus-specific",
+      "sourceLabel": "2026年度 世田谷キャンパス 授業時間表 表紙（各時限の授業時間）",
+      "sourceUrl": "https://www.asc.tcu.ac.jp/wp-content/uploads/2026/03/ef50bb78760668d0622d89406816824a.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "2026年度世田谷キャンパス授業時間表の表紙「各時限の授業時間」に「1時限 09:20〜11:00　※一部科目については09:00〜10:40」と明記（2時限11:10-12:50、3時限13:40-15:20…）。一部科目は1限が09:00-10:40となるため要注意。教学課の授業時間表ページ：https://www.asc.tcu.ac.jp/7567/"
+    },
+    {
+      "name": "東京都市大学",
+      "campus": "横浜キャンパス",
+      "start": "09:20",
+      "end": "11:00",
+      "scope": "campus-specific",
+      "sourceLabel": "2026年度後期 横浜キャンパス授業時間表 注意事項等（各時限の授業時間）",
+      "sourceUrl": "https://www.asc.tcu.ac.jp/wp-content/uploads/2026/09/f22b438e62e62d69142a2379d79062bf.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "2026年度後期 横浜キャンパス授業時間表の注意事項等に「1時限 9:20〜11:00」（2時限11:10-12:50、3時限13:40-15:20…）と明記。世田谷キャンパスと同一時刻と確認。横浜の当該資料には世田谷の「一部科目09:00〜10:40」の注記は見当たらず。教学課の横浜授業時間表ページ：https://www.asc.tcu.ac.jp/8007/"
+    },
+    {
+      "name": "東京農業大学",
+      "campus": "世田谷キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "2026学生生活ハンドブック（世田谷・厚木キャンパス／2026年度入学生用）｜授業時間",
+      "sourceUrl": "https://www.nodai.ac.jp/application/files/6017/7906/5075/2026_20260516.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "学生生活ハンドブック2026（世田谷・厚木キャンパス、2026年度入学生用）「3 授業 2 授業時間」に、90分を1時限とし「1時限 9:00〜10:30」（2時限10:40-12:10、昼休み12:10-13:00、3時限13:00-14:30…）と明記。履修のてびき2026・世田谷キャンパス時間割表PDFには時限の時刻記載がないため、ハンドブックを根拠とした。"
+    },
+    {
+      "name": "東京農業大学",
+      "campus": "厚木キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "university-wide",
+      "sourceLabel": "2026学生生活ハンドブック（世田谷・厚木キャンパス／2026年度入学生用）｜授業時間",
+      "sourceUrl": "https://www.nodai.ac.jp/application/files/6017/7906/5075/2026_20260516.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "世田谷・厚木キャンパス共通の学生生活ハンドブック2026に「1時限 9:00〜10:30」と明記。厚木キャンパス固有の別時限表は確認されず、世田谷と同一と確認。"
+    },
+    {
+      "name": "東京農業大学",
+      "campus": "北海道オホーツクキャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "scope": "campus-specific",
+      "sourceLabel": "2026学生生活ハンドブック 生物産業学部（オホーツクキャンパス／2026年度入学生用）｜授業時間",
+      "sourceUrl": "https://www.nodai.ac.jp/application/files/8417/7495/2585/2026_.pdf",
+      "fetchedAt": "2026-12-18",
+      "notes": "オホーツクキャンパス（生物産業学部）用の学生生活ハンドブック2026にも「90分を1時限」「1時限 9:00〜10:30」と同様の記載。世田谷・厚木と同一時刻と確認（別冊のキャンパス別ハンドブック）。"
+    }
+  ],
+  "needsReview": [
+    {
+      "name": "東京科学大学",
+      "campus": "駿河台キャンパス",
+      "reason": "駿河台キャンパスは難治疾患研究所・生体材料工学研究所等の研究施設中心で、正規の学部授業の1限時刻を示す公式時限表を確認できなかった。公式キャンパス案内（https://www.isct.ac.jp/ja/001/about/campuses-and-offices/yushima-and-surugadai）に授業時刻の記載なし。",
+      "sourceUrl": "https://www.isct.ac.jp/ja/001/about/campuses-and-offices/yushima-and-surugadai"
+    },
+    {
+      "name": "東京電機大学",
+      "campus": "千葉ニュータウンキャンパス",
+      "reason": "2018年3月31日付で情報環境学部・研究科を東京千住キャンパスへ移転完了し、2018年度以降のキャンパス体制は東京千住・埼玉鳩山の2拠点。現行の学生向け授業の1限時刻は公式に確認できず。",
+      "sourceUrl": "https://www.dendai.ac.jp/news/20180403-01.html"
+    }
+  ]
+}

@@ -1,0 +1,1953 @@
+{
+  "region": "関東",
+  "scope": "北東",
+  "prefectures": [
+    "茨城県",
+    "栃木県",
+    "群馬県",
+    "埼玉県",
+    "千葉県"
+  ],
+  "universitiesAudited": 136,
+  "findings": {
+    "missingWatchlist": [],
+    "nameEnMissing": [
+      {
+        "id": "osm-node-1420743970-2",
+        "name": "LEC東京リーガルマインド大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-26384858",
+        "name": "SBC東京医療大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-854841912-2",
+        "name": "ものつくり大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-288668482",
+        "name": "育英短期大学",
+        "prefecture": "群馬県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-relation-13560354",
+        "name": "茨城キリスト教大学",
+        "prefecture": "茨城県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-356749736",
+        "name": "茨城県立産業技術短期大学",
+        "prefecture": "茨城県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-116848517",
+        "name": "宇都宮共和大学",
+        "prefecture": "栃木県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420198544-2",
+        "name": "浦和大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-1254310698",
+        "name": "開智国際大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420713985",
+        "name": "関東短期大学",
+        "prefecture": "群馬県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-7133354586",
+        "name": "亀田医療大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-997837310-3",
+        "name": "共愛学園前橋国際大学",
+        "prefecture": "群馬県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-997837310-2",
+        "name": "共愛学園前橋国際大学短期大学部",
+        "prefecture": "群馬県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420169308-2",
+        "name": "共栄大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-14338904046",
+        "name": "教育テック大学院大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420713160",
+        "name": "群馬パース学園短期大学",
+        "prefecture": "群馬県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420713159-2",
+        "name": "群馬パース大学",
+        "prefecture": "群馬県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420713238-2",
+        "name": "群馬県立県民健康科学大学",
+        "prefecture": "群馬県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-411738381",
+        "name": "江戸川大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420714263",
+        "name": "高崎商科大学短期大学部",
+        "prefecture": "群馬県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420169787",
+        "name": "国際学院埼玉短期大学",
+        "prefecture": "埼玉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-450033994-3",
+        "name": "佐野日本大学",
+        "prefecture": "栃木県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-450033994-2",
+        "name": "佐野日本大学短期大学",
+        "prefecture": "栃木県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-1542825259",
+        "name": "埼玉医科大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-215069117-2",
+        "name": "埼玉学園大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-28127827",
+        "name": "埼玉県立大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-117930143",
+        "name": "埼玉工業大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-154626342",
+        "name": "埼玉純真短期大学",
+        "prefecture": "埼玉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-662258195",
+        "name": "埼玉女子短期大学",
+        "prefecture": "埼玉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-188468810",
+        "name": "作新学院大学",
+        "prefecture": "栃木県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-215384165",
+        "name": "山村学園短期大学",
+        "prefecture": "埼玉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420184010",
+        "name": "秋草学園短期大学",
+        "prefecture": "埼玉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-136302688",
+        "name": "十文字学園女子大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-981881849",
+        "name": "淑徳大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-116475847",
+        "name": "順天堂大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-36980784",
+        "name": "尚美学園大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-327005084",
+        "name": "昭和学院短期大学",
+        "prefecture": "千葉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-388293692",
+        "name": "上武大学",
+        "prefecture": "群馬県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-1132563739",
+        "name": "城西大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-315413909-2",
+        "name": "常磐大学",
+        "prefecture": "茨城県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-13057547874",
+        "name": "植草学園大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-353033226",
+        "name": "新島学園短期大学",
+        "prefecture": "群馬県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-483619851",
+        "name": "人間総合科学大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420741224-3",
+        "name": "清和大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420741224-2",
+        "name": "清和大学短期大学部",
+        "prefecture": "千葉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420202628-2",
+        "name": "聖学院大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420758255",
+        "name": "聖徳大学短期大学部",
+        "prefecture": "千葉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420203484-2",
+        "name": "西武文理大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-683082492",
+        "name": "千葉科学大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420728952",
+        "name": "千葉敬愛短期大学",
+        "prefecture": "千葉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420729689",
+        "name": "千葉経済大学短期大学部",
+        "prefecture": "千葉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-140485731",
+        "name": "千葉商科大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420728969",
+        "name": "千葉明徳短期大学",
+        "prefecture": "千葉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-1044389140",
+        "name": "川口短期大学",
+        "prefecture": "埼玉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-151436774",
+        "name": "川村学園女子大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-324127865-2",
+        "name": "前橋工科大学",
+        "prefecture": "群馬県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-321397102",
+        "name": "足利大学",
+        "prefecture": "栃木県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-1365411911",
+        "name": "足利短期大学",
+        "prefecture": "栃木県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-440933210-2",
+        "name": "東京基督教大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420740381",
+        "name": "東京経営短期大学",
+        "prefecture": "千葉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-656916272",
+        "name": "東京国際大学",
+        "prefecture": "東京都",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-5598982411",
+        "name": "東京福祉大学",
+        "prefecture": "東京都",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420711449",
+        "name": "東京福祉大学短期大学部",
+        "prefecture": "群馬県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420179693-2",
+        "name": "東邦音楽大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-383290545",
+        "name": "日本ウェルネススポーツ大学",
+        "prefecture": "茨城県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-1132563745",
+        "name": "日本医療科学大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-581108996",
+        "name": "日本栄養大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-415256415",
+        "name": "白鴎大学",
+        "prefecture": "栃木県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-1346994663-2",
+        "name": "武蔵野学院大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420179861",
+        "name": "武蔵野短期大学",
+        "prefecture": "埼玉県",
+        "kind": "junior_college",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-156417846-2",
+        "name": "文星芸術大学",
+        "prefecture": "栃木県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-514513088-2",
+        "name": "平成国際大学",
+        "prefecture": "埼玉県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-440453387",
+        "name": "獨協医科大学",
+        "prefecture": "栃木県",
+        "kind": "university",
+        "issue": "name_en が空",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-1254252521",
+        "name": "筑波大学",
+        "prefecture": "茨城県",
+        "kind": "university",
+        "name_en_current": "University of Tsukuba Tokyo Campus",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "「University of Tsukuba」が公式英名。値は東京キャンパス名（campus 由来）",
+        "confidence": "suspect（要公式英名照合）"
+      },
+      {
+        "id": "osm-node-5011196325",
+        "name": "日本国際学園大学",
+        "prefecture": "茨城県",
+        "kind": "university",
+        "name_en_current": "Japan International University Sendai Campus",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "値は仙台キャンパス名。大学英名は「Japan International University」",
+        "confidence": "suspect（要公式英名照合）"
+      },
+      {
+        "id": "osm-node-1420739594-2",
+        "name": "敬愛大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "name_en_current": "Keiai University Sakura Campus",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "値は佐倉キャンパス名。大学英名は「Keiai University」",
+        "confidence": "suspect（要公式英名照合）"
+      },
+      {
+        "id": "osm-way-167050301",
+        "name": "国際医療福祉大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "name_en_current": "International University of Health and Welfare - Tokyo Akasaka Campus",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "値は東京赤坂キャンパス名。大学英名は「International University of Health and Welfare」",
+        "confidence": "suspect（要公式英名照合）"
+      },
+      {
+        "id": "osm-way-890794062",
+        "name": "東京理科大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "name_en_current": "Tokyo University of Science Kagurazaka Campus",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "値は神楽坂キャンパス名。大学英名は「Tokyo University of Science」",
+        "confidence": "suspect（要公式英名照合）"
+      },
+      {
+        "id": "osm-way-1070465438",
+        "name": "千葉県立保健医療大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "name_en_current": "University of Health Science",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "公式英名は「Chiba Prefectural University of Health Sciences」相当（要確認）",
+        "confidence": "suspect（要公式英名照合）"
+      },
+      {
+        "id": "osm-node-1420724127",
+        "name": "三育学院大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "name_en_current": "Saniku Gakuin College",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "大学のため \"College\" は不適切（「Saniku Gakuin University」相当、要確認）",
+        "confidence": "suspect（要公式英名照合）"
+      },
+      {
+        "id": "osm-way-41969702",
+        "name": "聖徳大学",
+        "prefecture": "千葉県",
+        "kind": "university",
+        "name_en_current": "Seitoku College",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "大学のため \"College\" は不適切（「Seitoku University」相当、要確認）",
+        "confidence": "suspect（要公式英名照合）"
+      },
+      {
+        "id": "osm-way-1550248738",
+        "name": "早稲田大学",
+        "prefecture": "東京都",
+        "kind": "university",
+        "name_en_current": "Waseda University Toyama Campus",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "値は戸山キャンパス名（cross-border・東京都）",
+        "confidence": "suspect（要公式英名照合）"
+      },
+      {
+        "id": "osm-relation-5414648",
+        "name": "東京大学",
+        "prefecture": "東京都",
+        "kind": "university",
+        "name_en_current": "The University of Tokyo, Komaba Ⅰ Campus",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "値は駒場Ⅰキャンパス名（cross-border・東京都）",
+        "confidence": "suspect（要公式英名照合）"
+      },
+      {
+        "id": "osm-way-188158811",
+        "name": "東京電機大学",
+        "prefecture": "東京都",
+        "kind": "university",
+        "name_en_current": "Tokyo Denki University Senju Campus",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "値は東京千住キャンパス名（cross-border・東京都）",
+        "confidence": "suspect（要公式英名照合）"
+      },
+      {
+        "id": "osm-way-52980054",
+        "name": "東京科学大学",
+        "prefecture": "東京都",
+        "kind": "university",
+        "name_en_current": "Institute of Science Tokyo - Ookayama Campus",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "値は大岡山キャンパス名（cross-border・東京都）",
+        "confidence": "suspect（要公式英名照合）"
+      },
+      {
+        "id": "osm-node-1420798562",
+        "name": "跡見学園女子大学",
+        "prefecture": "東京都",
+        "kind": "university",
+        "name_en_current": "Atomi University Bunkyo Campus",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "値は文京キャンパス名（cross-border・東京都）",
+        "confidence": "suspect（要公式英名照合）"
+      },
+      {
+        "id": "osm-way-170407860",
+        "name": "日本薬科大学",
+        "prefecture": "東京都",
+        "kind": "university",
+        "name_en_current": "Nihon Pharmaceutical University Ochanomizu Campus",
+        "issue": "campus 名由来の誤った/不完全な英語名",
+        "note": "値はお茶の水キャンパス名（cross-border・東京都）",
+        "confidence": "suspect（要公式英名照合）"
+      }
+    ],
+    "genericCampusNames": [
+      {
+        "id": "osm-way-92730437",
+        "name": "つくば国際大学",
+        "prefecture": "茨城県",
+        "primaryPrefectureInScope": true,
+        "campuses": 3,
+        "genericCampuses": 3,
+        "genericRatio": 1,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "issue": "「メインキャンパス」が複数キャンパスで重複（同一大学内で区別不能）",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-167050301",
+        "name": "国際医療福祉大学",
+        "prefecture": "千葉県",
+        "primaryPrefectureInScope": true,
+        "campuses": 4,
+        "genericCampuses": 2,
+        "genericRatio": 0.5,
+        "campusNames": [
+          "小田原キャンパス",
+          "東京赤坂キャンパス",
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "issue": "「メインキャンパス」が複数キャンパスで重複（同一大学内で区別不能）",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-100763439",
+        "name": "芝浦工業大学",
+        "prefecture": "東京都",
+        "primaryPrefectureInScope": false,
+        "campuses": 3,
+        "genericCampuses": 2,
+        "genericRatio": 0.67,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス",
+          "大宮キャンパス"
+        ],
+        "issue": "「メインキャンパス」が複数キャンパスで重複（同一大学内で区別不能）",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-41969702",
+        "name": "聖徳大学",
+        "prefecture": "千葉県",
+        "primaryPrefectureInScope": true,
+        "campuses": 3,
+        "genericCampuses": 3,
+        "genericRatio": 1,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "issue": "「メインキャンパス」が複数キャンパスで重複（同一大学内で区別不能）",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-371475305",
+        "name": "帝京大学",
+        "prefecture": "東京都",
+        "primaryPrefectureInScope": false,
+        "campuses": 4,
+        "genericCampuses": 2,
+        "genericRatio": 0.5,
+        "campusNames": [
+          "メインキャンパス",
+          "霞ヶ関キャンパス",
+          "宇都宮キャンパス",
+          "メインキャンパス"
+        ],
+        "issue": "「メインキャンパス」が複数キャンパスで重複（同一大学内で区別不能）",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-188715669",
+        "name": "東京藝術大学",
+        "prefecture": "東京都",
+        "primaryPrefectureInScope": false,
+        "campuses": 3,
+        "genericCampuses": 2,
+        "genericRatio": 0.67,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス",
+          "取手キャンパス"
+        ],
+        "issue": "「メインキャンパス」が複数キャンパスで重複（同一大学内で区別不能）",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-383290545",
+        "name": "日本ウェルネススポーツ大学",
+        "prefecture": "茨城県",
+        "primaryPrefectureInScope": true,
+        "campuses": 2,
+        "genericCampuses": 2,
+        "genericRatio": 1,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "issue": "「メインキャンパス」が複数キャンパスで重複（同一大学内で区別不能）",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-3342922550",
+        "name": "日本工業大学",
+        "prefecture": "東京都",
+        "primaryPrefectureInScope": false,
+        "campuses": 3,
+        "genericCampuses": 3,
+        "genericRatio": 1,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "issue": "「メインキャンパス」が複数キャンパスで重複（同一大学内で区別不能）",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-1420781120",
+        "name": "日本赤十字看護大学",
+        "prefecture": "東京都",
+        "primaryPrefectureInScope": false,
+        "campuses": 2,
+        "genericCampuses": 2,
+        "genericRatio": 1,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "issue": "「メインキャンパス」が複数キャンパスで重複（同一大学内で区別不能）",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-relation-4848027",
+        "name": "日本大学",
+        "prefecture": "東京都",
+        "primaryPrefectureInScope": false,
+        "campuses": 4,
+        "genericCampuses": 2,
+        "genericRatio": 0.5,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス",
+          "三軒茶屋キャンパス",
+          "津田沼キャンパス"
+        ],
+        "issue": "「メインキャンパス」が複数キャンパスで重複（同一大学内で区別不能）",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-node-5654851233",
+        "name": "放送大学",
+        "prefecture": "千葉県",
+        "primaryPrefectureInScope": true,
+        "campuses": 5,
+        "genericCampuses": 4,
+        "genericRatio": 0.8,
+        "campusNames": [
+          "旭川サテライトスペース",
+          "メインキャンパス",
+          "メインキャンパス",
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "issue": "「メインキャンパス」が複数キャンパスで重複（同一大学内で区別不能）",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-26384699",
+        "name": "明海大学",
+        "prefecture": "千葉県",
+        "primaryPrefectureInScope": true,
+        "campuses": 2,
+        "genericCampuses": 2,
+        "genericRatio": 1,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス"
+        ],
+        "issue": "「メインキャンパス」が複数キャンパスで重複（同一大学内で区別不能）",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "osm-way-190692416",
+        "name": "流通経済大学",
+        "prefecture": "千葉県",
+        "primaryPrefectureInScope": true,
+        "campuses": 3,
+        "genericCampuses": 2,
+        "genericRatio": 0.67,
+        "campusNames": [
+          "メインキャンパス",
+          "メインキャンパス",
+          "龍ヶ崎キャンパス"
+        ],
+        "issue": "「メインキャンパス」が複数キャンパスで重複（同一大学内で区別不能）",
+        "confidence": "confirmed"
+      },
+      {
+        "id": "(aggregate)",
+        "name": "単一キャンパス大学の「メインキャンパス」一括使用",
+        "prefecture": "茨城県/栃木県/群馬県/埼玉県/千葉県",
+        "singleCampusUniversities": 96,
+        "namedMainCampus": 89,
+        "issue": "単一キャンパス大学でも名称が一律「メインキャンパス」（固有キャンパス名の情報が失われている）",
+        "confidence": "confirmed"
+      }
+    ],
+    "missingMainCampusSuspects": [
+      {
+        "universityId": "osm-way-318677894",
+        "name": "群馬大学",
+        "prefecture": "群馬県",
+        "recordedCampuses": [
+          "メインキャンパス (36.4306815, 139.0447933)"
+        ],
+        "missingCampuses": [
+          {
+            "name": "昭和キャンパス",
+            "coordinateEvidence": {
+              "lat": 36.4078708,
+              "lng": 139.0606324,
+              "src": "map-site/data/osm-regions/kanto.json: 群馬大学医学部 way 320613787（群馬県, 36.4078708,139.0606324）"
+            }
+          },
+          {
+            "name": "桐生キャンパス",
+            "coordinateEvidence": {
+              "lat": 36.4232508,
+              "lng": 139.3485922,
+              "src": "map-site/data/osm-regions/kanto.json: 群馬大学理工学部・工学部 way 265539011"
+            }
+          },
+          {
+            "name": "太田キャンパス",
+            "coordinateEvidence": null
+          }
+        ],
+        "evidence": {
+          "type": "official",
+          "url": "https://www.gunma-u.ac.jp/access/g3056",
+          "quote": "公式ナビゲーションに 荒牧キャンパス／昭和キャンパス／桐生キャンパス／太田キャンパス の4キャンパス記載",
+          "additionalUrl": "https://www.st.gunma-u.ac.jp/access"
+        },
+        "confidence": "confirmed（公式キャンパス4件に対しデータは荒牧のみ1件）",
+        "note": "recorded の「メインキャンパス」= 荒牧キャンパス相当。昭和・桐生・太田の追加が妥当。座標は推測せず、リポジトリ内 raw OSM（osm-regions/kanto.json）の値のみ提示。"
+      },
+      {
+        "universityId": "osm-way-1464086294",
+        "name": "千葉大学",
+        "prefecture": "千葉県",
+        "recordedCampuses": [
+          "墨田サテライトキャンパス (35.7105186, 139.8237274)",
+          "メインキャンパス (35.6902666, 140.0181548)",
+          "亥鼻キャンパス (35.6044233, 140.1327895)",
+          "柏の葉キャンパス (35.8951921, 139.9474589)",
+          "西千葉キャンパス (35.6277953, 140.1024717)"
+        ],
+        "missingCampuses": [
+          {
+            "name": "松戸キャンパス（園芸学部）",
+            "coordinateEvidence": {
+              "lat": 35.7764834,
+              "lng": 139.9014966,
+              "src": "map-site/data/osm-regions/kanto.json: 千葉大学園芸学部 way 55779032（千葉県松戸市）"
+            },
+            "officialAddress": "〒271-8510 千葉県松戸市松戸648"
+          }
+        ],
+        "evidence": {
+          "type": "official",
+          "url": "https://www.chiba-u.ac.jp/campus/campus_map.html",
+          "quote": "公式キャンパスマップ: 西千葉（大学本部）/ 亥鼻 / 松戸（松戸市松戸648）/ 柏の葉",
+          "additionalUrl": "https://www.h.chiba-u.jp/access/index.html"
+        },
+        "confidence": "confirmed",
+        "note": "「メインキャンパス」の座標 35.6902666,140.0181548 は全学 relation 21214373「国立大学法人 千葉大学」の代表点で、どのキャンパス位置でもない（西千葉キャンパスまで約10.3km）。併記の duplicateOrCoordIssues 参照。"
+      },
+      {
+        "universityId": "osm-way-981881849",
+        "name": "淑徳大学",
+        "prefecture": "埼玉県",
+        "recordedCampuses": [
+          "埼玉キャンパス (埼玉県 35.8257625, 139.5310477)"
+        ],
+        "missingCampuses": [
+          {
+            "name": "千葉キャンパス",
+            "coordinateEvidence": {
+              "lat": 35.5744077,
+              "lng": 140.1451706,
+              "src": "map-site/data/osm-regions/kanto.json: 淑徳大学（総合福祉学部） way 352173801（千葉県）"
+            },
+            "officialAddress": "〒260-8701 千葉県千葉市中央区大巌寺町200"
+          },
+          {
+            "name": "千葉第二キャンパス（看護栄養学部）",
+            "coordinateEvidence": null,
+            "officialAddress": "千葉県千葉市中央区仁戸名町673（第三者がまとめた所在地情報。公式で要確認）"
+          },
+          {
+            "name": "東京キャンパス",
+            "coordinateEvidence": null
+          }
+        ],
+        "evidence": {
+          "type": "official",
+          "url": "https://www.shukutoku.ac.jp/university/campus.html",
+          "quote": "公式キャンパスページに 千葉キャンパス（総合福祉学部/コミュニティ政策学部）、千葉第二（看護栄養学部）、埼玉、東京 の記載。本部は千葉県千葉市中央区大巌寺町200",
+          "additionalUrl": "https://www.shukutoku.ac.jp/access/"
+        },
+        "confidence": "confirmed（記録は埼玉キャンパス1件のみ。本部所在地・千葉キャンパス欠落）",
+        "note": "prefecture フィールドも埼玉県→千葉県へ修正が必要（prefectureRegionIssues 参照）。"
+      },
+      {
+        "universityId": "osm-way-116475847",
+        "name": "順天堂大学",
+        "prefecture": "千葉県",
+        "recordedCampuses": [
+          "浦安日の出キャンパス (千葉県 35.6439163, 139.9310001)"
+        ],
+        "missingCampuses": [
+          {
+            "name": "さくらキャンパス（印西市・スポーツ健康科学部/医学部）",
+            "coordinateEvidence": {
+              "lat": 35.748158,
+              "lng": 140.254975,
+              "src": "map-site/data/osm-regions/kanto.json: 順天堂大学（スポーツ健康科学部）/（医学部） node 1420743648/1420743649"
+            }
+          },
+          {
+            "name": "浦安キャンパス（医療看護学部）",
+            "coordinateEvidence": {
+              "lat": 35.6366357,
+              "lng": 139.9093987,
+              "src": "map-site/data/osm-regions/kanto.json: 順天堂大学（医療看護学部） way 183532149"
+            }
+          }
+        ],
+        "evidence": {
+          "type": "in-repo raw OSM + 第三者情報",
+          "url": null,
+          "quote": "リポジトリ内 raw OSM に複数の順天堂大学キャンパス要素が存在するが、統合後レコードは浦安日の出キャンパス1件のみ"
+        },
+        "confidence": "suspect（公式照合は未実施）",
+        "note": "大学本部は東京都文京区のため、prefecture フィールドの妥当性も別途検討（prefectureRegionIssues 参照）。"
+      },
+      {
+        "universityId": "(record id 要確認)",
+        "name": "東京家政大学",
+        "prefecture": "東京都",
+        "recordedCampuses": [],
+        "missingCampuses": [
+          {
+            "name": "狭山キャンパス（狭山校舎）",
+            "coordinateEvidence": {
+              "lat": 35.8437615,
+              "lng": 139.3946653,
+              "src": "map-site/data/osm-regions/kanto.json: 東京家政大学狭山校舎 way 135985407（埼玉県狭山市）"
+            }
+          }
+        ],
+        "evidence": {
+          "type": "in-repo raw OSM",
+          "url": null,
+          "quote": "raw OSM に埼玉県狭山市の東京家政大学校舎が存在するが、統合レコードは東京都の1キャンパスのみ"
+        },
+        "confidence": "suspect（公式照合は未実施）"
+      },
+      {
+        "universityId": "osm-relation-4848027",
+        "name": "日本大学",
+        "prefecture": "東京都",
+        "recordedCampuses": [
+          "メインキャンパス (東京都)",
+          "メインキャンパス (東京都)",
+          "三軒茶屋キャンパス (東京都)",
+          "津田沼キャンパス (千葉県)"
+        ],
+        "missingCampuses": [
+          {
+            "name": "理工学部（船橋・二和）",
+            "coordinateEvidence": {
+              "lat": 35.7414255,
+              "lng": 140.0110068,
+              "src": "raw OSM way 329681162 日本大学理工学部二和校地 / way 118344286 理工学部・短期大学部 35.7249408,140.0573097"
+            }
+          },
+          {
+            "name": "生産工学部（実籾）",
+            "coordinateEvidence": {
+              "lat": 35.688178,
+              "lng": 140.0621608,
+              "src": "raw OSM way 141593179 日本大学生産工学部実籾キャンパス / node 11470002276 松戸歯学部 35.8100066,139.8992923"
+            }
+          },
+          {
+            "name": "薬学部（船橋）",
+            "coordinateEvidence": {
+              "lat": 35.7282559,
+              "lng": 140.0518438,
+              "src": "raw OSM way 203261878 日本大学薬学部"
+            }
+          },
+          {
+            "name": "松戸歯学部",
+            "coordinateEvidence": {
+              "lat": 35.8100066,
+              "lng": 139.8992923,
+              "src": "raw OSM node 11470002276 日本大学松戸歯学部附属歯科衛生専門学校（松戸歯学部は別途要確認）"
+            }
+          }
+        ],
+        "evidence": {
+          "type": "in-repo raw OSM",
+          "url": null,
+          "quote": "raw OSM に千葉県内の日本大学学部キャンパスが複数存在するが、統合レコードは津田沼キャンパス1件のみ"
+        },
+        "confidence": "suspect（公式照合は未実施）"
+      },
+      {
+        "universityId": "osm-way-1070465438",
+        "name": "千葉県立保健医療大学",
+        "prefecture": "千葉県",
+        "recordedCampuses": [
+          "メインキャンパス (35.6522457, 140.0518947)"
+        ],
+        "missingCampuses": [
+          {
+            "name": "仁戸名キャンパス（千葉市中央区仁戸名町673）",
+            "coordinateEvidence": null
+          }
+        ],
+        "evidence": {
+          "type": "suspect（未検証）",
+          "url": null,
+          "quote": "公式情報での確認は今回未実施。raw OSM にも幕張（若葉）側の1点のみ"
+        },
+        "confidence": "suspect"
+      },
+      {
+        "universityId": "osm-way-1542825259",
+        "name": "埼玉医科大学",
+        "prefecture": "埼玉県",
+        "recordedCampuses": [
+          "日高キャンパス (35.9219153, 139.3244944)",
+          "毛呂山キャンパス (35.9370376, 139.3052171)"
+        ],
+        "missingCampuses": [
+          {
+            "name": "川越キャンパス（総合医療センター）",
+            "coordinateEvidence": null
+          }
+        ],
+        "evidence": {
+          "type": "suspect（未検証）",
+          "url": null,
+          "quote": "記録は日高＋毛呂山の2件のみ。公式キャンパス情報で要確認"
+        },
+        "confidence": "suspect"
+      }
+    ],
+    "prefectureRegionIssues": [
+      {
+        "id": "osm-relation-14326551",
+        "name": "東洋大学",
+        "prefecture": "千葉県",
+        "region": "関東",
+        "issue": "prefecture が「千葉県」だが、公式の東洋大学キャンパスは 白山・赤羽台（東京都）／川越・朝霞（埼玉県）の4キャンパスで千葉県にキャンパスはない。さらに「メインキャンパス」として 千葉県 35.1045838,140.1059606（鴨川市）が登録されている。",
+        "detail": "この座標は raw OSM way 377080469 に name=東洋大学 として千葉県に存在する要素。至近（約600m）に 亀田医療大学（35.1018817,140.0999855, node 7133354586）があり、OSM 側の名称取り違え／誤タグの可能性が高い。",
+        "evidence": {
+          "type": "official",
+          "url": "https://www.toyo.ac.jp/about/introducing/access/",
+          "quote": "「キャンパスは4キャンパス（東京都と埼玉県）」",
+          "additionalUrl": "https://www.toyo.ac.jp/about/gakuhou/backnumber/272_01_thanksitakura/",
+          "additionalQuote": "「2024年4月、生命科学部、食環境科学部と関連大学院を再編のうえ朝霞キャンパス（埼玉県朝霞市）に移転し、板倉キャンパスは27年間の歴史に幕を閉じます」"
+        },
+        "confidence": "confirmed（公式で千葉県キャンパスなし／板倉キャンパスは 2024年4月閉鎖）",
+        "recommended": "千葉県の「メインキャンパス」を削除（または要再確認フラグ）、prefecture を 東京都 に修正、群馬県の板倉キャンパス（36.2215269,139.6356008）は廃止済みキャンパスとして削除または historical 扱い。"
+      },
+      {
+        "id": "osm-way-981881849",
+        "name": "淑徳大学",
+        "prefecture": "埼玉県",
+        "region": "関東",
+        "issue": "本部は千葉県千葉市中央区大巌寺町200だが prefecture=埼玉県（埼玉キャンパスのみ記録）。",
+        "evidence": {
+          "type": "official",
+          "url": "https://www.shukutoku.ac.jp/university/campus.html",
+          "quote": "千葉キャンパス（総合福祉学部/コミュニティ政策学部）を先頭に 千葉第二・埼玉・東京 を掲載",
+          "additionalUrl": "https://www.shukutoku.ac.jp/access/"
+        },
+        "confidence": "confirmed（本部所在地は第三者情報でも千葉市中央区大巌寺町200と一致）",
+        "recommended": "prefecture/prefectures を 千葉県 に修正し、千葉キャンパス（raw OSM way 352173801, 35.5744077,140.1451706）を追加。"
+      },
+      {
+        "id": "osm-way-190692416",
+        "name": "流通経済大学",
+        "prefecture": "千葉県",
+        "region": "関東",
+        "issue": "本部は茨城県龍ケ崎市（龍ケ崎キャンパスが主）だが prefecture=千葉県。",
+        "evidence": {
+          "type": "official",
+          "url": "https://www.rku.ac.jp/access/",
+          "quote": "「茨城県龍ケ崎市と千葉県松戸市にキャンパスを置く大学です」"
+        },
+        "confidence": "confirmed（本部所在地の記載は公式アクセスページの表現に基づく）",
+        "recommended": "prefecture/prefectures を 茨城県 に変更するか、本部所在地とキャンパス所在地を別フィールドで表現。"
+      },
+      {
+        "id": "osm-way-167050301",
+        "name": "国際医療福祉大学",
+        "prefecture": "千葉県",
+        "region": "関東",
+        "issue": "prefecture=千葉県だが、栃木県大田原市（raw OSM way 412892872, 36.8703604,140.0708242）が本部・主キャンパスとみられ、千葉（成田）と栃木の両方が「メインキャンパス」名。",
+        "evidence": {
+          "type": "suspect（公式照合未実施）",
+          "url": null,
+          "quote": "raw OSM 上は栃木県側が「国際医療福祉大学」本体名、千葉県側は relation 11373846。公式本部所在地の確認が必要"
+        },
+        "confidence": "suspect"
+      },
+      {
+        "id": "osm-way-116475847 / osm-way-55680437 / osm-way-890794062",
+        "name": "順天堂大学 / 東邦大学 / 東京理科大学",
+        "prefecture": "千葉県",
+        "region": "関東",
+        "issue": "千葉県内にキャンパスがあるため prefecture=千葉県 になっているが、いずれも本部は東京都（順天堂大学: 文京区、東邦大学: 大田区、東京理科大学: 新宿区）。本部県とキャンパス所在県が混在。",
+        "evidence": {
+          "type": "suspect（本部所在地の公式照合は今回未実施。リポジトリ内データでは東京都側キャンパスも併記されている）",
+          "url": null,
+          "quote": "例: 順天堂大学は raw OSM に東京都側の要素（relation 14141251 順天堂大学（医学部））が存在"
+        },
+        "confidence": "suspect"
+      },
+      {
+        "id": "(note)",
+        "name": "医療創生大学（柏キャンパス／千葉県）",
+        "prefecture": "福島県",
+        "region": "北海道・東北",
+        "issue": "千葉県柏市にキャンパス（35.9094585,139.9551325）を持つが region=北海道・東北（主県=福島県）。region/prefecture の整合は取れているが、「関東」スライスからは外れる例外。",
+        "evidence": {
+          "type": "in-repo data consistency",
+          "url": null,
+          "quote": "PREF_REGION マッピング（福島県→北海道・東北）に一致するため不整合ではない"
+        },
+        "confidence": "confirmed（不整合ではない・スコープ境界の注意）"
+      },
+      {
+        "id": "(positive-check)",
+        "name": "地域・県マッピングの機械チェック結果",
+        "prefecture": "茨城県/栃木県/群馬県/埼玉県/千葉県",
+        "region": "関東",
+        "issue": "異常なし",
+        "detail": "region が関東でないレコード: 0 / 大学.prefecture が campus の prefecture に存在しない: 0 / campus.region と PREF_REGION[campus.prefecture] の不一致: 0 / 座標が日本範囲外・非数値: 0（対象 136 大学・220 キャンパス）。",
+        "confidence": "confirmed"
+      }
+    ],
+    "duplicateOrCoordIssues": [
+      {
+        "type": "cross-record near-duplicate coordinates（大学/短期大学部の併設ペア）",
+        "count": 9,
+        "items": [
+          {
+            "universityA": {
+              "id": "osm-way-997837310-3",
+              "name": "共愛学園前橋国際大学",
+              "campus": "メインキャンパス"
+            },
+            "universityB": {
+              "id": "osm-way-997837310-2",
+              "name": "共愛学園前橋国際大学短期大学部",
+              "campus": "メインキャンパス"
+            },
+            "distanceMeters": 43.3
+          },
+          {
+            "universityA": {
+              "id": "osm-way-329630161",
+              "name": "群馬医療福祉大学",
+              "campus": "前橋キャンパス"
+            },
+            "universityB": {
+              "id": "osm-node-3365716589",
+              "name": "群馬医療福祉大学短期大学部",
+              "campus": "メインキャンパス"
+            },
+            "distanceMeters": 14.1
+          },
+          {
+            "universityA": {
+              "id": "osm-way-266879171",
+              "name": "高崎商科大学",
+              "campus": "メインキャンパス"
+            },
+            "universityB": {
+              "id": "osm-node-1420714263",
+              "name": "高崎商科大学短期大学部",
+              "campus": "メインキャンパス"
+            },
+            "distanceMeters": 32.3
+          },
+          {
+            "universityA": {
+              "id": "osm-way-450033994-3",
+              "name": "佐野日本大学",
+              "campus": "メインキャンパス"
+            },
+            "universityB": {
+              "id": "osm-way-450033994-2",
+              "name": "佐野日本大学短期大学",
+              "campus": "メインキャンパス"
+            },
+            "distanceMeters": 31.4
+          },
+          {
+            "universityA": {
+              "id": "osm-node-1420741224-3",
+              "name": "清和大学",
+              "campus": "メインキャンパス"
+            },
+            "universityB": {
+              "id": "osm-node-1420741224-2",
+              "name": "清和大学短期大学部",
+              "campus": "メインキャンパス"
+            },
+            "distanceMeters": 37.7
+          },
+          {
+            "universityA": {
+              "id": "osm-way-41969702",
+              "name": "聖徳大学",
+              "campus": "メインキャンパス"
+            },
+            "universityB": {
+              "id": "osm-node-1420758255",
+              "name": "聖徳大学短期大学部",
+              "campus": "メインキャンパス"
+            },
+            "distanceMeters": 38
+          },
+          {
+            "universityA": {
+              "id": "osm-way-345559134",
+              "name": "千葉経済大学",
+              "campus": "メインキャンパス"
+            },
+            "universityB": {
+              "id": "osm-node-1420729689",
+              "name": "千葉経済大学短期大学部",
+              "campus": "メインキャンパス"
+            },
+            "distanceMeters": 30.8
+          },
+          {
+            "universityA": {
+              "id": "osm-node-5598982411",
+              "name": "東京福祉大学",
+              "campus": "伊勢崎キャンパス"
+            },
+            "universityB": {
+              "id": "osm-node-1420711449",
+              "name": "東京福祉大学短期大学部",
+              "campus": "メインキャンパス"
+            },
+            "distanceMeters": 97.8
+          },
+          {
+            "universityA": {
+              "id": "osm-way-1346994663-2",
+              "name": "武蔵野学院大学",
+              "campus": "メインキャンパス"
+            },
+            "universityB": {
+              "id": "osm-node-1420179861",
+              "name": "武蔵野短期大学",
+              "campus": "メインキャンパス"
+            },
+            "distanceMeters": 33.7
+          }
+        ],
+        "issue": "同一大学内 100m 未満の重複をみる qa-universities.mjs のルールでは検出されないが、別レコード（大学と短期大学部）が 14〜98m の距離で重複している。",
+        "confidence": "confirmed（座標値から算出）",
+        "note": "併設型（同一学校法人）のため実在の近接だが、同一敷地を2レコードに分割している可能性が高く、名寄せ・統合方針の検討対象。"
+      },
+      {
+        "type": "同一 OSM 要素を 2 レコードに分割（合成ID -2/-3）",
+        "items": [
+          {
+            "baseElement": "way/997837310",
+            "records": [
+              "osm-way-997837310-3 共愛学園前橋国際大学",
+              "osm-way-997837310-2 共愛学園前橋国際大学短期大学部"
+            ],
+            "distanceMeters": 43.3
+          },
+          {
+            "baseElement": "way/450033994",
+            "records": [
+              "osm-way-450033994-3 佐野日本大学",
+              "osm-way-450033994-2 佐野日本大学短期大学"
+            ],
+            "distanceMeters": 31.4
+          },
+          {
+            "baseElement": "node/1420741224",
+            "records": [
+              "osm-node-1420741224-3 清和大学",
+              "osm-node-1420741224-2 清和大学短期大学部"
+            ],
+            "distanceMeters": 37.7
+          }
+        ],
+        "issue": "1つの OSM 要素（例: 「佐野日本大学短期大学」）から大学と短期大学部の2レコードを生成しており、同一座標系の重複が発生。",
+        "confidence": "confirmed"
+      },
+      {
+        "type": "synthetic suffixed ids の多用",
+        "count": 29,
+        "items": [
+          {
+            "id": "osm-node-1420743970-2",
+            "name": "LEC東京リーガルマインド大学",
+            "prefecture": "千葉県"
+          },
+          {
+            "id": "osm-way-854841912-2",
+            "name": "ものつくり大学",
+            "prefecture": "埼玉県"
+          },
+          {
+            "id": "osm-way-345559133-2",
+            "name": "愛国学園大学",
+            "prefecture": "千葉県"
+          },
+          {
+            "id": "osm-node-1420198544-2",
+            "name": "浦和大学",
+            "prefecture": "埼玉県"
+          },
+          {
+            "id": "osm-way-358319452-2",
+            "name": "関東学園大学",
+            "prefecture": "群馬県"
+          },
+          {
+            "id": "osm-way-997837310-3",
+            "name": "共愛学園前橋国際大学",
+            "prefecture": "群馬県"
+          },
+          {
+            "id": "osm-way-997837310-2",
+            "name": "共愛学園前橋国際大学短期大学部",
+            "prefecture": "群馬県"
+          },
+          {
+            "id": "osm-node-1420169308-2",
+            "name": "共栄大学",
+            "prefecture": "埼玉県"
+          },
+          {
+            "id": "osm-node-1420713159-2",
+            "name": "群馬パース大学",
+            "prefecture": "群馬県"
+          },
+          {
+            "id": "osm-node-1420713238-2",
+            "name": "群馬県立県民健康科学大学",
+            "prefecture": "群馬県"
+          },
+          {
+            "id": "osm-node-1420739594-2",
+            "name": "敬愛大学",
+            "prefecture": "千葉県"
+          },
+          {
+            "id": "osm-way-347689930-2",
+            "name": "国際武道大学",
+            "prefecture": "千葉県"
+          },
+          {
+            "id": "osm-way-450033994-3",
+            "name": "佐野日本大学",
+            "prefecture": "栃木県"
+          },
+          {
+            "id": "osm-way-450033994-2",
+            "name": "佐野日本大学短期大学",
+            "prefecture": "栃木県"
+          },
+          {
+            "id": "osm-way-215069117-2",
+            "name": "埼玉学園大学",
+            "prefecture": "埼玉県"
+          },
+          {
+            "id": "osm-way-352173802-2",
+            "name": "秀明大学",
+            "prefecture": "千葉県"
+          },
+          {
+            "id": "osm-way-315413909-2",
+            "name": "常磐大学",
+            "prefecture": "茨城県"
+          },
+          {
+            "id": "osm-way-307662624-2",
+            "name": "神田外語大学",
+            "prefecture": "千葉県"
+          },
+          {
+            "id": "osm-node-1420741224-3",
+            "name": "清和大学",
+            "prefecture": "千葉県"
+          },
+          {
+            "id": "osm-node-1420741224-2",
+            "name": "清和大学短期大学部",
+            "prefecture": "千葉県"
+          },
+          {
+            "id": "osm-node-1420202628-2",
+            "name": "聖学院大学",
+            "prefecture": "埼玉県"
+          },
+          {
+            "id": "osm-node-1420203484-2",
+            "name": "西武文理大学",
+            "prefecture": "埼玉県"
+          },
+          {
+            "id": "osm-way-324127865-2",
+            "name": "前橋工科大学",
+            "prefecture": "群馬県"
+          },
+          {
+            "id": "osm-way-440933210-2",
+            "name": "東京基督教大学",
+            "prefecture": "千葉県"
+          },
+          {
+            "id": "osm-node-1420179693-2",
+            "name": "東邦音楽大学",
+            "prefecture": "埼玉県"
+          },
+          {
+            "id": "osm-way-1346994663-2",
+            "name": "武蔵野学院大学",
+            "prefecture": "埼玉県"
+          },
+          {
+            "id": "osm-way-156417846-2",
+            "name": "文星芸術大学",
+            "prefecture": "栃木県"
+          },
+          {
+            "id": "osm-way-514513088-2",
+            "name": "平成国際大学",
+            "prefecture": "埼玉県"
+          },
+          {
+            "id": "osm-way-352173799-2",
+            "name": "麗澤大学",
+            "prefecture": "千葉県"
+          }
+        ],
+        "issue": "OSM 要素IDに「-2」「-3」を付けた合成IDが scope 内に29件。参照キーとして不安定で、元要素との対応が追いにくい。",
+        "confidence": "confirmed"
+      },
+      {
+        "type": "representative-point coordinate（実キャンパスでない座標）",
+        "items": [
+          {
+            "universityId": "osm-way-1464086294",
+            "university": "千葉大学",
+            "campusId": "osm-way-1464086294-c2",
+            "campusName": "メインキャンパス",
+            "lat": 35.6902666,
+            "lng": 140.0181548,
+            "issue": "全学 relation 21214373「国立大学法人 千葉大学」の代表点。公式キャンパスマップのどのキャンパス位置とも一致せず、西千葉キャンパス（既存 c5: 35.6277953,140.1024717）から約10.3km。"
+          }
+        ],
+        "confidence": "confirmed（raw OSM relation 名と公式キャンパスマップから判断）",
+        "evidence": {
+          "type": "official",
+          "url": "https://www.chiba-u.ac.jp/campus/campus_map.html"
+        }
+      },
+      {
+        "type": "within-university near-duplicates（100〜250m・「メインキャンパス」重複）",
+        "items": [
+          {
+            "university": "つくば国際大学",
+            "pair": [
+              "メインキャンパス 36.1069294,140.1986803",
+              "メインキャンパス 36.1024063,140.198167",
+              "メインキャンパス 36.1022022,140.1969504"
+            ],
+            "distancesMeters": [
+              112
+            ]
+          },
+          {
+            "university": "聖徳大学",
+            "pair": [
+              "メインキャンパス 35.7835026,139.9047717",
+              "メインキャンパス 35.7847149,139.9016689",
+              "メインキャンパス 35.7849693,139.9036889"
+            ],
+            "distancesMeters": [
+              184,
+              190
+            ]
+          },
+          {
+            "university": "流通経済大学",
+            "pair": [
+              "メインキャンパス 35.8255624,139.9165369",
+              "メインキャンパス 35.8265087,139.9156838"
+            ],
+            "distancesMeters": [
+              130
+            ]
+          }
+        ],
+        "issue": "qa ルールの閾値（100m）直上だが、同義の重複キャンパスとみられる。名称も全て「メインキャンパス」で区別不能。",
+        "confidence": "suspect（要公式キャンパス一覧照合）"
+      },
+      {
+        "type": "異なる県にまたがる同名「メインキャンパス」",
+        "university": "放送大学",
+        "items": [
+          {
+            "campusName": "メインキャンパス",
+            "prefecture": "千葉県",
+            "lat": 35.6532897,
+            "lng": 140.0502734
+          },
+          {
+            "campusName": "メインキャンパス",
+            "prefecture": "静岡県",
+            "lat": 35.1285546,
+            "lng": 138.91167
+          },
+          {
+            "campusName": "メインキャンパス",
+            "prefecture": "沖縄県",
+            "lat": 26.2463518,
+            "lng": 127.766086
+          },
+          {
+            "campusName": "メインキャンパス",
+            "prefecture": "長崎県",
+            "lat": 32.7849004,
+            "lng": 129.8636032
+          }
+        ],
+        "issue": "千葉が本部だが静岡・沖縄・長崎は学習センター/サテライト。全て「メインキャンパス」名で、種別（本部/学習センター）が判別できない。",
+        "confidence": "confirmed"
+      },
+      {
+        "type": "coordinate precision artifacts（浮動小数の桁あふれ）",
+        "items": [
+          {
+            "university": "共愛学園前橋国際大学",
+            "lat": 36.40538535,
+            "lng": 139.06378469999999
+          },
+          {
+            "university": "清和大学",
+            "lat": 35.375850099999994,
+            "lng": 139.9577264
+          },
+          {
+            "university": "聖学院大学",
+            "lat": 35.9382658,
+            "lng": 139.59659710000003
+          },
+          {
+            "university": "東京基督教大学",
+            "lat": 35.7902356,
+            "lng": 140.12561905
+          }
+        ],
+        "issue": "14〜17桁の小数（複数要素の平均由来）。緯度経度は 6 桁程度に丸めるのが安全。",
+        "confidence": "confirmed（値の桁数のみの問題）"
+      },
+      {
+        "type": "broken attribute value",
+        "items": [
+          {
+            "university": "和洋女子大学",
+            "campusId": "osm-way-140486888-c1",
+            "campusName": "メインキャンパス",
+            "city": "市"
+          }
+        ],
+        "issue": "campus.city が「市」という無意味な値（OSM の addr:city 由来の欠損）。和洋女子大学の所在地は千葉県市川市。",
+        "confidence": "confirmed"
+      },
+      {
+        "type": "prefecture bbox 外の座標（要検証）",
+        "items": [
+          {
+            "university": "群馬パース学園短期大学",
+            "id": "osm-node-1420713160",
+            "lat": 36.598423,
+            "lng": 138.962385
+          }
+        ],
+        "issue": "リポジトリ内 raw OSM の群馬県点群から作った bbox（lat 36.222〜36.431）の外。ただし raw の群馬県点数が46点と少なく bbox が狭いため、誤りとは断定できない。",
+        "confidence": "suspect（公式所在地での要確認）",
+        "note": "群馬パース大学（前橋市 36.322931,139.019871）とは約31km離れており、同一学校法人の別キャンパス（吾妻・北毛方面）の可能性あり。座標は推測で上書きしない。"
+      }
+    ],
+    "unrecordedUniversityCandidates": [
+      {
+        "name": "茨城県立医療大学",
+        "status": "収録済み（本監査中に追加された）",
+        "prefecture": "茨城県",
+        "detail": "監査開始時に読んだ baseline（scripts/qa-report.json generatedAt 2026-12-17T07:25:43Z）では missingWatchlist=3 で「茨城県立医療大学」が欠落していたが、スナップショット更新（07:34:34Z / universities 1008件）で manual-7fd073fa として追加済み。現データでは欠落していない。",
+        "evidence": {
+          "type": "official",
+          "url": "https://www.ipu.ac.jp/about/overview/page000074.html",
+          "quote": "所在地 茨城県立医療大学 〒300-0394 茨城県稲敷郡阿見町阿見4669-2（公式）"
+        },
+        "confidence": "confirmed（収録済み・公式住所と整合）"
+      },
+      {
+        "name": "宇都宮短期大学",
+        "prefecture": "栃木県",
+        "detail": "独立した短期大学（学校法人須賀学園）。リポジトリ内 raw OSM に relation 13677823「宇都宮共和大学宇都宮短期大学」（36.5599451,139.8285009, 栃木県）が存在するが、統合後データには収録されていない。",
+        "evidence": {
+          "type": "official",
+          "url": "https://www.ujc.ac.jp/",
+          "quote": "「音楽科・人間福祉学科の宇都宮短期大学公式サイト」／須賀学園の設置校として宇都宮短期大学・宇都宮共和大学を併記"
+        },
+        "confidence": "confirmed（存在は公式確認。座標は raw OSM の値で、公式住所の照合は未実施）",
+        "coordinateFromRepo": {
+          "lat": 36.5599451,
+          "lng": 139.8285009,
+          "src": "data/osm-regions/kanto.json relation 13677823"
+        }
+      },
+      {
+        "name": "常磐短期大学",
+        "prefecture": "茨城県",
+        "detail": "raw OSM way 315413909 の名称は「常磐大学・常磐短期大学」だが、統合後レコードは「常磐大学」（osm-way-315413909-2）のみで短期大学部が独立記録されていない。",
+        "evidence": {
+          "type": "in-repo raw OSM",
+          "url": null,
+          "quote": "data/osm-regions/kanto.json: 常磐大学・常磐短期大学 way 315413909（茨城県, 36.3810383,140.4404326）"
+        },
+        "confidence": "suspect（公式照合未実施）"
+      },
+      {
+        "name": "作新学院大学女子短期大学部",
+        "prefecture": "栃木県",
+        "detail": "データ内に「作新学院大学」（宇都宮市）はあるが女子短期大学部の記録なし。raw OSM にも該当要素なし。",
+        "evidence": {
+          "type": "suspect（未検証）",
+          "url": null,
+          "quote": "今回の監査では公式確認を実施していない"
+        },
+        "confidence": "suspect"
+      },
+      {
+        "name": "埼玉東萌短期大学",
+        "prefecture": "埼玉県",
+        "detail": "埼玉県内の短期大学として記録なし（データ内の埼玉県短大は 埼玉純真/埼玉女子/国際学院埼玉/山村学園/秋草学園/川口/武蔵丘/武蔵野 の8件）。",
+        "evidence": {
+          "type": "suspect（未検証）",
+          "url": null,
+          "quote": "今回の監査では公式確認を実施していない"
+        },
+        "confidence": "suspect"
+      },
+      {
+        "name": "桐生大学短期大学部",
+        "prefecture": "群馬県",
+        "detail": "桐生大学（osm-way-358319453）は収録済みだが短期大学部の記録なし。",
+        "evidence": {
+          "type": "suspect（未検証）",
+          "url": null,
+          "quote": "今回の監査では公式確認を実施していない"
+        },
+        "confidence": "suspect"
+      },
+      {
+        "name": "（参考）「大学」を名乗るが学校教育法上の大学ではないため対象外の要素",
+        "prefecture": "茨城県/栃木県/群馬県/埼玉県/千葉県",
+        "detail": "raw OSM 由来で名前を拾うと誤検出しやすいため明示: 茨城県立農業大学校 / 茨城県立笠間陶芸大学校 / 栃木県農業大学校 / 栃木県立衛生福祉大学校 / 栃木県立県央産業技術大学校 / 群馬県立農林大学校 / 埼玉自動車大学校 / 越生自動車大学校 / 群馬自動車大学校 / 専門学校つくば自動車大学校。また 放送大学 千葉/栃木/群馬 学習センター は施設であり独立大学ではない。",
+        "evidence": {
+          "type": "in-repo raw OSM + 制度上の区別",
+          "url": null,
+          "quote": "これらは専修学校・各種学校・大学校であり、大学・短期大学（kind=university/junior_college）の欠落ではない"
+        },
+        "confidence": "confirmed（追加不要）"
+      }
+    ]
+  },
+  "highConfidenceOverrides": [
+    {
+      "target": "茨城県立医療大学（watchlist）",
+      "status": "既に適用済み（manual-7fd073fa）／内容を公式で検証",
+      "change": "レコード追加済み。公式住所 〒300-0394 茨城県稲敷郡阿見町阿見4669-2、英名 Ibaraki Prefectural University of Health Sciences、campus 座標 36.02691,140.21095（OSM way 325694530 中心）。",
+      "evidence": {
+        "type": "official",
+        "url": "https://www.ipu.ac.jp/about/overview/page000074.html",
+        "quote": "「所在地 茨城県立医療大学 〒300-0394 茨城県稲敷郡阿見町阿見4669-2」"
+      },
+      "confidence": "confirmed",
+      "note": "scripts/qa-report.json（07:34:43Z）でも missingWatchlist=0 で一致。監査開始時の baseline（07:25:43Z）は 3 件欠落だったので、baseline の再生成が必要だった点に注意。"
+    },
+    {
+      "target": "群馬大学（osm-way-318677894, 群馬県）",
+      "change": "キャンパス追加: 昭和キャンパス（36.4078708,139.0606324）／桐生キャンパス（36.4232508,139.3485922）／太田キャンパス（座標未確認）。既存の「メインキャンパス」は荒牧キャンパス相当。",
+      "evidence": {
+        "type": "official + in-repo raw OSM",
+        "url": "https://www.gunma-u.ac.jp/access/g3056",
+        "quote": "公式ナビ: 荒牧キャンパス / 昭和キャンパス / 桐生キャンパス / 太田キャンパス",
+        "coordinateSource": "data/osm-regions/kanto.json: 群馬大学医学部 way 320613787（昭和）、群馬大学理工学部・工学部 way 265539011（桐生）"
+      },
+      "confidence": "confirmed（キャンパス名・存在）。座標はリポジトリ内 OSM 値のみで、推測値は使わない。"
+    },
+    {
+      "target": "千葉大学（osm-way-1464086294, 千葉県）",
+      "change": "松戸キャンパス（千葉県松戸市松戸648／raw OSM 35.7764834,139.9014966）を追加。および「メインキャンパス」（35.6902666,140.0181548 ＝全学 relation 21214373 代表点）は実キャンパスでないため削除または西千葉キャンパスへ統合。",
+      "evidence": {
+        "type": "official + in-repo raw OSM",
+        "url": "https://www.chiba-u.ac.jp/campus/campus_map.html",
+        "quote": "西千葉（大学本部）・亥鼻・松戸（松戸市松戸648）・柏の葉",
+        "additionalUrl": "https://www.h.chiba-u.jp/access/index.html"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "target": "淑徳大学（osm-way-981881849）",
+      "change": "prefecture/prefectures: 埼玉県 → 千葉県（本部 千葉市中央区大巌寺町200）。千葉キャンパス（raw OSM 35.5744077,140.1451706, way 352173801）を追加。千葉第二（仁戸名町673）・東京は座標未確認のため追加は要調査後に。",
+      "evidence": {
+        "type": "official",
+        "url": "https://www.shukutoku.ac.jp/university/campus.html",
+        "quote": "千葉キャンパス（総合福祉学部/コミュニティ政策学部）・千葉第二・埼玉・東京"
+      },
+      "confidence": "confirmed（prefecture 修正と千葉キャンパス座標）"
+    },
+    {
+      "target": "東洋大学（osm-relation-14326551）",
+      "change": "千葉県の「メインキャンパス」（35.1045838,140.1059606、raw OSM way 377080469）を削除。板倉キャンパス（群馬県 36.2215269,139.6356008）は2024年4月閉鎖のため削除/historical化。prefecture: 千葉県 → 東京都。",
+      "evidence": {
+        "type": "official",
+        "url": "https://www.toyo.ac.jp/about/introducing/access/",
+        "quote": "「キャンパスは4キャンパス（東京都と埼玉県）」",
+        "additionalUrl": "https://www.toyo.ac.jp/about/gakuhou/backnumber/272_01_thanksitakura/",
+        "additionalQuote": "「2024年4月…朝霞キャンパス（埼玉県朝霞市）に移転し、板倉キャンパスは27年間の歴史に幕を閉じます」"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "target": "流通経済大学（osm-way-190692416）",
+      "change": "prefecture: 千葉県 → 茨城県（本部 茨城県龍ケ崎市）。",
+      "evidence": {
+        "type": "official",
+        "url": "https://www.rku.ac.jp/access/",
+        "quote": "「茨城県龍ケ崎市と千葉県松戸市にキャンパスを置く大学です」"
+      },
+      "confidence": "confirmed"
+    },
+    {
+      "target": "日本栄養大学（osm-way-581108996, 埼玉県／坂戸キャンパス）",
+      "change": "名称は正しい（旧・女子栄養大学が名称変更）。name_en 空欄に \"Japan Nutrition University\" を設定。",
+      "evidence": {
+        "type": "official",
+        "url": "https://www.eiyo.ac.jp/english/junior-college-technical-school/",
+        "quote": "「Japan Nutrition University」"
+      },
+      "confidence": "confirmed（英名）／駒込キャンパス（東京都文京区）の未収録は suspect"
+    },
+    {
+      "target": "宇都宮短期大学（栃木県）",
+      "change": "新規大学レコードとして追加（現データに欠落）。座標はリポジトリ内 raw OSM relation 13677823 の 36.5599451,139.8285009 を唯一の根拠とし、公式住所の照合は未実施。",
+      "evidence": {
+        "type": "official（存在確認）",
+        "url": "https://www.ujc.ac.jp/",
+        "quote": "「宇都宮短期大学 公式サイト（音楽科・人間福祉学科）」／須賀学園の設置校一覧に 宇都宮短期大学 と 宇都宮共和大学"
+      },
+      "confidence": "high（存在）／座標・住所は suspect"
+    },
+    {
+      "target": "千葉県立保健医療大学（osm-way-1070465438）",
+      "change": "name_en \"University of Health Science\" → \"Chiba Prefectural University of Health Sciences\"（候補）。仁戸名キャンパス追加も候補。",
+      "evidence": {
+        "type": "suspect（公式照合未実施）",
+        "url": null,
+        "quote": "今回の監査で公式確認を実施していない"
+      },
+      "confidence": "suspect"
+    }
+  ],
+  "summary": "対象: region=関東／scope=北東（茨城・栃木・群馬・埼玉・千葉）。map-site/data/universities.json（generatedAt 2026-12-17T07:34:34.699Z、全1008大学・1447キャンパス）から、5県に主所在地（prefecture）を持つ117大学・短期大学と、主県は他県だが5県内にキャンパスを持つ19大学（いずれも region=関東）を合わせて 136大学・220キャンパス を監査した（metrics は同スナップショット時点）。【watchlist】監査開始時に読んだ baseline（scripts/qa-report.json generatedAt 2026-12-17T07:25:43Z）は missingWatchlist=3（青森公立大学／茨城県立医療大学／SBI大学院大学）だったが、監査中に data/universities.json・data/university-overrides.json・scripts/qa-report.json が 07:34Z に更新され、3件が manual-override として追加された（manual-7fd073fa 茨城県立医療大学）。現スナップショットでは missingWatchlist=0 で、茨城県立医療大学は公式（ipu.ac.jp、〒300-0394 茨城県稲敷郡阿見町阿見4669-2、campus 36.02691,140.21095）と整合して収録済み。追加された3件のうち5県に関係するのは茨城県立医療大学のみ。【機械チェックの合格項目】 region が関東でないレコード 0／prefecture が campus の prefecture に存在しない 0／campus.region と 県→地域マッピングの不一致 0／座標の範囲外・非数値 0／同一大学内100m未満の重複キャンパス 0（scope 136大学・220キャンパス）。【重要度高】 (1) 東洋大学: prefecture=千葉県 だが公式キャンパスは東京・埼玉の4件のみ（公式アクセスページ）。千葉県「メインキャンパス」(35.1045838,140.1059606＝鴨川市; raw OSM way 377080469) は実在大学キャンパスではなく、至近の亀田医療大学との誤タグの疑いが強い。また公式に2024年4月閉鎖の板倉キャンパス（群馬県 36.2215269,139.6356008）が残存。 (2) 千葉大学: 松戸キャンパス（松戸市松戸648）が欠落し、「メインキャンパス」座標は全学 relation 21214373 の代表点（実キャンパスでなく西千葉から約10.3km）。 (3) 群馬大学: 公式4キャンパス（荒牧・昭和・桐生・太田）に対し記録は荒牧1件のみ。 (4) 淑徳大学: 本部は千葉県千葉市中央区大巌寺町200だが prefecture=埼玉県、記録は埼玉キャンパス1件のみで千葉（raw OSM way 352173801）・千葉第二・東京が欠落。 (5) 流通経済大学: 本部は茨城県龍ケ崎市だが prefecture=千葉県。【name_en】scope 内で空欄73件。さらに14件が「筑波大学=University of Tsukuba Tokyo Campus」「国際医療福祉大学=… Tokyo Akasaka Campus」「千葉県立保健医療大学=University of Health Science」のようにキャンパス名由来・不完全な値。【メインキャンパス集中】qa ルール（2キャンパス以上・メイン2件以上・比率50%以上）該当が scope 内13大学: つくば国際大学(3/3)・聖徳大学(3/3)・放送大学(4/5、千葉/静岡/沖縄/長崎で同名)・国際医療福祉大学(2/4)・明海大学(2/2)・日本ウェルネススポーツ大学(2/2)・流通経済大学(2/3)＋cross-border 6大学。さらに単一キャンパス大学96件中89件が名称「メインキャンパス」で固有名称が失われている。【重複・座標】別レコード間で100m以内の近接重複が9組（最小は群馬医療福祉大学↔短期大学部 14.1m、以下 佐野日本大学31.4m／千葉経済大学30.8m／武蔵野学院大学33.7m／高崎商科大学32.3m／清和大学37.7m／聖徳大学38.0m／共愛学園前橋国際大学43.3m など＝大学と短期大学部の併設）。同一 OSM 要素から2レコードを生成した例が3組（共愛学園前橋国際大学・佐野日本大学・清和大学）、合成ID(-2/-3)が29件。加えて つくば国際大学(112m)・聖徳大学(184/190m)・流通経済大学(130m) の「メインキャンパス」重複、浮動小数の桁あふれ4件（共愛学園前橋国際大学の経度が 139.06378469999999 等）、和洋女子大学の campus.city=\"市\"、群馬パース学園短期大学の座標が raw OSM から作った群馬県 bbox 外（要検証・推測で上書きせず）。【未収録候補】宇都宮短期大学（公式 ujc.ac.jp で存在確認、raw OSM relation 13677823 あり、統合時に脱落）を最有力とし、常磐短期大学（raw OSM の名称「常磐大学・常磐短期大学」由来）、作新学院大学女子短期大学部、埼玉東萌短期大学、桐生大学短期大学部を suspect として列挙（後4件は今回の監査で公式確認未実施）。「～大学校」（農業大学校・自動車大学校・陶芸大学校等）と放送大学学習センターは学校教育法上の大学ではないため対象外と明記。【検証方法】機械検証はリポジトリ内データのみで実施。公式確認は web 検索/取得を最小限（約10件）に絞り、茨城県立医療大学・群馬大学・千葉大学・淑徳大学・東洋大学・流通経済大学・日本栄養大学・宇都宮短期大学・教育テック大学院大学の存在・所在地を照合。座標は推測せず、公式住所のみ確認できた場合は座標を上書き提案していない（座標根拠はリポジトリ内 raw OSM 要素IDを併記）。未確認事項は suspect と明示。"
+}

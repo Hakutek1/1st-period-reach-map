@@ -1,0 +1,62 @@
+{
+  "batch": 7,
+  "generatedAt": "2026-12-18",
+  "universities": [
+    {
+      "name": "豊田工業大学",
+      "campuses": [
+        {
+          "campus": "豊田工業大学",
+          "start": "08:50",
+          "end": "10:20",
+          "scope": "university-wide",
+          "sourceLabel": "豊田工業大学「学年暦、時間割」（在学生の方）授業時間 時限表",
+          "sourceUrl": "https://www.toyota-ti.ac.jp/student/jugyo/timetable.html",
+          "fetchedAt": "2026-12-18",
+          "notes": "公式ページの「授業時間」表に 1時限 8:50～10:20 / 2時限 10:30～12:00 / 3時限 13:00～14:30 / 4時限 14:40～16:10 / 5時限 16:20～17:50 と明記。同ページに「上記の他、第6時限（18:00～19:30）に補講または定期試験を実施する場合があります」との記載あり。キャンパスは久方（名古屋市天白区久方二丁目12番地1）の1拠点のみで、時限表は全学共通のため scope は university-wide。"
+        }
+      ],
+      "needsReview": []
+    },
+    {
+      "name": "名古屋葵大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋葵大学",
+          "reason": "公式サイトの「履修要項・履修の手引き」(https://www.nagoya-aoi.ac.jp/info/risyu.php) を確認したが、時限時刻そのものはページ本体には記載がなく、各学部の履修要項PDF（例: 令和8年度 生活環境学部 risyuyoko/2026_kankyo_yoko.pdf）側に記載がある構成だった。当該PDFの取得を試みたが504（タイムアウト）で内容を確認できず、この時点で本バッチのweb検索・web取得の合計上限12回に到達したため未確認。公式ドメイン nagoya-aoi.ac.jp 内の履修要項PDFを再取得すれば確認できる可能性が高い。"
+        }
+      ]
+    },
+    {
+      "name": "名古屋外国語大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋外国語大学",
+          "reason": "公式サイトの「学事暦」(https://www.nufs.ac.jp/campuslife/schedule/) は学事日程のみで時限時刻の記載なし。時限時刻を掲載した公式ページ／PDFのURLを特定できないまま、本バッチのweb検索・web取得の合計上限12回に到達したため未確認。公式ドメイン nufs.ac.jp（および portal.nufs.ac.jp）内の履修要項・学生ハンドブック等の時限表を確認する必要がある。"
+        }
+      ]
+    },
+    {
+      "name": "名古屋学芸大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋学芸大学",
+          "reason": "公式ドメイン nuas.ac.jp を対象にした検索が upstream error 等で結果を取得できず、公式ページ・PDFのURLを特定できなかった。その後、本バッチのweb検索・web取得の合計上限12回に到達したため未確認。"
+        }
+      ]
+    },
+    {
+      "name": "名古屋経済大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "名古屋経済大学",
+          "reason": "公式ドメイン nagoya-ku.ac.jp を対象とした検索が有効な結果を返さず（無関係な結果のみ）、時限時刻を掲載した公式ページ／PDFのURLを特定できなかった。その後、本バッチのweb検索・web取得の合計上限12回に到達したため未確認。"
+        }
+      ]
+    }
+  ]
+}

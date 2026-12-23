@@ -1,0 +1,10 @@
+node_modules/
+out/
+.DS_Store
+transit/
+__pycache__/
+*.pyc
+*.tmp
+dist/
+scripts/reachability.json
+scripts/routes.json

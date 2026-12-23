@@ -1,0 +1,550 @@
+{
+  "region": "九州・沖縄",
+  "prefectures": [
+    "福岡県",
+    "佐賀県",
+    "長崎県",
+    "熊本県",
+    "大分県",
+    "宮崎県",
+    "鹿児島県",
+    "沖縄県"
+  ],
+  "universitiesAudited": 18,
+  "campuses": [
+    {
+      "university": "久留米大学",
+      "universityId": "osm-way-353920876",
+      "osm_type": "way",
+      "osm_id": 353920876,
+      "currentName": "旭町キャンパス",
+      "name": "旭町キャンパス",
+      "isMain": true,
+      "sourceLabel": "久留米大学 アクセス・キャンパス",
+      "sourceUrl": "https://www.kurume-u.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "久留米大学",
+      "universityId": "osm-way-353920876",
+      "osm_type": "relation",
+      "osm_id": 21718998,
+      "currentName": "御井キャンパス",
+      "name": "御井キャンパス",
+      "isMain": false,
+      "sourceLabel": "久留米大学 アクセス・キャンパス",
+      "sourceUrl": "https://www.kurume-u.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "宮崎大学",
+      "universityId": "osm-way-486910138",
+      "osm_type": "way",
+      "osm_id": 486910138,
+      "currentName": "木花キャンパス",
+      "name": "木花キャンパス",
+      "isMain": true,
+      "sourceLabel": "宮崎大学 マップ・アクセス",
+      "sourceUrl": "https://www.miyazaki-u.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "宮崎大学",
+      "universityId": "osm-way-486910138",
+      "osm_type": "way",
+      "osm_id": 486912793,
+      "currentName": "清武キャンパス",
+      "name": "清武キャンパス",
+      "isMain": false,
+      "sourceLabel": "宮崎大学 マップ・アクセス",
+      "sourceUrl": "https://www.miyazaki-u.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "九州大学",
+      "universityId": "osm-relation-2255755",
+      "osm_type": "relation",
+      "osm_id": 2255755,
+      "currentName": "伊都キャンパス",
+      "name": "伊都キャンパス",
+      "isMain": true,
+      "sourceLabel": "九州大学 アクセス・キャンパスマップ",
+      "sourceUrl": "https://www.kyushu-u.ac.jp/ja/campus",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "九州大学",
+      "universityId": "osm-relation-2255755",
+      "osm_type": "way",
+      "osm_id": 169799218,
+      "currentName": "大橋キャンパス",
+      "name": "大橋キャンパス",
+      "isMain": false,
+      "sourceLabel": "九州大学 アクセス・キャンパスマップ",
+      "sourceUrl": "https://www.kyushu-u.ac.jp/ja/campus",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "熊本学園大学",
+      "universityId": "osm-node-1423808354",
+      "osm_type": "way",
+      "osm_id": 428137049,
+      "currentName": "熊本学園大学（熊本県）",
+      "name": "大江キャンパス",
+      "isMain": true,
+      "sourceLabel": "熊本学園大学 学内マップ",
+      "sourceUrl": "https://www.kumagaku.ac.jp/daigaku/map/gakunai",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "熊本大学",
+      "universityId": "osm-way-220847036",
+      "osm_type": "way",
+      "osm_id": 220847036,
+      "currentName": "黒髪キャンパス",
+      "name": "黒髪南地区",
+      "isMain": true,
+      "sourceLabel": "熊本大学 交通アクセス＆キャンパスマップ",
+      "sourceUrl": "https://www.kumamoto-u.ac.jp/campusjouhou",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "熊本大学",
+      "universityId": "osm-way-220847036",
+      "osm_type": "way",
+      "osm_id": 220847037,
+      "currentName": "黒髪キャンパス",
+      "name": "黒髪北地区",
+      "isMain": false,
+      "sourceLabel": "熊本大学 交通アクセス＆キャンパスマップ",
+      "sourceUrl": "https://www.kumamoto-u.ac.jp/campusjouhou",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "佐賀大学",
+      "universityId": "osm-way-183863744",
+      "osm_type": "way",
+      "osm_id": 183863744,
+      "currentName": "佐賀大学",
+      "name": "本庄キャンパス",
+      "isMain": true,
+      "sourceLabel": "佐賀大学 キャンパスマップ",
+      "sourceUrl": "https://www.saga-u.ac.jp/gaiyo1/campusmap/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "鹿児島国際大学",
+      "universityId": "osm-way-305869821",
+      "osm_type": "way",
+      "osm_id": 305869821,
+      "currentName": "鹿児島国際大学",
+      "name": "坂之上キャンパス",
+      "isMain": true,
+      "sourceLabel": "鹿児島国際大学 大学へのアクセス",
+      "sourceUrl": "https://www.iuk.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "鹿児島国際大学",
+      "universityId": "osm-way-305869821",
+      "osm_type": "way",
+      "osm_id": 1525343665,
+      "currentName": "伊敷キャンパス",
+      "name": "伊敷キャンパス",
+      "isMain": false,
+      "sourceLabel": "鹿児島国際大学 大学へのアクセス",
+      "sourceUrl": "https://www.iuk.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "鹿児島大学",
+      "universityId": "osm-relation-3836820",
+      "osm_type": "relation",
+      "osm_id": 3836820,
+      "currentName": "鹿児島大学",
+      "name": "郡元キャンパス",
+      "isMain": true,
+      "sourceLabel": "鹿児島大学 アクセス",
+      "sourceUrl": "https://www.kagoshima-u.ac.jp/about/access.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "鹿児島大学",
+      "universityId": "osm-relation-3836820",
+      "osm_type": "way",
+      "osm_id": 306395881,
+      "currentName": "下荒田キャンパス",
+      "name": "下荒田キャンパス",
+      "isMain": false,
+      "sourceLabel": "鹿児島大学 アクセス",
+      "sourceUrl": "https://www.kagoshima-u.ac.jp/about/access.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "鹿児島大学",
+      "universityId": "osm-relation-3836820",
+      "osm_type": "way",
+      "osm_id": 277629889,
+      "currentName": "桜ケ丘キャンパス",
+      "name": "桜ヶ丘キャンパス",
+      "isMain": false,
+      "sourceLabel": "鹿児島大学 アクセス",
+      "sourceUrl": "https://www.kagoshima-u.ac.jp/about/access.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "西九州大学",
+      "universityId": "osm-way-902027334",
+      "osm_type": "way",
+      "osm_id": 902027334,
+      "currentName": "神埼キャンパス",
+      "name": "神埼キャンパス",
+      "isMain": true,
+      "sourceLabel": "西九州大学 交通アクセス",
+      "sourceUrl": "https://www.nisikyu-u.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "西九州大学",
+      "universityId": "osm-way-902027334",
+      "osm_type": "way",
+      "osm_id": 584723027,
+      "currentName": "佐賀キャンパス",
+      "name": "佐賀キャンパス",
+      "isMain": false,
+      "sourceLabel": "西九州大学 交通アクセス",
+      "sourceUrl": "https://www.nisikyu-u.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "西九州大学",
+      "universityId": "osm-way-902027334",
+      "osm_type": "way",
+      "osm_id": 998740806,
+      "currentName": "小城キャンパス",
+      "name": "小城キャンパス",
+      "isMain": false,
+      "sourceLabel": "西九州大学 交通アクセス",
+      "sourceUrl": "https://www.nisikyu-u.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "第一工科大学",
+      "universityId": "osm-way-608947147",
+      "osm_type": "way",
+      "osm_id": 608947147,
+      "currentName": "第一工科大学",
+      "name": "霧島キャンパス",
+      "isMain": true,
+      "sourceLabel": "第一工科大学 マップ&アクセス",
+      "sourceUrl": "https://kagoshima.daiichi-koudai.ac.jp/college-guide/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "第一工科大学",
+      "universityId": "osm-way-608947147",
+      "osm_type": "way",
+      "osm_id": 1030553713,
+      "currentName": "鹿児島中央キャンパス",
+      "name": "鹿児島中央キャンパス",
+      "isMain": false,
+      "sourceLabel": "第一工科大学 マップ&アクセス",
+      "sourceUrl": "https://kagoshima.daiichi-koudai.ac.jp/college-guide/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "長崎総合科学大学",
+      "universityId": "osm-way-469900648",
+      "osm_type": "way",
+      "osm_id": 469900648,
+      "currentName": "長崎総合科学大学",
+      "name": "シーサイドキャンパス",
+      "isMain": false,
+      "sourceLabel": "長崎総合科学大学 キャンパスマップ",
+      "sourceUrl": "https://nias.ac.jp/facilities/campusmap",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "長崎総合科学大学",
+      "universityId": "osm-way-469900648",
+      "osm_type": "way",
+      "osm_id": 469900649,
+      "currentName": "長崎総合科学大学（長崎県）",
+      "name": "グリーンヒルキャンパス",
+      "isMain": true,
+      "sourceLabel": "長崎総合科学大学 キャンパスマップ",
+      "sourceUrl": "https://nias.ac.jp/facilities/campusmap",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "長崎大学",
+      "universityId": "osm-way-90566414",
+      "osm_type": "way",
+      "osm_id": 90566414,
+      "currentName": "長崎大学",
+      "name": "文教キャンパス",
+      "isMain": true,
+      "sourceLabel": "長崎大学 交通アクセス",
+      "sourceUrl": "https://www.nagasaki-u.ac.jp/ja/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "長崎大学",
+      "universityId": "osm-way-90566414",
+      "osm_type": "way",
+      "osm_id": 90567167,
+      "currentName": "片淵キャンパス",
+      "name": "片淵キャンパス",
+      "isMain": false,
+      "sourceLabel": "長崎大学 交通アクセス",
+      "sourceUrl": "https://www.nagasaki-u.ac.jp/ja/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "日本文理大学",
+      "universityId": "osm-relation-12902023",
+      "osm_type": "way",
+      "osm_id": 762311972,
+      "currentName": "大分県央空港エクステンションキャンパス",
+      "name": "大分県央空港エクステンションキャンパス",
+      "isMain": false,
+      "sourceLabel": "日本文理大学 航空宇宙工学科 公式ページ",
+      "sourceUrl": "https://www.nbu.ac.jp/fac_sub/engineering/aerospace/operation.php",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "福岡大学",
+      "universityId": "osm-relation-13887804",
+      "osm_type": "relation",
+      "osm_id": 13887804,
+      "currentName": "七隈地区",
+      "name": "七隈地区",
+      "isMain": true,
+      "sourceLabel": "福岡大学 キャンパスマップ",
+      "sourceUrl": "https://www.fukuoka-u.ac.jp/aboutus/facilities/map.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "福岡大学",
+      "universityId": "osm-relation-13887804",
+      "osm_type": "way",
+      "osm_id": 353530652,
+      "currentName": "烏帽子地区",
+      "name": "烏帽子地区",
+      "isMain": false,
+      "sourceLabel": "福岡大学 キャンパスマップ",
+      "sourceUrl": "https://www.fukuoka-u.ac.jp/aboutus/facilities/map.html",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "琉球大学",
+      "universityId": "osm-relation-19472699",
+      "osm_type": "way",
+      "osm_id": 70379351,
+      "currentName": "千原キャンパス",
+      "name": "千原キャンパス",
+      "isMain": true,
+      "sourceLabel": "琉球大学 アクセス",
+      "sourceUrl": "https://www.u-ryukyu.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    },
+    {
+      "university": "琉球大学",
+      "universityId": "osm-relation-19472699",
+      "osm_type": "way",
+      "osm_id": 1423026197,
+      "currentName": "西普天間キャンパス",
+      "name": "西普天間キャンパス",
+      "isMain": false,
+      "sourceLabel": "琉球大学 アクセス",
+      "sourceUrl": "https://www.u-ryukyu.ac.jp/access/",
+      "checkedAt": "2026-12-17",
+      "confidence": "verified"
+    }
+  ],
+  "needsReview": [
+    {
+      "university": "沖縄国際大学",
+      "universityId": "osm-node-1423931661",
+      "campus": {
+        "name": "沖縄国際大学",
+        "osm_type": "node",
+        "osm_id": 1423931661
+      },
+      "reason": "公式アクセスは宜野湾市宜野湾2-6-1の単一キャンパスを「沖縄国際大学キャンパス」とのみ表記し固有のキャンパス名なし。OSMは同一敷地をnode/1423931661とway/444091822（約128m）で二重登録しており、改名・統合方針が未確定。",
+      "sourceUrl": "https://www.okiu.ac.jp/access"
+    },
+    {
+      "university": "沖縄国際大学",
+      "universityId": "osm-node-1423931661",
+      "campus": {
+        "name": "沖縄国際大学（沖縄県）",
+        "osm_type": "way",
+        "osm_id": 444091822
+      },
+      "reason": "公式アクセスは宜野湾市宜野湾2-6-1の単一キャンパスを「沖縄国際大学キャンパス」とのみ表記し固有のキャンパス名なし。OSMは同一敷地をnode/1423931661とway/444091822（約128m）で二重登録しており、改名・統合方針が未確定。",
+      "sourceUrl": "https://www.okiu.ac.jp/access"
+    },
+    {
+      "university": "宮崎大学",
+      "universityId": "osm-way-486910138",
+      "campus": {
+        "name": "まちなかキャンパス",
+        "osm_type": "node",
+        "osm_id": 5923350008
+      },
+      "reason": "公式の現行キャンパス一覧（木花・清武・錦本町ひなた）に「まちなかキャンパス」の記載なし。OSM nodeは宮崎駅近くの別地点にあり、旧「まちなかキャンパス」施設とみられるが、現行扱い・名称は未確認。",
+      "sourceUrl": "https://www.miyazaki-u.ac.jp/access/"
+    },
+    {
+      "university": "九州大学",
+      "universityId": "osm-relation-2255755",
+      "campus": {
+        "name": "ゲートウェイ",
+        "osm_type": "node",
+        "osm_id": 6849313662
+      },
+      "reason": "「ゲートウェイ」はOSMでamenity=collegeの施設（九州大学ゲートウェイ）。公式キャンパス一覧（伊都・病院・筑紫・大橋・別府・箱崎サテライト）に含まれず、キャンパスではないため除外・再分類要確認。",
+      "sourceUrl": "https://www.kyushu-u.ac.jp/ja/campus"
+    },
+    {
+      "university": "熊本学園大学",
+      "universityId": "osm-node-1423808354",
+      "campus": {
+        "name": "熊本学園大学",
+        "osm_type": "node",
+        "osm_id": 1423808354
+      },
+      "reason": "way/428137049と同じ大江キャンパス内の重複（約104m）。公式名は大江キャンパス。way側を正として統合要。",
+      "sourceUrl": "https://www.kumagaku.ac.jp/daigaku/map/gakunai"
+    },
+    {
+      "university": "佐賀大学",
+      "universityId": "osm-way-183863744",
+      "campus": {
+        "name": "佐賀大学（佐賀県）",
+        "osm_type": "way",
+        "osm_id": 183864715
+      },
+      "reason": "way/183863744と同一の本庄キャンパスを分割したポリゴン（約452m）。公式は本庄キャンパス（本部）・鍋島キャンパス（医学部）の2キャンパスで、本件は本庄側の重複。鍋島キャンパスがデータに欠落。統合・追加要確認。",
+      "sourceUrl": "https://www.saga-u.ac.jp/gaiyo1/campusmap/"
+    },
+    {
+      "university": "折尾愛真短期大学",
+      "universityId": "osm-node-1423760913",
+      "campus": {
+        "name": "折尾愛真短期大学",
+        "osm_type": "node",
+        "osm_id": 1423760913
+      },
+      "reason": "公式アクセスは北九州市八幡西区堀川町11-1の単一キャンパスのみで固有のキャンパス名なし。OSMは同一敷地をnode/1423760913とway/568133435（約155m）で二重登録しており、改名・統合方針が未確定。",
+      "sourceUrl": "https://www.orioaishin.ac.jp/tandai/access/"
+    },
+    {
+      "university": "折尾愛真短期大学",
+      "universityId": "osm-node-1423760913",
+      "campus": {
+        "name": "折尾愛真短期大学（福岡県）",
+        "osm_type": "way",
+        "osm_id": 568133435
+      },
+      "reason": "公式アクセスは北九州市八幡西区堀川町11-1の単一キャンパスのみで固有のキャンパス名なし。OSMは同一敷地をnode/1423760913とway/568133435（約155m）で二重登録しており、改名・統合方針が未確定。",
+      "sourceUrl": "https://www.orioaishin.ac.jp/tandai/access/"
+    },
+    {
+      "university": "長崎大学",
+      "universityId": "osm-way-90566414",
+      "campus": {
+        "name": "長崎大学（長崎県）",
+        "osm_type": "way",
+        "osm_id": 184444764
+      },
+      "reason": "way/90566414と同じ文教キャンパス内の小型ポリゴン（約198m）。公式は文教・坂本キャンパス1・2・片淵。本件は文教側の重複で、坂本キャンパスがデータに欠落。統合・追加要確認。",
+      "sourceUrl": "https://www.nagasaki-u.ac.jp/ja/access/"
+    },
+    {
+      "university": "日本文理大学",
+      "universityId": "osm-relation-12902023",
+      "campus": {
+        "name": "日本文理大学",
+        "osm_type": "relation",
+        "osm_id": 12902023
+      },
+      "reason": "公式サイト・アクセスページは大分市一木1727の主キャンパスに固有の名称を記載せず（「本学」とのみ）、OSMの主キャンパス名を置き換える公式名が未確認。本部は一木。",
+      "sourceUrl": "https://www.nbu.ac.jp/access/"
+    },
+    {
+      "university": "名桜大学",
+      "universityId": "osm-node-1068027620",
+      "campus": {
+        "name": "名桜大学",
+        "osm_type": "node",
+        "osm_id": 1068027620
+      },
+      "reason": "公式アクセスは名護市為又1220-1の単一キャンパスのみで固有のキャンパス名なし。OSMは同一敷地をnode/1068027620とway/1125658299（約185m）で二重登録しており、改名・統合方針が未確定。",
+      "sourceUrl": "https://www.meio-u.ac.jp/access/"
+    },
+    {
+      "university": "名桜大学",
+      "universityId": "osm-node-1068027620",
+      "campus": {
+        "name": "名桜大学（名護市）",
+        "osm_type": "way",
+        "osm_id": 1125658299
+      },
+      "reason": "公式アクセスは名護市為又1220-1の単一キャンパスのみで固有のキャンパス名なし。OSMは同一敷地をnode/1068027620とway/1125658299（約185m）で二重登録しており、改名・統合方針が未確定。",
+      "sourceUrl": "https://www.meio-u.ac.jp/access/"
+    },
+    {
+      "university": "琉球大学",
+      "universityId": "osm-relation-19472699",
+      "campus": {
+        "name": "上原キャンパス",
+        "osm_type": "relation",
+        "osm_id": 19472699
+      },
+      "reason": "医学部・琉球大学病院は2025年1月に西普天間キャンパスへ移転済み。公式の現行キャンパスマップは千原・西普天間の2キャンパスのみで、上原キャンパスは旧キャンパス（跡地）。OSM relationの扱い（削除/旧称）要確認。",
+      "sourceUrl": "https://www.u-ryukyu.ac.jp/news/58271/"
+    },
+    {
+      "university": "琉球大学",
+      "universityId": "osm-relation-19472699",
+      "campus": {
+        "name": "奥の山荘",
+        "osm_type": "node",
+        "osm_id": 5885030888
+      },
+      "reason": "研修施設（国頭村奥、amenity=college）でキャンパスではない。公式キャンパス一覧（千原・西普天間）に含まれない。除外要確認。",
+      "sourceUrl": "https://www.u-ryukyu.ac.jp/campus-map/"
+    }
+  ],
+  "summary": "九州・沖縄8県の全113大学のうち、2キャンパス以上を持つ18大学・43拠点（OSM）を監査した。監査開始時点は「メインキャンパス」等の汎用名、途中のデータ再生成後は大学名＋県名等の仮名だったため、公式サイトで確認できた29拠点を公式名（郡元・坂之上・本庄・文教・霧島・グリーンヒル等）に修正し、各大学の本部キャンパス1件を isMain:true とした。公式に固有のキャンパス名がない単一キャンパス重複（沖縄国際大学・折尾愛真短期大学・名桜大学）、重複・分割ポリゴン（熊本学園大学・佐賀大学・長崎大学）、キャンパス外施設・旧キャンパス（九州大学ゲートウェイ・宮崎大学まちなか・琉球大学上原/奥の山荘）、主キャンパス名未確認（日本文理大学）は needsReview 14件とした。単一キャンパスの95大学は対象外。"
+}

@@ -1,0 +1,2490 @@
+{
+  "region": "chugoku-shikoku",
+  "label": "中国・四国",
+  "generatedAt": "2026-12-17T05:55:20Z",
+  "source": "OpenStreetMap via Overpass API",
+  "license": "ODbL",
+  "stats": {
+    "input": 277,
+    "keptUniversities": 86,
+    "keptCampuses": 109,
+    "excludedOther": 75,
+    "excludedFacility": 89,
+    "excludedDuplicate": 4,
+    "excludedInvalid": 0
+  },
+  "universities": [
+    {
+      "id": "osm-relation-6677467",
+      "name": "鳥取短期大学",
+      "name_en": null,
+      "prefecture": "鳥取県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-relation-6677467-c1",
+          "name": "メインキャンパス",
+          "name_ja": "鳥取短期大学",
+          "lat": 35.4557722,
+          "lng": 133.8591687,
+          "prefecture": "鳥取県",
+          "city": "倉吉市",
+          "website": "https://www.cygnus.ac.jp/",
+          "wikidata": "Q7828505",
+          "osm_type": "relation",
+          "osm_id": 6677467,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-382133497",
+      "name": "国立大学法人鳥取大学",
+      "name_en": null,
+      "prefecture": "鳥取県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-382133497-c1",
+          "name": "鳥取キャンパス",
+          "name_ja": "国立大学法人鳥取大学 鳥取キャンパス",
+          "lat": 35.5139831,
+          "lng": 134.1730502,
+          "prefecture": "鳥取県",
+          "city": null,
+          "website": "https://www.tottori-u.ac.jp/",
+          "wikidata": "Q1148210",
+          "osm_type": "way",
+          "osm_id": 382133497,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-565467445",
+      "name": "島根県立大学",
+      "name_en": null,
+      "prefecture": "島根県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-565467445-c1",
+          "name": "メインキャンパス",
+          "name_ja": "島根県立大学",
+          "lat": 35.4387204,
+          "lng": 133.0600582,
+          "prefecture": "島根県",
+          "city": "松江市",
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 565467445,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-way-565467445-c2",
+          "name": "出雲キャンパス",
+          "name_ja": "島根県立大学 出雲キャンパス",
+          "lat": 35.396351,
+          "lng": 132.77217,
+          "prefecture": "島根県",
+          "city": "出雲市",
+          "website": "https://www.u-shimane.ac.jp/",
+          "wikidata": "Q3551847",
+          "osm_type": "node",
+          "osm_id": 1423611769,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-relation-17459741",
+      "name": "島根大学",
+      "name_en": null,
+      "prefecture": "島根県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-relation-17459741-c1",
+          "name": "メインキャンパス",
+          "name_ja": "島根大学",
+          "lat": 35.4877725,
+          "lng": 133.0683638,
+          "prefecture": "島根県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q1072918",
+          "osm_type": "relation",
+          "osm_id": 17459741,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423608420",
+      "name": "中国短期大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423608420-c1",
+          "name": "メインキャンパス",
+          "name_ja": "中国短期大学",
+          "lat": 34.65084,
+          "lng": 133.849321,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q5115968",
+          "osm_type": "node",
+          "osm_id": 1423608420,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423609867",
+      "name": "就実短期大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423609867-c1",
+          "name": "メインキャンパス",
+          "name_ja": "就実短期大学",
+          "lat": 34.6770153,
+          "lng": 133.937054,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q9006136",
+          "osm_type": "node",
+          "osm_id": 1423609867,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423609889",
+      "name": "山陽学園短期大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423609889-c1",
+          "name": "メインキャンパス",
+          "name_ja": "山陽学園短期大学",
+          "lat": 34.64265,
+          "lng": 133.943394,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q7420800",
+          "osm_type": "node",
+          "osm_id": 1423609889,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423611157",
+      "name": "岡山短期大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423611157-c1",
+          "name": "メインキャンパス",
+          "name_ja": "岡山短期大学",
+          "lat": 34.5727311,
+          "lng": 133.7987744,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "node",
+          "osm_id": 1423611157,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423615685",
+      "name": "新見公立短期大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423615685-c1",
+          "name": "メインキャンパス",
+          "name_ja": "新見公立短期大学",
+          "lat": 34.9970383,
+          "lng": 133.4421551,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q11084340",
+          "osm_type": "node",
+          "osm_id": 1423615685,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423618975",
+      "name": "美作大学短期大学部",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423618975-c1",
+          "name": "メインキャンパス",
+          "name_ja": "美作大学短期大学部",
+          "lat": 35.0764954,
+          "lng": 134.0082526,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "node",
+          "osm_id": 1423618975,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-9913505598",
+      "name": "吉備国際大学",
+      "name_en": "Kibi International University",
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-node-9913505598-c1",
+          "name": "メインキャンパス",
+          "name_ja": "吉備国際大学",
+          "lat": 34.6442342,
+          "lng": 133.9171806,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": "https://kiui.jp/",
+          "wikidata": "Q6404014",
+          "osm_type": "node",
+          "osm_id": 9913505598,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-node-9913505598-c2",
+          "name": "メインキャンパス",
+          "name_ja": "吉備国際大学",
+          "lat": 34.6693332,
+          "lng": 133.9206148,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q6404014",
+          "osm_type": "node",
+          "osm_id": 12570416042,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-node-9913505598-c3",
+          "name": "メインキャンパス",
+          "name_ja": "吉備国際大学",
+          "lat": 34.7977293,
+          "lng": 133.6237822,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 1336404712,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-relation-6604007",
+      "name": "就実大学・就実短期大学",
+      "name_en": "Shujitsu University & Shujitsu Junior College",
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-relation-6604007-c1",
+          "name": "メインキャンパス",
+          "name_ja": "就実大学・就実短期大学",
+          "lat": 34.6773851,
+          "lng": 133.9359281,
+          "prefecture": "岡山県",
+          "city": "中区",
+          "website": null,
+          "wikidata": "Q11464831",
+          "osm_type": "relation",
+          "osm_id": 6604007,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-relation-6605128",
+      "name": "岡山大学",
+      "name_en": "Okayama University (Tsushima Campus)",
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-relation-6605128-c1",
+          "name": "津島キャンパス",
+          "name_ja": "岡山大学 津島キャンパス",
+          "lat": 34.6873123,
+          "lng": 133.9195092,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q1067916",
+          "osm_type": "relation",
+          "osm_id": 6605128,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-relation-6605128-c2",
+          "name": "鹿田キャンパス",
+          "name_ja": "岡山大学 鹿田キャンパス",
+          "lat": 34.650584,
+          "lng": 133.9199726,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 518721655,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-400743324",
+      "name": "環太平洋大学",
+      "name_en": "IPU",
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-400743324-c1",
+          "name": "メインキャンパス",
+          "name_ja": "環太平洋大学",
+          "lat": 34.6599992,
+          "lng": 133.9187766,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": "https://ipu-japan.ac.jp/",
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 400743324,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-way-400743324-c2",
+          "name": "第1キャンバス",
+          "name_ja": "環太平洋大学 第1キャンバス",
+          "lat": 34.727324,
+          "lng": 134.0141455,
+          "prefecture": "岡山県",
+          "city": "岡山市",
+          "website": null,
+          "wikidata": "Q6052304",
+          "osm_type": "relation",
+          "osm_id": 20597369,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-way-400743324-c3",
+          "name": "第2キャンパス",
+          "name_ja": "環太平洋大学 第2キャンパス",
+          "lat": 34.7092888,
+          "lng": 133.9894151,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q6052304",
+          "osm_type": "way",
+          "osm_id": 506955784,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-220540752",
+      "name": "岡山県立大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-220540752-c1",
+          "name": "メインキャンパス",
+          "name_ja": "岡山県立大学",
+          "lat": 34.6928645,
+          "lng": 133.7814964,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q3551841",
+          "osm_type": "way",
+          "osm_id": 220540752,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-462320089",
+      "name": "ノートルダム清心女子大学",
+      "name_en": "Notre Dame Seishin University",
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-462320089-c1",
+          "name": "メインキャンパス",
+          "name_ja": "ノートルダム清心女子大学",
+          "lat": 34.6729995,
+          "lng": 133.9163253,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q3551469",
+          "osm_type": "way",
+          "osm_id": 462320089,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-549276945",
+      "name": "学校法人美作学園 美作大学・美作大学短期大学部",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-way-549276945-c1",
+          "name": "メインキャンパス",
+          "name_ja": "学校法人美作学園 美作大学・美作大学短期大学部",
+          "lat": 35.0761769,
+          "lng": 134.0083341,
+          "prefecture": "岡山県",
+          "city": "津山市",
+          "website": "https://mimasaka.jp/",
+          "wikidata": "Q6862016",
+          "osm_type": "way",
+          "osm_id": 549276945,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-568052132",
+      "name": "作陽音楽短期大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-way-568052132-c1",
+          "name": "メインキャンパス",
+          "name_ja": "作陽音楽短期大学",
+          "lat": 34.5755776,
+          "lng": 133.6780493,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 568052132,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-684118703",
+      "name": "川崎医科大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-684118703-c1",
+          "name": "メインキャンパス",
+          "name_ja": "川崎医科大学",
+          "lat": 34.6324311,
+          "lng": 133.8116607,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q6379803",
+          "osm_type": "way",
+          "osm_id": 684118703,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-684310906",
+      "name": "川崎医療福祉大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-684310906-c1",
+          "name": "メインキャンパス",
+          "name_ja": "川崎医療福祉大学",
+          "lat": 34.634198,
+          "lng": 133.8096148,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q6379836",
+          "osm_type": "way",
+          "osm_id": 684310906,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-717790283",
+      "name": "岡山商科大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-717790283-c1",
+          "name": "メインキャンパス",
+          "name_ja": "岡山商科大学",
+          "lat": 34.6831475,
+          "lng": 133.9006544,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q7081870",
+          "osm_type": "way",
+          "osm_id": 717790283,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-1275467987",
+      "name": "中国短期大学・中国学園大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-way-1275467987-c1",
+          "name": "メインキャンパス",
+          "name_ja": "中国短期大学・中国学園大学",
+          "lat": 34.6511333,
+          "lng": 133.8493425,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 1275467987,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-1313125030",
+      "name": "岡山理科大学",
+      "name_en": "Okayama University of Science",
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-1313125030-c1",
+          "name": "メインキャンパス",
+          "name_ja": "岡山理科大学",
+          "lat": 34.6966268,
+          "lng": 133.9291536,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q3521222",
+          "osm_type": "way",
+          "osm_id": 1313125030,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-way-1313125030-c2",
+          "name": "今治キャンパス",
+          "name_ja": "岡山理科大学今治キャンパス",
+          "lat": 34.070938,
+          "lng": 132.9788408,
+          "prefecture": "愛媛県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 881806231,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-1335995850",
+      "name": "倉敷芸術科学大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-1335995850-c1",
+          "name": "メインキャンパス",
+          "name_ja": "倉敷芸術科学大学",
+          "lat": 34.5556611,
+          "lng": 133.7119398,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 1335995850,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-1336007316",
+      "name": "倉敷市立短期大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-way-1336007316-c1",
+          "name": "メインキャンパス",
+          "name_ja": "倉敷市立短期大学",
+          "lat": 34.4977626,
+          "lng": 133.8088415,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q6445627",
+          "osm_type": "way",
+          "osm_id": 1336007316,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-1336069898",
+      "name": "岡山学院大学/岡山短期大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-way-1336069898-c1",
+          "name": "メインキャンパス",
+          "name_ja": "岡山学院大学／岡山短期大学",
+          "lat": 34.572695,
+          "lng": 133.7993633,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 1336069898,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-1336398962",
+      "name": "岡山医療専門職大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-1336398962-c1",
+          "name": "メインキャンパス",
+          "name_ja": "岡山医療専門職大学",
+          "lat": 34.6567531,
+          "lng": 133.9164914,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 1336398962,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-1336484100",
+      "name": "新見公立大学",
+      "name_en": null,
+      "prefecture": "岡山県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-1336484100-c1",
+          "name": "メインキャンパス",
+          "name_ja": "新見公立大学",
+          "lat": 34.9972491,
+          "lng": 133.4420005,
+          "prefecture": "岡山県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 1336484100,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423627462",
+      "name": "エリザベト音楽大学",
+      "name_en": "Elisabeth University of Music",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423627462-c1",
+          "name": "メインキャンパス",
+          "name_ja": "エリザベト音楽大学",
+          "lat": 34.3952553,
+          "lng": 132.4679626,
+          "prefecture": "広島県",
+          "city": null,
+          "website": "https://www.eum.ac.jp/",
+          "wikidata": "Q5361566",
+          "osm_type": "node",
+          "osm_id": 1423627462,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-node-1423627462-c2",
+          "name": "西条キャンパス",
+          "name_ja": "エリザベト音楽大学 西条キャンパス",
+          "lat": 34.3955994,
+          "lng": 132.7391654,
+          "prefecture": "広島県",
+          "city": null,
+          "website": "https://www.eum.ac.jp/facilities_access/saijo_campus/",
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 1217683760,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423629671",
+      "name": "広島文化学園大学",
+      "name_en": null,
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423629671-c1",
+          "name": "メインキャンパス",
+          "name_ja": "広島文化学園大学",
+          "lat": 34.288806,
+          "lng": 132.637261,
+          "prefecture": "広島県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q6445845",
+          "osm_type": "node",
+          "osm_id": 1423629671,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-node-1423629671-c2",
+          "name": "メインキャンパス",
+          "name_ja": "広島文化学園大学",
+          "lat": 34.4317035,
+          "lng": 132.4475034,
+          "prefecture": "広島県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "node",
+          "osm_id": 13261732789,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-node-1423629671-c3",
+          "name": "呉阿賀キャンパス",
+          "name_ja": "広島文化学園大学 呉 阿賀キャンパス",
+          "lat": 34.2306488,
+          "lng": 132.5991596,
+          "prefecture": "広島県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "node",
+          "osm_id": 1423629670,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423631562",
+      "name": "安田女子大学",
+      "name_en": null,
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423631562-c1",
+          "name": "メインキャンパス",
+          "name_ja": "安田女子大学",
+          "lat": 34.4785744,
+          "lng": 132.4527753,
+          "prefecture": "広島県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q8049953",
+          "osm_type": "node",
+          "osm_id": 1423631562,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423632385",
+      "name": "山陽女子短期大学",
+      "name_en": null,
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423632385-c1",
+          "name": "メインキャンパス",
+          "name_ja": "山陽女子短期大学",
+          "lat": 34.3617388,
+          "lng": 132.3428203,
+          "prefecture": "広島県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q7420824",
+          "osm_type": "node",
+          "osm_id": 1423632385,
+          "amenity": "college"
+        },
+        {
+          "campusId": "osm-node-1423632385-c2",
+          "name": "メインキャンパス",
+          "name_ja": "山陽女子短期大学",
+          "lat": 34.3628308,
+          "lng": 132.3426091,
+          "prefecture": "広島県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 390230233,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-relation-13235606",
+      "name": "広島大学",
+      "name_en": "Hiroshima University",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-relation-13235606-c1",
+          "name": "メインキャンパス",
+          "name_ja": "広島大学",
+          "lat": 34.4015865,
+          "lng": 132.720776,
+          "prefecture": "広島県",
+          "city": "東広島市",
+          "website": null,
+          "wikidata": "Q115220",
+          "osm_type": "relation",
+          "osm_id": 13235606,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-relation-13235606-c2",
+          "name": "東千田キャンパス",
+          "name_ja": "広島大学（東千田キャンパス）",
+          "lat": 34.3803211,
+          "lng": 132.4576312,
+          "prefecture": "広島県",
+          "city": "中区",
+          "website": null,
+          "wikidata": "Q115220",
+          "osm_type": "node",
+          "osm_id": 1423635949,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-relation-13235606-c3",
+          "name": "霞キャンパス",
+          "name_ja": "広島大学 霞キャンパス",
+          "lat": 34.3802936,
+          "lng": 132.4792351,
+          "prefecture": "広島県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 249344220,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423638457",
+      "name": "比治山大学短期大学部",
+      "name_en": "Hijiyama College",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423638457-c1",
+          "name": "メインキャンパス",
+          "name_ja": "比治山大学短期大学部",
+          "lat": 34.4286739,
+          "lng": 132.4748828,
+          "prefecture": "広島県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q11126131",
+          "osm_type": "node",
+          "osm_id": 1423638457,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-relation-1669466",
+      "name": "県立広島大学",
+      "name_en": "Prefectural University of Hiroshima, Hiroshima Campus",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-relation-1669466-c1",
+          "name": "メインキャンパス",
+          "name_ja": "県立広島大学",
+          "lat": 34.3666061,
+          "lng": 132.4688319,
+          "prefecture": "広島県",
+          "city": null,
+          "website": "https://www.pu-hiroshima.ac.jp/",
+          "wikidata": "Q940234",
+          "osm_type": "relation",
+          "osm_id": 1669466,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-relation-1669466-c2",
+          "name": "三原キャンパス",
+          "name_ja": "県立広島大学三原キャンパス",
+          "lat": 34.3913418,
+          "lng": 133.0566409,
+          "prefecture": "広島県",
+          "city": null,
+          "website": "https://www.pu-hiroshima.ac.jp/",
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 361421515,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-relation-2374522",
+      "name": "広島市立大学",
+      "name_en": "Hiroshima City University",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-relation-2374522-c1",
+          "name": "メインキャンパス",
+          "name_ja": "広島市立大学",
+          "lat": 34.4379847,
+          "lng": 132.4165706,
+          "prefecture": "広島県",
+          "city": null,
+          "website": "https://www.hiroshima-cu.ac.jp/",
+          "wikidata": "Q685781",
+          "osm_type": "relation",
+          "osm_id": 2374522,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-relation-14514787",
+      "name": "広島県立大学",
+      "name_en": "Prefectural University of Hiroshima, Syoubara Campus",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-relation-14514787-c1",
+          "name": "庄原キャンパス",
+          "name_ja": "広島県立大学 庄原キャンパス",
+          "lat": 34.824714,
+          "lng": 132.9757113,
+          "prefecture": "広島県",
+          "city": null,
+          "website": "https://www.pu-hiroshima.ac.jp/",
+          "wikidata": null,
+          "osm_type": "relation",
+          "osm_id": 14514787,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-102740454",
+      "name": "日本赤十字広島看護大学",
+      "name_en": "Japanese Red Cross Hiroshima College of Nursing",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-102740454-c1",
+          "name": "メインキャンパス",
+          "name_ja": "日本赤十字広島看護大学",
+          "lat": 34.3353331,
+          "lng": 132.3088323,
+          "prefecture": "広島県",
+          "city": null,
+          "website": "https://www.jrchcn.ac.jp/",
+          "wikidata": "Q7742994",
+          "osm_type": "way",
+          "osm_id": 102740454,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-115245725",
+      "name": "福山大学",
+      "name_en": "Fukuyama University",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-115245725-c1",
+          "name": "メインキャンパス",
+          "name_ja": "福山大学",
+          "lat": 34.4571931,
+          "lng": 133.2298628,
+          "prefecture": "広島県",
+          "city": null,
+          "website": "https://www.fukuyama-u.ac.jp/",
+          "wikidata": "Q11592017",
+          "osm_type": "way",
+          "osm_id": 115245725,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-130875300",
+      "name": "広島文化学園短期大学",
+      "name_en": null,
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-way-130875300-c1",
+          "name": "メインキャンパス",
+          "name_ja": "広島文化学園短期大学",
+          "lat": 34.4318092,
+          "lng": 132.4474242,
+          "prefecture": "広島県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q5771201",
+          "osm_type": "way",
+          "osm_id": 130875300,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-299781433",
+      "name": "広島文教大学",
+      "name_en": "Hiroshima Bunkyo University",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-299781433-c1",
+          "name": "メインキャンパス",
+          "name_ja": "広島文教大学",
+          "lat": 34.504872,
+          "lng": 132.5199742,
+          "prefecture": "広島県",
+          "city": "広島市",
+          "website": "https://www.h-bunkyo.ac.jp/university/",
+          "wikidata": "Q5771205",
+          "osm_type": "way",
+          "osm_id": 299781433,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-361308717",
+      "name": "福山市立大学",
+      "name_en": "Fukuyama City University Minato-Machi Campus",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-361308717-c1",
+          "name": "メインキャンパス",
+          "name_ja": "福山市立大学",
+          "lat": 34.4818495,
+          "lng": 133.3811628,
+          "prefecture": "広島県",
+          "city": null,
+          "website": "https://www.fcu.ac.jp/",
+          "wikidata": "Q3077897",
+          "osm_type": "way",
+          "osm_id": 361308717,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-361421508",
+      "name": "福山平成大学",
+      "name_en": "Fukuyama Heisei University",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-361421508-c1",
+          "name": "メインキャンパス",
+          "name_ja": "福山平成大学",
+          "lat": 34.5498353,
+          "lng": 133.3492438,
+          "prefecture": "広島県",
+          "city": null,
+          "website": "https://www.heisei-u.ac.jp/",
+          "wikidata": "Q5507758",
+          "osm_type": "way",
+          "osm_id": 361421508,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-361421509",
+      "name": "比治山大学",
+      "name_en": "Hijiyama University",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-361421509-c1",
+          "name": "メインキャンパス",
+          "name_ja": "比治山大学",
+          "lat": 34.4281941,
+          "lng": 132.4754605,
+          "prefecture": "広島県",
+          "city": null,
+          "website": "https://www.hijiyama-u.ac.jp/",
+          "wikidata": "Q5760279",
+          "osm_type": "way",
+          "osm_id": 361421509,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-361421510",
+      "name": "広島工業大学",
+      "name_en": "Hiroshima Institute of Technology",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-361421510-c1",
+          "name": "メインキャンパス",
+          "name_ja": "広島工業大学",
+          "lat": 34.3708177,
+          "lng": 132.3443808,
+          "prefecture": "広島県",
+          "city": null,
+          "website": "http://hirokoudai.jp/",
+          "wikidata": "Q5771242",
+          "osm_type": "way",
+          "osm_id": 361421510,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-361421511",
+      "name": "広島修道大学",
+      "name_en": "Hiroshima Shudo University",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-361421511-c1",
+          "name": "メインキャンパス",
+          "name_ja": "広島修道大学",
+          "lat": 34.4339179,
+          "lng": 132.4043112,
+          "prefecture": "広島県",
+          "city": "広島市",
+          "website": "https://www.shudo-u.ac.jp/",
+          "wikidata": "Q8192319",
+          "osm_type": "way",
+          "osm_id": 361421511,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-361421512",
+      "name": "広島経済大学",
+      "name_en": "Hiroshima University of Economics",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-361421512-c1",
+          "name": "メインキャンパス",
+          "name_ja": "広島経済大学",
+          "lat": 34.4494119,
+          "lng": 132.4552146,
+          "prefecture": "広島県",
+          "city": null,
+          "website": "https://www.hue.ac.jp/",
+          "wikidata": "Q5771323",
+          "osm_type": "way",
+          "osm_id": 361421512,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-675598257",
+      "name": "尾道市立大学",
+      "name_en": "Onomichi city University",
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-675598257-c1",
+          "name": "メインキャンパス",
+          "name_ja": "尾道市立大学",
+          "lat": 34.4240756,
+          "lng": 133.1616709,
+          "prefecture": "広島県",
+          "city": "尾道市",
+          "website": "https://www.onomichi-u.ac.jp/",
+          "wikidata": "Q3077040",
+          "osm_type": "way",
+          "osm_id": 675598257,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-1434624241",
+      "name": "広島都市学園大学",
+      "name_en": null,
+      "prefecture": "広島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-1434624241-c1",
+          "name": "メインキャンパス",
+          "name_ja": "広島都市学園大学",
+          "lat": 34.3605925,
+          "lng": 132.4574921,
+          "prefecture": "広島県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q11061979",
+          "osm_type": "way",
+          "osm_id": 1434624241,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423654007",
+      "name": "下関短期大学",
+      "name_en": null,
+      "prefecture": "山口県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423654007-c1",
+          "name": "メインキャンパス",
+          "name_ja": "下関短期大学",
+          "lat": 33.962038,
+          "lng": 130.923091,
+          "prefecture": "山口県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q7497008",
+          "osm_type": "node",
+          "osm_id": 1423654007,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423655916",
+      "name": "山口学芸大学",
+      "name_en": null,
+      "prefecture": "山口県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423655916-c1",
+          "name": "メインキャンパス",
+          "name_ja": "山口学芸大学",
+          "lat": 34.120752,
+          "lng": 131.402994,
+          "prefecture": "山口県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q8047642",
+          "osm_type": "node",
+          "osm_id": 1423655916,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-2749691196",
+      "name": "下関市立大学",
+      "name_en": null,
+      "prefecture": "山口県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-node-2749691196-c1",
+          "name": "サテライトキャンパス",
+          "name_ja": "下関市立大学サテライトキャンパス",
+          "lat": 33.9569082,
+          "lng": 130.9436085,
+          "prefecture": "山口県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "node",
+          "osm_id": 2749691196,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-407958771",
+      "name": "山口大学",
+      "name_en": "Yamaguchi University",
+      "prefecture": "山口県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-407958771-c1",
+          "name": "メインキャンパス",
+          "name_ja": "山口大学",
+          "lat": 34.1485336,
+          "lng": 131.4688,
+          "prefecture": "山口県",
+          "city": null,
+          "website": "https://www.yamaguchi-u.ac.jp/",
+          "wikidata": "Q1073666",
+          "osm_type": "way",
+          "osm_id": 407958771,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-way-407958771-c2",
+          "name": "小串キャンパス",
+          "name_ja": "山口大学小串キャンパス",
+          "lat": 33.9593541,
+          "lng": 131.2489691,
+          "prefecture": "山口県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 287417862,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-288252213",
+      "name": "宇部フロンティア大学短期大学部",
+      "name_en": null,
+      "prefecture": "山口県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-way-288252213-c1",
+          "name": "メインキャンパス",
+          "name_ja": "宇部フロンティア大学短期大学部",
+          "lat": 33.9732462,
+          "lng": 131.2311252,
+          "prefecture": "山口県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q11449633",
+          "osm_type": "way",
+          "osm_id": 288252213,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-314358898",
+      "name": "周南公立大学",
+      "name_en": "Shunan University",
+      "prefecture": "山口県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-314358898-c1",
+          "name": "メインキャンパス",
+          "name_ja": "周南公立大学",
+          "lat": 34.0478052,
+          "lng": 131.8450126,
+          "prefecture": "山口県",
+          "city": "周南市",
+          "website": "https://www.shunan-u.ac.jp/",
+          "wikidata": "Q7813780",
+          "osm_type": "way",
+          "osm_id": 314358898,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-423141579",
+      "name": "山口県立大学",
+      "name_en": null,
+      "prefecture": "山口県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-423141579-c1",
+          "name": "メインキャンパス",
+          "name_ja": "山口県立大学",
+          "lat": 34.1940027,
+          "lng": 131.4986651,
+          "prefecture": "山口県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q3551848",
+          "osm_type": "way",
+          "osm_id": 423141579,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-438356515",
+      "name": "山口東京理科大学",
+      "name_en": null,
+      "prefecture": "山口県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-438356515-c1",
+          "name": "メインキャンパス",
+          "name_ja": "山口東京理科大学",
+          "lat": 33.9570348,
+          "lng": 131.187974,
+          "prefecture": "山口県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q382711",
+          "osm_type": "way",
+          "osm_id": 438356515,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-468328125",
+      "name": "東亜大学",
+      "name_en": null,
+      "prefecture": "山口県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-468328125-c1",
+          "name": "メインキャンパス",
+          "name_ja": "東亜大学",
+          "lat": 34.0003617,
+          "lng": 130.9486311,
+          "prefecture": "山口県",
+          "city": "下関市",
+          "website": null,
+          "wikidata": "Q7895353",
+          "osm_type": "way",
+          "osm_id": 468328125,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-556271313",
+      "name": "山口短期大学",
+      "name_en": null,
+      "prefecture": "山口県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-way-556271313-c1",
+          "name": "メインキャンパス",
+          "name_ja": "山口短期大学",
+          "lat": 34.0512167,
+          "lng": 131.4941918,
+          "prefecture": "山口県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q11467392",
+          "osm_type": "way",
+          "osm_id": 556271313,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-614011266",
+      "name": "下関市市立大学",
+      "name_en": null,
+      "prefecture": "山口県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-614011266-c1",
+          "name": "メインキャンパス",
+          "name_ja": "下関市市立大学",
+          "lat": 33.9873669,
+          "lng": 130.9347083,
+          "prefecture": "山口県",
+          "city": "下関市",
+          "website": null,
+          "wikidata": "Q909784",
+          "osm_type": "way",
+          "osm_id": 614011266,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-1149928039",
+      "name": "岩国短期大学",
+      "name_en": null,
+      "prefecture": "山口県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-way-1149928039-c1",
+          "name": "メインキャンパス",
+          "name_ja": "岩国短期大学",
+          "lat": 34.1396243,
+          "lng": 132.2059767,
+          "prefecture": "山口県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q6100421",
+          "osm_type": "way",
+          "osm_id": 1149928039,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423654621",
+      "name": "四国大学短期大学部",
+      "name_en": null,
+      "prefecture": "徳島県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423654621-c1",
+          "name": "メインキャンパス",
+          "name_ja": "四国大学短期大学部",
+          "lat": 34.103474,
+          "lng": 134.553929,
+          "prefecture": "徳島県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q11419734",
+          "osm_type": "node",
+          "osm_id": 1423654621,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-225194690",
+      "name": "徳島大学",
+      "name_en": null,
+      "prefecture": "徳島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-225194690-c1",
+          "name": "常三島キャンパス",
+          "name_ja": "徳島大学常三島キャンパス",
+          "lat": 34.0776697,
+          "lng": 134.5612829,
+          "prefecture": "徳島県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 225194690,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-way-225194690-c2",
+          "name": "蔵本キャンパス",
+          "name_ja": "徳島大学蔵本キャンパス",
+          "lat": 34.0752755,
+          "lng": 134.5175923,
+          "prefecture": "徳島県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 310476111,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-311872938",
+      "name": "徳島文理大学",
+      "name_en": null,
+      "prefecture": "徳島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-311872938-c1",
+          "name": "メインキャンパス",
+          "name_ja": "徳島文理大学",
+          "lat": 34.0534062,
+          "lng": 134.5581366,
+          "prefecture": "徳島県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 311872938,
+          "amenity": "college"
+        },
+        {
+          "campusId": "osm-way-311872938-c2",
+          "name": "メインキャンパス",
+          "name_ja": "徳島文理大学",
+          "lat": 34.0523234,
+          "lng": 134.5572627,
+          "prefecture": "徳島県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 311872940,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-312214535",
+      "name": "四国大学",
+      "name_en": null,
+      "prefecture": "徳島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-312214535-c1",
+          "name": "メインキャンパス",
+          "name_ja": "四国大学",
+          "lat": 34.1025088,
+          "lng": 134.553676,
+          "prefecture": "徳島県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 312214535,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-313200246",
+      "name": "鳴門教育大学",
+      "name_en": null,
+      "prefecture": "徳島県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-313200246-c1",
+          "name": "メインキャンパス",
+          "name_ja": "鳴門教育大学",
+          "lat": 34.2072077,
+          "lng": 134.605341,
+          "prefecture": "徳島県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 313200246,
+          "amenity": "college"
+        },
+        {
+          "campusId": "osm-way-313200246-c2",
+          "name": "メインキャンパス",
+          "name_ja": "鳴門教育大学",
+          "lat": 34.2038814,
+          "lng": 134.6048692,
+          "prefecture": "徳島県",
+          "city": "鳴門市",
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 313200247,
+          "amenity": "college"
+        },
+        {
+          "campusId": "osm-way-313200246-c3",
+          "name": "メインキャンパス",
+          "name_ja": "鳴門教育大学",
+          "lat": 34.2085678,
+          "lng": 134.6037543,
+          "prefecture": "徳島県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 313200248,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-313208424",
+      "name": "徳島工業短期大学",
+      "name_en": null,
+      "prefecture": "徳島県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-way-313208424-c1",
+          "name": "メインキャンパス",
+          "name_ja": "徳島工業短期大学",
+          "lat": 34.1427341,
+          "lng": 134.4449394,
+          "prefecture": "徳島県",
+          "city": "板野郡板野町",
+          "website": "https://www.tokuco.ac.jp/",
+          "wikidata": "Q7813769",
+          "osm_type": "way",
+          "osm_id": 313208424,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423737505",
+      "name": "徳島文理大学短期大学部",
+      "name_en": null,
+      "prefecture": "香川県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423737505-c1",
+          "name": "メインキャンパス",
+          "name_ja": "徳島文理大学短期大学部",
+          "lat": 34.326523,
+          "lng": 134.189125,
+          "prefecture": "香川県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "node",
+          "osm_id": 1423737505,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423745254",
+      "name": "香川県立医療短期大学",
+      "name_en": null,
+      "prefecture": "香川県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423745254-c1",
+          "name": "メインキャンパス",
+          "name_ja": "香川県立医療短期大学",
+          "lat": 34.321384,
+          "lng": 134.158268,
+          "prefecture": "香川県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "node",
+          "osm_id": 1423745254,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-380238728",
+      "name": "香川大学",
+      "name_en": "Kagawa University",
+      "prefecture": "香川県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-380238728-c1",
+          "name": "メインキャンパス",
+          "name_ja": "香川大学",
+          "lat": 34.3417011,
+          "lng": 134.0368002,
+          "prefecture": "香川県",
+          "city": "高松市",
+          "website": "https://www.kagawa-u.ac.jp/",
+          "wikidata": "Q1069400",
+          "osm_type": "way",
+          "osm_id": 380238728,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-408124314",
+      "name": "高松大学·高松短期大学",
+      "name_en": "Takamatsu University",
+      "prefecture": "香川県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-way-408124314-c1",
+          "name": "メインキャンパス",
+          "name_ja": "高松大学·高松短期大学",
+          "lat": 34.3290024,
+          "lng": 134.0877617,
+          "prefecture": "香川県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q7677136",
+          "osm_type": "way",
+          "osm_id": 408124314,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-627840059",
+      "name": "四国学院大学",
+      "name_en": "Shikoku Gakuin University",
+      "prefecture": "香川県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-627840059-c1",
+          "name": "メインキャンパス",
+          "name_ja": "四国学院大学",
+          "lat": 34.2257759,
+          "lng": 133.7834046,
+          "prefecture": "香川県",
+          "city": null,
+          "website": "https://www.sg-u.ac.jp",
+          "wikidata": "Q7496605",
+          "osm_type": "way",
+          "osm_id": 627840059,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-648088855",
+      "name": "香川短期大学",
+      "name_en": null,
+      "prefecture": "香川県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-way-648088855-c1",
+          "name": "メインキャンパス",
+          "name_ja": "香川短期大学",
+          "lat": 34.3091229,
+          "lng": 133.8084294,
+          "prefecture": "香川県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q6346398",
+          "osm_type": "way",
+          "osm_id": 648088855,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-935014594",
+      "name": "せとうち観光専門職短期大学",
+      "name_en": "Setouchi Tourism Professional Junior College",
+      "prefecture": "香川県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-way-935014594-c1",
+          "name": "メインキャンパス",
+          "name_ja": "せとうち観光専門職短期大学",
+          "lat": 34.34672,
+          "lng": 134.0857368,
+          "prefecture": "香川県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 935014594,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423730181",
+      "name": "今治明徳短期大学",
+      "name_en": null,
+      "prefecture": "愛媛県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423730181-c1",
+          "name": "メインキャンパス",
+          "name_ja": "今治明徳短期大学",
+          "lat": 34.0603235,
+          "lng": 132.9691992,
+          "prefecture": "愛媛県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q6001921",
+          "osm_type": "node",
+          "osm_id": 1423730181,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423739480",
+      "name": "松山東雲短期大学",
+      "name_en": null,
+      "prefecture": "愛媛県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423739480-c1",
+          "name": "メインキャンパス",
+          "name_ja": "松山東雲短期大学",
+          "lat": 33.832203,
+          "lng": 132.796349,
+          "prefecture": "愛媛県",
+          "city": "松山市",
+          "website": null,
+          "wikidata": "Q11529881",
+          "osm_type": "node",
+          "osm_id": 1423739480,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423739504",
+      "name": "松山短期大学",
+      "name_en": null,
+      "prefecture": "愛媛県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423739504-c1",
+          "name": "メインキャンパス",
+          "name_ja": "松山短期大学",
+          "lat": 33.8505621,
+          "lng": 132.7674968,
+          "prefecture": "愛媛県",
+          "city": "松山",
+          "website": null,
+          "wikidata": "Q6788236",
+          "osm_type": "node",
+          "osm_id": 1423739504,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423743366",
+      "name": "聖カタリナ大学短期大学部",
+      "name_en": null,
+      "prefecture": "愛媛県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423743366-c1",
+          "name": "メインキャンパス",
+          "name_ja": "聖カタリナ大学短期大学部",
+          "lat": 33.9749927,
+          "lng": 132.7818003,
+          "prefecture": "愛媛県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q11610873",
+          "osm_type": "node",
+          "osm_id": 1423743366,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-353011755",
+      "name": "愛媛大学",
+      "name_en": "Ehime University Johoku Campus",
+      "prefecture": "愛媛県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-353011755-c1",
+          "name": "城北キャンパス",
+          "name_ja": "愛媛大学（城北キャンパス）",
+          "lat": 33.849737,
+          "lng": 132.7725555,
+          "prefecture": "愛媛県",
+          "city": null,
+          "website": "https://www.ehime-u.ac.jp/",
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 353011755,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-353011759",
+      "name": "松山大学",
+      "name_en": "Matsuyama University Miyki Campus",
+      "prefecture": "愛媛県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-353011759-c1",
+          "name": "メインキャンパス",
+          "name_ja": "松山大学",
+          "lat": 33.8552539,
+          "lng": 132.7670679,
+          "prefecture": "愛媛県",
+          "city": null,
+          "website": "https://www.matsuyama-u.ac.jp/",
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 353011759,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-way-353011759-c2",
+          "name": "メインキャンパス",
+          "name_ja": "松山大学",
+          "lat": 33.8504317,
+          "lng": 132.7673977,
+          "prefecture": "愛媛県",
+          "city": null,
+          "website": "https://www.matsuyama-u.ac.jp/",
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 353011760,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-way-353011759-c3",
+          "name": "樋又キャンパスあ",
+          "name_ja": "松山大学樋又キャンパスあ",
+          "lat": 33.8518971,
+          "lng": 132.7690088,
+          "prefecture": "愛媛県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 514391651,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-1423747486",
+      "name": "高知学園短期大学",
+      "name_en": null,
+      "prefecture": "高知県",
+      "region": "中国・四国",
+      "kind": "junior_college",
+      "campuses": [
+        {
+          "campusId": "osm-node-1423747486-c1",
+          "name": "メインキャンパス",
+          "name_ja": "高知学園短期大学",
+          "lat": 33.5608903,
+          "lng": 133.5065333,
+          "prefecture": "高知県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q6424857",
+          "osm_type": "node",
+          "osm_id": 1423747486,
+          "amenity": "college"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-node-11569382075",
+      "name": "高知学園大学",
+      "name_en": null,
+      "prefecture": "高知県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-node-11569382075-c1",
+          "name": "メインキャンパス",
+          "name_ja": "高知学園大学",
+          "lat": 33.5623428,
+          "lng": 133.5076526,
+          "prefecture": "高知県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q97163260",
+          "osm_type": "node",
+          "osm_id": 11569382075,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-relation-9433683",
+      "name": "高知県立大学/高知工科大学",
+      "name_en": null,
+      "prefecture": "高知県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-relation-9433683-c1",
+          "name": "永国寺キャンパス",
+          "name_ja": "高知県立大学/高知工科大学 永国寺キャンパス",
+          "lat": 33.5638881,
+          "lng": 133.5350058,
+          "prefecture": "高知県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q11672411",
+          "osm_type": "relation",
+          "osm_id": 9433683,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-relation-10349980",
+      "name": "高知工科大学",
+      "name_en": "Kochi University of Technology",
+      "prefecture": "高知県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-relation-10349980-c1",
+          "name": "メインキャンパス",
+          "name_ja": "高知工科大学",
+          "lat": 33.6193907,
+          "lng": 133.7205891,
+          "prefecture": "高知県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q282885",
+          "osm_type": "relation",
+          "osm_id": 10349980,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-relation-14946540",
+      "name": "高知大学",
+      "name_en": null,
+      "prefecture": "高知県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-relation-14946540-c1",
+          "name": "メインキャンパス",
+          "name_ja": "高知大学",
+          "lat": 33.5483399,
+          "lng": 133.4867005,
+          "prefecture": "高知県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q935246",
+          "osm_type": "relation",
+          "osm_id": 14946540,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-relation-14946540-c2",
+          "name": "岡豊キャンパス",
+          "name_ja": "高知大学 岡豊キャンパス",
+          "lat": 33.5940688,
+          "lng": 133.6136562,
+          "prefecture": "高知県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "relation",
+          "osm_id": 15016337,
+          "amenity": "university"
+        },
+        {
+          "campusId": "osm-relation-14946540-c3",
+          "name": "物部キャンパス",
+          "name_ja": "高知大学 物部キャンパス",
+          "lat": 33.5505052,
+          "lng": 133.6770863,
+          "prefecture": "高知県",
+          "city": null,
+          "website": null,
+          "wikidata": null,
+          "osm_type": "way",
+          "osm_id": 1247310005,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    },
+    {
+      "id": "osm-way-397510998",
+      "name": "高知県立大学",
+      "name_en": null,
+      "prefecture": "高知県",
+      "region": "中国・四国",
+      "kind": "university",
+      "campuses": [
+        {
+          "campusId": "osm-way-397510998-c1",
+          "name": "メインキャンパス",
+          "name_ja": "高知県立大学",
+          "lat": 33.5309639,
+          "lng": 133.5827316,
+          "prefecture": "高知県",
+          "city": null,
+          "website": null,
+          "wikidata": "Q3551844",
+          "osm_type": "way",
+          "osm_id": 397510998,
+          "amenity": "university"
+        }
+      ],
+      "source": "OpenStreetMap"
+    }
+  ]
+}

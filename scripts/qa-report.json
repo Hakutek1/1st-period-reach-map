@@ -1,0 +1,1908 @@
+{
+  "generatedAt": "2026-12-23T10:39:20.450Z",
+  "input": "data/universities.json",
+  "watchlist": [
+    "青森公立大学",
+    "茨城県立医療大学",
+    "SBI大学院大学"
+  ],
+  "summary": {
+    "universities": 1016,
+    "campuses": 1477,
+    "watchlistExpected": 3,
+    "missingWatchlist": 0,
+    "nameEnMissing": 549,
+    "nameKanaMissing": 0,
+    "nameKanaInvalid": 0,
+    "genericMainCampusNames": 0,
+    "genericCampusNames": 0,
+    "isMainMissing": 0,
+    "isMainMultiple": 0,
+    "singleCampusNotMain": 0,
+    "nearDuplicateCampusPairs": 0,
+    "prefectureNotInCampuses": 0,
+    "regionMismatch": 0,
+    "abnormalCoordinates": 0,
+    "universitiesWithoutCampuses": 0,
+    "singleCampusUniversities": 770
+  },
+  "findings": {
+    "missingWatchlist": {
+      "total": 0,
+      "returned": 0,
+      "items": []
+    },
+    "nameEnMissing": {
+      "total": 549,
+      "returned": 200,
+      "items": [
+        {
+          "id": "osm-way-603933521",
+          "name": "愛国学園短期大学",
+          "prefecture": "東京都"
+        },
+        {
+          "id": "osm-node-12364143930",
+          "name": "愛知学院大学短期大学部",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-node-1423985929",
+          "name": "愛知学泉大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-node-1423985931",
+          "name": "愛知学泉短期大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-way-547467694",
+          "name": "愛知教育大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-way-1486438907",
+          "name": "愛知県立芸術大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-way-232877374",
+          "name": "愛知県立大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-node-1423985946",
+          "name": "愛知工科大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-node-1423985980-2",
+          "name": "愛知産業大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-node-1423985980",
+          "name": "愛知産業大学短期大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-way-1333188410",
+          "name": "愛知文教女子短期大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-relation-18053889",
+          "name": "愛知みずほ大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-node-1423985867",
+          "name": "愛知みずほ短期大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-way-221163187",
+          "name": "会津大学短期大学部",
+          "prefecture": "福島県"
+        },
+        {
+          "id": "osm-way-548647035",
+          "name": "藍野大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1423012837",
+          "name": "藍野大学短期大学部",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-11225105350",
+          "name": "青森明の星短期大学",
+          "prefecture": "青森県"
+        },
+        {
+          "id": "osm-node-7799708437",
+          "name": "青森中央短期大学",
+          "prefecture": "青森県"
+        },
+        {
+          "id": "osm-node-1420184010",
+          "name": "秋草学園短期大学",
+          "prefecture": "埼玉県"
+        },
+        {
+          "id": "osm-way-962957046",
+          "name": "秋田看護福祉大学",
+          "prefecture": "秋田県"
+        },
+        {
+          "id": "osm-way-559134394",
+          "name": "朝日大学",
+          "prefecture": "岐阜県"
+        },
+        {
+          "id": "osm-way-321397102",
+          "name": "足利大学",
+          "prefecture": "栃木県"
+        },
+        {
+          "id": "osm-way-1365411911",
+          "name": "足利短期大学",
+          "prefecture": "栃木県"
+        },
+        {
+          "id": "osm-way-288668482",
+          "name": "育英短期大学",
+          "prefecture": "群馬県"
+        },
+        {
+          "id": "osm-way-318072906",
+          "name": "石川県立看護大学",
+          "prefecture": "石川県"
+        },
+        {
+          "id": "osm-node-1420933465",
+          "name": "石川県立大学",
+          "prefecture": "石川県"
+        },
+        {
+          "id": "osm-way-632730654",
+          "name": "和泉大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1420815744",
+          "name": "和泉短期大学",
+          "prefecture": "神奈川県"
+        },
+        {
+          "id": "osm-node-1423985849",
+          "name": "一宮研伸大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-relation-13560354",
+          "name": "茨城キリスト教大学",
+          "prefecture": "茨城県"
+        },
+        {
+          "id": "osm-way-356749736",
+          "name": "茨城県立産業技術短期大学",
+          "prefecture": "茨城県"
+        },
+        {
+          "id": "osm-node-1423730181",
+          "name": "今治明徳短期大学",
+          "prefecture": "愛媛県"
+        },
+        {
+          "id": "osm-relation-15052672",
+          "name": "医療創生大学",
+          "prefecture": "福島県"
+        },
+        {
+          "id": "osm-way-1149928039",
+          "name": "岩国短期大学",
+          "prefecture": "山口県"
+        },
+        {
+          "id": "osm-node-2972749409",
+          "name": "岩手看護短期大学",
+          "prefecture": "岩手県"
+        },
+        {
+          "id": "osm-way-978383015",
+          "name": "岩手保健医療大学",
+          "prefecture": "岩手県"
+        },
+        {
+          "id": "osm-node-13057547874",
+          "name": "植草学園大学",
+          "prefecture": "千葉県"
+        },
+        {
+          "id": "osm-way-785343516",
+          "name": "上田短期大学",
+          "prefecture": "長野県"
+        },
+        {
+          "id": "osm-way-116848517",
+          "name": "宇都宮共和大学",
+          "prefecture": "栃木県"
+        },
+        {
+          "id": "manual-0bdfcdd1",
+          "name": "宇都宮短期大学",
+          "prefecture": "栃木県"
+        },
+        {
+          "id": "osm-node-1423654818",
+          "name": "宇部フロンティア大学",
+          "prefecture": "山口県"
+        },
+        {
+          "id": "osm-way-288252213",
+          "name": "宇部フロンティア大学短期大学部",
+          "prefecture": "山口県"
+        },
+        {
+          "id": "osm-way-161310402",
+          "name": "羽陽学園短期大学",
+          "prefecture": "山形県"
+        },
+        {
+          "id": "osm-node-1420198544",
+          "name": "浦和大学",
+          "prefecture": "埼玉県"
+        },
+        {
+          "id": "osm-way-26384858",
+          "name": "SBC東京医療大学",
+          "prefecture": "千葉県"
+        },
+        {
+          "id": "osm-way-411738381",
+          "name": "江戸川大学",
+          "prefecture": "千葉県"
+        },
+        {
+          "id": "osm-node-1423737758",
+          "name": "愛媛県立医療技術大学",
+          "prefecture": "愛媛県"
+        },
+        {
+          "id": "osm-node-1423018763",
+          "name": "LCA大学院大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1423989283",
+          "name": "桜花学園大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-way-508295144",
+          "name": "追手門学院大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-way-1172969677",
+          "name": "桜美林大学",
+          "prefecture": "東京都"
+        },
+        {
+          "id": "osm-node-1423866079",
+          "name": "大分県立看護科学大学",
+          "prefecture": "大分県"
+        },
+        {
+          "id": "osm-node-1423866081",
+          "name": "大分県立芸術文化短期大学",
+          "prefecture": "大分県"
+        },
+        {
+          "id": "osm-node-1423866109",
+          "name": "大分短期大学",
+          "prefecture": "大分県"
+        },
+        {
+          "id": "osm-way-849870689",
+          "name": "大垣女子短期大学",
+          "prefecture": "岐阜県"
+        },
+        {
+          "id": "osm-relation-12410161",
+          "name": "大阪音楽大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-8493544624",
+          "name": "大阪音楽大学短期大学部",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-relation-15644614",
+          "name": "大阪学院大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1422989183",
+          "name": "大阪学院大学短期大学部",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-way-599490625",
+          "name": "大阪観光大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-way-172763446",
+          "name": "大阪キリスト教短期大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-relation-2794671",
+          "name": "大阪経済大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-way-780185095",
+          "name": "大阪経済法科大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-relation-17480761",
+          "name": "大阪芸術大学短期大学部",
+          "prefecture": "兵庫県"
+        },
+        {
+          "id": "osm-way-132310001",
+          "name": "大阪健康福祉短期大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-12215503529",
+          "name": "大阪国際工科専門職大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-way-1328476102",
+          "name": "大阪国際大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1422988847",
+          "name": "大阪国際大学短期大学部",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1422990951",
+          "name": "大阪産業大学短期大学部",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-way-655000449",
+          "name": "大阪樟蔭女子大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-way-150907836",
+          "name": "大阪女学院大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1422989118",
+          "name": "大阪女学院短期大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1422989115",
+          "name": "大阪女子短期大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1422988406",
+          "name": "大阪信愛学院短期大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-6136496648",
+          "name": "大阪成蹊大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1422990660",
+          "name": "大阪成蹊短期大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-relation-17480762",
+          "name": "大阪総合保育大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-relation-17480035",
+          "name": "大阪総合保育大学短期大学部",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1422991191",
+          "name": "大阪電気通信大学短期大学部",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-relation-17480036",
+          "name": "大阪常磐会大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1422988351",
+          "name": "大阪人間科学大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-way-1535310280",
+          "name": "大阪物療大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-relation-18027995",
+          "name": "大阪保健医療大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-way-547462585",
+          "name": "大阪行岡医療大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-way-261994458",
+          "name": "大月短期大学",
+          "prefecture": "山梨県"
+        },
+        {
+          "id": "osm-way-464677229",
+          "name": "岡崎大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-node-1423979707",
+          "name": "岡崎短期大学",
+          "prefecture": "愛知県"
+        },
+        {
+          "id": "osm-way-1336398962",
+          "name": "岡山医療専門職大学",
+          "prefecture": "岡山県"
+        },
+        {
+          "id": "osm-node-1423610256",
+          "name": "岡山学院大学",
+          "prefecture": "岡山県"
+        },
+        {
+          "id": "osm-way-220540752",
+          "name": "岡山県立大学",
+          "prefecture": "岡山県"
+        },
+        {
+          "id": "osm-way-717790283",
+          "name": "岡山商科大学",
+          "prefecture": "岡山県"
+        },
+        {
+          "id": "osm-node-1423611157",
+          "name": "岡山短期大学",
+          "prefecture": "岡山県"
+        },
+        {
+          "id": "osm-node-1068011241",
+          "name": "沖縄キリスト教短期大学",
+          "prefecture": "沖縄県"
+        },
+        {
+          "id": "manual-3cb06edc",
+          "name": "沖縄県立芸術大学",
+          "prefecture": "沖縄県"
+        },
+        {
+          "id": "osm-node-1068032396",
+          "name": "沖縄女子短期大学",
+          "prefecture": "沖縄県"
+        },
+        {
+          "id": "osm-way-336830390",
+          "name": "小田原短期大学",
+          "prefecture": "神奈川県"
+        },
+        {
+          "id": "osm-node-1423760913",
+          "name": "折尾愛真短期大学",
+          "prefecture": "福岡県"
+        },
+        {
+          "id": "osm-way-564853990",
+          "name": "開志創造大学",
+          "prefecture": "新潟県"
+        },
+        {
+          "id": "osm-way-1254310698",
+          "name": "開智国際大学",
+          "prefecture": "千葉県"
+        },
+        {
+          "id": "osm-node-1420771427",
+          "name": "嘉悦大学短期大学部",
+          "prefecture": "東京都"
+        },
+        {
+          "id": "osm-way-872738485",
+          "name": "香川県立保健医療大学",
+          "prefecture": "香川県"
+        },
+        {
+          "id": "osm-way-648088855",
+          "name": "香川短期大学",
+          "prefecture": "香川県"
+        },
+        {
+          "id": "osm-way-302437529",
+          "name": "鹿児島県立短期大学",
+          "prefecture": "鹿児島県"
+        },
+        {
+          "id": "osm-way-305869821",
+          "name": "鹿児島国際大学",
+          "prefecture": "鹿児島県"
+        },
+        {
+          "id": "osm-node-1423937140",
+          "name": "鹿児島純心女子短期大学",
+          "prefecture": "鹿児島県"
+        },
+        {
+          "id": "osm-way-365535067",
+          "name": "鹿児島純心大学",
+          "prefecture": "鹿児島県"
+        },
+        {
+          "id": "osm-way-117366492",
+          "name": "鹿児島女子短期大学",
+          "prefecture": "鹿児島県"
+        },
+        {
+          "id": "osm-node-7353348222",
+          "name": "華頂短期大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-node-1423807345",
+          "name": "活水女子大学",
+          "prefecture": "長崎県"
+        },
+        {
+          "id": "osm-node-1420827042",
+          "name": "神奈川歯科大学短期大学部",
+          "prefecture": "神奈川県"
+        },
+        {
+          "id": "osm-way-187652317",
+          "name": "神奈川大学",
+          "prefecture": "神奈川県"
+        },
+        {
+          "id": "osm-node-1420935327",
+          "name": "金沢医科大学",
+          "prefecture": "石川県"
+        },
+        {
+          "id": "osm-node-1420935388",
+          "name": "金沢学院大学",
+          "prefecture": "石川県"
+        },
+        {
+          "id": "osm-node-1420935391",
+          "name": "金沢学院短期大学",
+          "prefecture": "石川県"
+        },
+        {
+          "id": "osm-way-1427089753",
+          "name": "金沢星稜大学",
+          "prefecture": "石川県"
+        },
+        {
+          "id": "osm-node-1420932157",
+          "name": "金沢星稜大学女子短期大学部",
+          "prefecture": "石川県"
+        },
+        {
+          "id": "osm-way-837504516",
+          "name": "金沢大学",
+          "prefecture": "石川県"
+        },
+        {
+          "id": "osm-node-1420935612",
+          "name": "金沢美術工芸大学",
+          "prefecture": "石川県"
+        },
+        {
+          "id": "osm-way-440555436",
+          "name": "鹿屋体育大学",
+          "prefecture": "鹿児島県"
+        },
+        {
+          "id": "osm-way-1037433833",
+          "name": "鎌倉女子大学",
+          "prefecture": "神奈川県"
+        },
+        {
+          "id": "osm-node-7133354586",
+          "name": "亀田医療大学",
+          "prefecture": "千葉県"
+        },
+        {
+          "id": "osm-way-1044389140",
+          "name": "川口短期大学",
+          "prefecture": "埼玉県"
+        },
+        {
+          "id": "osm-way-684118703",
+          "name": "川崎医科大学",
+          "prefecture": "岡山県"
+        },
+        {
+          "id": "osm-way-684310906",
+          "name": "川崎医療福祉大学",
+          "prefecture": "岡山県"
+        },
+        {
+          "id": "osm-way-151436774",
+          "name": "川村学園女子大学",
+          "prefecture": "千葉県"
+        },
+        {
+          "id": "osm-way-94125154",
+          "name": "関西医科大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-way-618816265",
+          "name": "関西医療大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-6285727081",
+          "name": "関西外国語大学短期大学部",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1423017505",
+          "name": "関西女子短期大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1423017522",
+          "name": "関西福祉科学大学",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-relation-18950095",
+          "name": "関東学院大学",
+          "prefecture": "神奈川県"
+        },
+        {
+          "id": "osm-node-1420713985",
+          "name": "関東短期大学",
+          "prefecture": "群馬県"
+        },
+        {
+          "id": "osm-way-232601874",
+          "name": "岐阜医療科学大学",
+          "prefecture": "岐阜県"
+        },
+        {
+          "id": "osm-node-1420982277",
+          "name": "岐阜医療技術短期大学",
+          "prefecture": "岐阜県"
+        },
+        {
+          "id": "osm-node-1420982546",
+          "name": "岐阜県立看護大学",
+          "prefecture": "岐阜県"
+        },
+        {
+          "id": "osm-way-1506935209",
+          "name": "岐阜聖徳学園大学",
+          "prefecture": "岐阜県"
+        },
+        {
+          "id": "osm-way-1505790388",
+          "name": "岐阜市立女子短期大学",
+          "prefecture": "岐阜県"
+        },
+        {
+          "id": "osm-relation-20607114",
+          "name": "岐阜保健大学",
+          "prefecture": "岐阜県"
+        },
+        {
+          "id": "osm-way-1503589952",
+          "name": "岐阜薬科大学",
+          "prefecture": "岐阜県"
+        },
+        {
+          "id": "osm-way-525193931",
+          "name": "九州医療科学大学",
+          "prefecture": "宮崎県"
+        },
+        {
+          "id": "osm-node-1423756143",
+          "name": "九州栄養福祉大学",
+          "prefecture": "福岡県"
+        },
+        {
+          "id": "osm-way-722848994",
+          "name": "九州大谷短期大学",
+          "prefecture": "福岡県"
+        },
+        {
+          "id": "osm-node-1423756246",
+          "name": "九州産業大学造形短期大学部",
+          "prefecture": "福岡県"
+        },
+        {
+          "id": "osm-node-1423756202",
+          "name": "九州歯科大学",
+          "prefecture": "福岡県"
+        },
+        {
+          "id": "osm-way-1150608944",
+          "name": "九州情報大学",
+          "prefecture": "福岡県"
+        },
+        {
+          "id": "osm-node-1423756190",
+          "name": "九州女子大学",
+          "prefecture": "福岡県"
+        },
+        {
+          "id": "osm-node-1423756193",
+          "name": "九州女子短期大学",
+          "prefecture": "福岡県"
+        },
+        {
+          "id": "osm-node-1423798226",
+          "name": "九州龍谷短期大学",
+          "prefecture": "佐賀県"
+        },
+        {
+          "id": "osm-node-1423798078",
+          "name": "九州ルーテル学院大学",
+          "prefecture": "熊本県"
+        },
+        {
+          "id": "osm-way-997837310-2",
+          "name": "共愛学園前橋国際大学",
+          "prefecture": "群馬県"
+        },
+        {
+          "id": "osm-way-997837310",
+          "name": "共愛学園前橋国際大学短期大学部",
+          "prefecture": "群馬県"
+        },
+        {
+          "id": "osm-node-14338904046",
+          "name": "教育テック大学院大学",
+          "prefecture": "埼玉県"
+        },
+        {
+          "id": "osm-node-1420169308",
+          "name": "共栄大学",
+          "prefecture": "埼玉県"
+        },
+        {
+          "id": "osm-node-1422960158",
+          "name": "京都医療科学大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-way-159817422",
+          "name": "京都外国語大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-node-1422960538",
+          "name": "京都外国語短期大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-way-171608736",
+          "name": "京都華頂大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "manual-dc91c6e9",
+          "name": "京都看護大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-way-222776746",
+          "name": "京都教育大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-node-1422961749",
+          "name": "京都経済短期大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-way-187411170",
+          "name": "京都光華大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-relation-8387621",
+          "name": "京都工芸繊維大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-node-1422961528",
+          "name": "京都情報大学院大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-relation-10151992",
+          "name": "京都女子大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-relation-16454680",
+          "name": "京都市立芸術大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-node-1422961697",
+          "name": "京都精華大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-node-1422961835",
+          "name": "京都西山短期大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-node-1422961567",
+          "name": "京都橘大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-way-1148623003",
+          "name": "京都府立医科大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-way-159586165",
+          "name": "京都府立大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-way-262989967",
+          "name": "京都文教短期大学",
+          "prefecture": "京都府"
+        },
+        {
+          "id": "osm-node-1423016757",
+          "name": "近畿大学短期大学部",
+          "prefecture": "大阪府"
+        },
+        {
+          "id": "osm-node-1420935119-2",
+          "name": "金城大学",
+          "prefecture": "石川県"
+        },
+        {
+          "id": "osm-node-1420935119",
+          "name": "金城大学短期大学部",
+          "prefecture": "石川県"
+        },
+        {
+          "id": "osm-node-1423808354",
+          "name": "熊本学園大学",
+          "prefecture": "熊本県"
+        },
+        {
+          "id": "osm-way-410522613",
+          "name": "熊本県立大学",
+          "prefecture": "熊本県"
+        },
+        {
+          "id": "osm-node-1423807751",
+          "name": "熊本保健科学大学",
+          "prefecture": "熊本県"
+        },
+        {
+          "id": "osm-way-1335995850",
+          "name": "倉敷芸術科学大学",
+          "prefecture": "岡山県"
+        },
+        {
+          "id": "manual-c0481e3f",
+          "name": "くらしき作陽大学",
+          "prefecture": "岡山県"
+        },
+        {
+          "id": "osm-way-1336007316",
+          "name": "倉敷市立短期大学",
+          "prefecture": "岡山県"
+        },
+        {
+          "id": "osm-way-975665046",
+          "name": "久留米工業大学",
+          "prefecture": "福岡県"
+        },
+        {
+          "id": "osm-node-1420765102",
+          "name": "グロービス経営大学院大学",
+          "prefecture": "東京都"
+        },
+        {
+          "id": "osm-node-1420713238",
+          "name": "群馬県立県民健康科学大学",
+          "prefecture": "群馬県"
+        },
+        {
+          "id": "osm-node-1420713160",
+          "name": "群馬パース学園短期大学",
+          "prefecture": "群馬県"
+        },
+        {
+          "id": "osm-node-1420713159",
+          "name": "群馬パース大学",
+          "prefecture": "群馬県"
+        },
+        {
+          "id": "osm-node-1420728952",
+          "name": "敬愛短期大学",
+          "prefecture": "千葉県"
+        },
+        {
+          "id": "osm-way-282626963",
+          "name": "恵泉女学園大学",
+          "prefecture": "東京都"
+        },
+        {
+          "id": "osm-way-1230487246",
+          "name": "敬和学園大学",
+          "prefecture": "新潟県"
+        },
+        {
+          "id": "osm-way-1417687409",
+          "name": "健康科学大学",
+          "prefecture": "山梨県"
+        },
+        {
+          "id": "osm-way-367240689",
+          "name": "甲子園大学",
+          "prefecture": "兵庫県"
+        },
+        {
+          "id": "osm-node-11569382075",
+          "name": "高知学園大学",
+          "prefecture": "高知県"
+        },
+        {
+          "id": "osm-node-1423747486",
+          "name": "高知学園短期大学",
+          "prefecture": "高知県"
+        },
+        {
+          "id": "osm-way-397510998",
+          "name": "高知県立大学",
+          "prefecture": "高知県"
+        },
+        {
+          "id": "osm-relation-14946540",
+          "name": "高知大学",
+          "prefecture": "高知県"
+        },
+        {
+          "id": "osm-way-487083187",
+          "name": "甲南女子大学",
+          "prefecture": "兵庫県"
+        },
+        {
+          "id": "osm-node-1423083494",
+          "name": "神戸海星女子学院大学",
+          "prefecture": "兵庫県"
+        },
+        {
+          "id": "osm-way-196264445",
+          "name": "神戸市看護大学",
+          "prefecture": "兵庫県"
+        },
+        {
+          "id": "osm-way-443981269",
+          "name": "神戸松蔭大学",
+          "prefecture": "兵庫県"
+        },
+        {
+          "id": "osm-node-6296890770",
+          "name": "神戸常盤大学短期大学部",
+          "prefecture": "兵庫県"
+        },
+        {
+          "id": "osm-way-487083188",
+          "name": "神戸薬科大学",
+          "prefecture": "兵庫県"
+        }
+      ]
+    },
+    "nameKanaMissing": {
+      "total": 0,
+      "returned": 0,
+      "items": []
+    },
+    "nameKanaInvalid": {
+      "total": 0,
+      "returned": 0,
+      "items": []
+    },
+    "genericMainCampus": {
+      "total": 0,
+      "returned": 0,
+      "items": []
+    },
+    "genericCampusNames": {
+      "total": 0,
+      "returned": 0,
+      "items": []
+    },
+    "isMainMissing": {
+      "total": 0,
+      "returned": 0,
+      "items": []
+    },
+    "isMainMultiple": {
+      "total": 0,
+      "returned": 0,
+      "items": []
+    },
+    "singleCampusNotMain": {
+      "total": 0,
+      "returned": 0,
+      "items": []
+    },
+    "duplicateCampuses": {
+      "total": 0,
+      "returned": 0,
+      "items": []
+    },
+    "prefectureNotInCampuses": {
+      "total": 0,
+      "returned": 0,
+      "items": []
+    },
+    "regionMismatch": {
+      "total": 0,
+      "returned": 0,
+      "items": []
+    },
+    "abnormalCoordinates": {
+      "total": 0,
+      "returned": 0,
+      "items": []
+    },
+    "noCampuses": {
+      "total": 0,
+      "returned": 0,
+      "items": []
+    },
+    "singleCampus": {
+      "total": 770,
+      "returned": 200,
+      "items": [
+        {
+          "id": "osm-way-345559133",
+          "name": "愛国学園大学"
+        },
+        {
+          "id": "osm-way-603933521",
+          "name": "愛国学園短期大学"
+        },
+        {
+          "id": "osm-way-336855839",
+          "name": "愛知医科大学"
+        },
+        {
+          "id": "osm-node-12364143930",
+          "name": "愛知学院大学短期大学部"
+        },
+        {
+          "id": "osm-node-1423985929",
+          "name": "愛知学泉大学"
+        },
+        {
+          "id": "osm-node-1423985931",
+          "name": "愛知学泉短期大学"
+        },
+        {
+          "id": "osm-way-547467694",
+          "name": "愛知教育大学"
+        },
+        {
+          "id": "osm-way-1486438907",
+          "name": "愛知県立芸術大学"
+        },
+        {
+          "id": "osm-node-1423985946",
+          "name": "愛知工科大学"
+        },
+        {
+          "id": "osm-node-1423985980-2",
+          "name": "愛知産業大学"
+        },
+        {
+          "id": "osm-node-1423985980",
+          "name": "愛知産業大学短期大学"
+        },
+        {
+          "id": "osm-way-1336731736",
+          "name": "愛知東邦大学"
+        },
+        {
+          "id": "osm-way-1333188410",
+          "name": "愛知文教女子短期大学"
+        },
+        {
+          "id": "osm-way-603666860",
+          "name": "愛知文教大学"
+        },
+        {
+          "id": "osm-relation-18053889",
+          "name": "愛知みずほ大学"
+        },
+        {
+          "id": "osm-node-1423985867",
+          "name": "愛知みずほ短期大学"
+        },
+        {
+          "id": "osm-way-81056653",
+          "name": "会津大学"
+        },
+        {
+          "id": "osm-way-221163187",
+          "name": "会津大学短期大学部"
+        },
+        {
+          "id": "osm-way-548647035",
+          "name": "藍野大学"
+        },
+        {
+          "id": "osm-node-1423012837",
+          "name": "藍野大学短期大学部"
+        },
+        {
+          "id": "osm-node-11225105350",
+          "name": "青森明の星短期大学"
+        },
+        {
+          "id": "osm-way-844458225",
+          "name": "青森県立保健大学"
+        },
+        {
+          "id": "manual-edd26050",
+          "name": "青森公立大学"
+        },
+        {
+          "id": "osm-node-7799708437",
+          "name": "青森中央短期大学"
+        },
+        {
+          "id": "osm-node-1420184010",
+          "name": "秋草学園短期大学"
+        },
+        {
+          "id": "osm-way-962957046",
+          "name": "秋田看護福祉大学"
+        },
+        {
+          "id": "osm-way-627367981",
+          "name": "秋田公立美術大学"
+        },
+        {
+          "id": "osm-way-354082537",
+          "name": "秋田大学"
+        },
+        {
+          "id": "osm-way-267360100",
+          "name": "旭川医科大学"
+        },
+        {
+          "id": "osm-way-509011140",
+          "name": "旭川市立大学"
+        },
+        {
+          "id": "osm-way-559134394",
+          "name": "朝日大学"
+        },
+        {
+          "id": "osm-way-163691067",
+          "name": "麻布大学"
+        },
+        {
+          "id": "osm-way-321397102",
+          "name": "足利大学"
+        },
+        {
+          "id": "osm-way-1365411911",
+          "name": "足利短期大学"
+        },
+        {
+          "id": "osm-way-953020023",
+          "name": "芦屋学園短期大学"
+        },
+        {
+          "id": "osm-way-689240564",
+          "name": "芦屋大学"
+        },
+        {
+          "id": "osm-way-799283861",
+          "name": "育英館大学"
+        },
+        {
+          "id": "osm-way-288668482",
+          "name": "育英短期大学"
+        },
+        {
+          "id": "osm-way-1212061152",
+          "name": "池坊短期大学"
+        },
+        {
+          "id": "osm-way-318072906",
+          "name": "石川県立看護大学"
+        },
+        {
+          "id": "osm-node-1420933465",
+          "name": "石川県立大学"
+        },
+        {
+          "id": "osm-way-626142691",
+          "name": "石巻専修大学"
+        },
+        {
+          "id": "osm-way-632730654",
+          "name": "和泉大学"
+        },
+        {
+          "id": "osm-node-1420815744",
+          "name": "和泉短期大学"
+        },
+        {
+          "id": "osm-node-1423985849",
+          "name": "一宮研伸大学"
+        },
+        {
+          "id": "osm-relation-13560354",
+          "name": "茨城キリスト教大学"
+        },
+        {
+          "id": "manual-7fd073fa",
+          "name": "茨城県立医療大学"
+        },
+        {
+          "id": "osm-way-356749736",
+          "name": "茨城県立産業技術短期大学"
+        },
+        {
+          "id": "osm-way-461647109",
+          "name": "茨城女子短期大学"
+        },
+        {
+          "id": "osm-node-1423730181",
+          "name": "今治明徳短期大学"
+        },
+        {
+          "id": "osm-way-1149928039",
+          "name": "岩国短期大学"
+        },
+        {
+          "id": "osm-node-2972749409",
+          "name": "岩手看護短期大学"
+        },
+        {
+          "id": "osm-way-82622143",
+          "name": "岩手県立大学"
+        },
+        {
+          "id": "osm-way-416500712",
+          "name": "岩手大学"
+        },
+        {
+          "id": "osm-way-978383015",
+          "name": "岩手保健医療大学"
+        },
+        {
+          "id": "osm-node-13057547874",
+          "name": "植草学園大学"
+        },
+        {
+          "id": "osm-way-785343516",
+          "name": "上田短期大学"
+        },
+        {
+          "id": "manual-0bdfcdd1",
+          "name": "宇都宮短期大学"
+        },
+        {
+          "id": "osm-node-1423654818",
+          "name": "宇部フロンティア大学"
+        },
+        {
+          "id": "osm-way-288252213",
+          "name": "宇部フロンティア大学短期大学部"
+        },
+        {
+          "id": "osm-way-161310402",
+          "name": "羽陽学園短期大学"
+        },
+        {
+          "id": "osm-node-1420198544",
+          "name": "浦和大学"
+        },
+        {
+          "id": "osm-node-1420781386",
+          "name": "映画専門大学院大学"
+        },
+        {
+          "id": "manual-50c7e766",
+          "name": "SBI大学院大学"
+        },
+        {
+          "id": "osm-way-26384858",
+          "name": "SBC東京医療大学"
+        },
+        {
+          "id": "osm-way-411738381",
+          "name": "江戸川大学"
+        },
+        {
+          "id": "osm-node-1423737758",
+          "name": "愛媛県立医療技術大学"
+        },
+        {
+          "id": "osm-node-1423018763",
+          "name": "LCA大学院大学"
+        },
+        {
+          "id": "osm-way-355152251",
+          "name": "奥羽大学"
+        },
+        {
+          "id": "osm-node-1423989283",
+          "name": "桜花学園大学"
+        },
+        {
+          "id": "osm-way-508295144",
+          "name": "追手門学院大学"
+        },
+        {
+          "id": "osm-node-1423866079",
+          "name": "大分県立看護科学大学"
+        },
+        {
+          "id": "osm-node-1423866081",
+          "name": "大分県立芸術文化短期大学"
+        },
+        {
+          "id": "osm-node-1423866109",
+          "name": "大分短期大学"
+        },
+        {
+          "id": "osm-way-849870689",
+          "name": "大垣女子短期大学"
+        },
+        {
+          "id": "osm-way-1415172501",
+          "name": "大阪大谷大学"
+        },
+        {
+          "id": "osm-relation-12410161",
+          "name": "大阪音楽大学"
+        },
+        {
+          "id": "osm-node-8493544624",
+          "name": "大阪音楽大学短期大学部"
+        },
+        {
+          "id": "osm-relation-15644614",
+          "name": "大阪学院大学"
+        },
+        {
+          "id": "osm-node-1422989183",
+          "name": "大阪学院大学短期大学部"
+        },
+        {
+          "id": "osm-way-599490625",
+          "name": "大阪観光大学"
+        },
+        {
+          "id": "osm-way-172763446",
+          "name": "大阪キリスト教短期大学"
+        },
+        {
+          "id": "osm-way-1133488291",
+          "name": "大阪芸術大学"
+        },
+        {
+          "id": "osm-way-132310001",
+          "name": "大阪健康福祉短期大学"
+        },
+        {
+          "id": "osm-node-12215503529",
+          "name": "大阪国際工科専門職大学"
+        },
+        {
+          "id": "osm-way-1328476102",
+          "name": "大阪国際大学"
+        },
+        {
+          "id": "osm-node-1422988847",
+          "name": "大阪国際大学短期大学部"
+        },
+        {
+          "id": "osm-way-304484834",
+          "name": "大阪産業大学"
+        },
+        {
+          "id": "osm-node-1422990951",
+          "name": "大阪産業大学短期大学部"
+        },
+        {
+          "id": "osm-way-655000449",
+          "name": "大阪樟蔭女子大学"
+        },
+        {
+          "id": "osm-way-1289260612",
+          "name": "大阪商業大学"
+        },
+        {
+          "id": "osm-way-150907836",
+          "name": "大阪女学院大学"
+        },
+        {
+          "id": "osm-node-1422989118",
+          "name": "大阪女学院短期大学"
+        },
+        {
+          "id": "osm-node-1422989115",
+          "name": "大阪女子短期大学"
+        },
+        {
+          "id": "osm-node-1422988406",
+          "name": "大阪信愛学院短期大学"
+        },
+        {
+          "id": "osm-node-1422990660",
+          "name": "大阪成蹊短期大学"
+        },
+        {
+          "id": "osm-relation-17480762",
+          "name": "大阪総合保育大学"
+        },
+        {
+          "id": "osm-relation-17480035",
+          "name": "大阪総合保育大学短期大学部"
+        },
+        {
+          "id": "osm-way-596452411",
+          "name": "大阪体育大学"
+        },
+        {
+          "id": "osm-way-757946156",
+          "name": "大阪千代田短期大学"
+        },
+        {
+          "id": "osm-node-1422991191",
+          "name": "大阪電気通信大学短期大学部"
+        },
+        {
+          "id": "osm-relation-17480036",
+          "name": "大阪常磐会大学"
+        },
+        {
+          "id": "osm-node-1422988351",
+          "name": "大阪人間科学大学"
+        },
+        {
+          "id": "osm-way-1535310280",
+          "name": "大阪物療大学"
+        },
+        {
+          "id": "osm-relation-18027995",
+          "name": "大阪保健医療大学"
+        },
+        {
+          "id": "osm-way-492946478",
+          "name": "大阪夕陽丘学園短期大学"
+        },
+        {
+          "id": "osm-way-547462585",
+          "name": "大阪行岡医療大学"
+        },
+        {
+          "id": "osm-way-116782717",
+          "name": "大谷大学"
+        },
+        {
+          "id": "osm-way-261994458",
+          "name": "大月短期大学"
+        },
+        {
+          "id": "osm-node-1420773135",
+          "name": "大妻女子大学短期大学部"
+        },
+        {
+          "id": "osm-node-1420772935",
+          "name": "大原大学院大学"
+        },
+        {
+          "id": "osm-way-464677229",
+          "name": "岡崎大学"
+        },
+        {
+          "id": "osm-node-1423979707",
+          "name": "岡崎短期大学"
+        },
+        {
+          "id": "osm-way-1336398962",
+          "name": "岡山医療専門職大学"
+        },
+        {
+          "id": "osm-node-1423610256",
+          "name": "岡山学院大学"
+        },
+        {
+          "id": "osm-way-220540752",
+          "name": "岡山県立大学"
+        },
+        {
+          "id": "osm-way-717790283",
+          "name": "岡山商科大学"
+        },
+        {
+          "id": "osm-node-1423611157",
+          "name": "岡山短期大学"
+        },
+        {
+          "id": "osm-way-328924459",
+          "name": "沖縄科学技術大学院大学"
+        },
+        {
+          "id": "osm-node-1068023514",
+          "name": "沖縄キリスト教学院大学"
+        },
+        {
+          "id": "osm-node-1068011241",
+          "name": "沖縄キリスト教短期大学"
+        },
+        {
+          "id": "osm-way-913287369",
+          "name": "沖縄県立看護大学"
+        },
+        {
+          "id": "osm-node-1423931661",
+          "name": "沖縄国際大学"
+        },
+        {
+          "id": "osm-node-1068032396",
+          "name": "沖縄女子短期大学"
+        },
+        {
+          "id": "osm-way-986106561",
+          "name": "沖縄大学"
+        },
+        {
+          "id": "osm-way-569512764",
+          "name": "小樽商科大学"
+        },
+        {
+          "id": "osm-way-336830390",
+          "name": "小田原短期大学"
+        },
+        {
+          "id": "osm-way-620838225",
+          "name": "お茶の水女子大学"
+        },
+        {
+          "id": "osm-way-675598257",
+          "name": "尾道市立大学"
+        },
+        {
+          "id": "osm-way-930502339",
+          "name": "帯広大谷短期大学"
+        },
+        {
+          "id": "osm-way-386975482",
+          "name": "帯広畜産大学"
+        },
+        {
+          "id": "osm-node-1423760913",
+          "name": "折尾愛真短期大学"
+        },
+        {
+          "id": "osm-way-564853990",
+          "name": "開志創造大学"
+        },
+        {
+          "id": "osm-way-1254310698",
+          "name": "開智国際大学"
+        },
+        {
+          "id": "osm-way-55585706",
+          "name": "嘉悦大学"
+        },
+        {
+          "id": "osm-node-1420771427",
+          "name": "嘉悦大学短期大学部"
+        },
+        {
+          "id": "osm-way-872738485",
+          "name": "香川県立保健医療大学"
+        },
+        {
+          "id": "osm-way-648088855",
+          "name": "香川短期大学"
+        },
+        {
+          "id": "osm-way-39655714",
+          "name": "学習院女子大学"
+        },
+        {
+          "id": "osm-way-97367390",
+          "name": "学習院大学"
+        },
+        {
+          "id": "osm-way-302437529",
+          "name": "鹿児島県立短期大学"
+        },
+        {
+          "id": "osm-node-1423937140",
+          "name": "鹿児島純心女子短期大学"
+        },
+        {
+          "id": "osm-way-365535067",
+          "name": "鹿児島純心大学"
+        },
+        {
+          "id": "osm-way-117366492",
+          "name": "鹿児島女子短期大学"
+        },
+        {
+          "id": "osm-node-7353348222",
+          "name": "華頂短期大学"
+        },
+        {
+          "id": "osm-node-1423807345",
+          "name": "活水女子大学"
+        },
+        {
+          "id": "osm-way-358592108",
+          "name": "神奈川県立保健福祉大学"
+        },
+        {
+          "id": "osm-way-99511160",
+          "name": "神奈川工科大学"
+        },
+        {
+          "id": "osm-way-506002955",
+          "name": "神奈川歯科大学"
+        },
+        {
+          "id": "osm-node-1420827042",
+          "name": "神奈川歯科大学短期大学部"
+        },
+        {
+          "id": "osm-node-1420935327",
+          "name": "金沢医科大学"
+        },
+        {
+          "id": "osm-node-1420935388",
+          "name": "金沢学院大学"
+        },
+        {
+          "id": "osm-node-1420935391",
+          "name": "金沢学院短期大学"
+        },
+        {
+          "id": "osm-way-1427089753",
+          "name": "金沢星稜大学"
+        },
+        {
+          "id": "osm-node-1420932157",
+          "name": "金沢星稜大学女子短期大学部"
+        },
+        {
+          "id": "osm-node-1420935612",
+          "name": "金沢美術工芸大学"
+        },
+        {
+          "id": "osm-way-440555436",
+          "name": "鹿屋体育大学"
+        },
+        {
+          "id": "osm-node-7133354586",
+          "name": "亀田医療大学"
+        },
+        {
+          "id": "osm-way-1044389140",
+          "name": "川口短期大学"
+        },
+        {
+          "id": "osm-way-684118703",
+          "name": "川崎医科大学"
+        },
+        {
+          "id": "osm-way-684310906",
+          "name": "川崎医療福祉大学"
+        },
+        {
+          "id": "osm-way-478375201",
+          "name": "川崎市立看護大学"
+        },
+        {
+          "id": "osm-way-151436774",
+          "name": "川村学園女子大学"
+        },
+        {
+          "id": "osm-way-94125154",
+          "name": "関西医科大学"
+        },
+        {
+          "id": "osm-way-618816265",
+          "name": "関西医療大学"
+        },
+        {
+          "id": "osm-node-6285727081",
+          "name": "関西外国語大学短期大学部"
+        },
+        {
+          "id": "osm-way-443781792",
+          "name": "関西看護医療大学"
+        },
+        {
+          "id": "osm-node-1423017505",
+          "name": "関西女子短期大学"
+        },
+        {
+          "id": "osm-node-1423017522",
+          "name": "関西福祉科学大学"
+        },
+        {
+          "id": "osm-way-1210193275",
+          "name": "関西福祉大学"
+        },
+        {
+          "id": "osm-way-307662624",
+          "name": "神田外語大学"
+        },
+        {
+          "id": "osm-way-358319452",
+          "name": "関東学園大学"
+        },
+        {
+          "id": "osm-node-1420713985",
+          "name": "関東短期大学"
+        },
+        {
+          "id": "osm-way-137598577",
+          "name": "畿央大学"
+        },
+        {
+          "id": "osm-way-438804049",
+          "name": "北見工業大学"
+        },
+        {
+          "id": "osm-way-232601874",
+          "name": "岐阜医療科学大学"
+        },
+        {
+          "id": "osm-node-1420982277",
+          "name": "岐阜医療技術短期大学"
+        },
+        {
+          "id": "osm-way-357017839",
+          "name": "岐阜協立大学"
+        },
+        {
+          "id": "osm-node-1420982546",
+          "name": "岐阜県立看護大学"
+        },
+        {
+          "id": "osm-way-1502767615",
+          "name": "岐阜女子大学"
+        },
+        {
+          "id": "osm-way-1505790388",
+          "name": "岐阜市立女子短期大学"
+        },
+        {
+          "id": "osm-way-159506018",
+          "name": "岐阜大学"
+        },
+        {
+          "id": "osm-relation-20607114",
+          "name": "岐阜保健大学"
+        },
+        {
+          "id": "osm-way-1503589952",
+          "name": "岐阜薬科大学"
+        },
+        {
+          "id": "osm-way-525193931",
+          "name": "九州医療科学大学"
+        },
+        {
+          "id": "osm-node-1423756143",
+          "name": "九州栄養福祉大学"
+        },
+        {
+          "id": "osm-way-722848994",
+          "name": "九州大谷短期大学"
+        },
+        {
+          "id": "osm-way-236722230",
+          "name": "九州看護福祉大学"
+        },
+        {
+          "id": "osm-way-354371264",
+          "name": "九州共立大学"
+        },
+        {
+          "id": "osm-way-354371263",
+          "name": "九州国際大学"
+        },
+        {
+          "id": "osm-relation-9947421",
+          "name": "九州産業大学"
+        },
+        {
+          "id": "osm-node-1423756246",
+          "name": "九州産業大学造形短期大学部"
+        },
+        {
+          "id": "osm-node-1423756202",
+          "name": "九州歯科大学"
+        },
+        {
+          "id": "osm-way-1150608944",
+          "name": "九州情報大学"
+        },
+        {
+          "id": "osm-node-1423756190",
+          "name": "九州女子大学"
+        },
+        {
+          "id": "osm-node-1423756193",
+          "name": "九州女子短期大学"
+        },
+        {
+          "id": "osm-node-1423798226",
+          "name": "九州龍谷短期大学"
+        },
+        {
+          "id": "osm-node-1423798078",
+          "name": "九州ルーテル学院大学"
+        },
+        {
+          "id": "osm-way-997837310-2",
+          "name": "共愛学園前橋国際大学"
+        },
+        {
+          "id": "osm-way-997837310",
+          "name": "共愛学園前橋国際大学短期大学部"
+        }
+      ]
+    }
+  }
+}

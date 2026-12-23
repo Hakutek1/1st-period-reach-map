@@ -1,0 +1,108 @@
+{
+  "batch": "W2",
+  "generatedAt": "2026-12-18",
+  "universities": [
+    {
+      "name": "愛知文教女子短期大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "愛知文教女子短期大学",
+          "reason": "公式サイト（ai-bunkyo.ac.jp）の在学生ページ（/current-students/）とキャンパスライフページ（/campus-life/）を全文取得したが、在学生ページの掲載リンクはポータルサイト（教務システム https://aaaportal.abu.ac.jp/aa_web_abc/ ）・キャリア・図書館のみ、キャンパスライフページはキャンパスマップ・ABCチーム・住宅費助成制度の記載のみで、時限時刻・授業時間・時間割への言及は皆無。ドメイン指定検索（allowed_domains=ai-bunkyo.ac.jp、クエリ「時限 授業時間 時間割 履修 学生便覧」）は0件。履修の手引/学生便覧/学則PDFの所在URLを特定できず、1限の開始・終了時刻を公式情報で確認できなかった。ポータル（aaaportal.abu.ac.jp）は学外から本文取得できない可能性が高い。",
+          "candidateUrls": [
+            "https://ai-bunkyo.ac.jp/current-students/",
+            "https://ai-bunkyo.ac.jp/campus-life/",
+            "https://aaaportal.abu.ac.jp/aa_web_abc/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "至学館大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "至学館大学",
+          "reason": "公式の授業時間割ページ https://www.sgk.ac.jp/campus-life/class/timetable/ を今回も取得試行したが上流504タイムアウトで本文取得不可（前回2回＋今回1回、計3回失敗）。親ページ https://www.sgk.ac.jp/campus-life/class/ も同様に504で取得不可。sgk.ac.jp はサーバ側で応答しない状態が継続しており、配下の時間割PDF（時限時刻が明記される見込みが最も高い資料）のURLを列挙できないため確認未了。ドメイン指定検索も前回0件。",
+          "candidateUrls": [
+            "https://www.sgk.ac.jp/campus-life/class/timetable/",
+            "https://www.sgk.ac.jp/campus-life/class/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "人間環境大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "岡崎キャンパス",
+          "reason": "在学生・保護者ページ（https://www.uhe.ac.jp/user/students.html ）から公式PDF「学生生活について（ルール等）【岡崎キャンパス】」（https://www.uhe.ac.jp/gakuseiseikatsu2025kai_okazaki.pdf ）を取得し全文確認したが、時限時刻の明記はなかった。唯一の時限関連記述は「公共交通機関のストライキの場合」の表で、名古屋鉄道の運行開始時間→授業開始時限の対応（7:00まで→第1時限／9:00まで→第2時限／11:00まで→第3時限／13:00まで→第4時限／14:00まで→第5時限）のみで、各時限の開始・終了時刻そのものは書かれていない（この表から時刻を推測することは禁止のため不採用）。同PDFには「履修の手引き」「学生便覧（p.73 人間環境大学試験規程）」の存在が言及されており、時限表はそれらに掲載されている可能性が高いが、在学生専用ウェブサイト（https://www.uhe.ac.jp/campus/board.html ）は学外非公開の可能性があり、PDF実体URLを特定できなかった。本バッチのweb検索・web取得上限（12回）に到達したため確認未了。学則PDF（https://www.uhe.ac.jp/a4a59855ddb070f41d37421dda1c7b154ed7c5c3.pdf ）と諸規程ページ（https://www.uhe.ac.jp/other/rules.html ）は未取得。",
+          "candidateUrls": [
+            "https://www.uhe.ac.jp/gakuseiseikatsu2025kai_okazaki.pdf",
+            "https://www.uhe.ac.jp/other/rules.html",
+            "https://www.uhe.ac.jp/a4a59855ddb070f41d37421dda1c7b154ed7c5c3.pdf",
+            "https://www.uhe.ac.jp/campus/board.html",
+            "https://www.uhe.ac.jp/user/students.html"
+          ]
+        },
+        {
+          "campus": "大府キャンパス",
+          "reason": "在学生・保護者ページで公式PDF「学生生活について（ルール等）【大府キャンパス】」（https://www.uhe.ac.jp/gakuseiseikatsunitsuite_obu_2024.pdf.pdf ）の存在は確認したが、同PDFおよび学則PDFの本文取得は本バッチのweb検索・web取得上限（12回）に到達したため未実施。岡崎キャンパス版と同構成（時限時刻の記載なし）である可能性が高い。",
+          "candidateUrls": [
+            "https://www.uhe.ac.jp/gakuseiseikatsunitsuite_obu_2024.pdf.pdf",
+            "https://www.uhe.ac.jp/a4a59855ddb070f41d37421dda1c7b154ed7c5c3.pdf"
+          ]
+        },
+        {
+          "campus": "松山キャンパス（看護学部）",
+          "reason": "在学生・保護者ページで公式PDF「学生生活について（ルール等）【松山キャンパス】」（https://www.uhe.ac.jp/c7665b67af72dea5a0fd48bf2ac24a5b674617cc.pdf ）の存在は確認したが、本文取得は上限到達のため未実施。時限時刻の記載有無は未確認。",
+          "candidateUrls": [
+            "https://www.uhe.ac.jp/c7665b67af72dea5a0fd48bf2ac24a5b674617cc.pdf"
+          ]
+        },
+        {
+          "campus": "松山道後キャンパス",
+          "reason": "在学生・保護者ページで「学生生活について（ルール等）【松山道後キャンパス（総合心理学部）】」および「同（総合環境学部）」がGoogle Drive上のPDFとして公開されていることを確認したが、本文取得は上限到達のため未実施。時限時刻の記載有無は未確認。なお年間行事予定表PDF（例 https://www.uhe.ac.jp/jugyoyotei2026.pdf ）は前回バッチで時限なしが確認済み。",
+          "candidateUrls": [
+            "https://drive.google.com/file/d/1Wb8nH3OXqJEz91jkuqUipg-jLvaVhz_u/view?usp=sharing",
+            "https://drive.google.com/file/d/130KdZMZfRmNo0JdCiF6E3vCOQ2uLQL1f/view?usp=sharing"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "藤田医科大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "藤田医科大学",
+          "reason": "在学生ページ（https://www.fujita-hu.ac.jp/students/index.html ）から各学部の「学生便覧」ハブを辿り、医学部学生便覧ハブ（https://www.fujita-hu.ac.jp/faculty/medicine/binran.html ）を取得して PDF 2点の実URLを特定した：2026年度学生便覧（全学共通）と2026年度学生便覧（医学部）。このうち医学部便覧PDF（https://www.fujita-hu.ac.jp/faculty/medicine/dubv6r0000001btr-att/j93sdv00000057pc.pdf 、9.8MB）を全文取得して確認したが、時限時刻の記載はなかった（内容は医学部長メッセージ・教育方針・「医学部 授業・試験等予定表」（p.3、画像のみでテキストなし）・事務窓口取扱時間（月〜金8:30〜16:45等）・個人情報保護・自習室利用時間（6時〜24時等）・教員一覧・学内施設・学則リンク。時限表は含まれない）。全学共通便覧は前回バッチで時限時刻なしを確認済み。医療科学部（https://www.fujita-hu.ac.jp/faculty/health-sciences/binran.html ）と保健衛生学部（https://www.fujita-hu.ac.jp/faculty/healthcare/healthsciences_binran.html ）の便覧ハブ・PDF、および学則ページ（https://www.fujita-hu.ac.jp/faculty/medicine/gakusoku.html ）は未取得のまま、本バッチのweb検索・web取得上限（12回）に到達した。次回は医療科学部・保健衛生学部の便覧PDF（学部別時間割を含む可能性）と学則PDFを優先確認するのが有効。",
+          "candidateUrls": [
+            "https://www.fujita-hu.ac.jp/faculty/medicine/binran.html",
+            "https://www.fujita-hu.ac.jp/faculty/medicine/dubv6r0000001btr-att/j93sdv00000057pc.pdf",
+            "https://www.fujita-hu.ac.jp/faculty/health-sciences/binran.html",
+            "https://www.fujita-hu.ac.jp/faculty/healthcare/healthsciences_binran.html",
+            "https://www.fujita-hu.ac.jp/faculty/medicine/gakusoku.html"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "同朋大学",
+      "campuses": [],
+      "needsReview": [
+        {
+          "campus": "同朋大学",
+          "reason": "在学生ページ（https://www.doho.ac.jp/for-inside/ ）を取得したが、掲載されているのは DOHOポータル（https://portal.doho.ac.jp/aa_web/ 、学外非公開の教務システム）・シラバス（同ポータル配下）・各種手続き・暮らし/学び/心と身体のサポート・授業関係・キャリア・ボランティア・図書館・大学案内・学部大学院の各リンクのみで、学生便覧・履修要項・学則PDFへのリンクはページ上に存在しなかった。授業関係ページ（https://www.doho.ac.jp/campuslife/class/ ）は前回バッチで時限時刻の記載なしを確認済み。学則・学生便覧PDFの実URLを特定できず、時限時刻を確認できなかった。未取得の候補は「学びのサポート」（https://www.doho.ac.jp/campuslife/learning-support/ ）と「大学案内」（https://www.doho.ac.jp/introduction/ 。情報公開・学則PDFの掲載が期待できる）。",
+          "candidateUrls": [
+            "https://www.doho.ac.jp/for-inside/",
+            "https://www.doho.ac.jp/campuslife/learning-support/",
+            "https://www.doho.ac.jp/introduction/",
+            "https://portal.doho.ac.jp/aa_web/"
+          ]
+        }
+      ]
+    }
+  ]
+}
