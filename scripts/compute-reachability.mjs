@@ -16,6 +16,7 @@ import {
   hashFileList,
   shouldReuseUniversity,
 } from './reachability-cache.mjs';
+import {REGIONS, DEFAULT_REGION} from './regions.mjs';
 
 const execFileAsync = promisify(execFile);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -23,21 +24,6 @@ const ROOT = path.join(__dirname, '..');
 const OTP_JAR = path.join(ROOT, 'transit/otp/otp-2.10.0-shaded.jar');
 const JAVA = path.join(ROOT, 'transit/java/Contents/Home/bin/java');
 let OTP_URL = process.env.OTP_URL ?? 'http://localhost:8080/otp/gtfs/v1';
-const REGIONS = {
-  kanto: {
-    gtfsZips: [path.join(ROOT, 'transit/gtfs/tokyo_rail.zip')],
-    otpDir: path.join(ROOT, 'transit/otpdata'),
-    port: Number(process.env.KANTO_OTP_PORT || 8080),
-    heap: '3g',
-  },
-  nagoya: {
-    gtfsZips: [path.join(ROOT, 'transit/gtfs/nagoya_all.zip')],
-    otpDir: path.join(ROOT, 'transit/nagoya-otpdata'),
-    port: Number(process.env.NAGOYA_OTP_PORT || 8081),
-    heap: '5g',
-    railStopsFile: path.join(ROOT, 'transit/gtfs/nagoya_all.rail-stops.json'),
-  },
-};
 const OUT = path.join(__dirname, 'reachability.json');
 const ROUTES_OUT = path.join(__dirname, 'routes.json');
 const OTP_VERSION = '2.10.0';
@@ -601,7 +587,7 @@ async function main() {
     campusWalkRadiusMeters: CAMPUS_WALK_RADIUS_METERS,
     maxCandidateDistanceKm: MAX_CANDIDATE_DISTANCE_KM,
   };
-  const regionNames = [...new Set(UNIVERSITIES.map((u) => u.region || 'kanto'))];
+  const regionNames = [...new Set(UNIVERSITIES.map((u) => u.region || DEFAULT_REGION))];
   const regionCache = new Map();
   for (const regionName of regionNames) {
     const cfg = REGIONS[regionName];
@@ -637,10 +623,12 @@ async function main() {
       arrivalBuffer: '最寄り駅・バス停から大学までの徒歩所要時間',
       campusWalkRadiusMeters: CAMPUS_WALK_RADIUS_METERS,
       maxCandidateDistanceKm: MAX_CANDIDATE_DISTANCE_KM,
-      regions: {
-        kanto: 'TokyoGTFS',
-        nagoya: '名古屋市営地下鉄・名鉄・近鉄・名古屋市営バス・愛知県内鉄道・市町村バス/豊鉄バス（各社公式時刻表・オープンデータ、JR東海は未収録）',
-      },
+      regions: Object.fromEntries(
+        regionNames.map((regionName) => [
+          regionName,
+          REGIONS[regionName]?.description ?? '',
+        ]),
+      ),
     },
     cache: {
       version: CACHE_VERSION,
@@ -663,7 +651,7 @@ async function main() {
   const recomputeReasons = new Map();
   const needComputeByRegion = new Map();
   for (const uni of UNIVERSITIES) {
-    const regionName = uni.region || 'kanto';
+    const regionName = uni.region || DEFAULT_REGION;
     const info = regionCache.get(regionName);
     const expectedKey = info?.hash
       ? createUniversityCacheKey({

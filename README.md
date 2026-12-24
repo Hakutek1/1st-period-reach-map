@@ -2,9 +2,12 @@
 
 各大学・キャンパスに1限（1時限目）に間に合う駅を、公開時刻表（GTFS）から OpenTripPlanner (OTP) で計算して地図上に表示する静的Webアプリです。
 
-- 収録: 156キャンパスエントリ / 99大学
+- 収録: 185キャンパスエントリ / 126大学
   - 関東圏: 97エントリ（58大学）
   - 名古屋圏: 59エントリ（41大学）
+  - 関西圏: 15エントリ（15大学）
+  - 中部・東海圏: 8エントリ（8大学）
+  - 九州・沖縄圏: 6エントリ（5大学）
 - 主な機能:
   - 大学・キャンパス選択、都道府県絞り込み、「通学圏のある大学のみ」トグル
   - 大学一覧は実際の読み仮名による五十音順で並び、ひらがな・カタカナの読みでも検索可能
@@ -39,6 +42,8 @@ map-site/
 │  └─ station-index.json     駅名前引き用索引（初回検索時に遅延取得）
 ├─ scripts/
 │  ├─ station-times.mjs      1限時刻・出典URL・座標・地域(region)の定義
+│  ├─ regions.mjs            地域別のGTFS/OTP設定（kanto/nagoya/kansai/chubu）
+│  ├─ survey-expansion.mjs   全国拡張用のGTFS供給源・候補大学調査
 │  ├─ compute-reachability.mjs  OTPで経路検索（GTFSハッシュ増分キャッシュ・並列対応）
 │  ├─ reachability.json / routes.json  OTP計算の中間生成物（.gitignore 対象）
 │  ├─ reachability-cache.mjs  キャッシュ指紋・再利用判定・並列リミッタ
@@ -51,12 +56,20 @@ map-site/
 │  ├─ aichi-rail/           愛知県内鉄道（愛知環状・あおなみ・リニモ・城北）の取得/GTFS化
 │  ├─ fetch-nagoya-bus-gtfs.mjs 名古屋市営バスGTFS取得
 │  ├─ fetch-aichi-bus-gtfs.mjs 愛知県内の市町村・事業者バスGTFS取得（10フィード）
+│  ├─ fetch-kansai-gtfs.mjs 関西圏オープンGTFS取得
+│  ├─ build-kansai-combined-gtfs.mjs 関西圏統合GTFS（近鉄＋オープンGTFS）生成
+│  ├─ fetch-chubu-gtfs.mjs 中部・東海圏オープンGTFS取得
+│  ├─ build-chubu-combined-gtfs.mjs 中部・東海圏統合GTFS（名古屋圏＋中部オープンGTFS）生成
+│  ├─ fetch-kyushu-gtfs.mjs 九州・沖縄圏オープンGTFS取得
+│  ├─ build-kyushu-combined-gtfs.mjs 九州・沖縄圏統合GTFS（熊本市電・熊本電鉄・九州オープンGTFS）生成
 │  ├─ aichi-bus/            バスGTFS定義・共通処理
+│  ├─ expansion/            地域別フィード定義テンプレート・ODPT候補管理
 │  ├─ validate.mjs          カタログ・データ・docs・GTFSの自動検証
 │  ├─ build-nagoya-subway-gtfs.mjs / build-nagoya-combined-gtfs.mjs
 │  └─ qa-reports/            調査・検証レポート
 ├─ docs/
 │  ├─ data-sources.md        データ出典・ライセンス・再生成手順
+│  ├─ national-expansion-plan.md 全国カバレッジ拡張の計画・調査結果
 │  └─ subagent-workflow.md   サブエージェント運用ルール
 ├─ .github/workflows/ci-cd.yml  GitHub Actions（テスト・検証・QA・Pagesデプロイ）
 ├─ dist/                     公開用ビルド出力（.gitignore 対象、npm run build:site で生成）
@@ -72,6 +85,9 @@ map-site/
 | 名古屋市営地下鉄GTFS | 名古屋市オープンデータ「地下鉄駅別ポケット時刻表」派生JSON（2026-10-03） | CC BY 4.0 | 改変データ。名古屋市が作成したものではない |
 | 名鉄GTFS | 名古屋鉄道公式「路線別時刻表」（2026年3月14日改正） | 公式公開情報の変換。再配布時は利用条件を確認 | 非公式・非提携 |
 | 近鉄GTFS | 近鉄公式時刻表ページ（鉄道線20路線） | 公式公開情報の変換。再配布時は利用条件を確認 | 非公式・非提携 |
+| 関西圏GTFS | 近鉄GTFS＋GTFSデータリポジトリの関西圏オープンGTFS 52フィード | 各フィードの CC BY 4.0 / CC BY 2.1 JP / CC0 1.0 等。詳細は `docs/data-sources.md` 3.10 | 近鉄を除く都市鉄道は未収録 |
+| 中部・東海圏GTFS | 名古屋圏19フィード＋中部・東海圏オープンGTFS 117フィード | 各フィードの条件に従う。詳細は `docs/data-sources.md` 3.11 | JR東海・静岡鉄道などは未収録 |
+| 九州・沖縄圏GTFS | 九州・沖縄圏オープンGTFS 57フィード（熊本市電・熊本電鉄・地域バス） | 各フィードの CC BY 4.0 / CC BY 2.1 JP / CC0 1.0 等。詳細は `docs/data-sources.md` 3.12 | 他地域の鉄道網は未収録 |
 | 名古屋市営バスGTFS | 名古屋市オープンデータ「市バスGTFS-JPデータ」（2026-03-28改正） | CC BY 4.0 | 提供: 名古屋市交通局 |
 | 愛知県内バスGTFS（市町村・事業者） | 長久手市N-バス・刈谷市コミュニティバス「かりまる」・あおい交通・みよし市さんさんバス・かすがいシティバス・瀬戸市コミュニティバス・尾張旭市あさぴー号・豊田市地域バス・岡崎市GTFS-JP（GTFSデータリポジトリ / BODIK）、豊鉄バス（豊鉄Bus-Vision） | CC BY 4.0 / CC0 1.0 | 詳細は docs/data-sources.md 3.6 |
 | 愛知県内鉄道GTFS | 愛知環状鉄道・あおなみ線・リニモ・城北線の公式時刻表 / 豊橋鉄道は豊鉄Bus-Visionオープンデータ | 非公式（豊橋鉄道はCC BY 4.0） | 各社非提携・権利は各社 |
@@ -80,7 +96,7 @@ map-site/
 | 大学名の読み仮名 | 日本語Wikipedia記事冒頭・各大学公式サイト等で確認 | 事実情報（確認値） | `data/university-kana.json`。五十音順ソート・読み検索用 |
 | 1限（時限）情報 | 各大学の公式サイト・公式PDF | 各権利者に帰属 | 根拠URLは `scripts/station-times.mjs` に記載 |
 
-出典URL・帰属文面・詳しい注意事項は [docs/data-sources.md](docs/data-sources.md) を参照してください。
+出典URL・帰属文面・詳しい注意事項は [docs/data-sources.md](docs/data-sources.md) を参照してください。全国カバレッジ拡張の方針・GTFS供給源調査・Phase 1計画は [docs/national-expansion-plan.md](docs/national-expansion-plan.md) にまとめています。
 Webサイトのフッターからは、`docs/data-sources.md` をUTF-8のHTMLに変換した `docs/data-sources.html` にリンクしています（`docs/data-sources.md` を更新したら `npm run build:docs` で再生成してください）。
 
 ## データ再生成（要約）
@@ -101,6 +117,9 @@ FORCE_RECOMPUTE=1 npm run compute:reachability
 # data.js / data/routes / data/stations / station-index.json を生成
 npm run build:data
 
+# 全国拡張用のGTFS供給源・候補大学調査（ネットワーク取得）
+npm run survey:expansion
+
 # 単体テスト・自動検証
 npm test
 npm run validate
@@ -119,7 +138,7 @@ OTP計算は `scripts/reachability-cache.mjs` が地域GTFS（`tokyo_rail.zip` /
 
 - 大学カタログ（1,016大学）の一意性・座標・キャンパス・読み仮名（全件必須）
 - 読み仮名辞書と大学名オーバーライドの整合
-- 全156エントリの定義・`data.js`・route/stationファイル・stationCount・station-index
+- 全185エントリの定義・`data.js`・route/stationファイル・stationCount・station-index
 - `docs/data-sources.html` と Markdown の同期、`index.html` のキャッシュ回避版数
 - 統合GTFS・名鉄GTFSの構造、カレンダー、時刻単調性、駅/路線/便の参照整合（`transit/` が無い場合はスキップ）
 
@@ -148,7 +167,7 @@ git restore -- data.js     # 生成物などを元に戻す例
 
 1. `data/universities.json` から大学名・キャンパス名・座標を確認する（表記一致が必須）
 2. `scripts/station-times.mjs` にエントリを追加する
-   - `region`: 関東圏は省略可（`kanto` 扱い）、名古屋圏は `'nagoya'`
+   - `region`: 関東圏は省略可（`kanto` 扱い）、名古屋圏は `'nagoya'`、関西圏は `'kansai'`、中部・東海圏は `'chubu'`、九州・沖縄圏は `'kyushu'`
    - `firstPeriod`: `start` / `end` / `sourceLabel` / `sourceUrl` / `fetchedAt` を必須で記入
 3. 1限時刻は必ず大学の公式サイト・公式PDFで確認する（確認できない場合は追加しない）
 4. キャンパスから最寄りの対象GTFS駅まで 1.5km 以内であること（超える場合は保留とし、別キャンパスへ案内）
@@ -159,6 +178,9 @@ git restore -- data.js     # 生成物などを元に戻す例
 - 名古屋圏の対象は名古屋市営地下鉄・名鉄・近鉄（鉄道線20路線）・名古屋市営バス・愛知県内の市町村/事業者バス（10フィード）・愛知環状鉄道・あおなみ線・リニモ・豊橋鉄道（渥美線/市内線・豊鉄バス）・城北線。
 - 名鉄GTFSは続き表の時刻セルを座標ベースで列分割し、安全条件（同一路線・運転日・方向、境界駅一致、時刻連続0〜3分、停車駅重複なし、相互一意）で直通列車を12件結合済み。
 - 近鉄は鉄道線20路線に対応（生駒ケーブル・西信貴ケーブル・葛城山ロープウェイは除外）。
+- 関西圏の対象は近鉄（鉄道線20路線）＋GTFSデータリポジトリの関西圏オープンGTFS 52フィード（統合GTFSは計53フィード・5,582停留所・281鉄道駅・386路線・12,490便）。大阪メトロ・JR西日本・阪急・阪神・南海・京阪などは未収録のため、関西15エントリの到達駅数は収録ネットワーク内の値（2026-12-24時点）。詳細は `docs/national-expansion-plan.md`。
+- 中部・東海圏の対象は名古屋圏19フィード＋中部・東海圏オープンGTFS 117フィード（統合GTFSは計136フィード・18,058停留所・734鉄道駅・1,490路線・74,262便）。JR東海・静岡鉄道・長野/山梨の鉄道網などは未収録のため、中部8エントリの到達駅数は収録ネットワーク内の値（2026-12-24時点）。岐阜大学・岐阜市立女子短期大学は候補だったが到達1駅のみだったため保留。
+- 九州・沖縄圏の対象は九州・沖縄圏オープンGTFS 57フィード（熊本市電・熊本電鉄・熊本/九州各地の地域バス。統合GTFSは8,230停留所・52鉄道駅・26,988便）。福岡・鹿児島・沖縄などの鉄道網は未収録のため、九州6エントリの到達駅数は収録ネットワーク内の値（2026-12-24時点）。熊本大学は学生便覧がログイン必須で公式1限時刻を確認できず保留。
 - JR東海は公式サイトの robots.txt が時刻表検索URLを拒否し公開GTFSも無いため未収録（詳細: `docs/jr-central-source-assessment.md`）。ゆとりーとラインは対象外。
 - 1.5km圏外の大学のうち11大学のキャンパスは市町村・事業者バスGTFS追加で圏内化。うち公式1限時刻と鉄道駅からの接続を確認できた9キャンパスを追加。名古屋学院大学 瀬戸キャンパスは最寄りバス停が鉄道駅に接続しないコミュニティバス停のみのため保留、愛知教育大学はバス停642mと圏内だが公式1限時刻未確認のため保留、一宮研伸大学は利用可能なGTFSが確認できず圏外のため「準備中」。そのほか公式時限表を確認できない大学・キャンパスも「準備中」とする。
 - 経路検索は固定日 `QUERY_DATE = '2026-12-18'` の平日ダイヤ。遅延・運休は反映しない。

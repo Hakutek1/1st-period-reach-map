@@ -1,0 +1,4991 @@
+{
+  "generatedAt": "2026-12-23T15:11:29.787Z",
+  "source": "data/universities.json",
+  "regions": {
+    "kansai": {
+      "id": "kansai",
+      "label": "関西圏",
+      "status": "planned",
+      "prefectures": [
+        "滋賀県",
+        "京都府",
+        "大阪府",
+        "兵庫県",
+        "奈良県",
+        "和歌山県"
+      ],
+      "totals": {
+        "universities": 196,
+        "campuses": 297,
+        "byKind": {
+          "university": 151,
+          "junior_college": 45
+        }
+      },
+      "byPrefecture": {
+        "滋賀県": {
+          "universities": 13,
+          "campuses": 16,
+          "university": 10,
+          "junior_college": 3
+        },
+        "京都府": {
+          "universities": 44,
+          "campuses": 74,
+          "university": 37,
+          "junior_college": 7
+        },
+        "大阪府": {
+          "universities": 85,
+          "campuses": 110,
+          "university": 63,
+          "junior_college": 22
+        },
+        "兵庫県": {
+          "universities": 47,
+          "campuses": 73,
+          "university": 36,
+          "junior_college": 11
+        },
+        "奈良県": {
+          "universities": 13,
+          "campuses": 17,
+          "university": 11,
+          "junior_college": 2
+        },
+        "和歌山県": {
+          "universities": 5,
+          "campuses": 7,
+          "university": 4,
+          "junior_college": 1
+        }
+      },
+      "candidates": [
+        {
+          "name": "藍野大学",
+          "name_kana": "あいのだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "藍野大学",
+              "prefecture": "大阪府",
+              "lat": 34.8430347,
+              "lng": 135.5827158,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "藍野大学短期大学部",
+          "name_kana": "あいのだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "藍野大学短期大学部",
+              "prefecture": "大阪府",
+              "lat": 34.843212,
+              "lng": 135.580237,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "芦屋学園短期大学",
+          "name_kana": "あしやがくえんたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "芦屋学園短期大学",
+              "prefecture": "兵庫県",
+              "lat": 34.7538021,
+              "lng": 135.3074851,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "芦屋大学",
+          "name_kana": "あしやだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "芦屋大学",
+              "prefecture": "兵庫県",
+              "lat": 34.7527846,
+              "lng": 135.3068836,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "池坊短期大学",
+          "name_kana": "いけのぼうたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "池坊短期大学",
+              "prefecture": "京都府",
+              "lat": 35.0031896,
+              "lng": 135.7573859,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "和泉大学",
+          "name_kana": "いずみだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "和泉大学",
+              "prefecture": "大阪府",
+              "lat": 34.4052409,
+              "lng": 135.3870159,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "LCA大学院大学",
+          "name_kana": "えるしーえーだいがくいんだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "LCA大学院大学",
+              "prefecture": "大阪府",
+              "lat": 34.6980011,
+              "lng": 135.4949782,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "追手門学院大学",
+          "name_kana": "おうてもんがくいんだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "追手門学院大学",
+              "prefecture": "大阪府",
+              "lat": 34.8481647,
+              "lng": 135.5585036,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪青山大学",
+          "name_kana": "おおさかあおやまだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "北摂キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.8807581,
+              "lng": 135.4206382,
+              "isMain": false
+            },
+            {
+              "name": "箕面キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.833889,
+              "lng": 135.4567358,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪医科薬科大学",
+          "name_kana": "おおさかいかやっかだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "城北キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8500836,
+              "lng": 135.6257215,
+              "isMain": false
+            },
+            {
+              "name": "本部キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8519352,
+              "lng": 135.6250999,
+              "isMain": true
+            },
+            {
+              "name": "阿武山キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8638681,
+              "lng": 135.5751735,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "大阪大谷大学",
+          "name_kana": "おおさかおおたにだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪大谷大学",
+              "prefecture": "大阪府",
+              "lat": 34.4820676,
+              "lng": 135.5801335,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪音楽大学",
+          "name_kana": "おおさかおんがくだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪音楽大学",
+              "prefecture": "大阪府",
+              "lat": 34.754139,
+              "lng": 135.470724,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪音楽大学短期大学部",
+          "name_kana": "おおさかおんがくだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪音楽大学短期大学部",
+              "prefecture": "大阪府",
+              "lat": 34.7544303,
+              "lng": 135.4699901,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪学院大学",
+          "name_kana": "おおさかがくいんだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪学院大学",
+              "prefecture": "大阪府",
+              "lat": 34.7717401,
+              "lng": 135.5424487,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪学院大学短期大学部",
+          "name_kana": "おおさかがくいんだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪学院大学短期大学部",
+              "prefecture": "大阪府",
+              "lat": 34.7733216,
+              "lng": 135.543486,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪観光大学",
+          "name_kana": "おおさかかんこうだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪観光大学",
+              "prefecture": "大阪府",
+              "lat": 34.3926825,
+              "lng": 135.3398469,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪教育大学",
+          "name_kana": "おおさかきょういくだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "柏原キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.5514164,
+              "lng": 135.6516089,
+              "isMain": true
+            },
+            {
+              "name": "天王寺キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.6473695,
+              "lng": 135.5200598,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "大阪キリスト教短期大学",
+          "name_kana": "おおさかきりすときょうたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪キリスト教短期大学",
+              "prefecture": "大阪府",
+              "lat": 34.6370022,
+              "lng": 135.507376,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪経済大学",
+          "name_kana": "おおさかけいざいだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大隅キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.7488978,
+              "lng": 135.5435092,
+              "isMain": true
+            },
+            {
+              "name": "摂津キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.7623172,
+              "lng": 135.5513006,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "大阪経済法科大学",
+          "name_kana": "おおさかけいざいほうかだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "八尾駅前キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.6337653,
+              "lng": 135.6030869,
+              "isMain": false
+            },
+            {
+              "name": "花岡キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.6411726,
+              "lng": 135.646067,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪芸術大学",
+          "name_kana": "おおさかげいじゅつだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪芸術大学",
+              "prefecture": "大阪府",
+              "lat": 34.5112036,
+              "lng": 135.6325802,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪芸術大学短期大学部",
+          "name_kana": "おおさかげいじゅつだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "伊丹学舎",
+              "prefecture": "兵庫県",
+              "lat": 34.8127024,
+              "lng": 135.3833782,
+              "isMain": true
+            },
+            {
+              "name": "大阪学舎",
+              "prefecture": "大阪府",
+              "lat": 34.6083343,
+              "lng": 135.5317078,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "大阪健康福祉短期大学",
+          "name_kana": "おおさかけんこうふくしたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "泉ヶ丘キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.4958689,
+              "lng": 135.519256,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪工業大学",
+          "name_kana": "おおさかこうぎょうだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大宮キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.7307945,
+              "lng": 135.54395,
+              "isMain": true
+            },
+            {
+              "name": "梅田キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.7055538,
+              "lng": 135.5001887,
+              "isMain": false
+            },
+            {
+              "name": "枚方キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8410808,
+              "lng": 135.7052217,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "大阪公立大学",
+          "name_kana": "おおさかこうりつだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "I-siteなんば",
+              "prefecture": "大阪府",
+              "lat": 34.6575017,
+              "lng": 135.5018027,
+              "isMain": false
+            },
+            {
+              "name": "りんくうキャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.4133374,
+              "lng": 135.3021817,
+              "isMain": false
+            },
+            {
+              "name": "中百舌鳥キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.5456694,
+              "lng": 135.506458,
+              "isMain": false
+            },
+            {
+              "name": "杉本キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.5908023,
+              "lng": 135.5059407,
+              "isMain": false
+            },
+            {
+              "name": "森之宮キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.6869118,
+              "lng": 135.5393191,
+              "isMain": true
+            },
+            {
+              "name": "阿倍野キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.6464756,
+              "lng": 135.5091607,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "大阪国際工科専門職大学",
+          "name_kana": "おおさかこくさいこうかせんもんしょくだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪国際工科専門職大学",
+              "prefecture": "大阪府",
+              "lat": 34.6997918,
+              "lng": 135.4930653,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪国際大学",
+          "name_kana": "おおさかこくさいだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "松下町校地",
+              "prefecture": "大阪府",
+              "lat": 34.7262658,
+              "lng": 135.5653959,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪国際大学短期大学部",
+          "name_kana": "おおさかこくさいだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪国際大学短期大学部",
+              "prefecture": "大阪府",
+              "lat": 34.7478006,
+              "lng": 135.6034667,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪産業大学",
+          "name_kana": "おおさかさんぎょうだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪産業大学",
+              "prefecture": "大阪府",
+              "lat": 34.7077175,
+              "lng": 135.6419227,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪産業大学短期大学部",
+          "name_kana": "おおさかさんぎょうだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪産業大学短期大学部",
+              "prefecture": "大阪府",
+              "lat": 34.7075705,
+              "lng": 135.6414032,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪歯科大学",
+          "name_kana": "おおさかしかだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "楠葉キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8588237,
+              "lng": 135.6763722,
+              "isMain": true
+            },
+            {
+              "name": "牧野キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8403872,
+              "lng": 135.6695242,
+              "isMain": false
+            },
+            {
+              "name": "天満橋キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.690063,
+              "lng": 135.519241,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "大阪樟蔭女子大学",
+          "name_kana": "おおさかしょういんじょしだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪樟蔭女子大学",
+              "prefecture": "大阪府",
+              "lat": 34.6632474,
+              "lng": 135.5774803,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪商業大学",
+          "name_kana": "おおさかしょうぎょうだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪商業大学",
+              "prefecture": "大阪府",
+              "lat": 34.6664325,
+              "lng": 135.5852705,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪女学院大学",
+          "name_kana": "おおさかじょがくいんだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪女学院大学",
+              "prefecture": "大阪府",
+              "lat": 34.6764848,
+              "lng": 135.5274203,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪女学院短期大学",
+          "name_kana": "おおさかじょがくいんたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪女学院短期大学",
+              "prefecture": "大阪府",
+              "lat": 34.6760611,
+              "lng": 135.5274229,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪女子短期大学",
+          "name_kana": "おおさかじょしたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪女子短期大学",
+              "prefecture": "大阪府",
+              "lat": 34.56788,
+              "lng": 135.589435,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪信愛学院短期大学",
+          "name_kana": "おおさかしんあいがくいんたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪信愛学院短期大学",
+              "prefecture": "大阪府",
+              "lat": 34.7110691,
+              "lng": 135.559439,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪成蹊大学",
+          "name_kana": "おおさかせいけいだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "相川キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.7591682,
+              "lng": 135.5371231,
+              "isMain": true
+            },
+            {
+              "name": "駅前キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.7563889,
+              "lng": 135.5327525,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "大阪成蹊短期大学",
+          "name_kana": "おおさかせいけいたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪成蹊短期大学",
+              "prefecture": "大阪府",
+              "lat": 34.75926,
+              "lng": 135.5376839,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪総合保育大学",
+          "name_kana": "おおさかそうごうほいくだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪総合保育大学",
+              "prefecture": "大阪府",
+              "lat": 34.607192,
+              "lng": 135.53873,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪総合保育大学短期大学部",
+          "name_kana": "おおさかそうごうほいくだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪総合保育大学短期大学部",
+              "prefecture": "大阪府",
+              "lat": 34.6088814,
+              "lng": 135.5386769,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪体育大学",
+          "name_kana": "おおさかたいいくだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪体育大学",
+              "prefecture": "大阪府",
+              "lat": 34.3815103,
+              "lng": 135.3594629,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪大学",
+          "name_kana": "おおさかだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "箕面キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8228009,
+              "lng": 135.4914508,
+              "isMain": false
+            },
+            {
+              "name": "吹田キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8210493,
+              "lng": 135.5238554,
+              "isMain": true
+            },
+            {
+              "name": "豊中キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8046998,
+              "lng": 135.4531389,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "大阪千代田短期大学",
+          "name_kana": "おおさかちよだたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪千代田短期大学",
+              "prefecture": "大阪府",
+              "lat": 34.4459113,
+              "lng": 135.548882,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪電気通信大学",
+          "name_kana": "おおさかでんきつうしんだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "四條畷キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.742313,
+              "lng": 135.658845,
+              "isMain": false
+            },
+            {
+              "name": "四條畷キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.7423257,
+              "lng": 135.6608151,
+              "isMain": false
+            },
+            {
+              "name": "寝屋川キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.7607467,
+              "lng": 135.6263912,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪電気通信大学短期大学部",
+          "name_kana": "おおさかでんきつうしんだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪電気通信大学短期大学部",
+              "prefecture": "大阪府",
+              "lat": 34.760915,
+              "lng": 135.626538,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪常磐会大学",
+          "name_kana": "おおさかときわかいだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪常磐会大学",
+              "prefecture": "大阪府",
+              "lat": 34.6167199,
+              "lng": 135.5613381,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪人間科学大学",
+          "name_kana": "おおさかにんげんかがくだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "庄屋学舎",
+              "prefecture": "大阪府",
+              "lat": 34.7781006,
+              "lng": 135.5499511,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪物療大学",
+          "name_kana": "おおさかぶつりょうだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪物療大学",
+              "prefecture": "大阪府",
+              "lat": 34.5402754,
+              "lng": 135.463747,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪保健医療大学",
+          "name_kana": "おおさかほけんいりょうだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪保健医療大学",
+              "prefecture": "大阪府",
+              "lat": 34.6940796,
+              "lng": 135.5192658,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪夕陽丘学園短期大学",
+          "name_kana": "おおさかゆうひがおかがくえんたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪夕陽丘学園短期大学",
+              "prefecture": "大阪府",
+              "lat": 34.6599955,
+              "lng": 135.5132888,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大阪行岡医療大学",
+          "name_kana": "おおさかゆきおかいりょうだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪行岡医療大学",
+              "prefecture": "大阪府",
+              "lat": 34.8279572,
+              "lng": 135.5800392,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大谷大学",
+          "name_kana": "おおたにだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "大谷大学",
+              "prefecture": "京都府",
+              "lat": 35.0423603,
+              "lng": 135.7584177,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大手前大学",
+          "name_kana": "おおてまえだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "西宮夙川キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7379963,
+              "lng": 135.3257668,
+              "isMain": false
+            },
+            {
+              "name": "大阪城キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.688293,
+              "lng": 135.519302,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "華頂短期大学",
+          "name_kana": "かちょうたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "華頂短期大学",
+              "prefecture": "京都府",
+              "lat": 35.0068394,
+              "lng": 135.7802117,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "関西医科大学",
+          "name_kana": "かんさいいかだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "関西医科大学",
+              "prefecture": "大阪府",
+              "lat": 34.8177885,
+              "lng": 135.6450559,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "関西医療大学",
+          "name_kana": "かんさいいりょうだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "関西医療大学",
+              "prefecture": "大阪府",
+              "lat": 34.4067424,
+              "lng": 135.3701095,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "関西外国語大学",
+          "name_kana": "かんさいがいこくごだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "ひらかた中宮キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8238967,
+              "lng": 135.6649096,
+              "isMain": true
+            },
+            {
+              "name": "ひらかた御殿山キャンパス・グローバルタウン",
+              "prefecture": "大阪府",
+              "lat": 34.8231107,
+              "lng": 135.6571861,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "関西外国語大学短期大学部",
+          "name_kana": "かんさいがいこくごだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "関西外国語大学短期大学部",
+              "prefecture": "大阪府",
+              "lat": 34.8230826,
+              "lng": 135.6658423,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "関西看護医療大学",
+          "name_kana": "かんさいかんごいりょうだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "関西看護医療大学",
+              "prefecture": "兵庫県",
+              "lat": 34.4360416,
+              "lng": 134.9006897,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "関西国際大学",
+          "name_kana": "かんさいこくさいだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸山手キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.6942249,
+              "lng": 135.1781313,
+              "isMain": false
+            },
+            {
+              "name": "尼崎キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7345424,
+              "lng": 135.4290454,
+              "isMain": false
+            },
+            {
+              "name": "三木キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7716504,
+              "lng": 135.0441295,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "関西女子短期大学",
+          "name_kana": "かんさいじょしたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "関西女子短期大学",
+              "prefecture": "大阪府",
+              "lat": 34.558799,
+              "lng": 135.636848,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "関西大学",
+          "name_kana": "かんさいだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "千里山キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.7727686,
+              "lng": 135.5109302,
+              "isMain": true
+            },
+            {
+              "name": "堺キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.5896918,
+              "lng": 135.4921933,
+              "isMain": false
+            },
+            {
+              "name": "高槻キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8753528,
+              "lng": 135.5773656,
+              "isMain": false
+            },
+            {
+              "name": "高槻ミューズキャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8552999,
+              "lng": 135.6227289,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "関西福祉科学大学",
+          "name_kana": "かんさいふくしかがくだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "関西福祉科学大学",
+              "prefecture": "大阪府",
+              "lat": 34.557385749999995,
+              "lng": 135.63676095,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "関西福祉大学",
+          "name_kana": "かんさいふくしだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "関西福祉大学",
+              "prefecture": "兵庫県",
+              "lat": 34.7611282,
+              "lng": 134.3680106,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "関西学院大学",
+          "name_kana": "かんせいがくいんだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸三田キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.9152465,
+              "lng": 135.1647774,
+              "isMain": false
+            },
+            {
+              "name": "西宮上ケ原キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7686351,
+              "lng": 135.3468775,
+              "isMain": true
+            },
+            {
+              "name": "西宮聖和キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7622397,
+              "lng": 135.3514816,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "畿央大学",
+          "name_kana": "きおうだいがく",
+          "kind": "university",
+          "prefecture": "奈良県",
+          "campuses": [
+            {
+              "name": "畿央大学",
+              "prefecture": "奈良県",
+              "lat": 34.546629,
+              "lng": 135.7231134,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "吉備国際大学",
+          "name_kana": "きびこくさいだいがく",
+          "kind": "university",
+          "prefecture": "岡山県",
+          "campuses": [
+            {
+              "name": "南あわじ志知キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.2940969,
+              "lng": 134.7365203,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "京都医療科学大学",
+          "name_kana": "きょうといりょうかがくだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都医療科学大学",
+              "prefecture": "京都府",
+              "lat": 35.102935,
+              "lng": 135.479353,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都外国語大学",
+          "name_kana": "きょうとがいこくごだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都外国語大学",
+              "prefecture": "京都府",
+              "lat": 35.0047416,
+              "lng": 135.7181991,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都外国語短期大学",
+          "name_kana": "きょうとがいこくごたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都外国語短期大学",
+              "prefecture": "京都府",
+              "lat": 35.0041284,
+              "lng": 135.7187123,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都華頂大学",
+          "name_kana": "きょうとかちょうだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都華頂大学",
+              "prefecture": "京都府",
+              "lat": 35.0069005,
+              "lng": 135.7798968,
+              "isMain": true
+            },
+            {
+              "name": "京都華頂大学（京都府）",
+              "prefecture": "京都府",
+              "lat": 35.0059438,
+              "lng": 135.7789913,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "京都看護大学",
+          "name_kana": "きょうとかんごだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都看護大学",
+              "prefecture": "京都府",
+              "lat": 34.9972775,
+              "lng": 135.7317967,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都教育大学",
+          "name_kana": "きょうときょういくだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都教育大学",
+              "prefecture": "京都府",
+              "lat": 34.9507107,
+              "lng": 135.7737397,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都経済短期大学",
+          "name_kana": "きょうとけいざいたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都経済短期大学",
+              "prefecture": "京都府",
+              "lat": 34.97145,
+              "lng": 135.679448,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都芸術大学",
+          "name_kana": "きょうとげいじゅつだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "瓜生山キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0375086,
+              "lng": 135.7929544,
+              "isMain": true
+            },
+            {
+              "name": "京都芸術大学",
+              "prefecture": "京都府",
+              "lat": 35.2038289,
+              "lng": 135.7300262,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "京都光華大学",
+          "name_kana": "きょうとこうかだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都光華大学",
+              "prefecture": "京都府",
+              "lat": 34.9968773,
+              "lng": 135.7186656,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都工芸繊維大学",
+          "name_kana": "きょうとこうげいせんいだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "松ヶ崎キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0497393,
+              "lng": 135.7815307,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都産業大学",
+          "name_kana": "きょうとさんぎょうだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都産業大学",
+              "prefecture": "京都府",
+              "lat": 35.0506582,
+              "lng": 135.7566894,
+              "isMain": false
+            },
+            {
+              "name": "京都産業大学（京都府）",
+              "prefecture": "京都府",
+              "lat": 35.0752753,
+              "lng": 135.7617355,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都情報大学院大学",
+          "name_kana": "きょうとじょうほうだいがくいんだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "百万遍キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0306947,
+              "lng": 135.7793139,
+              "isMain": true
+            },
+            {
+              "name": "京都駅前サテライト",
+              "prefecture": "京都府",
+              "lat": 34.9850663,
+              "lng": 135.7521586,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "京都女子大学",
+          "name_kana": "きょうとじょしだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "東山キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.9895176,
+              "lng": 135.7794018,
+              "isMain": true
+            },
+            {
+              "name": "東山キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.9867145,
+              "lng": 135.7797524,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "京都市立芸術大学",
+          "name_kana": "きょうとしりつげいじゅつだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都市立芸術大学",
+              "prefecture": "京都府",
+              "lat": 34.9863961,
+              "lng": 135.7649728,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都精華大学",
+          "name_kana": "きょうとせいかだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都精華大学",
+              "prefecture": "京都府",
+              "lat": 35.07405003333333,
+              "lng": 135.77260483333336,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都西山短期大学",
+          "name_kana": "きょうとせいざんたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都西山短期大学",
+              "prefecture": "京都府",
+              "lat": 34.937731,
+              "lng": 135.676364,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都先端科学大学",
+          "name_kana": "きょうとせんたんかがくだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都太秦キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0099331,
+              "lng": 135.718223,
+              "isMain": true
+            },
+            {
+              "name": "京都亀岡キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.9933727,
+              "lng": 135.552525,
+              "isMain": false
+            },
+            {
+              "name": "京都亀岡キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.995862,
+              "lng": 135.553486,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "京都大学",
+          "name_kana": "きょうとだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "吉田キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0234513,
+              "lng": 135.7798129,
+              "isMain": true
+            },
+            {
+              "name": "吉田キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0229299,
+              "lng": 135.777149,
+              "isMain": false
+            },
+            {
+              "name": "吉田キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0269127,
+              "lng": 135.7814796,
+              "isMain": false
+            },
+            {
+              "name": "北部構内",
+              "prefecture": "京都府",
+              "lat": 35.0309192,
+              "lng": 135.7855052,
+              "isMain": false
+            },
+            {
+              "name": "桂キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.9807921,
+              "lng": 135.679921,
+              "isMain": false
+            },
+            {
+              "name": "西部構内",
+              "prefecture": "京都府",
+              "lat": 35.0273329,
+              "lng": 135.7780119,
+              "isMain": false
+            },
+            {
+              "name": "宇治キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.9096954,
+              "lng": 135.7993763,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "京都橘大学",
+          "name_kana": "きょうとたちばなだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都橘大学",
+              "prefecture": "京都府",
+              "lat": 34.9684803,
+              "lng": 135.8265259,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都ノートルダム女子大学",
+          "name_kana": "きょうとのーとるだむじょしだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都ノートルダム女子大学",
+              "prefecture": "京都府",
+              "lat": 35.0504329,
+              "lng": 135.7717775,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都美術工芸大学",
+          "name_kana": "きょうとびじゅつこうげいだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都美術工芸大学",
+              "prefecture": "京都府",
+              "lat": 34.9913409,
+              "lng": 135.7683905,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都府立医科大学",
+          "name_kana": "きょうとふりついかだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "河原町キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0242906,
+              "lng": 135.7692071,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都府立大学",
+          "name_kana": "きょうとふりつだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "下鴨キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0471689,
+              "lng": 135.7646889,
+              "isMain": true
+            },
+            {
+              "name": "精華キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.7735766,
+              "lng": 135.7627924,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "京都文教大学",
+          "name_kana": "きょうとぶんきょうだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都文教大学",
+              "prefecture": "京都府",
+              "lat": 34.9144883,
+              "lng": 135.7841734,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都文教短期大学",
+          "name_kana": "きょうとぶんきょうたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都文教短期大学",
+              "prefecture": "京都府",
+              "lat": 34.9149041,
+              "lng": 135.7848062,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "京都薬科大学",
+          "name_kana": "きょうとやっかだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京都薬科大学",
+              "prefecture": "京都府",
+              "lat": 34.9906316,
+              "lng": 135.8101975,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "近畿大学",
+          "name_kana": "きんきだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "東大阪キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.6514176,
+              "lng": 135.5901564,
+              "isMain": true
+            },
+            {
+              "name": "奈良キャンパス",
+              "prefecture": "奈良県",
+              "lat": 34.6716061,
+              "lng": 135.7326263,
+              "isMain": false
+            },
+            {
+              "name": "おおさかメディカルキャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.475994,
+              "lng": 135.550369,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "近畿大学短期大学部",
+          "name_kana": "きんきだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "近畿大学短期大学部",
+              "prefecture": "大阪府",
+              "lat": 34.6521649,
+              "lng": 135.5869791,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "グロービス経営大学院大学",
+          "name_kana": "ぐろーびすけいえいだいがくいんだいがく",
+          "kind": "university",
+          "prefecture": "東京都",
+          "campuses": [
+            {
+              "name": "大阪校",
+              "prefecture": "大阪府",
+              "lat": 34.6785626,
+              "lng": 135.5010149,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "甲子園大学",
+          "name_kana": "こうしえんだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "甲子園大学",
+              "prefecture": "兵庫県",
+              "lat": 34.8069095,
+              "lng": 135.3332722,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "甲南女子大学",
+          "name_kana": "こうなんじょしだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "甲南女子大学",
+              "prefecture": "兵庫県",
+              "lat": 34.7347818,
+              "lng": 135.287776,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "甲南大学",
+          "name_kana": "こうなんだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "岡本キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7292552,
+              "lng": 135.2679545,
+              "isMain": true
+            },
+            {
+              "name": "岡本キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7300194,
+              "lng": 135.2643571,
+              "isMain": false
+            },
+            {
+              "name": "西宮キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7428223,
+              "lng": 135.3579794,
+              "isMain": false
+            },
+            {
+              "name": "ポートアイランドキャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.6521,
+              "lng": 135.220535,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "神戸医療未来大学",
+          "name_kana": "こうべいりょうみらいだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸三宮サテライトキャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.6965325,
+              "lng": 135.1952381,
+              "isMain": false
+            },
+            {
+              "name": "姫路キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.978646,
+              "lng": 134.738612,
+              "isMain": true
+            },
+            {
+              "name": "大阪天王寺キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.657902,
+              "lng": 135.526031,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "神戸海星女子学院大学",
+          "name_kana": "こうべかいせいじょしがくいんだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸海星女子学院大学",
+              "prefecture": "兵庫県",
+              "lat": 34.7124416,
+              "lng": 135.2109951,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "神戸学院大学",
+          "name_kana": "こうべがくいんだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "有瀬キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.6638447,
+              "lng": 135.0298025,
+              "isMain": false
+            },
+            {
+              "name": "ポートアイランド第1キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.6695577,
+              "lng": 135.2040127,
+              "isMain": true
+            },
+            {
+              "name": "ポートアイランド第2キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.6655218,
+              "lng": 135.2042588,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "神戸芸術工科大学",
+          "name_kana": "こうべげいじゅつこうかだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸芸術工科大学",
+              "prefecture": "兵庫県",
+              "lat": 34.6774666,
+              "lng": 135.0563135,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "神戸国際大学",
+          "name_kana": "こうべこくさいだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸国際大学",
+              "prefecture": "兵庫県",
+              "lat": 34.6810292,
+              "lng": 135.2696135,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "神戸市外国語大学",
+          "name_kana": "こうべしがいこくごだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸市外国語大学",
+              "prefecture": "兵庫県",
+              "lat": 34.679752,
+              "lng": 135.0611846,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "神戸市看護大学",
+          "name_kana": "こうべしかんごだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸市看護大学",
+              "prefecture": "兵庫県",
+              "lat": 34.6868578,
+              "lng": 135.0526362,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "神戸松蔭大学",
+          "name_kana": "こうべしょういんだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸松蔭大学",
+              "prefecture": "兵庫県",
+              "lat": 34.7283083,
+              "lng": 135.2298816,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "神戸情報大学院大学",
+          "name_kana": "こうべじょうほうだいがくいんだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸情報大学院大学",
+              "prefecture": "兵庫県",
+              "lat": 34.6988529,
+              "lng": 135.1936779,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "神戸女学院大学",
+          "name_kana": "こうべじょがくいんだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸女学院大学",
+              "prefecture": "兵庫県",
+              "lat": 34.7586444,
+              "lng": 135.3510215,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "神戸女子大学",
+          "name_kana": "こうべじょしだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "ポートアイランドキャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.6676867,
+              "lng": 135.2082124,
+              "isMain": true
+            },
+            {
+              "name": "須磨キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.6573639,
+              "lng": 135.1094896,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "神戸女子短期大学",
+          "name_kana": "こうべじょしたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸女子短期大学",
+              "prefecture": "兵庫県",
+              "lat": 34.6671945,
+              "lng": 135.2081608,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "神戸親和大学",
+          "name_kana": "こうべしんわだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸親和大学",
+              "prefecture": "兵庫県",
+              "lat": 34.7277715,
+              "lng": 135.1546977,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "神戸大学",
+          "name_kana": "こうべだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "六甲台第1キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7293488,
+              "lng": 135.2342327,
+              "isMain": false
+            },
+            {
+              "name": "六甲台第2キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7266247,
+              "lng": 135.2354646,
+              "isMain": true
+            },
+            {
+              "name": "楠キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.6850234,
+              "lng": 135.1709832,
+              "isMain": false
+            },
+            {
+              "name": "鶴甲第1キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7309437,
+              "lng": 135.2372671,
+              "isMain": false
+            },
+            {
+              "name": "鶴甲第2キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7337032,
+              "lng": 135.234019,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "神戸常盤大学",
+          "name_kana": "こうべときわだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸常盤大学",
+              "prefecture": "兵庫県",
+              "lat": 34.6660407,
+              "lng": 135.1420733,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "神戸常盤大学短期大学部",
+          "name_kana": "こうべときわだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸常盤大学短期大学部",
+              "prefecture": "兵庫県",
+              "lat": 34.6655002,
+              "lng": 135.1419425,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "神戸薬科大学",
+          "name_kana": "こうべやっかだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "神戸薬科大学",
+              "prefecture": "兵庫県",
+              "lat": 34.7326831,
+              "lng": 135.2828825,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "高野山大学",
+          "name_kana": "こうやさんだいがく",
+          "kind": "university",
+          "prefecture": "和歌山県",
+          "campuses": [
+            {
+              "name": "高野山大学",
+              "prefecture": "和歌山県",
+              "lat": 34.2122733,
+              "lng": 135.58549345,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "国際ファッション専門職大学",
+          "name_kana": "こくさいふぁっしょんせんもんしょくだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "国際ファッション専門職大学",
+              "prefecture": "大阪府",
+              "lat": 34.6999443,
+              "lng": 135.4929002,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "堺女子短期大学",
+          "name_kana": "さかいじょしたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "堺女子短期大学",
+              "prefecture": "大阪府",
+              "lat": 34.583778,
+              "lng": 135.4984721,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "嵯峨美術大学",
+          "name_kana": "さがびじゅつだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "嵯峨美術大学",
+              "prefecture": "京都府",
+              "lat": 35.0124841,
+              "lng": 135.6888658,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "嵯峨美術短期大学",
+          "name_kana": "さがびじゅつたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "嵯峨美術短期大学",
+              "prefecture": "京都府",
+              "lat": 35.012474,
+              "lng": 135.688808,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "産業技術短期大学",
+          "name_kana": "さんぎょうぎじゅつたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "産業技術短期大学",
+              "prefecture": "兵庫県",
+              "lat": 34.7709853,
+              "lng": 135.3821561,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "滋賀医科大学",
+          "name_kana": "しがいかだいがく",
+          "kind": "university",
+          "prefecture": "滋賀県",
+          "campuses": [
+            {
+              "name": "滋賀医科大学",
+              "prefecture": "滋賀県",
+              "lat": 34.973511,
+              "lng": 135.95159,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "滋賀県立大学",
+          "name_kana": "しがけんりつだいがく",
+          "kind": "university",
+          "prefecture": "滋賀県",
+          "campuses": [
+            {
+              "name": "滋賀県立大学",
+              "prefecture": "滋賀県",
+              "lat": 35.2594897,
+              "lng": 136.218609,
+              "isMain": true
+            },
+            {
+              "name": "滋賀県立大学（滋賀県）",
+              "prefecture": "滋賀県",
+              "lat": 35.2584337,
+              "lng": 136.2187278,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "滋賀大学",
+          "name_kana": "しがだいがく",
+          "kind": "university",
+          "prefecture": "滋賀県",
+          "campuses": [
+            {
+              "name": "大津キャンパス",
+              "prefecture": "滋賀県",
+              "lat": 34.9510114,
+              "lng": 135.9044508,
+              "isMain": false
+            },
+            {
+              "name": "彦根キャンパス",
+              "prefecture": "滋賀県",
+              "lat": 35.277431899999996,
+              "lng": 136.247045,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "滋賀短期大学",
+          "name_kana": "しがたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "滋賀県",
+          "campuses": [
+            {
+              "name": "滋賀短期大学",
+              "prefecture": "滋賀県",
+              "lat": 34.9956252,
+              "lng": 135.8741364,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "滋賀文教短期大学",
+          "name_kana": "しがぶんきょうたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "滋賀県",
+          "campuses": [
+            {
+              "name": "滋賀文教短期大学",
+              "prefecture": "滋賀県",
+              "lat": 35.3581868,
+              "lng": 136.2869074,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "滋慶医療科学大学",
+          "name_kana": "じけいいりょうかがくだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "滋慶医療科学大学",
+              "prefecture": "大阪府",
+              "lat": 34.7344581,
+              "lng": 135.4999573,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "四條畷学園大学",
+          "name_kana": "しじょうなわてがくえんだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "四條畷学園大学",
+              "prefecture": "大阪府",
+              "lat": 34.727318,
+              "lng": 135.646687,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "四條畷学園短期大学",
+          "name_kana": "しじょうなわてがくえんたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "四條畷学園短期大学",
+              "prefecture": "大阪府",
+              "lat": 34.7310765,
+              "lng": 135.6404675,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "四天王寺大学",
+          "name_kana": "してんのうじだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "四天王寺大学",
+              "prefecture": "大阪府",
+              "lat": 34.5460531,
+              "lng": 135.5859085,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "四天王寺大学短期大学部",
+          "name_kana": "してんのうじだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "四天王寺大学短期大学部",
+              "prefecture": "大阪府",
+              "lat": 34.5464166,
+              "lng": 135.5843353,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "種智院大学",
+          "name_kana": "しゅちいんだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "種智院大学",
+              "prefecture": "京都府",
+              "lat": 34.9131383,
+              "lng": 135.7663237,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "頌栄短期大学",
+          "name_kana": "しょうえいたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "頌栄短期大学",
+              "prefecture": "兵庫県",
+              "lat": 34.728348,
+              "lng": 135.2487903,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "成安造形大学",
+          "name_kana": "せいあんぞうけいだいがく",
+          "kind": "university",
+          "prefecture": "滋賀県",
+          "campuses": [
+            {
+              "name": "成安造形大学",
+              "prefecture": "滋賀県",
+              "lat": 35.1087445,
+              "lng": 135.9028966,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "聖泉大学",
+          "name_kana": "せいせんだいがく",
+          "kind": "university",
+          "prefecture": "滋賀県",
+          "campuses": [
+            {
+              "name": "聖泉大学",
+              "prefecture": "滋賀県",
+              "lat": 35.205554,
+              "lng": 136.204393,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "摂南大学",
+          "name_kana": "せつなんだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "寝屋川キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.7786391,
+              "lng": 135.6126115,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "千里金蘭大学",
+          "name_kana": "せんりきんらんだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "千里金蘭大学",
+              "prefecture": "大阪府",
+              "lat": 34.8267746,
+              "lng": 135.5150149,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "相愛大学",
+          "name_kana": "そうあいだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "南港学舎",
+              "prefecture": "大阪府",
+              "lat": 34.63524,
+              "lng": 135.4275005,
+              "isMain": true
+            },
+            {
+              "name": "本町学舎",
+              "prefecture": "大阪府",
+              "lat": 34.684306,
+              "lng": 135.4993214,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "総合研究大学院大学",
+          "name_kana": "そうごうけんきゅうだいがくいんだいがく",
+          "kind": "university",
+          "prefecture": "神奈川県",
+          "campuses": [
+            {
+              "name": "総合研究大学院大学（大阪府）",
+              "prefecture": "大阪府",
+              "lat": 34.8132094,
+              "lng": 135.5290405,
+              "isMain": false
+            },
+            {
+              "name": "総合研究大学院大学（京都府）",
+              "prefecture": "京都府",
+              "lat": 34.988253,
+              "lng": 135.666747,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "園田学園大学",
+          "name_kana": "そのだがくえんだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "園田学園大学",
+              "prefecture": "兵庫県",
+              "lat": 34.7484513,
+              "lng": 135.4093542,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "太成学院大学",
+          "name_kana": "たいせいがくいんだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "太成学院大学",
+              "prefecture": "大阪府",
+              "lat": 34.524932,
+              "lng": 135.579072,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "宝塚医療大学",
+          "name_kana": "たからづかいりょうだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "宝塚医療大学",
+              "prefecture": "大阪府",
+              "lat": 34.7100159,
+              "lng": 135.490113,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "宝塚大学",
+          "name_kana": "たからづかだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大阪梅田キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.7078948,
+              "lng": 135.4970098,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "帝塚山学院大学",
+          "name_kana": "てづかやまがくいんだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "泉ヶ丘キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.4899801,
+              "lng": 135.5323982,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "帝塚山大学",
+          "name_kana": "てづかやまだいがく",
+          "kind": "university",
+          "prefecture": "奈良県",
+          "campuses": [
+            {
+              "name": "学園前キャンパス",
+              "prefecture": "奈良県",
+              "lat": 34.6961859,
+              "lng": 135.7497424,
+              "isMain": false
+            },
+            {
+              "name": "東生駒キャンパス",
+              "prefecture": "奈良県",
+              "lat": 34.6854517,
+              "lng": 135.722335,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "テンプル大学",
+          "name_kana": "てんぷるだいがく",
+          "kind": "university",
+          "prefecture": "東京都",
+          "campuses": [
+            {
+              "name": "TUJ京都",
+              "prefecture": "京都府",
+              "lat": 34.9574384,
+              "lng": 135.7740652,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "天理大学",
+          "name_kana": "てんりだいがく",
+          "kind": "university",
+          "prefecture": "奈良県",
+          "campuses": [
+            {
+              "name": "別所キャンパス",
+              "prefecture": "奈良県",
+              "lat": 34.6067356,
+              "lng": 135.8366712,
+              "isMain": false
+            },
+            {
+              "name": "杣之内キャンパス",
+              "prefecture": "奈良県",
+              "lat": 34.5955794,
+              "lng": 135.8440187,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "同志社女子大学",
+          "name_kana": "どうししゃじょしだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "京田辺キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.8049646,
+              "lng": 135.7729073,
+              "isMain": true
+            },
+            {
+              "name": "今出川キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.030093,
+              "lng": 135.7647607,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "同志社大学",
+          "name_kana": "どうししゃだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "今出川キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0297648,
+              "lng": 135.7628408,
+              "isMain": false
+            },
+            {
+              "name": "京田辺キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.7999165,
+              "lng": 135.7680975,
+              "isMain": false
+            },
+            {
+              "name": "京田辺キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.8004271,
+              "lng": 135.7614137,
+              "isMain": false
+            },
+            {
+              "name": "今出川キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0305138,
+              "lng": 135.7608684,
+              "isMain": true
+            },
+            {
+              "name": "学研都市キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.7477163,
+              "lng": 135.7860054,
+              "isMain": false
+            },
+            {
+              "name": "室町キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0316113,
+              "lng": 135.7586202,
+              "isMain": false
+            },
+            {
+              "name": "新町キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0303914,
+              "lng": 135.7553999,
+              "isMain": false
+            },
+            {
+              "name": "新町キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0285152,
+              "lng": 135.7564407,
+              "isMain": false
+            },
+            {
+              "name": "新町キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0313523,
+              "lng": 135.755645,
+              "isMain": false
+            },
+            {
+              "name": "烏丸キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0335014,
+              "lng": 135.7600187,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "東洋食品工業短期大学",
+          "name_kana": "とうようしょくひんこうぎょうたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "東洋食品工業短期大学",
+              "prefecture": "兵庫県",
+              "lat": 34.8239613,
+              "lng": 135.4014742,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "豊岡短期大学",
+          "name_kana": "とよおかたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "豊岡短期大学",
+              "prefecture": "兵庫県",
+              "lat": 35.535848,
+              "lng": 134.805736,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "長浜バイオ大学",
+          "name_kana": "ながはまばいおだいがく",
+          "kind": "university",
+          "prefecture": "滋賀県",
+          "campuses": [
+            {
+              "name": "長浜キャンパス",
+              "prefecture": "滋賀県",
+              "lat": 35.3579753,
+              "lng": 136.2800815,
+              "isMain": true
+            },
+            {
+              "name": "長浜キャンパス",
+              "prefecture": "滋賀県",
+              "lat": 35.356981,
+              "lng": 136.2805774,
+              "isMain": false
+            },
+            {
+              "name": "京都キャンパス河原町学者",
+              "prefecture": "京都府",
+              "lat": 35.024703,
+              "lng": 135.7690356,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "奈良学園大学",
+          "name_kana": "ならがくえんだいがく",
+          "kind": "university",
+          "prefecture": "奈良県",
+          "campuses": [
+            {
+              "name": "登美ヶ丘キャンパス",
+              "prefecture": "奈良県",
+              "lat": 34.7207237,
+              "lng": 135.7462474,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "奈良教育大学",
+          "name_kana": "ならきょういくだいがく",
+          "kind": "university",
+          "prefecture": "奈良県",
+          "campuses": [
+            {
+              "name": "奈良教育大学",
+              "prefecture": "奈良県",
+              "lat": 34.6746873,
+              "lng": 135.8425286,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "奈良県立医科大学",
+          "name_kana": "ならけんりついかだいがく",
+          "kind": "university",
+          "prefecture": "奈良県",
+          "campuses": [
+            {
+              "name": "四条キャンパス",
+              "prefecture": "奈良県",
+              "lat": 34.503917,
+              "lng": 135.792889,
+              "isMain": true
+            },
+            {
+              "name": "畝傍山キャンパス",
+              "prefecture": "奈良県",
+              "lat": 34.4999033,
+              "lng": 135.7841273,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "奈良県立大学",
+          "name_kana": "ならけんりつだいがく",
+          "kind": "university",
+          "prefecture": "奈良県",
+          "campuses": [
+            {
+              "name": "奈良県立大学",
+              "prefecture": "奈良県",
+              "lat": 34.6880777,
+              "lng": 135.8209423,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "奈良佐保短期大学",
+          "name_kana": "ならさほたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "奈良県",
+          "campuses": [
+            {
+              "name": "奈良佐保短期大学",
+              "prefecture": "奈良県",
+              "lat": 34.6642953,
+              "lng": 135.8446611,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "奈良女子大学",
+          "name_kana": "ならじょしだいがく",
+          "kind": "university",
+          "prefecture": "奈良県",
+          "campuses": [
+            {
+              "name": "奈良女子大学",
+              "prefecture": "奈良県",
+              "lat": 34.6880893,
+              "lng": 135.8278846,
+              "isMain": true
+            },
+            {
+              "name": "奈良女子大学（奈良県）",
+              "prefecture": "奈良県",
+              "lat": 34.6888213,
+              "lng": 135.8301958,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "奈良先端科学技術大学院大学",
+          "name_kana": "ならせんたんかがくぎじゅつだいがくいんだいがく",
+          "kind": "university",
+          "prefecture": "奈良県",
+          "campuses": [
+            {
+              "name": "奈良先端科学技術大学院大学",
+              "prefecture": "奈良県",
+              "lat": 34.7323262,
+              "lng": 135.734148,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "奈良大学",
+          "name_kana": "ならだいがく",
+          "kind": "university",
+          "prefecture": "奈良県",
+          "campuses": [
+            {
+              "name": "奈良大学",
+              "prefecture": "奈良県",
+              "lat": 34.7144089,
+              "lng": 135.782753,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "日本経済大学",
+          "name_kana": "にほんけいざいだいがく",
+          "kind": "university",
+          "prefecture": "福岡県",
+          "campuses": [
+            {
+              "name": "神戸三宮キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.6965568,
+              "lng": 135.195318,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "梅花女子大学",
+          "name_kana": "ばいかじょしだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "梅花女子大学",
+              "prefecture": "大阪府",
+              "lat": 34.8435212,
+              "lng": 135.5354272,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "花園大学",
+          "name_kana": "はなぞのだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "花園大学キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0164332,
+              "lng": 135.7265482,
+              "isMain": true
+            },
+            {
+              "name": "花園大学キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0183263,
+              "lng": 135.7273525,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "阪南大学",
+          "name_kana": "はんなんだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "阪南大学",
+              "prefecture": "大阪府",
+              "lat": 34.592154,
+              "lng": 135.535106,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "東大阪大学",
+          "name_kana": "ひがしおおさかだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "東大阪大学",
+              "prefecture": "大阪府",
+              "lat": 34.675636,
+              "lng": 135.5817916,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "姫路大学",
+          "name_kana": "ひめじだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "姫路大学",
+              "prefecture": "兵庫県",
+              "lat": 34.7720399,
+              "lng": 134.7582965,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "姫路獨協大学",
+          "name_kana": "ひめじどっきょうだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "姫路獨協大学",
+              "prefecture": "兵庫県",
+              "lat": 34.8725058,
+              "lng": 134.6893346,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "姫路日ノ本短期大学",
+          "name_kana": "ひめじひのもとたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "姫路日ノ本短期大学",
+              "prefecture": "兵庫県",
+              "lat": 34.9186029,
+              "lng": 134.7279213,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "兵庫医科大学",
+          "name_kana": "ひょうごいかだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "西宮キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7179978,
+              "lng": 135.3794218,
+              "isMain": true
+            },
+            {
+              "name": "神戸キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.6666315,
+              "lng": 135.2041994,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "兵庫教育大学",
+          "name_kana": "ひょうごきょういくだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "加東キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.912523,
+              "lng": 135.0157906,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "兵庫県立大学",
+          "name_kana": "ひょうごけんりつだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "姫路工学キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.8770277,
+              "lng": 134.6504075,
+              "isMain": false
+            },
+            {
+              "name": "姫路環境人間キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.8482817,
+              "lng": 134.6883773,
+              "isMain": false
+            },
+            {
+              "name": "播磨理学キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.9295575,
+              "lng": 134.4463399,
+              "isMain": false
+            },
+            {
+              "name": "神戸商科キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.6784844,
+              "lng": 135.0519913,
+              "isMain": true
+            },
+            {
+              "name": "豊岡ジオ・コウノトリキャンパス",
+              "prefecture": "兵庫県",
+              "lat": 35.5513347,
+              "lng": 134.8544567,
+              "isMain": false
+            },
+            {
+              "name": "明石看護キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.65961,
+              "lng": 134.980429,
+              "isMain": false
+            },
+            {
+              "name": "神戸情報科学キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.6521,
+              "lng": 135.220535,
+              "isMain": false
+            },
+            {
+              "name": "淡路緑景観キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.563244,
+              "lng": 134.96608,
+              "isMain": false
+            },
+            {
+              "name": "神戸防災キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.698498,
+              "lng": 135.215591,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "兵庫大学",
+          "name_kana": "ひょうごだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "兵庫大学",
+              "prefecture": "兵庫県",
+              "lat": 34.7473882,
+              "lng": 134.882315,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "兵庫大学短期大学部",
+          "name_kana": "ひょうごだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "兵庫大学短期大学部",
+              "prefecture": "兵庫県",
+              "lat": 34.74649,
+              "lng": 134.882826,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "びわこ学院大学",
+          "name_kana": "びわこがくいんだいがく",
+          "kind": "university",
+          "prefecture": "滋賀県",
+          "campuses": [
+            {
+              "name": "びわこ学院大学",
+              "prefecture": "滋賀県",
+              "lat": 35.0858516,
+              "lng": 136.1873349,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "びわこ学院大学短期大学部",
+          "name_kana": "びわこがくいんだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "滋賀県",
+          "campuses": [
+            {
+              "name": "びわこ学院大学短期大学部",
+              "prefecture": "滋賀県",
+              "lat": 35.08811,
+              "lng": 136.185259,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "びわこ成蹊スポーツ大学",
+          "name_kana": "びわこせいけいすぽーつだいがく",
+          "kind": "university",
+          "prefecture": "滋賀県",
+          "campuses": [
+            {
+              "name": "びわこ成蹊スポーツ大学",
+              "prefecture": "滋賀県",
+              "lat": 35.2268798,
+              "lng": 135.94955935000002,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "福知山公立大学",
+          "name_kana": "ふくちやまこうりつだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "福知山公立大学",
+              "prefecture": "京都府",
+              "lat": 35.2835527,
+              "lng": 135.1281505,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "佛教大学",
+          "name_kana": "ぶっきょうだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "紫野キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0430966,
+              "lng": 135.7372661,
+              "isMain": true
+            },
+            {
+              "name": "二条キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0100212,
+              "lng": 135.7421548,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "平安女学院大学",
+          "name_kana": "へいあんじょがくいんだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "大阪高槻キャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8680277,
+              "lng": 135.5857233,
+              "isMain": false
+            },
+            {
+              "name": "京都キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0195297,
+              "lng": 135.7577472,
+              "isMain": true
+            },
+            {
+              "name": "京都キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.020235,
+              "lng": 135.7588968,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "湊川短期大学",
+          "name_kana": "みなとがわたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "湊川短期大学",
+              "prefecture": "兵庫県",
+              "lat": 34.949334,
+              "lng": 135.1583,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "武庫川女子大学",
+          "name_kana": "むこがわじょしだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "上甲子園キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7337645,
+              "lng": 135.3777467,
+              "isMain": false
+            },
+            {
+              "name": "西宮北口キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.7488485,
+              "lng": 135.3548687,
+              "isMain": false
+            },
+            {
+              "name": "中央キャンパス",
+              "prefecture": "兵庫県",
+              "lat": 34.717453,
+              "lng": 135.374451,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "明治国際医療大学",
+          "name_kana": "めいじこくさいいりょうだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "明治国際医療大学",
+              "prefecture": "京都府",
+              "lat": 35.1812328,
+              "lng": 135.4915376,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "桃山学院教育大学",
+          "name_kana": "ももやまがくいんきょういくだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "桃山学院教育大学",
+              "prefecture": "大阪府",
+              "lat": 34.4840132,
+              "lng": 135.5336243,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "桃山学院大学",
+          "name_kana": "ももやまがくいんだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "桃山学院大学",
+              "prefecture": "大阪府",
+              "lat": 34.4497708,
+              "lng": 135.4562442,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "森ノ宮医療大学",
+          "name_kana": "もりのみやいりょうだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "森ノ宮医療大学",
+              "prefecture": "大阪府",
+              "lat": 34.6406762,
+              "lng": 135.4132185,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大和大学",
+          "name_kana": "やまとだいがく",
+          "kind": "university",
+          "prefecture": "大阪府",
+          "campuses": [
+            {
+              "name": "大和大学",
+              "prefecture": "大阪府",
+              "lat": 34.7663493,
+              "lng": 135.5174963,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大和大学白鳳短期大学部",
+          "name_kana": "やまとだいがくはくほうたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "奈良県",
+          "campuses": [
+            {
+              "name": "大和大学白鳳短期大学部",
+              "prefecture": "奈良県",
+              "lat": 34.5902633,
+              "lng": 135.710797,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "立命館大学",
+          "name_kana": "りつめいかんだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "大阪いばらきキャンパス",
+              "prefecture": "大阪府",
+              "lat": 34.8095917,
+              "lng": 135.561703,
+              "isMain": false
+            },
+            {
+              "name": "びわこ・くさつキャンパス",
+              "prefecture": "滋賀県",
+              "lat": 34.9813092,
+              "lng": 135.9625208,
+              "isMain": false
+            },
+            {
+              "name": "衣笠キャンパス",
+              "prefecture": "京都府",
+              "lat": 35.0352154,
+              "lng": 135.7244316,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "龍谷大学",
+          "name_kana": "りゅうこくだいがく",
+          "kind": "university",
+          "prefecture": "京都府",
+          "campuses": [
+            {
+              "name": "瀬田キャンパス",
+              "prefecture": "滋賀県",
+              "lat": 34.964761,
+              "lng": 135.9399145,
+              "isMain": false
+            },
+            {
+              "name": "深草キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.9624659,
+              "lng": 135.7627797,
+              "isMain": true
+            },
+            {
+              "name": "深草キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.9627567,
+              "lng": 135.7668324,
+              "isMain": false
+            },
+            {
+              "name": "深草キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.9639453,
+              "lng": 135.7664101,
+              "isMain": false
+            },
+            {
+              "name": "深草町家キャンパス",
+              "prefecture": "京都府",
+              "lat": 34.959689,
+              "lng": 135.7710787,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "流通科学大学",
+          "name_kana": "りゅうつうかがくだいがく",
+          "kind": "university",
+          "prefecture": "兵庫県",
+          "campuses": [
+            {
+              "name": "流通科学大学",
+              "prefecture": "兵庫県",
+              "lat": 34.6870132,
+              "lng": 135.0565539,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "和歌山県立医科大学",
+          "name_kana": "わかやまけんりついかだいがく",
+          "kind": "university",
+          "prefecture": "和歌山県",
+          "campuses": [
+            {
+              "name": "三葛キャンパス",
+              "prefecture": "和歌山県",
+              "lat": 34.195157,
+              "lng": 135.1908358,
+              "isMain": false
+            },
+            {
+              "name": "伏虎キャンパス",
+              "prefecture": "和歌山県",
+              "lat": 34.2310827,
+              "lng": 135.1722047,
+              "isMain": false
+            },
+            {
+              "name": "紀三井寺キャンパス",
+              "prefecture": "和歌山県",
+              "lat": 34.1895765,
+              "lng": 135.1819075,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "和歌山信愛短期大学",
+          "name_kana": "わかやましんあいたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "和歌山県",
+          "campuses": [
+            {
+              "name": "和歌山信愛短期大学",
+              "prefecture": "和歌山県",
+              "lat": 34.199916,
+              "lng": 135.23089,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "和歌山大学",
+          "name_kana": "わかやまだいがく",
+          "kind": "university",
+          "prefecture": "和歌山県",
+          "campuses": [
+            {
+              "name": "和歌山大学",
+              "prefecture": "和歌山県",
+              "lat": 34.2658542,
+              "lng": 135.1516185,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "和歌山リハビリテーション専門職大学",
+          "name_kana": "わかやまりはびりてーしょんせんもんしょくだいがく",
+          "kind": "university",
+          "prefecture": "和歌山県",
+          "campuses": [
+            {
+              "name": "和歌山リハビリテーション専門職大学",
+              "prefecture": "和歌山県",
+              "lat": 34.2335804,
+              "lng": 135.163592,
+              "isMain": true
+            }
+          ]
+        }
+      ]
+    },
+    "chubu": {
+      "id": "chubu",
+      "label": "中部・東海圏",
+      "status": "planned",
+      "prefectures": [
+        "岐阜県",
+        "静岡県",
+        "三重県",
+        "長野県",
+        "山梨県"
+      ],
+      "totals": {
+        "universities": 75,
+        "campuses": 89,
+        "byKind": {
+          "university": 53,
+          "junior_college": 22
+        }
+      },
+      "byPrefecture": {
+        "岐阜県": {
+          "universities": 25,
+          "campuses": 27,
+          "university": 14,
+          "junior_college": 11
+        },
+        "静岡県": {
+          "universities": 20,
+          "campuses": 25,
+          "university": 15,
+          "junior_college": 5
+        },
+        "三重県": {
+          "universities": 9,
+          "campuses": 10,
+          "university": 7,
+          "junior_college": 2
+        },
+        "長野県": {
+          "universities": 11,
+          "campuses": 16,
+          "university": 9,
+          "junior_college": 2
+        },
+        "山梨県": {
+          "universities": 11,
+          "campuses": 11,
+          "university": 9,
+          "junior_college": 2
+        }
+      },
+      "candidates": [
+        {
+          "name": "朝日大学",
+          "name_kana": "あさひだいがく",
+          "kind": "university",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "朝日大学",
+              "prefecture": "岐阜県",
+              "lat": 35.380807,
+              "lng": 136.6899088,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "上田短期大学",
+          "name_kana": "うえだたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "長野県",
+          "campuses": [
+            {
+              "name": "上田短期大学",
+              "prefecture": "長野県",
+              "lat": 36.3699599,
+              "lng": 138.2205505,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大垣女子短期大学",
+          "name_kana": "おおがきじょしたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "大垣女子短期大学",
+              "prefecture": "岐阜県",
+              "lat": 35.386702,
+              "lng": 136.6079233,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "大月短期大学",
+          "name_kana": "おおつきたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "山梨県",
+          "campuses": [
+            {
+              "name": "大月短期大学",
+              "prefecture": "山梨県",
+              "lat": 35.6128936,
+              "lng": 138.9471769,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "岐阜医療科学大学",
+          "name_kana": "ぎふいりょうかがくだいがく",
+          "kind": "university",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "可児キャンパス",
+              "prefecture": "岐阜県",
+              "lat": 35.4124363,
+              "lng": 137.0133251,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "岐阜医療技術短期大学",
+          "name_kana": "ぎふいりょうぎじゅつたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "岐阜医療技術短期大学",
+              "prefecture": "岐阜県",
+              "lat": 35.491858,
+              "lng": 136.95128,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "岐阜協立大学",
+          "name_kana": "ぎふきょうりつだいがく",
+          "kind": "university",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "岐阜協立大学",
+              "prefecture": "岐阜県",
+              "lat": 35.3942668,
+              "lng": 136.6210456,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "岐阜県立看護大学",
+          "name_kana": "ぎふけんりつかんごだいがく",
+          "kind": "university",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "岐阜県立看護大学",
+              "prefecture": "岐阜県",
+              "lat": 35.305682,
+              "lng": 136.68554,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "岐阜聖徳学園大学",
+          "name_kana": "ぎふしょうとくがくえんだいがく",
+          "kind": "university",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "岐阜キャンパス",
+              "prefecture": "岐阜県",
+              "lat": 35.3871084,
+              "lng": 136.7362515,
+              "isMain": false
+            },
+            {
+              "name": "羽島キャンパス",
+              "prefecture": "岐阜県",
+              "lat": 35.3615459,
+              "lng": 136.7067449,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "岐阜女子大学",
+          "name_kana": "ぎふじょしだいがく",
+          "kind": "university",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "岐阜女子大学",
+              "prefecture": "岐阜県",
+              "lat": 35.501033,
+              "lng": 136.8071518,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "岐阜市立女子短期大学",
+          "name_kana": "ぎふしりつじょしたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "岐阜市立女子短期大学",
+              "prefecture": "岐阜県",
+              "lat": 35.4260946,
+              "lng": 136.716536,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "岐阜大学",
+          "name_kana": "ぎふだいがく",
+          "kind": "university",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "柳戸キャンパス",
+              "prefecture": "岐阜県",
+              "lat": 35.4651127,
+              "lng": 136.7373895,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "岐阜保健大学",
+          "name_kana": "ぎふほけんだいがく",
+          "kind": "university",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "岐阜保健大学",
+              "prefecture": "岐阜県",
+              "lat": 35.384844,
+              "lng": 136.7396157,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "岐阜薬科大学",
+          "name_kana": "ぎふやっかだいがく",
+          "kind": "university",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "三田洞キャンパス",
+              "prefecture": "岐阜県",
+              "lat": 35.4769443,
+              "lng": 136.7903718,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "健康科学大学",
+          "name_kana": "けんこうかがくだいがく",
+          "kind": "university",
+          "prefecture": "山梨県",
+          "campuses": [
+            {
+              "name": "桂川キャンパス",
+              "prefecture": "山梨県",
+              "lat": 35.5732209,
+              "lng": 138.9179262,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "皇學館大学",
+          "name_kana": "こうがっかんだいがく",
+          "kind": "university",
+          "prefecture": "三重県",
+          "campuses": [
+            {
+              "name": "皇學館大学",
+              "prefecture": "三重県",
+              "lat": 34.485961,
+              "lng": 136.7264043,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "公立諏訪東京理科大学",
+          "name_kana": "こうりつすわとうきょうりかだいがく",
+          "kind": "university",
+          "prefecture": "長野県",
+          "campuses": [
+            {
+              "name": "公立諏訪東京理科大学",
+              "prefecture": "長野県",
+              "lat": 36.0078817,
+              "lng": 138.1832403,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "佐久大学",
+          "name_kana": "さくだいがく",
+          "kind": "university",
+          "prefecture": "長野県",
+          "campuses": [
+            {
+              "name": "佐久大学",
+              "prefecture": "長野県",
+              "lat": 36.2654844,
+              "lng": 138.4634694,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "静岡英和学院大学",
+          "name_kana": "しずおかえいわがくいんだいがく",
+          "kind": "university",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "静岡英和学院大学",
+              "prefecture": "静岡県",
+              "lat": 34.9832385,
+              "lng": 138.436906,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "静岡英和学院大学短期大学部",
+          "name_kana": "しずおかえいわがくいんだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "静岡英和学院大学短期大学部",
+              "prefecture": "静岡県",
+              "lat": 34.983017,
+              "lng": 138.436768,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "静岡県立大学",
+          "name_kana": "しずおかけんりつだいがく",
+          "kind": "university",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "静岡県立大学",
+              "prefecture": "静岡県",
+              "lat": 34.99519788,
+              "lng": 138.4457434,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "静岡県立大学短期大学部",
+          "name_kana": "しずおかけんりつだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "静岡県立大学短期大学部",
+              "prefecture": "静岡県",
+              "lat": 34.974638,
+              "lng": 138.417282,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "静岡産業大学",
+          "name_kana": "しずおかさんぎょうだいがく",
+          "kind": "university",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "静岡産業大学",
+              "prefecture": "静岡県",
+              "lat": 34.860988,
+              "lng": 138.228718,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "静岡大学",
+          "name_kana": "しずおかだいがく",
+          "kind": "university",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "浜松キャンパス",
+              "prefecture": "静岡県",
+              "lat": 34.7249617,
+              "lng": 137.7175517,
+              "isMain": false
+            },
+            {
+              "name": "静岡キャンパス",
+              "prefecture": "静岡県",
+              "lat": 34.9647349,
+              "lng": 138.429058,
+              "isMain": true
+            },
+            {
+              "name": "静岡キャンパス",
+              "prefecture": "静岡県",
+              "lat": 34.9639861,
+              "lng": 138.4335212,
+              "isMain": false
+            },
+            {
+              "name": "静岡キャンパス",
+              "prefecture": "静岡県",
+              "lat": 34.9656711,
+              "lng": 138.4303657,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "静岡福祉大学",
+          "name_kana": "しずおかふくしだいがく",
+          "kind": "university",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "静岡福祉大学",
+              "prefecture": "静岡県",
+              "lat": 34.829526,
+              "lng": 138.296875,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "静岡文化芸術大学",
+          "name_kana": "しずおかぶんかげいじゅつだいがく",
+          "kind": "university",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "静岡文化芸術大学",
+              "prefecture": "静岡県",
+              "lat": 34.712611,
+              "lng": 137.7392156,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "静岡理工科大学",
+          "name_kana": "しずおかりこうかだいがく",
+          "kind": "university",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "静岡理工科大学",
+              "prefecture": "静岡県",
+              "lat": 34.7385431,
+              "lng": 137.960913,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "正眼短期大学",
+          "name_kana": "しょうげんたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "正眼短期大学",
+              "prefecture": "岐阜県",
+              "lat": 35.5041418,
+              "lng": 137.0043719,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "情報科学芸術大学院大学",
+          "name_kana": "じょうほうかがくげいじゅつだいがくいんだいがく",
+          "kind": "university",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "情報科学芸術大学院大学",
+              "prefecture": "岐阜県",
+              "lat": 35.3675284,
+              "lng": 136.6392508,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "昭和医科大学",
+          "name_kana": "しょうわいかだいがく",
+          "kind": "university",
+          "prefecture": "東京都",
+          "campuses": [
+            {
+              "name": "富士吉田キャンパス",
+              "prefecture": "山梨県",
+              "lat": 35.473908,
+              "lng": 138.775643,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "信州大学",
+          "name_kana": "しんしゅうだいがく",
+          "kind": "university",
+          "prefecture": "長野県",
+          "campuses": [
+            {
+              "name": "南信州・飯田サテライトキャンパス",
+              "prefecture": "長野県",
+              "lat": 35.5369402,
+              "lng": 137.8641247,
+              "isMain": false
+            },
+            {
+              "name": "松本キャンパス",
+              "prefecture": "長野県",
+              "lat": 36.2510026,
+              "lng": 137.9791342,
+              "isMain": true
+            },
+            {
+              "name": "上田キャンパス",
+              "prefecture": "長野県",
+              "lat": 36.3916937,
+              "lng": 138.2629941,
+              "isMain": false
+            },
+            {
+              "name": "長野（教育）キャンパス",
+              "prefecture": "長野県",
+              "lat": 36.6573838,
+              "lng": 138.1812026,
+              "isMain": false
+            },
+            {
+              "name": "長野（工学）キャンパス",
+              "prefecture": "長野県",
+              "lat": 36.6302645,
+              "lng": 138.1891036,
+              "isMain": false
+            },
+            {
+              "name": "伊那キャンパス",
+              "prefecture": "長野県",
+              "lat": 35.8649184,
+              "lng": 137.9361032,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "信州豊南短期大学",
+          "name_kana": "しんしゅうほうなんたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "長野県",
+          "campuses": [
+            {
+              "name": "信州豊南短期大学",
+              "prefecture": "長野県",
+              "lat": 35.9729081,
+              "lng": 138.0026328,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "鈴鹿医療科学大学",
+          "name_kana": "すずかいりょうかがくだいがく",
+          "kind": "university",
+          "prefecture": "三重県",
+          "campuses": [
+            {
+              "name": "白子キャンパス",
+              "prefecture": "三重県",
+              "lat": 34.8511822,
+              "lng": 136.5864567,
+              "isMain": false
+            },
+            {
+              "name": "千代崎キャンパス",
+              "prefecture": "三重県",
+              "lat": 34.858693,
+              "lng": 136.599159,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "鈴鹿大学",
+          "name_kana": "すずかだいがく",
+          "kind": "university",
+          "prefecture": "三重県",
+          "campuses": [
+            {
+              "name": "鈴鹿大学",
+              "prefecture": "三重県",
+              "lat": 34.8091945,
+              "lng": 136.5380138,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "清泉大学",
+          "name_kana": "せいせんだいがく",
+          "kind": "university",
+          "prefecture": "長野県",
+          "campuses": [
+            {
+              "name": "清泉大学",
+              "prefecture": "長野県",
+              "lat": 36.6433144,
+              "lng": 138.1907082,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "聖隷クリストファー大学",
+          "name_kana": "せいれいくりすとふぁーだいがく",
+          "kind": "university",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "聖隷クリストファー大学",
+              "prefecture": "静岡県",
+              "lat": 34.79233983333333,
+              "lng": 137.69256256666665,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "総合研究大学院大学",
+          "name_kana": "そうごうけんきゅうだいがくいんだいがく",
+          "kind": "university",
+          "prefecture": "神奈川県",
+          "campuses": [
+            {
+              "name": "総合研究大学院大学（岐阜県）",
+              "prefecture": "岐阜県",
+              "lat": 35.325975,
+              "lng": 137.168975,
+              "isMain": false
+            },
+            {
+              "name": "総合研究大学院大学（静岡県）",
+              "prefecture": "静岡県",
+              "lat": 35.117785,
+              "lng": 138.93841,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "高山自動車短期大学",
+          "name_kana": "たかやまじどうしゃたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "高山自動車短期大学",
+              "prefecture": "岐阜県",
+              "lat": 36.1461862,
+              "lng": 137.2340993,
+              "isMain": true
+            },
+            {
+              "name": "高山自動車短期大学（岐阜県）",
+              "prefecture": "岐阜県",
+              "lat": 36.14737,
+              "lng": 137.234513,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "中京学院大学",
+          "name_kana": "ちゅうきょうがくいんだいがく",
+          "kind": "university",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "中京学院大学",
+              "prefecture": "岐阜県",
+              "lat": 35.468019,
+              "lng": 137.489232,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "中京短期大学",
+          "name_kana": "ちゅうきょうたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "中京短期大学",
+              "prefecture": "岐阜県",
+              "lat": 35.384577,
+              "lng": 137.264226,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "中部学院大学",
+          "name_kana": "ちゅうぶがくいんだいがく",
+          "kind": "university",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "中部学院大学",
+              "prefecture": "岐阜県",
+              "lat": 35.4583739,
+              "lng": 136.8982885,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "中部学院大学短期大学部",
+          "name_kana": "ちゅうぶがくいんだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "中部学院大学短期大学部",
+              "prefecture": "岐阜県",
+              "lat": 35.458138,
+              "lng": 136.898175,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "津市立三重短期大学",
+          "name_kana": "つしりつみえたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "三重県",
+          "campuses": [
+            {
+              "name": "津市立三重短期大学",
+              "prefecture": "三重県",
+              "lat": 34.748876,
+              "lng": 136.511954,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "都留文科大学",
+          "name_kana": "つるぶんかだいがく",
+          "kind": "university",
+          "prefecture": "山梨県",
+          "campuses": [
+            {
+              "name": "都留文科大学",
+              "prefecture": "山梨県",
+              "lat": 35.5386739,
+              "lng": 138.8967377,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "帝京科学大学",
+          "name_kana": "ていきょうかがくだいがく",
+          "kind": "university",
+          "prefecture": "東京都",
+          "campuses": [
+            {
+              "name": "東京西キャンパス",
+              "prefecture": "山梨県",
+              "lat": 35.6247193,
+              "lng": 139.096849,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "帝京学園短期大学",
+          "name_kana": "ていきょうがくえんたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "山梨県",
+          "campuses": [
+            {
+              "name": "帝京学園短期大学",
+              "prefecture": "山梨県",
+              "lat": 35.868601,
+              "lng": 138.322144,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "東海学院大学",
+          "name_kana": "とうかいがくいんだいがく",
+          "kind": "university",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "東海学院大学",
+              "prefecture": "岐阜県",
+              "lat": 35.4239437,
+              "lng": 136.8184581,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "東海学院大学短期大学部",
+          "name_kana": "とうかいがくいんだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "東海学院大学短期大学部",
+              "prefecture": "岐阜県",
+              "lat": 35.424085,
+              "lng": 136.816628,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "常葉大学",
+          "name_kana": "とこはだいがく",
+          "kind": "university",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "浜松キャンパス",
+              "prefecture": "静岡県",
+              "lat": 34.8139167,
+              "lng": 137.7087584,
+              "isMain": false
+            },
+            {
+              "name": "静岡草薙キャンパス",
+              "prefecture": "静岡県",
+              "lat": 35.0047051,
+              "lng": 138.4376233,
+              "isMain": true
+            },
+            {
+              "name": "静岡瀬名キャンパス",
+              "prefecture": "静岡県",
+              "lat": 35.013569,
+              "lng": 138.426185,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "常葉大学短期大学部",
+          "name_kana": "とこはだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "常葉大学短期大学部",
+              "prefecture": "静岡県",
+              "lat": 35.013596,
+              "lng": 138.418352,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "中日本自動車短期大学",
+          "name_kana": "なかにほんじどうしゃたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "中日本自動車短期大学",
+              "prefecture": "岐阜県",
+              "lat": 35.444864,
+              "lng": 136.969113,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "長野県立大学",
+          "name_kana": "ながのけんりつだいがく",
+          "kind": "university",
+          "prefecture": "長野県",
+          "campuses": [
+            {
+              "name": "長野県立大学",
+              "prefecture": "長野県",
+              "lat": 35.7459195,
+              "lng": 137.9333317,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "長野大学",
+          "name_kana": "ながのだいがく",
+          "kind": "university",
+          "prefecture": "長野県",
+          "campuses": [
+            {
+              "name": "長野大学",
+              "prefecture": "長野県",
+              "lat": 36.3698324,
+              "lng": 138.2242399,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "長野保健医療大学",
+          "name_kana": "ながのほけんいりょうだいがく",
+          "kind": "university",
+          "prefecture": "長野県",
+          "campuses": [
+            {
+              "name": "長野保健医療大学",
+              "prefecture": "長野県",
+              "lat": 36.5938221,
+              "lng": 138.1451531,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "名古屋葵大学短期大学部",
+          "name_kana": "なごやあおいだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "名古屋葵大学短期大学部",
+              "prefecture": "岐阜県",
+              "lat": 35.1316285,
+              "lng": 136.9379088,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "日本大学短期大学部",
+          "name_kana": "にほんだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "日本大学短期大学部",
+              "prefecture": "静岡県",
+              "lat": 35.131121,
+              "lng": 138.914887,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "浜松医科大学",
+          "name_kana": "はままついかだいがく",
+          "kind": "university",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "浜松医科大学",
+              "prefecture": "静岡県",
+              "lat": 34.7697345,
+              "lng": 137.7418682,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "浜松学院大学",
+          "name_kana": "はままつがくいんだいがく",
+          "kind": "university",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "浜松学院大学",
+              "prefecture": "静岡県",
+              "lat": 34.7280405,
+              "lng": 137.7270572,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "浜松学院大学短期大学部",
+          "name_kana": "はままつがくいんだいがくたんきだいがくぶ",
+          "kind": "junior_college",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "浜松学院大学短期大学部",
+              "prefecture": "静岡県",
+              "lat": 34.7280405,
+              "lng": 137.7270572,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "光産業創成大学院大学",
+          "name_kana": "ひかりさんぎょうそうせいだいがくいんだいがく",
+          "kind": "university",
+          "prefecture": "静岡県",
+          "campuses": [
+            {
+              "name": "光産業創成大学院大学",
+              "prefecture": "静岡県",
+              "lat": 34.7777631,
+              "lng": 137.6281055,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "平成医療短期大学",
+          "name_kana": "へいせいいりょうたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "岐阜県",
+          "campuses": [
+            {
+              "name": "平成医療短期大学",
+              "prefecture": "岐阜県",
+              "lat": 35.4594951,
+              "lng": 136.7258655,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "放送大学",
+          "name_kana": "ほうそうだいがく",
+          "kind": "university",
+          "prefecture": "千葉県",
+          "campuses": [
+            {
+              "name": "静岡学習センター",
+              "prefecture": "静岡県",
+              "lat": 35.1285546,
+              "lng": 138.91167,
+              "isMain": false
+            }
+          ]
+        },
+        {
+          "name": "松本歯科大学",
+          "name_kana": "まつもとしかだいがく",
+          "kind": "university",
+          "prefecture": "長野県",
+          "campuses": [
+            {
+              "name": "松本歯科大学",
+              "prefecture": "長野県",
+              "lat": 36.1279264,
+              "lng": 137.9402071,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "松本大学",
+          "name_kana": "まつもとだいがく",
+          "kind": "university",
+          "prefecture": "長野県",
+          "campuses": [
+            {
+              "name": "松本大学",
+              "prefecture": "長野県",
+              "lat": 36.2201085,
+              "lng": 137.9112998,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "三重県立看護大学",
+          "name_kana": "みえけんりつかんごだいがく",
+          "kind": "university",
+          "prefecture": "三重県",
+          "campuses": [
+            {
+              "name": "三重県立看護大学",
+              "prefecture": "三重県",
+              "lat": 34.7605514,
+              "lng": 136.4885783,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "三重大学",
+          "name_kana": "みえだいがく",
+          "kind": "university",
+          "prefecture": "三重県",
+          "campuses": [
+            {
+              "name": "三重大学",
+              "prefecture": "三重県",
+              "lat": 34.7435014,
+              "lng": 136.524089,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "身延山大学",
+          "name_kana": "みのぶさんだいがく",
+          "kind": "university",
+          "prefecture": "山梨県",
+          "campuses": [
+            {
+              "name": "身延山大学",
+              "prefecture": "山梨県",
+              "lat": 35.381587,
+              "lng": 138.427443,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "山梨英和大学",
+          "name_kana": "やまなしえいわだいがく",
+          "kind": "university",
+          "prefecture": "山梨県",
+          "campuses": [
+            {
+              "name": "山梨英和大学",
+              "prefecture": "山梨県",
+              "lat": 35.6615262,
+              "lng": 138.613561,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "山梨学院大学",
+          "name_kana": "やまなしがくいんだいがく",
+          "kind": "university",
+          "prefecture": "山梨県",
+          "campuses": [
+            {
+              "name": "山梨学院大学",
+              "prefecture": "山梨県",
+              "lat": 35.6561024,
+              "lng": 138.6002375,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "山梨県立大学",
+          "name_kana": "やまなしけんりつだいがく",
+          "kind": "university",
+          "prefecture": "山梨県",
+          "campuses": [
+            {
+              "name": "山梨県立大学",
+              "prefecture": "山梨県",
+              "lat": 35.6715838,
+              "lng": 138.5460599,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "山梨大学",
+          "name_kana": "やまなしだいがく",
+          "kind": "university",
+          "prefecture": "山梨県",
+          "campuses": [
+            {
+              "name": "山梨大学",
+              "prefecture": "山梨県",
+              "lat": 35.6780631,
+              "lng": 138.5743974,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "ユマニテク短期大学",
+          "name_kana": "ゆまにてくたんきだいがく",
+          "kind": "junior_college",
+          "prefecture": "三重県",
+          "campuses": [
+            {
+              "name": "ユマニテク短期大学",
+              "prefecture": "三重県",
+              "lat": 34.9615747,
+              "lng": 136.6160728,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "四日市看護医療大学",
+          "name_kana": "よっかいちかんごいりょうだいがく",
+          "kind": "university",
+          "prefecture": "三重県",
+          "campuses": [
+            {
+              "name": "四日市看護医療大学",
+              "prefecture": "三重県",
+              "lat": 35.0228792,
+              "lng": 136.6043951,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "四日市大学",
+          "name_kana": "よっかいちだいがく",
+          "kind": "university",
+          "prefecture": "三重県",
+          "campuses": [
+            {
+              "name": "四日市大学",
+              "prefecture": "三重県",
+              "lat": 35.0215692,
+              "lng": 136.6073998,
+              "isMain": true
+            }
+          ]
+        },
+        {
+          "name": "LEC東京リーガルマインド大学院大学",
+          "name_kana": "れっくとうきょうりーがるまいんどだいがくいんだいがく",
+          "kind": "university",
+          "prefecture": "千葉県",
+          "campuses": [
+            {
+              "name": "LEC東京リーガルマインド大学院大学",
+              "prefecture": "静岡県",
+              "lat": 34.974951,
+              "lng": 138.386077,
+              "isMain": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

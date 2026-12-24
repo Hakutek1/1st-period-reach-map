@@ -6,16 +6,24 @@
 
 ## 1. 対象範囲
 
-- 大学・キャンパス: 1,016大学 / 1,477キャンパスのカタログ（`data/universities.json`）のうち、1限時刻を公式情報で確認でき、かつ対象GTFSの停留所から1.5km以内にある156エントリ（99大学）
+- 大学・キャンパス: 1,016大学 / 1,477キャンパスのカタログ（`data/universities.json`）のうち、1限時刻を公式情報で確認でき、かつ対象GTFSの停留所から1.5km以内にある185エントリ（126大学）
   - 関東圏: 97エントリ（58大学）
   - 名古屋圏: 59エントリ（41大学）
+  - 関西圏: 15エントリ（15大学）
+  - 中部・東海圏: 8エントリ（8大学）
+  - 九州・沖縄圏: 6エントリ（5大学）
 - 経路検索対象の鉄道GTFS:
   - 関東圏: TokyoGTFS の鉄道GTFS（`tokyo_rail.zip`）
   - 名古屋圏: 名古屋市営地下鉄・名鉄・近鉄（鉄道線）・名古屋市営バス・愛知県内の市町村/事業者バス（10フィード）・愛知県内鉄道（愛知環状鉄道・あおなみ線・リニモ・豊橋鉄道・城北線）を統合したGTFS（`nagoya_all.zip`）
+  - 関西圏: 近鉄（鉄道線20路線）・GTFSデータリポジトリの関西圏オープンGTFS 52フィード（バス・地域交通）を統合したGTFS（`kansai_all.zip`、5,582停留所・281鉄道駅）
+  - 中部・東海圏: 名古屋圏19フィード・中部・東海圏オープンGTFS 117フィード（バス・明知鉄道等）を統合したGTFS（`chubu_all.zip`、18,058停留所・734鉄道駅）
+  - 九州・沖縄圏: 九州・沖縄圏オープンGTFS 57フィード（熊本市電・熊本電鉄・地域バス等）を統合したGTFS（`kyushu_all.zip`、8,230停留所・52鉄道駅）
 - 未収録:
   - JR東海（公式サイトの robots.txt が時刻表検索URLを拒否し、公開GTFSも無いため。詳細: `docs/jr-central-source-assessment.md`）
   - 名古屋ガイドウェイバス ゆとりーとライン（案内軌条式バス。GTFS未公開・PDF時刻表は系統別で複雑なため今回対象外）
-  - 大阪圏の鉄道（大阪メトロ・JR西日本・阪急・阪神・南海等の公開GTFS未確認）
+  - 関西圏の近鉄以外の鉄道（大阪メトロ・JR西日本・阪急・阪神・南海・京阪・神戸市営地下鉄・京都市営地下鉄等の公開GTFS未確認。2026-12-23時点の調査と全国拡張計画は [national-expansion-plan.md](national-expansion-plan.md) を参照）
+  - 中部・東海圏のJR東海・静岡鉄道・長野/山梨の鉄道網など（公開GTFS未確認）
+  - 九州・沖縄圏の福岡市営地下鉄・JR九州・西日本鉄道・鹿児島市電など（公開GTFS未確認。熊本市電・熊本電鉄を除く）
   - 1.5km圏外のため未計算: 一宮研伸大学（利用可能な市区町村・事業者バスGTFSを確認できず）
   - バス停は1.5km以内だが公式1限時刻未確認のため保留: 愛知教育大学
   - バス停は1.5km以内だが鉄道駅と接続しないコミュニティバスのみのため保留: 名古屋学院大学 瀬戸キャンパス
@@ -162,6 +170,55 @@
 - ID衝突対策: 各フィードの停留所・路線・便・サービス・事業者IDは統合時に `feed名__元ID` へ名前空間化（フィード間で同じ連番IDが衝突しても取り違えない）
 - カレンダー例外: 各フィードの `calendar_dates.txt` も名前空間化して統合（日付限定サービス・運休日の例外を保持）
 - 生成物内の帰属: `ATTRIBUTION.txt`
+
+### 3.9 全国カバレッジ拡張の準備（Phase 0）
+
+- 地域設定: `scripts/regions.mjs` に `kanto` / `nagoya` / `kansai`（準備中） / `chubu`（準備中）を定義。既存の関東・名古屋圏はパス・ポート・キャッシュ指紋を変えずに共通化
+- 供給源調査: `npm run survey:expansion` でGTFSデータリポジトリ全624フィードを集計し、`scripts/qa-reports/expansion/gtfs-sources.json` と `candidate-universities.json` を生成
+  - 関西圏: 68フィード（有効66・すべてオープンライセンス、`QUERY_DATE` カバー56）、候補196大学 / 297キャンパス（京都府は0件、大阪府は2件）
+  - 中部・東海圏（愛知を除く）: 149フィード（有効145・オープン143、`QUERY_DATE` カバー127）、候補75大学 / 89キャンパス
+- ODPT候補・利用条件確認状況: `scripts/expansion/odpt-candidates.json`（認証情報は保存しない）
+- 地域別フィード定義テンプレート・統合GTFS要件: `scripts/expansion/README.md`
+- 詳細なフェーズ計画・ライセンス方針・チェックリスト: [national-expansion-plan.md](national-expansion-plan.md)
+
+### 3.10 関西圏 統合GTFS（近鉄・オープンGTFS）
+
+- 生成物: `transit/gtfs/kansai_all.zip`（展開元 `transit/gtfs/kansai_all/`）と `transit/gtfs/kansai_all.rail-stops.json`
+- 規模: 53フィード（近鉄＋GTFSデータリポジトリ52フィード）・5,582停留所・鉄道駅281・386路線・12,490便・196,568 stop_times・calendar_dates 11,342
+- 内訳:
+  - 近鉄GTFS（鉄道線20路線。既存の `transit/gtfs/kintetsu` を再利用）
+  - 関西圏オープンGTFS 52フィード（滋賀・京都・大阪・兵庫・奈良・和歌山のバス・地域交通。CC BY 4.0 / CC BY 2.1 JP / CC0 1.0）
+  - 候補56フィードのうち4フィードを除外: 夢つばめ（カレンダーなし）、神河町コミュニティバス（stop_timesが時刻単調性違反）、西脇市ループバス/おりひめバス（`QUERY_DATE` をカバーしない）、淡路ジェノバライン（停留所2件で対象外）
+- 生成スクリプト:
+  - フィード定義: `scripts/expansion/feeds.kansai.mjs`
+  - 取得・検証: `scripts/fetch-kansai-gtfs.mjs`（`scripts/qa-reports/expansion/kansai-fetch-report.json`）
+  - 統合: `scripts/build-kansai-combined-gtfs.mjs`（`scripts/qa-reports/expansion/kansai-gtfs-build.json`）
+  - 座標補正: 淡路市あわ神あわ姫バスの2停留所で入れ替わっていた緯度経度を補正
+- 出典・ライセンス: 各フィードの `transit/gtfs/<feed>/SOURCE.json`・`ATTRIBUTION.txt`、統合先の `transit/gtfs/kansai_all/ATTRIBUTION.txt` に記録
+- 制約: 大阪メトロ・JR西日本・阪急・阪神・南海等は未収録。関西15エントリの到達駅数は「近鉄＋オープンGTFSネットワーク内の281鉄道駅」に対する値
+
+### 3.11 中部・東海圏 統合GTFS（名古屋圏・明知鉄道・オープンGTFS）
+
+- 生成物: `transit/gtfs/chubu_all.zip`（展開元 `transit/gtfs/chubu_all/`）と `transit/gtfs/chubu_all.rail-stops.json`
+- 規模: 136フィード（名古屋圏19フィード＋中部・東海圏オープンGTFS117フィード）・18,058停留所・鉄道駅734・1,490路線・74,262便・1,436,123 stop_times・calendar_dates 21,801
+- 取得: `scripts/expansion/feeds.chubu.mjs` の125候補から117フィードを取得・検証（`scripts/fetch-chubu-gtfs.mjs` / `scripts/qa-reports/expansion/chubu-fetch-report.json`）
+  - 除外8件: カレンダーが `QUERY_DATE` 非対応7件（濃飛バス観光路線、熊野市周遊バス、島田市アノリ、南部町、大滝村、南信州飯田3件）、津エアポートライン（停留所2件で対象外）
+- 統合: `scripts/build-chubu-combined-gtfs.mjs`（`scripts/qa-reports/expansion/chubu-gtfs-build.json`）。名古屋圏19フィード（地下鉄・名鉄・近鉄・市バス・愛知県内交通）＋中部117フィードを名前空間化して統合
+- OTPグラフ: `transit/chubu-otpdata`（OSMは `chubu-latest.osm.pbf` と `kansai-latest.osm.pbf`。三重県はGeofabrikの関西PBFに含まれるため両方必要。ヒープ8GB）
+- 追加キャンパス: 公式1限時刻を確認した8キャンパス（岐阜県3・三重県5）を追加。候補だった岐阜大学・岐阜市立女子短期大学は到達1駅/734のみ（バスが時間内に鉄道網へ接続せず）だったため見送り
+- 制約: JR東海・静岡鉄道・長野/山梨の鉄道網などは未収録。中部8エントリの到達駅数は「収録ネットワーク内の734鉄道駅」に対する値
+
+### 3.12 九州・沖縄圏 統合GTFS（熊本市電・熊本電鉄・地域バス）
+
+- 生成物: `transit/gtfs/kyushu_all.zip`（展開元 `transit/gtfs/kyushu_all/`）と `transit/gtfs/kyushu_all.rail-stops.json`
+- 規模: 57フィード・8,230停留所・鉄道駅52・1,728路線・26,988便・867,407 stop_times・calendar_dates 5,145
+- 取得: `scripts/expansion/feeds.kyushu.mjs` の61候補から57フィードを取得・検証（`scripts/fetch-kyushu-gtfs.mjs` / `scripts/qa-reports/expansion/kyushu-fetch-report.json`）
+  - 除外4件: 北九州市平尾台・中津市西谷（カレンダーが `QUERY_DATE` 非対応）、宗像市大島フェリー・新宮町渡船（停留所2件で対象外）
+  - 柳川市コミュニティバスの arrival_time 欠損は departure_time で補完、豊前市バスの0始まり stop_sequence は1始まりに正規化
+- 統合: `scripts/build-kyushu-combined-gtfs.mjs`（`scripts/qa-reports/expansion/kyushu-gtfs-build.json`）
+- OTPグラフ: `transit/kyushu-otpdata`（OSM `transit/osm/kyushu-latest.osm.pbf`、ヒープ8GB）
+- 追加キャンパス: 公式1限時刻を確認した6キャンパス（5大学）を追加（熊本学園大学、平成音楽大学、東海大学 熊本・阿蘇くまもと臨空、九州ルーテル学院大学、熊本県立大学）。熊本大学は学生便覧がログイン必須で公式確認できず保留
+- 制約: 収録鉄道は熊本市電・熊本電鉄のみ。福岡・鹿児島・沖縄等の鉄道網は未収録のため、九州6エントリの到達駅数は「収録ネットワーク内の52鉄道駅」に対する値
 
 ## 4. 地図・道路・駅座標・大学データ
 
@@ -376,6 +433,9 @@ RECOMPUTE_IDS=nagoya-u,meijo npm run compute:reachability
 # data.js / data/routes / data/stations / data/station-index.json を生成
 npm run build:data
 
+# 全国拡張用の供給源・候補大学調査
+npm run survey:expansion
+
 # 単体テスト・公開用静的サイト（dist/）生成
 npm test
 npm run build:site
@@ -385,9 +445,9 @@ python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
 `compute-reachability.mjs` の挙動:
-- 未保存の `region` は `kanto` 扱い。`region: 'nagoya'` のエントリは名古屋圏OTP（8081）を使用
-- OTPサーバが起動していなければ自動で起動します（kanto=8080 / nagoya=8081）
-- ポート変更: `KANTO_OTP_PORT` / `NAGOYA_OTP_PORT`
+- 地域設定は `scripts/regions.mjs` に集約。未保存の `region` は `kanto` 扱い。`region: 'nagoya'` は名古屋圏OTP（8081）、`region: 'kansai'` は関西圏OTP（8082）、`region: 'chubu'` は中部・東海圏OTP（8083）、`region: 'kyushu'` は九州・沖縄圏OTP（8084）を使用
+- OTPサーバが起動していなければ自動で起動します（kanto=8080 / nagoya=8081 / kansai=8082 / chubu=8083 / kyushu=8084）
+- ポート変更: `KANTO_OTP_PORT` / `NAGOYA_OTP_PORT` / `KANSAI_OTP_PORT` / `CHUBU_OTP_PORT` / `KYUSHU_OTP_PORT`
 - **増分キャッシュ**: `scripts/reachability-cache.mjs` が地域GTFS（`tokyo_rail.zip` / `nagoya_all.zip` と `nagoya_all.rail-stops.json`）のSHA-256と、大学ごとの入力（ID・名称・キャンパス・座標・1限開始・地域）＋計算条件（`QUERY_DATE`・`searchWindow: PT6H`・徒歩半径・候補距離・OTP版・キャッシュ版）から指紋を作成。`reachability.json` の `cache` と各エントリの `cacheKey`、`routes.json` の `cacheKey` が一致する場合だけ再利用します
 - GTFSが変更された地域のエントリ、入力（1限時刻・座標・名称等）が変更された大学、共通条件が変更された全エントリだけが再計算対象になります。旧出力（`cacheKey` なし）は初回のみ全件再計算（`legacy-cache`）され、以後は差分のみです。`FORCE_RECOMPUTE=1` / `FORCE_RECOMPUTE_REGION` / `RECOMPUTE_IDS` は従来どおりキャッシュを無視する強制再計算として使えます
 - `DRY_RUN=1` または `--dry-run` で、再計算対象と理由（`legacy-cache` / `cache-miss` / `new` など）を表示し、OTP起動やファイル更新を行わずに確認できます
@@ -422,16 +482,101 @@ python3 -m http.server 8765 --bind 127.0.0.1
 3. `npm run compute:reachability` → `npm run build:data`
 4. 調査結果は `scripts/qa-reports/research/` 配下に保存し、`sourceUrl` を公式情報のURLにする
 
+### 6.6 関西圏GTFSの再生成
+
+```bash
+cd map-site
+node scripts/fetch-kansai-gtfs.mjs
+node scripts/build-kansai-combined-gtfs.mjs
+
+mkdir -p transit/kansai-otpdata
+cp transit/gtfs/kansai_all.zip transit/kansai-otpdata/kansai_all.gtfs.zip
+cat > transit/kansai-otpdata/build-config.json <<'EOF'
+{
+  "transitServiceStart": "2026-12-01",
+  "transitServiceEnd": "2027-12-31",
+  "maxStopToShapeSnapDistance": 350,
+  "osm": [
+    {"source": "../osm/kansai-latest.osm.pbf"}
+  ]
+}
+EOF
+transit/java/Contents/Home/bin/java -Xmx6g -jar transit/otp/otp-2.10.0-shaded.jar --build --save transit/kansai-otpdata
+
+# 関西圏のキャッシュ失効分だけ再計算（GTFSハッシュ変更を検知）
+DRY_RUN=1 npm run compute:reachability
+npm run compute:reachability
+npm run build:data
+npm run validate
+```
+
+### 6.7 中部・東海圏GTFSの再生成
+
+```bash
+cd map-site
+node scripts/fetch-chubu-gtfs.mjs
+node scripts/build-chubu-combined-gtfs.mjs
+
+mkdir -p transit/chubu-otpdata
+cp transit/gtfs/chubu_all.zip transit/chubu-otpdata/chubu_all.gtfs.zip
+cat > transit/chubu-otpdata/build-config.json <<'EOF'
+{
+  "transitServiceStart": "2026-12-01",
+  "transitServiceEnd": "2027-12-31",
+  "maxStopToShapeSnapDistance": 350,
+  "osm": [
+    {"source": "../osm/chubu-latest.osm.pbf"},
+    {"source": "../osm/kansai-latest.osm.pbf"}
+  ]
+}
+EOF
+transit/java/Contents/Home/bin/java -Xmx10g -jar transit/otp/otp-2.10.0-shaded.jar --build --save transit/chubu-otpdata
+
+# OTP_CONCURRENCYはサーバーのHTTPスレッド上限(12)以下に抑える
+DRY_RUN=1 npm run compute:reachability
+OTP_CONCURRENCY=8 UNIVERSITY_CONCURRENCY=2 npm run compute:reachability
+npm run build:data
+npm run validate
+```
+
+### 6.8 九州・沖縄圏GTFSの再生成
+
+```bash
+cd map-site
+node scripts/fetch-kyushu-gtfs.mjs
+node scripts/build-kyushu-combined-gtfs.mjs
+
+mkdir -p transit/kyushu-otpdata
+cp transit/gtfs/kyushu_all.zip transit/kyushu-otpdata/kyushu_all.gtfs.zip
+cat > transit/kyushu-otpdata/build-config.json <<'EOF'
+{
+  "transitServiceStart": "2026-12-01",
+  "transitServiceEnd": "2027-12-31",
+  "maxStopToShapeSnapDistance": 350,
+  "osm": [
+    {"source": "../osm/kyushu-latest.osm.pbf"}
+  ]
+}
+EOF
+transit/java/Contents/Home/bin/java -Xmx8g -jar transit/otp/otp-2.10.0-shaded.jar --build --save transit/kyushu-otpdata
+
+DRY_RUN=1 npm run compute:reachability
+OTP_CONCURRENCY=8 UNIVERSITY_CONCURRENCY=2 npm run compute:reachability
+npm run build:data
+npm run validate
+```
+
 ## 7. 検証・QAレポート
 
 - 大学カタログQA: `npm run qa:universities`（`scripts/qa-reports/`）。読み仮名は全1,016大学で欠落0・不正文字0を確認。2026-12-23に大学名の旧称・略称・誤記26件を公式名称へ修正し、旧称・重複レコード6件をキャンパス単位で統合（`data/university-name-overrides.json`）
-- 自動検証: `npm run validate`（`scripts/validate.mjs`）。必須ファイル、大学カタログ・読み仮名、全156エントリ・route/station・station-index、docs同期、`index.html` 版数、統合/名鉄GTFSの構造（`calendar_dates`・時刻単調性・参照整合）を検証
+- 自動検証: `npm run validate`（`scripts/validate.mjs`）。必須ファイル、大学カタログ・読み仮名、全185エントリ・route/station・station-index、地域設定、docs同期、`index.html` 版数、統合/名鉄/関西/中部/九州GTFSの構造（`calendar_dates`・時刻単調性・参照整合）を検証
 - 単体テスト: `npm test`（`scripts/reachability-cache.test.mjs`）。キャッシュ指紋の安定性・GTFS/入力変更時の失効・再利用判定・並列リミッタを検証
+- 全国拡張調査: `npm run survey:expansion`。GTFSデータリポジトリのフィード一覧と大学カタログを集計し、`scripts/qa-reports/expansion/` に保存（Phase 0の調査結果）
 - CI/CD: `.github/workflows/ci-cd.yml`。Pull Request / main push で `npm test` → `npm run validate` → `npm run qa:universities` → `npm run build:site` を実行し、main push 時は検証成功後に `dist/` を GitHub Pages へデプロイ。初回はリポジトリの Settings → Pages → Build and deployment → Source を「GitHub Actions」に設定する
 - 時限調査: `scripts/qa-reports/research/` 配下の JSON（第1弾・第2弾・名古屋圏・愛知県全大学 `aichi-all/batch-1〜9.json`）。愛知県の集計と保留理由は `scripts/qa-reports/aichi-all/RESEARCH-SUMMARY.md`
 - 旧画面検証（名古屋圏16エントリ時点）: ヘッドレスChrome＋CDPでフィルタ件数（69校）、名古屋大学の駅取得・駅クリック経路表示、名城大学のキャンパス切替、愛知学院大学/愛知淑徳大学の「準備中」案内、愛知大学の2キャンパス、駅逆引き検索「名古屋」、都道府県フィルタ（愛知県）、1440/390/320pxの横溢れ、console error/404なしを確認済み
 - Phase 1〜3＋愛知県追加調査（Wave 2）＋市町村バスGTFS追加・名鉄直通結合（Wave 3）更新後の検証（2026-12-23）:
-  - 全156エントリ（99大学）の `routeFile` / `stationFile` 存在・JSON整合・`stationCount` 一致、`station-index.json`（2,496駅・195,917到達エントリ・156大学）の整合を確認。孤立した瀬戸キャンパスの旧ファイルなし
+  - 全185エントリ（126大学）の `routeFile` / `stationFile` 存在・JSON整合・`stationCount` 一致、`station-index.json`（2,761駅・204,255到達エントリ・185大学）の整合を確認。孤立した瀬戸キャンパスの旧ファイルなし
   - ローカルHTTP（127.0.0.1:8765）で `/`、`/docs/data-sources.html`、`/data.js`、新規キャンパスの `/data/stations/*.json`・`/data/routes/*.json` が200、HTMLがUTF-8で日本語表示可能なことを確認
   - 市町村・事業者バス10フィード追加で統合GTFSは19フィード（3,926停留所・うち鉄道714、544路線、56,392便、988,807 stop_times）。フィード間ID衝突を `feed名__元ID` の名前空間化で解消し、元フィード合計と件数一致を確認
   - 新規9キャンパス（愛知医科大学・愛知文教大学・岡崎大学・岡崎短期大学・桜花学園大学・中部大学・日本赤十字豊田看護大学・豊橋技術科学大学・名古屋商科大学）は最寄りがバス停（徒歩6〜33分）で、到達駅数372〜479。名古屋学院大学 瀬戸キャンパスはコミュニティバス停が鉄道駅と接続せず到達1駅のためエントリ追加を見送り
@@ -441,3 +586,19 @@ python3 -m http.server 8765 --bind 127.0.0.1
   - バス最寄り（例: 名古屋工業大学 曙町一丁目、愛知淑徳大学 長久手 猪高緑地、名古屋市立大学 滝子・田辺通・北千種）・バス経路区間を確認
   - OTP `searchWindow: PT6H` 修正により、日本福祉大学 美浜キャンパスの到達が3駅→344駅に改善することを確認
   - `agent-browser` CLIが環境に未導入のため、今回追加分のブラウザ対話操作テストは未実施（静的チェックとデータ整合性は確認済み）
+- 関西圏パイロット追加後の検証（2026-12-24）:
+  - 関西圏統合GTFS: 53フィード（近鉄＋オープンGTFS52）・5,582停留所・鉄道駅281・386路線・12,490便・196,568 stop_times。取得候補56件のうち4件を理由付きで除外
+  - 公式1限時刻を確認した関西15キャンパス（大阪・京都・奈良）を追加し、全171エントリ / 114大学に。到達駅数は202〜271/281、最寄り駅はすべて鉄道（徒歩4〜24分）
+  - 関西OTPグラフを `transit/kansai-otpdata` に構築。GTFSハッシュ変更により関西15件だけが `cache-miss` として再計算され、既存156件は再利用されることを確認
+  - `data/station-index.json` は2,679駅・199,596到達エントリ・171大学、`npm run validate` は31項目OK
+  - 関西圏の大阪メトロ・JR西日本・阪急・阪神・南海等は未収録のため、到達駅数は収録ネットワーク内の値
+- 中部・東海圏パイロット追加後の検証（2026-12-24）:
+  - 中部・東海圏統合GTFS: 136フィード（名古屋圏19＋中部オープンGTFS117）・18,058停留所・鉄道駅734・1,490路線・74,262便・1,436,123 stop_times。取得候補125件のうち8件を理由付きで除外
+  - 公式1限時刻を確認した8キャンパス（岐阜県3・三重県5）を追加し、全179エントリ / 122大学に。到達駅数は299〜680/734
+  - 岐阜大学・岐阜市立女子短期大学は候補だったが到達1駅/734のみのため追加を見送り
+  - 中部OTPグラフは三重県の道路を含む関西OSMも併用し `transit/chubu-otpdata` に構築。`npm run validate` は32項目OK
+- 九州・沖縄圏パイロット追加後の検証（2026-12-24）:
+  - 九州・沖縄圏統合GTFS: 57フィード・8,230停留所・鉄道駅52・1,728路線・26,988便・867,407 stop_times。取得候補61件のうち4件を理由付きで除外
+  - 公式1限時刻を確認した6キャンパス（熊本学園大学、平成音楽大学、東海大学 熊本・阿蘇くまもと臨空、九州ルーテル学院大学、熊本県立大学）を追加し、全185エントリ / 126大学に。到達駅数は38〜46/52
+  - 熊本大学は学生便覧がログイン必須で公式1限時刻を確認できず保留
+  - 九州OTPグラフを `transit/kyushu-otpdata` に構築（九州市外の鉄道網は未収録）。`npm run validate` は33項目OK

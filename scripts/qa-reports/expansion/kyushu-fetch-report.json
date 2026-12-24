@@ -1,0 +1,3142 @@
+{
+  "generatedAt": "2026-12-23T18:24:39.777Z",
+  "queryDate": "2026-12-18",
+  "source": {
+    "name": "GTFSデータリポジトリ",
+    "api": "https://api.gtfs-data.jp/v2",
+    "licenseNote": "各フィードの license / licenseUrl に従う"
+  },
+  "summary": {
+    "defined": 61,
+    "fetched": 57,
+    "skipped": 4
+  },
+  "feeds": [
+    {
+      "name": "kyushu-amagikankobus-AmagiKankoBus",
+      "title": "株式会社甘木観光バス",
+      "operator": "株式会社甘木観光バス",
+      "publisher": "株式会社甘木観光バス",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://amagikankobus.jp/rosenbus-2/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/amagikankobus/feeds/AmagiKankoBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/amagikankobus/feeds/AmagiKankoBus/files/feed.zip?uid=744167de-d141-434f-baa3-3534c3e26f7d",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:30.486Z",
+      "sha256": "825acfad1e80f3ee0eac1edb04d66f366d7421c60b3a765dc5a7262d31c2375b",
+      "zipBytes": 50277,
+      "dir": "transit/gtfs/kyushu-amagikankobus-AmagiKankoBus",
+      "zip": "transit/gtfs/kyushu-amagikankobus-AmagiKankoBus.zip",
+      "stats": {
+        "stops": 68,
+        "routes": 2,
+        "trips": 138,
+        "stopTimes": 2578,
+        "calendar": 6,
+        "calendarDates": 98
+      },
+      "feedInfo": {
+        "publisher": "株式会社甘木観光バス",
+        "publisherUrl": "https://amagikankobus.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "260831"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "akizuki_ws",
+          "tanushi_wd"
+        ],
+        "activeTripsOnQueryDate": 70,
+        "activeStopTimeRowsOnQueryDate": 1286,
+        "servedStopsOnQueryDate": 63,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "744167de-d141-434f-baa3-3534c3e26f7d",
+        "createdAt": "2026-08-31T15:32:56.677775+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-ashiyatown-AshiyaTownBus",
+      "title": "芦屋町コミュニティバス 芦屋タウンバス",
+      "operator": "芦屋町",
+      "publisher": "芦屋町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.ashiya.lg.jp/soshiki/7/1245.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/ashiyatown/feeds/AshiyaTownBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/ashiyatown/feeds/AshiyaTownBus/files/feed.zip?uid=759f7a6b-5e57-4714-b323-70fffcaf2111",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:30.548Z",
+      "sha256": "8148c57b6f0837d776aa3b6ef59df23714baf5965d07dba2ed2ca5b72655c0d4",
+      "zipBytes": 31309,
+      "dir": "transit/gtfs/kyushu-ashiyatown-AshiyaTownBus",
+      "zip": "transit/gtfs/kyushu-ashiyatown-AshiyaTownBus.zip",
+      "stats": {
+        "stops": 88,
+        "routes": 8,
+        "trips": 116,
+        "stopTimes": 1945,
+        "calendar": 2,
+        "calendarDates": 44
+      },
+      "feedInfo": {
+        "publisher": "福岡県遠賀郡芦屋町",
+        "publisherUrl": "https://www.town.ashiya.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260328",
+        "endDate": "20270331",
+        "version": "20260328"
+      },
+      "calendar": {
+        "startDate": "20260328",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "芦屋町/平日"
+        ],
+        "activeTripsOnQueryDate": 67,
+        "activeStopTimeRowsOnQueryDate": 1133,
+        "servedStopsOnQueryDate": 60,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "759f7a6b-5e57-4714-b323-70fffcaf2111",
+        "createdAt": "2026-02-07T19:41:23.213958+09:00",
+        "fromDate": "2026-03-28",
+        "toDate": "2027-03-31",
+        "memo": "26/03/28ダイヤ改正"
+      }
+    },
+    {
+      "name": "kyushu-buzencity-BuzenCityBus",
+      "title": "豊前市バス",
+      "operator": "豊前市",
+      "publisher": "豊前市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.buzen.lg.jp/bus.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/buzencity/feeds/BuzenCityBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/buzencity/feeds/BuzenCityBus/files/feed.zip?uid=c0175f29-83cf-4787-aba3-477e7b66ef47",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:30.527Z",
+      "sha256": "e9a397eec5fb189c050bf60f35864af4bc4ab27c0c86a82e5561bab11edd8302",
+      "zipBytes": 360196,
+      "dir": "transit/gtfs/kyushu-buzencity-BuzenCityBus",
+      "zip": "transit/gtfs/kyushu-buzencity-BuzenCityBus.zip",
+      "stats": {
+        "stops": 128,
+        "routes": 4,
+        "trips": 109,
+        "stopTimes": 4226,
+        "calendar": 8,
+        "calendarDates": 92
+      },
+      "feedInfo": {
+        "publisher": "福岡県豊前市",
+        "publisherUrl": "https://www.city.buzen.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "20260401"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日・土曜",
+          "平日（月～金）",
+          "平日（水・金）",
+          "平日（火～金）"
+        ],
+        "activeTripsOnQueryDate": 63,
+        "activeStopTimeRowsOnQueryDate": 2268,
+        "servedStopsOnQueryDate": 128,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "c0175f29-83cf-4787-aba3-477e7b66ef47",
+        "createdAt": "2026-03-08T17:36:15.429775+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-chikugocity-HainuzukaStationAreaLoopBus",
+      "title": "羽犬塚駅周辺循環バス（はねバス）",
+      "operator": "筑後市",
+      "publisher": "筑後市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.chikugo.lg.jp/kurashi/_24191/_30805/_30518.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/chikugocity/feeds/HainuzukaStationAreaLoopBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/chikugocity/feeds/HainuzukaStationAreaLoopBus/files/feed.zip?uid=d9de1421-ca63-40e7-9b44-b851ccd997c8",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:30.535Z",
+      "sha256": "da758a1436a7a05de47b67d57fbabe694b8f9d9c97a2f95b02e6546721bb1e8f",
+      "zipBytes": 26501,
+      "dir": "transit/gtfs/kyushu-chikugocity-HainuzukaStationAreaLoopBus",
+      "zip": "transit/gtfs/kyushu-chikugocity-HainuzukaStationAreaLoopBus.zip",
+      "stats": {
+        "stops": 47,
+        "routes": 2,
+        "trips": 30,
+        "stopTimes": 930,
+        "calendar": 2,
+        "calendarDates": 40
+      },
+      "feedInfo": {
+        "publisher": "福岡県筑後市",
+        "publisherUrl": "https://www.city.chikugo.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "20260224"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 16,
+        "activeStopTimeRowsOnQueryDate": 496,
+        "servedStopsOnQueryDate": 47,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "d9de1421-ca63-40e7-9b44-b851ccd997c8",
+        "createdAt": "2026-09-01T17:34:31.477688+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "一部停留所のよみがな表記の修正"
+      }
+    },
+    {
+      "name": "kyushu-chikujotown-ChikujoTownCommunityBus",
+      "title": "築上町コミュニティバス",
+      "operator": "築上町",
+      "publisher": "築上町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.chikujo.fukuoka.jp/s007/010/090/010/100/070/cbus-top.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/chikujotown/feeds/ChikujoTownCommunityBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/chikujotown/feeds/ChikujoTownCommunityBus/files/feed.zip?uid=4f1f9f7b-8f5c-47f7-8adf-7be9c1c68dc4",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:30.828Z",
+      "sha256": "303fe175458cebdeb188aa4adfc3a727408a530363336f8959d7febc148d2510",
+      "zipBytes": 245103,
+      "dir": "transit/gtfs/kyushu-chikujotown-ChikujoTownCommunityBus",
+      "zip": "transit/gtfs/kyushu-chikujotown-ChikujoTownCommunityBus.zip",
+      "stats": {
+        "stops": 75,
+        "routes": 4,
+        "trips": 31,
+        "stopTimes": 747,
+        "calendar": 1,
+        "calendarDates": 22
+      },
+      "feedInfo": {
+        "publisher": "築上町",
+        "publisherUrl": "https://www.town.chikujo.fukuoka.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "20260401n"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日（月～土）"
+        ],
+        "activeTripsOnQueryDate": 31,
+        "activeStopTimeRowsOnQueryDate": 747,
+        "servedStopsOnQueryDate": 75,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "4f1f9f7b-8f5c-47f7-8adf-7be9c1c68dc4",
+        "createdAt": "2026-03-04T13:16:34.614584+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-dazaifucity-DazaifuCityCommunityBus",
+      "title": "太宰府市コミュニティバスまほろば号",
+      "operator": "太宰府市",
+      "publisher": "太宰府市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.dazaifu.lg.jp/site/communitybus/16575.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/dazaifucity/feeds/DazaifuCityCommunityBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/dazaifucity/feeds/DazaifuCityCommunityBus/files/feed.zip?uid=46d5038d-6341-4d00-9a42-d8defb029a92",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:34.616Z",
+      "sha256": "9fca4da2973f45c49721d8b4eb55a8be8f9806d58177436e9f42fc2f2681dbe8",
+      "zipBytes": 27962,
+      "dir": "transit/gtfs/kyushu-dazaifucity-DazaifuCityCommunityBus",
+      "zip": "transit/gtfs/kyushu-dazaifucity-DazaifuCityCommunityBus.zip",
+      "stats": {
+        "stops": 46,
+        "routes": 3,
+        "trips": 21,
+        "stopTimes": 290,
+        "calendar": 2,
+        "calendarDates": 32
+      },
+      "feedInfo": {
+        "publisher": "福岡県太宰府市",
+        "publisherUrl": "https://www.city.dazaifu.lg.jp",
+        "lang": "ja",
+        "startDate": "20250929",
+        "endDate": "20270331",
+        "version": "20260211"
+      },
+      "calendar": {
+        "startDate": "20250929",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "月水金"
+        ],
+        "activeTripsOnQueryDate": 10,
+        "activeStopTimeRowsOnQueryDate": 170,
+        "servedStopsOnQueryDate": 29,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "46d5038d-6341-4d00-9a42-d8defb029a92",
+        "createdAt": "2026-02-20T10:37:43.897733+09:00",
+        "fromDate": "2025-09-29",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-fukuoka-kawasakitown-KawasakiTownFureaiBus",
+      "title": "川崎町ふれあいバス",
+      "operator": "川崎町",
+      "publisher": "川崎町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town-kawasaki.com/kurashi/joho/167",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/fukuoka-kawasakitown/feeds/KawasakiTownFureaiBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/fukuoka-kawasakitown/feeds/KawasakiTownFureaiBus/files/feed.zip?uid=92d3d221-823a-4772-9a08-aa64f5f9c6e2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:30.847Z",
+      "sha256": "473dbff8b7fc70f5fcd2f90738b852c64e2e6697bacc8be9b56874dd9b018d66",
+      "zipBytes": 109156,
+      "dir": "transit/gtfs/kyushu-fukuoka-kawasakitown-KawasakiTownFureaiBus",
+      "zip": "transit/gtfs/kyushu-fukuoka-kawasakitown-KawasakiTownFureaiBus.zip",
+      "stats": {
+        "stops": 106,
+        "routes": 5,
+        "trips": 37,
+        "stopTimes": 857,
+        "calendar": 2,
+        "calendarDates": 38
+      },
+      "feedInfo": {
+        "publisher": "福岡県田川郡川崎町",
+        "publisherUrl": "https://www.town-kawasaki.com/",
+        "lang": "ja",
+        "startDate": "20251001",
+        "endDate": "20270331",
+        "version": "20260219"
+      },
+      "calendar": {
+        "startDate": "20251001",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "平日土"
+        ],
+        "activeTripsOnQueryDate": 37,
+        "activeStopTimeRowsOnQueryDate": 857,
+        "servedStopsOnQueryDate": 106,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "92d3d221-823a-4772-9a08-aa64f5f9c6e2",
+        "createdAt": "2026-02-19T14:16:04.116360+09:00",
+        "fromDate": "2025-10-01",
+        "toDate": "2027-03-31",
+        "memo": "停留所2か所の位置変更"
+      }
+    },
+    {
+      "name": "kyushu-fukuoka-kogacity-KogaBus",
+      "title": "コガバス",
+      "operator": "古賀市",
+      "publisher": "古賀市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.koga.fukuoka.jp/cityhall/work/kikaku/012.php",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/fukuoka-kogacity/feeds/KogaBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/fukuoka-kogacity/feeds/KogaBus/files/feed.zip?uid=719b8604-4930-4a85-8278-f646f00a2468",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:30.836Z",
+      "sha256": "d7fd39e91d4528aa30bd0c4e9cc27bcee92cc20aa2c97142729827d64e104d3a",
+      "zipBytes": 28493,
+      "dir": "transit/gtfs/kyushu-fukuoka-kogacity-KogaBus",
+      "zip": "transit/gtfs/kyushu-fukuoka-kogacity-KogaBus.zip",
+      "stats": {
+        "stops": 26,
+        "routes": 2,
+        "trips": 36,
+        "stopTimes": 342,
+        "calendar": 1,
+        "calendarDates": 16
+      },
+      "feedInfo": {
+        "publisher": "福岡県古賀市",
+        "publisherUrl": "https://www.city.koga.fukuoka.jp/",
+        "lang": "ja",
+        "startDate": "20260601",
+        "endDate": "20270331",
+        "version": "20260601"
+      },
+      "calendar": {
+        "startDate": "20260601",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "通年"
+        ],
+        "activeTripsOnQueryDate": 36,
+        "activeStopTimeRowsOnQueryDate": 342,
+        "servedStopsOnQueryDate": 26,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "719b8604-4930-4a85-8278-f646f00a2468",
+        "createdAt": "2026-05-31T12:03:56.506863+09:00",
+        "fromDate": "2026-06-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-fukuokacity-ImajukuMeinohamaLine",
+      "title": "今宿姪浜線乗合バス",
+      "operator": "福岡市",
+      "publisher": "福岡市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.fukuoka.lg.jp/jutaku-toshi/chiikikotsu/machi/imajuku-meinohama.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/fukuokacity/feeds/ImajukuMeinohamaLine",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/fukuokacity/feeds/ImajukuMeinohamaLine/files/feed.zip?uid=ebed48fa-8489-4ee5-943e-186c01768042",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:31.155Z",
+      "sha256": "a170c057cb296dd0c1076b9a647c146a2be6f1fe643a1df3fccd069e3c2ef005",
+      "zipBytes": 23934,
+      "dir": "transit/gtfs/kyushu-fukuokacity-ImajukuMeinohamaLine",
+      "zip": "transit/gtfs/kyushu-fukuokacity-ImajukuMeinohamaLine.zip",
+      "stats": {
+        "stops": 38,
+        "routes": 1,
+        "trips": 34,
+        "stopTimes": 658,
+        "calendar": 2,
+        "calendarDates": 74
+      },
+      "feedInfo": {
+        "publisher": "福岡市",
+        "publisherUrl": "https://www.city.fukuoka.lg.jp/",
+        "lang": "ja",
+        "startDate": "20250401",
+        "endDate": "20270331",
+        "version": "20260223"
+      },
+      "calendar": {
+        "startDate": "20250401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "weekday"
+        ],
+        "activeTripsOnQueryDate": 18,
+        "activeStopTimeRowsOnQueryDate": 338,
+        "servedStopsOnQueryDate": 38,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "ebed48fa-8489-4ee5-943e-186c01768042",
+        "createdAt": "2026-04-07T10:20:37.543197+09:00",
+        "fromDate": "2025-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-fukutsucity-minibus",
+      "title": "ふくつミニバス・ふくつ乗合タクシー",
+      "operator": "福津市",
+      "publisher": "福津市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.fukutsu.lg.jp/soshiki/toshi_keikaku/toshi_seisaku/2/1/minibus.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/fukutsucity/feeds/minibus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/fukutsucity/feeds/minibus/files/feed.zip?uid=9e63f770-7ed4-4cd7-8b29-984cad820f48",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:31.178Z",
+      "sha256": "302b4a5b5aca5373cbcbd2c51fd9d3d7ab4b3fe9d2af0e3eecd4b2a144f9143c",
+      "zipBytes": 274057,
+      "dir": "transit/gtfs/kyushu-fukutsucity-minibus",
+      "zip": "transit/gtfs/kyushu-fukutsucity-minibus.zip",
+      "stats": {
+        "stops": 241,
+        "routes": 6,
+        "trips": 44,
+        "stopTimes": 1699,
+        "calendar": 1,
+        "calendarDates": 23
+      },
+      "feedInfo": {
+        "publisher": "福津市",
+        "publisherUrl": "https://www.city.fukutsu.lg.jp/kurashi/kotsu/minibus.html",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2025/10/1改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "月～土"
+        ],
+        "activeTripsOnQueryDate": 44,
+        "activeStopTimeRowsOnQueryDate": 1699,
+        "servedStopsOnQueryDate": 241,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "9e63f770-7ed4-4cd7-8b29-984cad820f48",
+        "createdAt": "2026-02-17T12:11:44.625376+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "休日・祝日のデータ更新"
+      }
+    },
+    {
+      "name": "kyushu-hiradocity-fureaibus",
+      "title": "ふれあいバス",
+      "operator": "平戸市",
+      "publisher": "平戸市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.hirado.nagasaki.jp/kurashi/life/sumai/koutu/bus/bus01.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/hiradocity/feeds/fureaibus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/hiradocity/feeds/fureaibus/files/feed.zip?uid=6ec56205-50e4-4d1d-b5d4-141fbe79c2fc",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:34.034Z",
+      "sha256": "b99095ce5f5de86164b483896125ece6f8f59ce242c915e81bfe7a3690baf180",
+      "zipBytes": 183885,
+      "dir": "transit/gtfs/kyushu-hiradocity-fureaibus",
+      "zip": "transit/gtfs/kyushu-hiradocity-fureaibus.zip",
+      "stats": {
+        "stops": 155,
+        "routes": 7,
+        "trips": 65,
+        "stopTimes": 1271,
+        "calendar": 8,
+        "calendarDates": 326
+      },
+      "feedInfo": {
+        "publisher": "平戸市",
+        "publisherUrl": "https://www.city.hirado.nagasaki.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "261001_fnl-2026年09月02日 09時18分16秒-西沢ツールver9.03"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日",
+          "平日土曜",
+          "平日登校日",
+          "月・水・金"
+        ],
+        "activeTripsOnQueryDate": 53,
+        "activeStopTimeRowsOnQueryDate": 1077,
+        "servedStopsOnQueryDate": 152,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "6ec56205-50e4-4d1d-b5d4-141fbe79c2fc",
+        "createdAt": "2026-09-02T09:23:29.303161+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": "大島循環線の追加、飯良線の時間変更"
+      }
+    },
+    {
+      "name": "kyushu-hisayamatown-HisayamaIkoBus",
+      "title": "久山町コミュニティバス イコバス",
+      "operator": "久山町",
+      "publisher": "久山町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.hisayama.fukuoka.jp/gyosei/kurashi/doro_kotsu/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/hisayamatown/feeds/HisayamaIkoBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/hisayamatown/feeds/HisayamaIkoBus/files/feed.zip?uid=b28f8863-a67a-470e-9cec-a566229c1362",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:31.454Z",
+      "sha256": "0be3b2fd79732e6a285c9ae7cd63d7632fd35ac0f12a0a05e111c1fec625b2b3",
+      "zipBytes": 140509,
+      "dir": "transit/gtfs/kyushu-hisayamatown-HisayamaIkoBus",
+      "zip": "transit/gtfs/kyushu-hisayamatown-HisayamaIkoBus.zip",
+      "stats": {
+        "stops": 87,
+        "routes": 2,
+        "trips": 194,
+        "stopTimes": 4395,
+        "calendar": 3,
+        "calendarDates": 48
+      },
+      "feedInfo": {
+        "publisher": "福岡県糟屋郡久山町",
+        "publisherUrl": "https://www.town.hisayama.fukuoka.jp/",
+        "lang": "ja",
+        "startDate": "20260321",
+        "endDate": "20270331",
+        "version": "20260321"
+      },
+      "calendar": {
+        "startDate": "20260321",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 86,
+        "activeStopTimeRowsOnQueryDate": 1948,
+        "servedStopsOnQueryDate": 87,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "b28f8863-a67a-470e-9cec-a566229c1362",
+        "createdAt": "2026-04-08T20:23:40.953061+09:00",
+        "fromDate": "2026-03-21",
+        "toDate": "2027-03-31",
+        "memo": "26/04/02 時刻表データの一部修正"
+      }
+    },
+    {
+      "name": "kyushu-imaricity-imarinbus",
+      "title": "いまりんバス",
+      "operator": "伊万里市",
+      "publisher": "伊万里市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.imari.lg.jp/2720.htm",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/imaricity/feeds/imarinbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/imaricity/feeds/imarinbus/files/feed.zip?uid=1a9baf1b-984f-4684-9c33-2de646680e5c",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:31.466Z",
+      "sha256": "2a9d41782ab0a9dee6c92e8d9bac0ad1f33612dfa0245e585f4eea0efd05e9f0",
+      "zipBytes": 98650,
+      "dir": "transit/gtfs/kyushu-imaricity-imarinbus",
+      "zip": "transit/gtfs/kyushu-imaricity-imarinbus.zip",
+      "stats": {
+        "stops": 148,
+        "routes": 6,
+        "trips": 32,
+        "stopTimes": 1265,
+        "calendar": 6,
+        "calendarDates": 126
+      },
+      "feedInfo": {
+        "publisher": "伊万里市",
+        "publisherUrl": "https://www.city.imari.saga.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026-2026年02月24日 09時42分10秒-西沢ツールver8.26"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "毎日",
+          "火金"
+        ],
+        "activeTripsOnQueryDate": 18,
+        "activeStopTimeRowsOnQueryDate": 678,
+        "servedStopsOnQueryDate": 118,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "1a9baf1b-984f-4684-9c33-2de646680e5c",
+        "createdAt": "2026-03-18T13:22:01.614037+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026.4.1~2027.3.31データ 地域線の第４便増便"
+      }
+    },
+    {
+      "name": "kyushu-kagoshimacity-aibus",
+      "title": "鹿児島市コミュニティバス「あいばす」",
+      "operator": "鹿児島市",
+      "publisher": "鹿児島市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kagoshima.lg.jp/kikakuzaisei/kikaku/kotuseisaku/machizukuri/igai/kokyo/aibus/aibus.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kagoshimacity/feeds/aibus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kagoshimacity/feeds/aibus/files/feed.zip?uid=24e11db4-03f5-4580-a9ae-b43f7227e520",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:31.771Z",
+      "sha256": "e8c0ea5a3f1c4de8878c5a101481286278f581de5f9ea71eab6cc91b20777d2d",
+      "zipBytes": 124622,
+      "dir": "transit/gtfs/kyushu-kagoshimacity-aibus",
+      "zip": "transit/gtfs/kyushu-kagoshimacity-aibus.zip",
+      "stats": {
+        "stops": 2037,
+        "routes": 77,
+        "trips": 165,
+        "stopTimes": 6629,
+        "calendar": 8,
+        "calendarDates": 153
+      },
+      "feedInfo": {
+        "publisher": "かごしま市コミュニティバス「あいばす」",
+        "publisherUrl": "http://www.city.kagoshima.lg.jp/kikakuzaisei/kikaku/kotuseisaku/machizukuri/igai/kokyo/aibus/aibus.html",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270331",
+        "version": "20261001_01"
+      },
+      "calendar": {
+        "startDate": "20200921",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "伊敷西部支所発・平日夕方便",
+          "伊敷西部犬迫始発・登校便",
+          "入佐・栗之迫ルート12便",
+          "吉野中学校登校日のみ",
+          "日曜以外",
+          "月水金"
+        ],
+        "activeTripsOnQueryDate": 118,
+        "activeStopTimeRowsOnQueryDate": 4501,
+        "servedStopsOnQueryDate": 737,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "24e11db4-03f5-4580-a9ae-b43f7227e520",
+        "createdAt": "2026-10-13T15:25:57.431377+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-03-31",
+        "memo": "伊敷西部地域、郡山地域のルート・ダイヤ見直し 吉田地域の廃止"
+      }
+    },
+    {
+      "name": "kyushu-kamacity-KamaCityBus",
+      "title": "嘉麻市バス",
+      "operator": "嘉麻市",
+      "publisher": "嘉麻市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kama.lg.jp/soshiki/41/28449.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kamacity/feeds/KamaCityBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kamacity/feeds/KamaCityBus/files/feed.zip?uid=ad63de61-7d6b-4172-a2ae-434e1a0741b2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:31.870Z",
+      "sha256": "6ace7e018a78316c7ea69b282685ecb2ae1a736f804f8f7698251bb98216e798",
+      "zipBytes": 1156212,
+      "dir": "transit/gtfs/kyushu-kamacity-KamaCityBus",
+      "zip": "transit/gtfs/kyushu-kamacity-KamaCityBus.zip",
+      "stats": {
+        "stops": 257,
+        "routes": 16,
+        "trips": 195,
+        "stopTimes": 6990,
+        "calendar": 5,
+        "calendarDates": 76
+      },
+      "feedInfo": {
+        "publisher": "福岡県嘉麻市",
+        "publisherUrl": "https://www.city.kama.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "20260401"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "平日土"
+        ],
+        "activeTripsOnQueryDate": 109,
+        "activeStopTimeRowsOnQueryDate": 3779,
+        "servedStopsOnQueryDate": 257,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "ad63de61-7d6b-4172-a2ae-434e1a0741b2",
+        "createdAt": "2026-03-14T21:37:38.731049+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-kamizonokotsu-SuperBanpeiyu",
+      "title": "すーぱーばんぺいゆ",
+      "operator": "株式会社神園交通",
+      "publisher": "株式会社神園交通",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://k-2121.jp/banpeiyu/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kamizonokotsu/feeds/SuperBanpeiyu",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kamizonokotsu/feeds/SuperBanpeiyu/files/feed.zip?uid=93dcd600-c3b0-4aef-912d-bc8a548ee6f4",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:32.122Z",
+      "sha256": "0121edd2b124b24aa5039a033c8fc0414396fc85ee0a3ca014ac71b3709db750",
+      "zipBytes": 27186,
+      "dir": "transit/gtfs/kyushu-kamizonokotsu-SuperBanpeiyu",
+      "zip": "transit/gtfs/kyushu-kamizonokotsu-SuperBanpeiyu.zip",
+      "stats": {
+        "stops": 4,
+        "routes": 1,
+        "trips": 16,
+        "stopTimes": 35,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "株式会社神園交通",
+        "publisherUrl": "https://k-2121.jp/",
+        "lang": "ja",
+        "startDate": "20260918",
+        "endDate": "20270917",
+        "version": "20260918"
+      },
+      "calendar": {
+        "startDate": "20260918",
+        "endDate": "20270917",
+        "activeServicesOnQueryDate": [
+          "全日"
+        ],
+        "activeTripsOnQueryDate": 16,
+        "activeStopTimeRowsOnQueryDate": 35,
+        "servedStopsOnQueryDate": 4,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "93dcd600-c3b0-4aef-912d-bc8a548ee6f4",
+        "createdAt": "2026-11-25T14:49:10.789808+09:00",
+        "fromDate": "2026-09-18",
+        "toDate": "2027-09-17",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-kandatown-KandaTownCommunityBus",
+      "title": "苅田町コミュニティバス",
+      "operator": "苅田町",
+      "publisher": "苅田町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.kanda.lg.jp/_1021/_1050/_1094.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kandatown/feeds/KandaTownCommunityBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kandatown/feeds/KandaTownCommunityBus/files/feed.zip?uid=8a7d0245-a980-4ff9-894e-ad2ac3b10d3d",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:32.166Z",
+      "sha256": "1de07664db5157c95a5b4e409f33bfe8fb3218270cdda0d5e8662bd95daf2215",
+      "zipBytes": 115981,
+      "dir": "transit/gtfs/kyushu-kandatown-KandaTownCommunityBus",
+      "zip": "transit/gtfs/kyushu-kandatown-KandaTownCommunityBus.zip",
+      "stats": {
+        "stops": 150,
+        "routes": 4,
+        "trips": 35,
+        "stopTimes": 1391,
+        "calendar": 3,
+        "calendarDates": 47
+      },
+      "feedInfo": {
+        "publisher": "福岡県京都郡苅田町",
+        "publisherUrl": "https://www.town.kanda.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "20260401"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日（月～金）",
+          "月曜～土曜",
+          "毎日"
+        ],
+        "activeTripsOnQueryDate": 35,
+        "activeStopTimeRowsOnQueryDate": 1391,
+        "servedStopsOnQueryDate": 150,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "8a7d0245-a980-4ff9-894e-ad2ac3b10d3d",
+        "createdAt": "2026-03-07T15:47:01.468265+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-kasugacity-yayoi_kasuga",
+      "title": "春日市コミュニティバスやよい",
+      "operator": "春日市",
+      "publisher": "春日市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1001364/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kasugacity/feeds/yayoi_kasuga",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kasugacity/feeds/yayoi_kasuga/files/feed.zip?uid=75b9fab4-7ed9-408f-878b-700b2969f376",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:32.406Z",
+      "sha256": "46810fd34c249ccb533345776bc6e2f7d45353d4e8296806a7b773f343beca13",
+      "zipBytes": 70205,
+      "dir": "transit/gtfs/kyushu-kasugacity-yayoi_kasuga",
+      "zip": "transit/gtfs/kyushu-kasugacity-yayoi_kasuga.zip",
+      "stats": {
+        "stops": 271,
+        "routes": 7,
+        "trips": 84,
+        "stopTimes": 2406,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "春日市",
+        "publisherUrl": "https://www.city.kasuga.fukuoka.jp/",
+        "lang": "ja",
+        "startDate": "20260414",
+        "endDate": "20270331",
+        "version": "2025/10/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260414",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "毎日"
+        ],
+        "activeTripsOnQueryDate": 84,
+        "activeStopTimeRowsOnQueryDate": 2406,
+        "servedStopsOnQueryDate": 271,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "75b9fab4-7ed9-408f-878b-700b2969f376",
+        "createdAt": "2026-06-25T02:31:16.611167+09:00",
+        "fromDate": "2026-04-14",
+        "toDate": "2027-03-31",
+        "memo": "新規登録"
+      }
+    },
+    {
+      "name": "kyushu-kitakyushucity-edamitsu",
+      "title": "八幡東区枝光地区",
+      "operator": "北九州市",
+      "publisher": "北九州市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kitakyushu.lg.jp/shisei/menu01_0521.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/edamitsu",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/edamitsu/files/feed.zip?uid=7a638ccb-6c95-498b-803b-10a61313b94d",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:32.486Z",
+      "sha256": "0dc94d41e59ca9fe1f73ceff0938f9113b101754dc5dc4de5bac3a5ec097a658",
+      "zipBytes": 28467,
+      "dir": "transit/gtfs/kyushu-kitakyushucity-edamitsu",
+      "zip": "transit/gtfs/kyushu-kitakyushucity-edamitsu.zip",
+      "stats": {
+        "stops": 63,
+        "routes": 5,
+        "trips": 120,
+        "stopTimes": 2565,
+        "calendar": 1,
+        "calendarDates": 11
+      },
+      "feedInfo": {
+        "publisher": "北九州市",
+        "publisherUrl": "http://www.city.kitakyushu.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261215",
+        "endDate": "20270331",
+        "version": "2026/12/15改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20261215",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日・土曜"
+        ],
+        "activeTripsOnQueryDate": 56,
+        "activeStopTimeRowsOnQueryDate": 1203,
+        "servedStopsOnQueryDate": 63,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "7a638ccb-6c95-498b-803b-10a61313b94d",
+        "createdAt": "2026-12-16T16:11:35.272840+09:00",
+        "fromDate": "2026-12-15",
+        "toDate": "2027-03-31",
+        "memo": "年末年始の運行情報を更新"
+      }
+    },
+    {
+      "name": "kyushu-kitakyushucity-higashitani",
+      "title": "小倉南区東谷地区",
+      "operator": "北九州市",
+      "publisher": "北九州市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kitakyushu.lg.jp/shisei/menu01_0521.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/higashitani",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/higashitani/files/feed.zip?uid=7a07d6c6-321e-493a-b4b8-7579bbf6d04d",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:32.677Z",
+      "sha256": "0044c7e6ed042ad15c062f3778f2cdecfc0dc9544ea8e9d317d2eb37905c3766",
+      "zipBytes": 9922,
+      "dir": "transit/gtfs/kyushu-kitakyushucity-higashitani",
+      "zip": "transit/gtfs/kyushu-kitakyushucity-higashitani.zip",
+      "stats": {
+        "stops": 38,
+        "routes": 1,
+        "trips": 11,
+        "stopTimes": 220,
+        "calendar": 1,
+        "calendarDates": 22
+      },
+      "feedInfo": {
+        "publisher": "北九州市",
+        "publisherUrl": "https://www.city.kitakyushu.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日・土曜"
+        ],
+        "activeTripsOnQueryDate": 11,
+        "activeStopTimeRowsOnQueryDate": 220,
+        "servedStopsOnQueryDate": 38,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "7a07d6c6-321e-493a-b4b8-7579bbf6d04d",
+        "createdAt": "2026-03-20T18:54:56.193758+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "期間の延長、祝日の更新"
+      }
+    },
+    {
+      "name": "kyushu-kitakyushucity-okura",
+      "title": "八幡東区大蔵地区",
+      "operator": "北九州市",
+      "publisher": "北九州市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kitakyushu.lg.jp/shisei/menu01_0521.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/okura",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/okura/files/feed.zip?uid=477cc42a-86d1-4602-97bf-5ce441287cbe",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:32.966Z",
+      "sha256": "a2c63bf1eedb51ce1117e3ac9401c07bfc72d97ecd69ad46100299a813defe1e",
+      "zipBytes": 10588,
+      "dir": "transit/gtfs/kyushu-kitakyushucity-okura",
+      "zip": "transit/gtfs/kyushu-kitakyushucity-okura.zip",
+      "stats": {
+        "stops": 25,
+        "routes": 3,
+        "trips": 18,
+        "stopTimes": 352,
+        "calendar": 1,
+        "calendarDates": 17
+      },
+      "feedInfo": {
+        "publisher": "北九州市",
+        "publisherUrl": "https://www.city.kitakyushu.lg.jp",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 18,
+        "activeStopTimeRowsOnQueryDate": 352,
+        "servedStopsOnQueryDate": 25,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "477cc42a-86d1-4602-97bf-5ce441287cbe",
+        "createdAt": "2026-03-20T20:01:23.995778+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "有効期間の更新、祝日の更新"
+      }
+    },
+    {
+      "name": "kyushu-kitakyushucity-oma-dobaru",
+      "title": "小倉南区合馬・道原地区",
+      "operator": "北九州市",
+      "publisher": "北九州市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kitakyushu.lg.jp/shisei/menu01_0521.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/oma-dobaru",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/oma-dobaru/files/feed.zip?uid=d4556b97-e752-4572-b5c0-571ae5a65eb7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:33.101Z",
+      "sha256": "b6f897566a356239b16f9ada570fca35479c8f325975a340068a35da7f532771",
+      "zipBytes": 7176,
+      "dir": "transit/gtfs/kyushu-kitakyushucity-oma-dobaru",
+      "zip": "transit/gtfs/kyushu-kitakyushucity-oma-dobaru.zip",
+      "stats": {
+        "stops": 44,
+        "routes": 2,
+        "trips": 15,
+        "stopTimes": 188,
+        "calendar": 1,
+        "calendarDates": 17
+      },
+      "feedInfo": {
+        "publisher": "北九州市",
+        "publisherUrl": "http://www.city.kitakyushu.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 15,
+        "activeStopTimeRowsOnQueryDate": 188,
+        "servedStopsOnQueryDate": 44,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "d4556b97-e752-4572-b5c0-571ae5a65eb7",
+        "createdAt": "2026-03-20T17:53:49.185676+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "期間の延長、祝日の更新"
+      }
+    },
+    {
+      "name": "kyushu-kitakyushucity-tashiro-kawachi",
+      "title": "八幡東区田代・河内地区",
+      "operator": "北九州市",
+      "publisher": "北九州市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kitakyushu.lg.jp/shisei/menu01_0521.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/tashiro-kawachi",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/tashiro-kawachi/files/feed.zip?uid=39192710-07b8-406c-9dd3-409236c2738e",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:33.253Z",
+      "sha256": "dfbab04b22e3758b05706b60939e6652559882ca4f268b71e58c724ca31ae415",
+      "zipBytes": 13654,
+      "dir": "transit/gtfs/kyushu-kitakyushucity-tashiro-kawachi",
+      "zip": "transit/gtfs/kyushu-kitakyushucity-tashiro-kawachi.zip",
+      "stats": {
+        "stops": 11,
+        "routes": 1,
+        "trips": 21,
+        "stopTimes": 213,
+        "calendar": 4,
+        "calendarDates": 416
+      },
+      "feedInfo": {
+        "publisher": "北九州市",
+        "publisherUrl": "https://www.city.kitakyushu.lg.jp/index.html",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "河内小登校日"
+        ],
+        "activeTripsOnQueryDate": 14,
+        "activeStopTimeRowsOnQueryDate": 143,
+        "servedStopsOnQueryDate": 11,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "39192710-07b8-406c-9dd3-409236c2738e",
+        "createdAt": "2026-03-23T14:28:44.530760+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "期間の延長、祝日の更新"
+      }
+    },
+    {
+      "name": "kyushu-kitakyushucity-tsunemi-kitaku",
+      "title": "門司区恒見・喜多久地区",
+      "operator": "北九州市",
+      "publisher": "北九州市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kitakyushu.lg.jp/shisei/menu01_0521.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/tsunemi-kitaku",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kitakyushucity/feeds/tsunemi-kitaku/files/feed.zip?uid=79a30fca-89f2-4225-9d1b-0ef7751221b7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:33.397Z",
+      "sha256": "ee22e8a1ff9904d9b78eca41fcd51bb6b361d4807ccd86c98e47dd7f2d3c4dfa",
+      "zipBytes": 8011,
+      "dir": "transit/gtfs/kyushu-kitakyushucity-tsunemi-kitaku",
+      "zip": "transit/gtfs/kyushu-kitakyushucity-tsunemi-kitaku.zip",
+      "stats": {
+        "stops": 22,
+        "routes": 1,
+        "trips": 30,
+        "stopTimes": 596,
+        "calendar": 2,
+        "calendarDates": 24
+      },
+      "feedInfo": {
+        "publisher": "北九州市",
+        "publisherUrl": "https://www.city.kitakyushu.lg.jp",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 16,
+        "activeStopTimeRowsOnQueryDate": 330,
+        "servedStopsOnQueryDate": 22,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "79a30fca-89f2-4225-9d1b-0ef7751221b7",
+        "createdAt": "2026-03-21T10:29:01.522550+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "期間の更新、祝日の更新"
+      }
+    },
+    {
+      "name": "kyushu-kuma-bus-kuma-bus",
+      "title": "熊本バス",
+      "operator": "熊本バス",
+      "publisher": "熊本バス",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.kuma-bus.co.jp/bustime/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kuma-bus/feeds/kuma-bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kuma-bus/feeds/kuma-bus/files/feed.zip?uid=3162133d-cde4-4367-9762-06fb2485850f",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:34.608Z",
+      "sha256": "c28ca5cf0376f5ad4bda78f05bff16baf73113ecb726fd35d7f289ee5d34777f",
+      "zipBytes": 751632,
+      "dir": "transit/gtfs/kyushu-kuma-bus-kuma-bus",
+      "zip": "transit/gtfs/kyushu-kuma-bus-kuma-bus.zip",
+      "stats": {
+        "stops": 541,
+        "routes": 67,
+        "trips": 1322,
+        "stopTimes": 45335,
+        "calendar": 4,
+        "calendarDates": 20
+      },
+      "feedInfo": {
+        "publisher": "熊本バス",
+        "publisherUrl": "http://www.kuma-bus.co.jp/",
+        "lang": "ja",
+        "startDate": "20261202",
+        "endDate": "20270326",
+        "version": "20261202_20261223"
+      },
+      "calendar": {
+        "startDate": "20261202",
+        "endDate": "20270326",
+        "activeServicesOnQueryDate": [
+          "1_11_20261202"
+        ],
+        "activeTripsOnQueryDate": 348,
+        "activeStopTimeRowsOnQueryDate": 12342,
+        "servedStopsOnQueryDate": 539,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "3162133d-cde4-4367-9762-06fb2485850f",
+        "createdAt": "2026-12-23T04:05:31.395202+09:00",
+        "fromDate": "2026-12-02",
+        "toDate": "2027-03-26",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "kyushu-kumamoto-shiden-kumamotoshiden",
+      "title": "熊本市電",
+      "operator": "熊本市交通局",
+      "publisher": "熊本市交通局",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "http://www.kotsu-kumamoto.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kumamoto-shiden/feeds/kumamotoshiden",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kumamoto-shiden/feeds/kumamotoshiden/files/feed.zip?uid=63e21e68-7eee-4bda-bba6-a6f40cb620ef",
+      "license": "CC BY 2.1 JP",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.1/jp/",
+      "fetchedAt": "2026-12-23T18:24:33.785Z",
+      "sha256": "f113520ead4a40295c552fb76baefa13a7701beb099f0abc564cfa9d974af383",
+      "zipBytes": 205504,
+      "dir": "transit/gtfs/kyushu-kumamoto-shiden-kumamotoshiden",
+      "zip": "transit/gtfs/kyushu-kumamoto-shiden-kumamotoshiden.zip",
+      "stats": {
+        "stops": 69,
+        "routes": 2,
+        "trips": 1139,
+        "stopTimes": 28779,
+        "calendar": 3,
+        "calendarDates": 108
+      },
+      "feedInfo": {
+        "publisher": "熊本市交通局",
+        "publisherUrl": "http://www.kotsu-kumamoto.jp/",
+        "lang": "ja",
+        "startDate": "20250601",
+        "endDate": "20270331",
+        "version": "-2025年04月03日 10時57分43秒-西沢ツールver8.22熊本市電用拡張"
+      },
+      "calendar": {
+        "startDate": "20250601",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 380,
+        "activeStopTimeRowsOnQueryDate": 9384,
+        "servedStopsOnQueryDate": 69,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "63e21e68-7eee-4bda-bba6-a6f40cb620ef",
+        "createdAt": "2025-05-27T10:27:56.890521+09:00",
+        "fromDate": "2025-06-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-kumamoto-toshibus-kumamoto-toshibus",
+      "title": "熊本都市バス",
+      "operator": "熊本都市バス",
+      "publisher": "熊本都市バス",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.kumamoto-toshibus.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kumamoto-toshibus/feeds/kumamoto-toshibus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kumamoto-toshibus/feeds/kumamoto-toshibus/files/feed.zip?uid=7b6ffbdf-0697-4977-ae70-3224e9b8e6e6",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:35.608Z",
+      "sha256": "b522050e91a43ec64e0dd4e81e3d971ef0d8b08418c3be7ccb478a3e93f3cabd",
+      "zipBytes": 2186819,
+      "dir": "transit/gtfs/kyushu-kumamoto-toshibus-kumamoto-toshibus",
+      "zip": "transit/gtfs/kyushu-kumamoto-toshibus-kumamoto-toshibus.zip",
+      "stats": {
+        "stops": 819,
+        "routes": 553,
+        "trips": 5340,
+        "stopTimes": 137256,
+        "calendar": 27,
+        "calendarDates": 36
+      },
+      "feedInfo": {
+        "publisher": "熊本都市バス",
+        "publisherUrl": "https://www.kumamoto-toshibus.co.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270407",
+        "version": "20261201_20261223"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270407",
+        "activeServicesOnQueryDate": [
+          "11_1_20261201",
+          "12_2_20261201",
+          "13_3_20261201"
+        ],
+        "activeTripsOnQueryDate": 1073,
+        "activeStopTimeRowsOnQueryDate": 27600,
+        "servedStopsOnQueryDate": 634,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "7b6ffbdf-0697-4977-ae70-3224e9b8e6e6",
+        "createdAt": "2026-12-23T04:05:32.778255+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-04-07",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "kyushu-kumamotodentetsu-kumamotodentetsu",
+      "title": "熊本電鉄電車",
+      "operator": "熊本電鉄",
+      "publisher": "熊本電鉄",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.kumamotodentetsu.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kumamotodentetsu/feeds/kumamotodentetsu",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kumamotodentetsu/feeds/kumamotodentetsu/files/feed.zip?uid=de49a079-a2fc-4118-9640-0ed1b549e16d",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:34.349Z",
+      "sha256": "eaa6331b3b10f75e3238652c2226eceb9334c86495a7069a28c5935152e12590",
+      "zipBytes": 36834,
+      "dir": "transit/gtfs/kyushu-kumamotodentetsu-kumamotodentetsu",
+      "zip": "transit/gtfs/kyushu-kumamotodentetsu-kumamotodentetsu.zip",
+      "stats": {
+        "stops": 36,
+        "routes": 2,
+        "trips": 559,
+        "stopTimes": 5483,
+        "calendar": 7,
+        "calendarDates": 98
+      },
+      "feedInfo": {
+        "publisher": "熊本電鉄",
+        "publisherUrl": "https://www.kumamotodentetsu.co.jp/train/",
+        "lang": "ja",
+        "startDate": "20260511",
+        "endDate": "20270331",
+        "version": "2026v5_20260511dia_rev1229-2026年12月08日 11時16分57秒-西沢ツールver9.10"
+      },
+      "calendar": {
+        "startDate": "20260511",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 151,
+        "activeStopTimeRowsOnQueryDate": 1485,
+        "servedStopsOnQueryDate": 18,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "de49a079-a2fc-4118-9640-0ed1b549e16d",
+        "createdAt": "2026-12-08T11:27:05.124874+09:00",
+        "fromDate": "2026-05-11",
+        "toDate": "2027-03-31",
+        "memo": "2027年初詣・元旦ダイヤ対応"
+      }
+    },
+    {
+      "name": "kyushu-kumamotodentetsu-kumamotodentetsu-bus",
+      "title": "熊本電鉄バス",
+      "operator": "熊本電鉄",
+      "publisher": "熊本電鉄",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.kumamotodentetsu.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kumamotodentetsu/feeds/kumamotodentetsu-bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kumamotodentetsu/feeds/kumamotodentetsu-bus/files/feed.zip?uid=1456d068-f888-47cf-a62c-85c54ef6be77",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:36.147Z",
+      "sha256": "8008e715f7bb0f5b32b69729460099f782dd42cf5bdf315686855d40c33117cc",
+      "zipBytes": 1884599,
+      "dir": "transit/gtfs/kyushu-kumamotodentetsu-kumamotodentetsu-bus",
+      "zip": "transit/gtfs/kyushu-kumamotodentetsu-kumamotodentetsu-bus.zip",
+      "stats": {
+        "stops": 618,
+        "routes": 300,
+        "trips": 3490,
+        "stopTimes": 128140,
+        "calendar": 8,
+        "calendarDates": 12
+      },
+      "feedInfo": {
+        "publisher": "熊本電鉄バス",
+        "publisherUrl": "http://www.kumamotodentetsu.co.jp/bus/select/",
+        "lang": "ja",
+        "startDate": "20261202",
+        "endDate": "20270401",
+        "version": "20261202_20261223"
+      },
+      "calendar": {
+        "startDate": "20261202",
+        "endDate": "20270401",
+        "activeServicesOnQueryDate": [
+          "1_4_20261202"
+        ],
+        "activeTripsOnQueryDate": 486,
+        "activeStopTimeRowsOnQueryDate": 16826,
+        "servedStopsOnQueryDate": 568,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "1456d068-f888-47cf-a62c-85c54ef6be77",
+        "createdAt": "2026-12-23T04:05:30.330611+09:00",
+        "fromDate": "2026-12-02",
+        "toDate": "2027-04-01",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "kyushu-kuratetown-KurateTownSmileBusMiyawakaLine",
+      "title": "すまいるバスみやわか線",
+      "operator": "鞍手町",
+      "publisher": "鞍手町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.kurate.lg.jp/koutuu/smilebus_moyaitaxi.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kuratetown/feeds/KurateTownSmileBusMiyawakaLine",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kuratetown/feeds/KurateTownSmileBusMiyawakaLine/files/feed.zip?uid=5b3be531-8f76-4a79-a2f6-adce3f78e633",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:34.891Z",
+      "sha256": "dc37b9cded3082d44d53dc75e58166509ae1164865ff9e1b495a63baf7327281",
+      "zipBytes": 37006,
+      "dir": "transit/gtfs/kyushu-kuratetown-KurateTownSmileBusMiyawakaLine",
+      "zip": "transit/gtfs/kyushu-kuratetown-KurateTownSmileBusMiyawakaLine.zip",
+      "stats": {
+        "stops": 58,
+        "routes": 1,
+        "trips": 24,
+        "stopTimes": 792,
+        "calendar": 2,
+        "calendarDates": 36
+      },
+      "feedInfo": {
+        "publisher": "福岡県鞍手郡鞍手町",
+        "publisherUrl": "https://www.town.kurate.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "20260401"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日（月～金）"
+        ],
+        "activeTripsOnQueryDate": 16,
+        "activeStopTimeRowsOnQueryDate": 528,
+        "servedStopsOnQueryDate": 58,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "5b3be531-8f76-4a79-a2f6-adce3f78e633",
+        "createdAt": "2026-04-08T17:38:05.267812+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-kusutown-kusucommunity-bus",
+      "title": "玖珠町コミュニティバス",
+      "operator": "玖珠町",
+      "publisher": "玖珠町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.kusu.oita.jp/soshiki/miraisouseika/2/2/1/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kusutown/feeds/kusucommunity-bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kusutown/feeds/kusucommunity-bus/files/feed.zip?uid=3f9ada69-afbc-435b-b3c3-50006b382421",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:34.900Z",
+      "sha256": "2d9db9c90ca054c8f19f15968e8e480696a389c74a49694c09b92de8d46510ca",
+      "zipBytes": 35405,
+      "dir": "transit/gtfs/kyushu-kusutown-kusucommunity-bus",
+      "zip": "transit/gtfs/kyushu-kusutown-kusucommunity-bus.zip",
+      "stats": {
+        "stops": 196,
+        "routes": 13,
+        "trips": 32,
+        "stopTimes": 875,
+        "calendar": 10,
+        "calendarDates": 71
+      },
+      "feedInfo": {
+        "publisher": "玖珠町",
+        "publisherUrl": "https://www.town.kusu.oita.jp/index.html",
+        "lang": "ja",
+        "startDate": "20260703",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260703",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日",
+          "月・火・木・金",
+          "火・金",
+          "金曜"
+        ],
+        "activeTripsOnQueryDate": 20,
+        "activeStopTimeRowsOnQueryDate": 571,
+        "servedStopsOnQueryDate": 129,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "3f9ada69-afbc-435b-b3c3-50006b382421",
+        "createdAt": "2026-07-06T09:06:24.302710+09:00",
+        "fromDate": "2026-07-03",
+        "toDate": "2027-03-31",
+        "memo": "2026年7月6日データ公開、2026年4月1日時点"
+      }
+    },
+    {
+      "name": "kyushu-miyamacity-MiyamaCityCommunityBus",
+      "title": "みやま市コミュニティバス",
+      "operator": "みやま市",
+      "publisher": "みやま市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.miyama.lg.jp/s006/kurashi/140/030/20200108075000.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/miyamacity/feeds/MiyamaCityCommunityBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/miyamacity/feeds/MiyamaCityCommunityBus/files/feed.zip?uid=aa045d42-2e3f-4c09-88a8-efbf5dd8f0a6",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:35.183Z",
+      "sha256": "3cc0a202889658fc33b343e5f0436a3d883c44644a03ed82e01663b3feddca67",
+      "zipBytes": 73438,
+      "dir": "transit/gtfs/kyushu-miyamacity-MiyamaCityCommunityBus",
+      "zip": "transit/gtfs/kyushu-miyamacity-MiyamaCityCommunityBus.zip",
+      "stats": {
+        "stops": 76,
+        "routes": 2,
+        "trips": 16,
+        "stopTimes": 562,
+        "calendar": 1,
+        "calendarDates": 12
+      },
+      "feedInfo": {
+        "publisher": "みやま市",
+        "publisherUrl": "https://www.city.miyama.lg.jp/s006/kurashi/140/030/20200108075000.html",
+        "lang": "ja",
+        "startDate": "20260302",
+        "endDate": "20270331",
+        "version": "20260301"
+      },
+      "calendar": {
+        "startDate": "20260302",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 16,
+        "activeStopTimeRowsOnQueryDate": 562,
+        "servedStopsOnQueryDate": 76,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "aa045d42-2e3f-4c09-88a8-efbf5dd8f0a6",
+        "createdAt": "2026-02-18T13:19:44.775248+09:00",
+        "fromDate": "2026-03-02",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-miyawakacity-MiyawakaMunakataLine",
+      "title": "宮田・百合野線",
+      "operator": "宮若市",
+      "publisher": "宮若市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.miyawaka.lg.jp/kiji003444183/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/miyawakacity/feeds/MiyawakaMunakataLine",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/miyawakacity/feeds/MiyawakaMunakataLine/files/feed.zip?uid=c57bce2e-1624-4846-a052-566f11eb2bac",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:35.617Z",
+      "sha256": "44f19b95aed92680b5712712f84b6d67251f7956db96bb209ea9296063a46980",
+      "zipBytes": 30619,
+      "dir": "transit/gtfs/kyushu-miyawakacity-MiyawakaMunakataLine",
+      "zip": "transit/gtfs/kyushu-miyawakacity-MiyawakaMunakataLine.zip",
+      "stats": {
+        "stops": 52,
+        "routes": 1,
+        "trips": 6,
+        "stopTimes": 116,
+        "calendar": 1,
+        "calendarDates": 39
+      },
+      "feedInfo": {
+        "publisher": "福岡県宮若市",
+        "publisherUrl": "https://www.city.miyawaka.lg.jp/",
+        "lang": "ja",
+        "startDate": "20250401",
+        "endDate": "20270331",
+        "version": "20260302"
+      },
+      "calendar": {
+        "startDate": "20250401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日（月～金）"
+        ],
+        "activeTripsOnQueryDate": 6,
+        "activeStopTimeRowsOnQueryDate": 116,
+        "servedStopsOnQueryDate": 52,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "c57bce2e-1624-4846-a052-566f11eb2bac",
+        "createdAt": "2026-03-24T17:50:02.611612+09:00",
+        "fromDate": "2025-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-mizumakitown-MizumakiTownBus",
+      "title": "町内巡回バス・通勤通学バス",
+      "operator": "水巻町",
+      "publisher": "水巻町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.mizumaki.lg.jp/s036/business/050/040/20200108061000.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/mizumakitown/feeds/MizumakiTownBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/mizumakitown/feeds/MizumakiTownBus/files/feed.zip?uid=644afaf4-9b91-4cf7-8146-dd44a2d4209b",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:36.203Z",
+      "sha256": "d0f44cdcbc38d10bc0ff95736242b75f797d0a6689d7ed13918720adac42c2e5",
+      "zipBytes": 82242,
+      "dir": "transit/gtfs/kyushu-mizumakitown-MizumakiTownBus",
+      "zip": "transit/gtfs/kyushu-mizumakitown-MizumakiTownBus.zip",
+      "stats": {
+        "stops": 114,
+        "routes": 4,
+        "trips": 40,
+        "stopTimes": 919,
+        "calendar": 3,
+        "calendarDates": 42
+      },
+      "feedInfo": {
+        "publisher": "福岡県遠賀郡水巻町",
+        "publisherUrl": "https://www.town.mizumaki.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "20260803"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "everyday",
+          "heijitsu_doyo"
+        ],
+        "activeTripsOnQueryDate": 30,
+        "activeStopTimeRowsOnQueryDate": 772,
+        "servedStopsOnQueryDate": 114,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "644afaf4-9b91-4cf7-8146-dd44a2d4209b",
+        "createdAt": "2026-08-12T19:57:09.530748+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-munakatacity-MiyawakaMunakataLine",
+      "title": "宮若・宗像線",
+      "operator": "宗像市",
+      "publisher": "宗像市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.munakata.lg.jp/040/050/050/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/munakatacity/feeds/MiyawakaMunakataLine",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/munakatacity/feeds/MiyawakaMunakataLine/files/feed.zip?uid=866522b6-4ddd-4582-b7ac-f108c5142d64",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:36.190Z",
+      "sha256": "5b1fd328716b311846399e870d965929493560dfe213f9703696008bf8c579c4",
+      "zipBytes": 39989,
+      "dir": "transit/gtfs/kyushu-munakatacity-MiyawakaMunakataLine",
+      "zip": "transit/gtfs/kyushu-munakatacity-MiyawakaMunakataLine.zip",
+      "stats": {
+        "stops": 34,
+        "routes": 1,
+        "trips": 18,
+        "stopTimes": 342,
+        "calendar": 2,
+        "calendarDates": 40
+      },
+      "feedInfo": {
+        "publisher": "福岡県宗像市",
+        "publisherUrl": "https://www.city.munakata.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "20260919"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日（月～金）"
+        ],
+        "activeTripsOnQueryDate": 10,
+        "activeStopTimeRowsOnQueryDate": 190,
+        "servedStopsOnQueryDate": 34,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "866522b6-4ddd-4582-b7ac-f108c5142d64",
+        "createdAt": "2026-09-20T15:45:10.897954+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "GTFS-JPv4各種対応"
+      }
+    },
+    {
+      "name": "kyushu-munakatacity-MunakataCityCommunityBus",
+      "title": "宗像市コミュニティバス",
+      "operator": "宗像市",
+      "publisher": "宗像市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.munakata.lg.jp/040/050/050/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/munakatacity/feeds/MunakataCityCommunityBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/munakatacity/feeds/MunakataCityCommunityBus/files/feed.zip?uid=702154eb-5565-4274-aecd-283d766d1992",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:36.264Z",
+      "sha256": "1f046fc306680b5051b56b94a6d731f0c22084480082a9003799903862c477e1",
+      "zipBytes": 518992,
+      "dir": "transit/gtfs/kyushu-munakatacity-MunakataCityCommunityBus",
+      "zip": "transit/gtfs/kyushu-munakatacity-MunakataCityCommunityBus.zip",
+      "stats": {
+        "stops": 261,
+        "routes": 15,
+        "trips": 115,
+        "stopTimes": 2134,
+        "calendar": 7,
+        "calendarDates": 126
+      },
+      "feedInfo": {
+        "publisher": "福岡県宗像市",
+        "publisherUrl": "https://www.city.munakata.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260406",
+        "endDate": "20270331",
+        "version": "20260406"
+      },
+      "calendar": {
+        "startDate": "20220307",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "月水金日2",
+          "月水金日24",
+          "月水金日4",
+          "月～土日24"
+        ],
+        "activeTripsOnQueryDate": 69,
+        "activeStopTimeRowsOnQueryDate": 1263,
+        "servedStopsOnQueryDate": 170,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "702154eb-5565-4274-aecd-283d766d1992",
+        "createdAt": "2026-03-20T17:55:04.626068+09:00",
+        "fromDate": "2026-04-06",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-munakatacity-MunakataCityFureaiBus",
+      "title": "宗像市ふれあいバス",
+      "operator": "宗像市",
+      "publisher": "宗像市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.munakata.lg.jp/040/050/050/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/munakatacity/feeds/MunakataCityFureaiBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/munakatacity/feeds/MunakataCityFureaiBus/files/feed.zip?uid=4b1827c9-21f6-411f-84d3-0dc43ef93f45",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:36.455Z",
+      "sha256": "5b0888866b5eb76602b561605ccefff3a671c96deb5344b32f9e40c15b7a89bf",
+      "zipBytes": 144684,
+      "dir": "transit/gtfs/kyushu-munakatacity-MunakataCityFureaiBus",
+      "zip": "transit/gtfs/kyushu-munakatacity-MunakataCityFureaiBus.zip",
+      "stats": {
+        "stops": 180,
+        "routes": 6,
+        "trips": 55,
+        "stopTimes": 1438,
+        "calendar": 3,
+        "calendarDates": 29
+      },
+      "feedInfo": {
+        "publisher": "福岡県宗像市",
+        "publisherUrl": "https://www.city.munakata.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261005",
+        "endDate": "20270331",
+        "version": "20261005"
+      },
+      "calendar": {
+        "startDate": "20261005",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日",
+          "毎日"
+        ],
+        "activeTripsOnQueryDate": 55,
+        "activeStopTimeRowsOnQueryDate": 1438,
+        "servedStopsOnQueryDate": 180,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "4b1827c9-21f6-411f-84d3-0dc43ef93f45",
+        "createdAt": "2026-09-09T15:15:21.010843+09:00",
+        "fromDate": "2026-10-05",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-munakatacity-MunakataCityJinoshimaFerry",
+      "title": "宗像市営渡船地島航路",
+      "operator": "宗像市",
+      "publisher": "宗像市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.munakata.lg.jp/040/050/050/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/munakatacity/feeds/MunakataCityJinoshimaFerry",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/munakatacity/feeds/MunakataCityJinoshimaFerry/files/feed.zip?uid=f9546aa1-2dd0-450b-bea2-7314e5174ad3",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:36.472Z",
+      "sha256": "608eefcaa9dcf7da3d309443d76f6959dd161c10430963e441fc4ae7fb79322c",
+      "zipBytes": 5412,
+      "dir": "transit/gtfs/kyushu-munakatacity-MunakataCityJinoshimaFerry",
+      "zip": "transit/gtfs/kyushu-munakatacity-MunakataCityJinoshimaFerry.zip",
+      "stats": {
+        "stops": 3,
+        "routes": 1,
+        "trips": 26,
+        "stopTimes": 76,
+        "calendar": 4,
+        "calendarDates": 150
+      },
+      "feedInfo": {
+        "publisher": "福岡県宗像市",
+        "publisherUrl": "https://www.city.munakata.lg.jp/",
+        "lang": "ja",
+        "startDate": "20220401",
+        "endDate": "20270331",
+        "version": "20261206"
+      },
+      "calendar": {
+        "startDate": "20220401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "FF_AS"
+        ],
+        "activeTripsOnQueryDate": 12,
+        "activeStopTimeRowsOnQueryDate": 36,
+        "servedStopsOnQueryDate": 3,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "f9546aa1-2dd0-450b-bea2-7314e5174ad3",
+        "createdAt": "2026-12-06T20:06:08.723723+09:00",
+        "fromDate": "2022-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026-27年末年始対応"
+      }
+    },
+    {
+      "name": "kyushu-nakatsucity-BuzenNakatsu",
+      "title": "豊前・中津線",
+      "operator": "中津市",
+      "publisher": "中津市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city-nakatsu.jp/doc/2012042300039/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/BuzenNakatsu",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/BuzenNakatsu/files/feed.zip?uid=18602aac-d531-4ed6-babb-fd9b6e035496",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:36.569Z",
+      "sha256": "1c2fb75d08ad3e55fb6bf0ec4a61329f294d4b604be40b8c9a0d6269be17036e",
+      "zipBytes": 19180,
+      "dir": "transit/gtfs/kyushu-nakatsucity-BuzenNakatsu",
+      "zip": "transit/gtfs/kyushu-nakatsucity-BuzenNakatsu.zip",
+      "stats": {
+        "stops": 45,
+        "routes": 1,
+        "trips": 8,
+        "stopTimes": 208,
+        "calendar": 1,
+        "calendarDates": 82
+      },
+      "feedInfo": {
+        "publisher": "中津市",
+        "publisherUrl": "https://www.city-nakatsu.jp/",
+        "lang": "ja",
+        "startDate": "20230401",
+        "endDate": "20270331",
+        "version": "20260401Version-2026年03月17日 14時29分14秒-西沢ツールver8.26"
+      },
+      "calendar": {
+        "startDate": "20230401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 8,
+        "activeStopTimeRowsOnQueryDate": 208,
+        "servedStopsOnQueryDate": 45,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "18602aac-d531-4ed6-babb-fd9b6e035496",
+        "createdAt": "2026-03-24T14:30:11.715558+09:00",
+        "fromDate": "2023-04-01",
+        "toDate": "2027-03-31",
+        "memo": "R8年度祝日設定"
+      }
+    },
+    {
+      "name": "kyushu-nakatsucity-Higashitani",
+      "title": "東谷線",
+      "operator": "中津市",
+      "publisher": "中津市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city-nakatsu.jp/doc/2012042300039/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/Higashitani",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/Higashitani/files/feed.zip?uid=761fbeb1-2bf0-4363-9842-44e75e6e9d17",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:36.795Z",
+      "sha256": "bc704e26da1b6b260d59375af7b98e0176dce01b7d03cf03a6f89945b39b1bc6",
+      "zipBytes": 39721,
+      "dir": "transit/gtfs/kyushu-nakatsucity-Higashitani",
+      "zip": "transit/gtfs/kyushu-nakatsucity-Higashitani.zip",
+      "stats": {
+        "stops": 63,
+        "routes": 2,
+        "trips": 14,
+        "stopTimes": 484,
+        "calendar": 7,
+        "calendarDates": 574
+      },
+      "feedInfo": {
+        "publisher": "中津市",
+        "publisherUrl": "https://www.city-nakatsu.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270331",
+        "version": "20261001Version-2026年09月07日 15時55分17秒-西沢ツールver8.26"
+      },
+      "calendar": {
+        "startDate": "20240813",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "火・金曜日"
+        ],
+        "activeTripsOnQueryDate": 2,
+        "activeStopTimeRowsOnQueryDate": 64,
+        "servedStopsOnQueryDate": 58,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "761fbeb1-2bf0-4363-9842-44e75e6e9d17",
+        "createdAt": "2026-09-20T14:47:41.699877+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-03-31",
+        "memo": "R8.10.1より午後デマンド化に伴い、3〜5便廃止"
+      }
+    },
+    {
+      "name": "kyushu-nakatsucity-Miho",
+      "title": "三保線",
+      "operator": "中津市",
+      "publisher": "中津市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city-nakatsu.jp/doc/2012042300039/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/Miho",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/Miho/files/feed.zip?uid=ff75d418-86bd-494a-96f3-2ba3ad4c49a2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:36.782Z",
+      "sha256": "88a7432caacf6f0d78654c0ad378e330cc7cc15aae2bcd4b4d2630f28daacacf",
+      "zipBytes": 23234,
+      "dir": "transit/gtfs/kyushu-nakatsucity-Miho",
+      "zip": "transit/gtfs/kyushu-nakatsucity-Miho.zip",
+      "stats": {
+        "stops": 19,
+        "routes": 1,
+        "trips": 5,
+        "stopTimes": 101,
+        "calendar": 2,
+        "calendarDates": 164
+      },
+      "feedInfo": {
+        "publisher": "中津市",
+        "publisherUrl": "https://www.city-nakatsu.jp/",
+        "lang": "ja",
+        "startDate": "20230401",
+        "endDate": "20270331",
+        "version": "20260401Version-2026年03月17日 15時38分01秒-西沢ツールver8.26"
+      },
+      "calendar": {
+        "startDate": "20230401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "土日祝除く"
+        ],
+        "activeTripsOnQueryDate": 5,
+        "activeStopTimeRowsOnQueryDate": 101,
+        "servedStopsOnQueryDate": 19,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "ff75d418-86bd-494a-96f3-2ba3ad4c49a2",
+        "createdAt": "2026-03-24T14:19:27.997592+09:00",
+        "fromDate": "2023-04-01",
+        "toDate": "2027-03-31",
+        "memo": "R8年度祝日設定"
+      }
+    },
+    {
+      "name": "kyushu-nakatsucity-Nishimakusa",
+      "title": "西秣線",
+      "operator": "中津市",
+      "publisher": "中津市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city-nakatsu.jp/doc/2012042300039/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/Nishimakusa",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/Nishimakusa/files/feed.zip?uid=c77f699a-d5d2-4755-a8e0-b4ef4d83b417",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:36.832Z",
+      "sha256": "765eca5a23ff05670a7cf9e43c4e191d610ab6f72825ddf217b2071f44e739fd",
+      "zipBytes": 11883,
+      "dir": "transit/gtfs/kyushu-nakatsucity-Nishimakusa",
+      "zip": "transit/gtfs/kyushu-nakatsucity-Nishimakusa.zip",
+      "stats": {
+        "stops": 23,
+        "routes": 1,
+        "trips": 5,
+        "stopTimes": 70,
+        "calendar": 1,
+        "calendarDates": 82
+      },
+      "feedInfo": {
+        "publisher": "中津市",
+        "publisherUrl": "https://www.city-nakatsu.jp/",
+        "lang": "ja",
+        "startDate": "20230401",
+        "endDate": "20270331",
+        "version": "20260401Version-2026年03月17日 15時44分06秒-西沢ツールver8.26"
+      },
+      "calendar": {
+        "startDate": "20230401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "火・金曜日"
+        ],
+        "activeTripsOnQueryDate": 5,
+        "activeStopTimeRowsOnQueryDate": 70,
+        "servedStopsOnQueryDate": 23,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "c77f699a-d5d2-4755-a8e0-b4ef4d83b417",
+        "createdAt": "2026-03-24T14:21:07.572061+09:00",
+        "fromDate": "2023-04-01",
+        "toDate": "2027-03-31",
+        "memo": "R8年度祝日設定"
+      }
+    },
+    {
+      "name": "kyushu-nakatsucity-Tsutami",
+      "title": "津民線",
+      "operator": "中津市",
+      "publisher": "中津市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city-nakatsu.jp/doc/2012042300039/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/Tsutami",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/Tsutami/files/feed.zip?uid=6e84d65a-a0c8-4581-b853-3663b4913211",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:37.114Z",
+      "sha256": "c6d399df4f150d46225dee689c45d471c178d604ad1db0b1678fce058efdda03",
+      "zipBytes": 23117,
+      "dir": "transit/gtfs/kyushu-nakatsucity-Tsutami",
+      "zip": "transit/gtfs/kyushu-nakatsucity-Tsutami.zip",
+      "stats": {
+        "stops": 57,
+        "routes": 1,
+        "trips": 2,
+        "stopTimes": 60,
+        "calendar": 1,
+        "calendarDates": 82
+      },
+      "feedInfo": {
+        "publisher": "中津市",
+        "publisherUrl": "https://www.city-nakatsu.jp/",
+        "lang": "ja",
+        "startDate": "20230401",
+        "endDate": "20270331",
+        "version": "20260401Version-2026年03月17日 16時15分44秒-西沢ツールver8.26"
+      },
+      "calendar": {
+        "startDate": "20230401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 2,
+        "activeStopTimeRowsOnQueryDate": 60,
+        "servedStopsOnQueryDate": 57,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "6e84d65a-a0c8-4581-b853-3663b4913211",
+        "createdAt": "2026-03-24T14:37:39.208351+09:00",
+        "fromDate": "2023-04-01",
+        "toDate": "2027-03-31",
+        "memo": "R8年度祝日設定"
+      }
+    },
+    {
+      "name": "kyushu-nakatsucity-UraYabakei",
+      "title": "裏耶馬溪線",
+      "operator": "中津市",
+      "publisher": "中津市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city-nakatsu.jp/doc/2012042300039/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/UraYabakei",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/UraYabakei/files/feed.zip?uid=e182d98e-5bf7-4e03-8610-f17a6de4a0ca",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:37.143Z",
+      "sha256": "6d1b67f63be7189973a5af2d6490817df1829186f46465fe611a2ea36ff0544d",
+      "zipBytes": 16031,
+      "dir": "transit/gtfs/kyushu-nakatsucity-UraYabakei",
+      "zip": "transit/gtfs/kyushu-nakatsucity-UraYabakei.zip",
+      "stats": {
+        "stops": 46,
+        "routes": 1,
+        "trips": 2,
+        "stopTimes": 47,
+        "calendar": 1,
+        "calendarDates": 82
+      },
+      "feedInfo": {
+        "publisher": "中津市",
+        "publisherUrl": "https://www.city-nakatsu.jp/",
+        "lang": "ja",
+        "startDate": "20230401",
+        "endDate": "20270331",
+        "version": "20260401Version-2026年03月17日 16時17分07秒-西沢ツールver8.26"
+      },
+      "calendar": {
+        "startDate": "20230401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 2,
+        "activeStopTimeRowsOnQueryDate": 47,
+        "servedStopsOnQueryDate": 46,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "e182d98e-5bf7-4e03-8610-f17a6de4a0ca",
+        "createdAt": "2026-03-24T14:38:32.702592+09:00",
+        "fromDate": "2023-04-01",
+        "toDate": "2027-03-31",
+        "memo": "R8年度祝日設定"
+      }
+    },
+    {
+      "name": "kyushu-nakatsucity-Yakata",
+      "title": "屋形線",
+      "operator": "中津市",
+      "publisher": "中津市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city-nakatsu.jp/doc/2012042300039/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/Yakata",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nakatsucity/feeds/Yakata/files/feed.zip?uid=3c102bb0-81da-477c-b016-30662b70eaae",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:37.135Z",
+      "sha256": "30c362a8e7245eb5c52dac0dcf1d70379f33aaaed07ca96a24ac9a7bcbf2a99a",
+      "zipBytes": 44722,
+      "dir": "transit/gtfs/kyushu-nakatsucity-Yakata",
+      "zip": "transit/gtfs/kyushu-nakatsucity-Yakata.zip",
+      "stats": {
+        "stops": 79,
+        "routes": 2,
+        "trips": 14,
+        "stopTimes": 336,
+        "calendar": 7,
+        "calendarDates": 574
+      },
+      "feedInfo": {
+        "publisher": "中津市",
+        "publisherUrl": "https://www.city-nakatsu.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270331",
+        "version": "20261001Version-2026年09月07日 14時29分29秒-西沢ツールver8.26"
+      },
+      "calendar": {
+        "startDate": "20240813",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "火・金曜日"
+        ],
+        "activeTripsOnQueryDate": 2,
+        "activeStopTimeRowsOnQueryDate": 84,
+        "servedStopsOnQueryDate": 75,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "3c102bb0-81da-477c-b016-30662b70eaae",
+        "createdAt": "2026-09-20T14:45:16.343403+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-03-31",
+        "memo": "R8.10.1より午後デマンド化に伴い、3〜5便廃止"
+      }
+    },
+    {
+      "name": "kyushu-nogatacity-NogataCityCommunityBus",
+      "title": "直方市コミュニティバス",
+      "operator": "直方市",
+      "publisher": "直方市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.nogata.fukuoka.jp/sangyo/_1230/_8168.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nogatacity/feeds/NogataCityCommunityBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nogatacity/feeds/NogataCityCommunityBus/files/feed.zip?uid=1dbd525b-a5d7-4699-97c0-0da13a621e42",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:37.195Z",
+      "sha256": "196f853f69c07bbad1c010253615165cd951fa75839ab66a5afdb7b05451c1ef",
+      "zipBytes": 81466,
+      "dir": "transit/gtfs/kyushu-nogatacity-NogataCityCommunityBus",
+      "zip": "transit/gtfs/kyushu-nogatacity-NogataCityCommunityBus.zip",
+      "stats": {
+        "stops": 154,
+        "routes": 6,
+        "trips": 66,
+        "stopTimes": 1269,
+        "calendar": 1,
+        "calendarDates": 3
+      },
+      "feedInfo": {
+        "publisher": "福岡県直方市",
+        "publisherUrl": "https://www.city.nogata.fukuoka.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270331",
+        "version": "20261001"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日(月～土)"
+        ],
+        "activeTripsOnQueryDate": 66,
+        "activeStopTimeRowsOnQueryDate": 1269,
+        "servedStopsOnQueryDate": 154,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "1dbd525b-a5d7-4699-97c0-0da13a621e42",
+        "createdAt": "2026-09-15T20:52:17.272434+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-ongatown-OngaTownCommunityBus",
+      "title": "遠賀町コミュニティバス",
+      "operator": "遠賀町",
+      "publisher": "遠賀町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.onga.lg.jp/soshiki/12/1382.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/ongatown/feeds/OngaTownCommunityBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/ongatown/feeds/OngaTownCommunityBus/files/feed.zip?uid=b62f34e2-99d3-4ba3-97ec-575d3f1c7a69",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:37.408Z",
+      "sha256": "3c1b6ad14a3267725e222fc4930bb49125ebcd25fd9b8143d1bd3e6677695bb2",
+      "zipBytes": 94857,
+      "dir": "transit/gtfs/kyushu-ongatown-OngaTownCommunityBus",
+      "zip": "transit/gtfs/kyushu-ongatown-OngaTownCommunityBus.zip",
+      "stats": {
+        "stops": 80,
+        "routes": 12,
+        "trips": 41,
+        "stopTimes": 838,
+        "calendar": 2,
+        "calendarDates": 24
+      },
+      "feedInfo": {
+        "publisher": "福岡県遠賀郡遠賀町",
+        "publisherUrl": "http://www.town.onga.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260314",
+        "endDate": "20270331",
+        "version": "20260306"
+      },
+      "calendar": {
+        "startDate": "20260314",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日（月～日、12/31-1/2運休）",
+          "平日（月～金、祝・12/29・12/30・1/3運休）"
+        ],
+        "activeTripsOnQueryDate": 41,
+        "activeStopTimeRowsOnQueryDate": 838,
+        "servedStopsOnQueryDate": 80,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "b62f34e2-99d3-4ba3-97ec-575d3f1c7a69",
+        "createdAt": "2026-03-06T17:05:15.417961+09:00",
+        "fromDate": "2026-03-14",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-sankobus-sankobus",
+      "title": "産交バス",
+      "operator": "産交バス",
+      "publisher": "産交バス",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.sankobus.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/sankobus/feeds/sankobus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/sankobus/feeds/sankobus/files/feed.zip?uid=7040003f-f03e-4b13-8656-7bf429dda496",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:39.712Z",
+      "sha256": "825f2599d01f720e3c72584f7c1abddd0c4aac311b0fc60e7a89bde66ec84941",
+      "zipBytes": 5272941,
+      "dir": "transit/gtfs/kyushu-sankobus-sankobus",
+      "zip": "transit/gtfs/kyushu-sankobus-sankobus.zip",
+      "stats": {
+        "stops": 4643,
+        "routes": 488,
+        "trips": 12209,
+        "stopTimes": 450292,
+        "calendar": 126,
+        "calendarDates": 354
+      },
+      "feedInfo": {
+        "publisher": "九州産交バス",
+        "publisherUrl": "https://www.sankobus.jp/",
+        "lang": "ja",
+        "startDate": "20261204",
+        "endDate": "20270326",
+        "version": "20261204_20261223"
+      },
+      "calendar": {
+        "startDate": "20261204",
+        "endDate": "20270326",
+        "activeServicesOnQueryDate": [
+          "1220_122001_20261204",
+          "1271_127115_20261204",
+          "1280_128015_20261204",
+          "1282_128215_20261204",
+          "1285_128515_20261204",
+          "1999_199905_20261204",
+          "325_32505_20261204",
+          "7210_721005_20261204",
+          "7214_721405_20261204",
+          "7270_727005_20261204",
+          "7272_727205_20261204",
+          "7273_727305_20261204",
+          "7274_727405_20261204",
+          "7275_727505_20261204",
+          "7276_727605_20261204",
+          "7277_727701_20261204",
+          "7278_727805_20261204",
+          "7280_728005_20261204",
+          "7284_728405_20261204",
+          "7286_728605_20261204",
+          "7287_728705_20261204",
+          "7288_728801_20261204"
+        ],
+        "activeTripsOnQueryDate": 2418,
+        "activeStopTimeRowsOnQueryDate": 90624,
+        "servedStopsOnQueryDate": 4591,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "7040003f-f03e-4b13-8656-7bf429dda496",
+        "createdAt": "2026-12-23T04:05:29.390836+09:00",
+        "fromDate": "2026-12-04",
+        "toDate": "2027-03-26",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "kyushu-shingutown-ShinguTownCommunityBus",
+      "title": "新宮町コミュニティバス マリンクス",
+      "operator": "新宮町",
+      "publisher": "新宮町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.shingu.fukuoka.jp/kurashi/doro_kotsuu/2/1/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shingutown/feeds/ShinguTownCommunityBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shingutown/feeds/ShinguTownCommunityBus/files/feed.zip?uid=0828b3c6-e8e0-49c1-9ea7-17df58bbc72a",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:37.500Z",
+      "sha256": "b6c0da7cce8fbdb7327a04a69df2df3017ff238e94f7aaef65d5f99e80425bbc",
+      "zipBytes": 914355,
+      "dir": "transit/gtfs/kyushu-shingutown-ShinguTownCommunityBus",
+      "zip": "transit/gtfs/kyushu-shingutown-ShinguTownCommunityBus.zip",
+      "stats": {
+        "stops": 90,
+        "routes": 2,
+        "trips": 176,
+        "stopTimes": 4988,
+        "calendar": 10,
+        "calendarDates": 87
+      },
+      "feedInfo": {
+        "publisher": "福岡県糟屋郡新宮町",
+        "publisherUrl": "https://www.town.shingu.fukuoka.jp/",
+        "lang": "ja",
+        "startDate": "20261101",
+        "endDate": "20271031",
+        "version": "20261101"
+      },
+      "calendar": {
+        "startDate": "20261101",
+        "endDate": "20271031",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "平日（冬季）"
+        ],
+        "activeTripsOnQueryDate": 61,
+        "activeStopTimeRowsOnQueryDate": 1703,
+        "servedStopsOnQueryDate": 90,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "0828b3c6-e8e0-49c1-9ea7-17df58bbc72a",
+        "createdAt": "2026-11-07T21:33:48.662371+09:00",
+        "fromDate": "2026-11-01",
+        "toDate": "2027-10-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-soedatown-soedamachibus",
+      "title": "添田町バス",
+      "operator": "添田町",
+      "publisher": "添田町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.soeda.fukuoka.jp/bus/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/soedatown/feeds/soedamachibus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/soedatown/feeds/soedamachibus/files/feed.zip?uid=f901a41b-751f-44e6-b6a4-c5602d215f68",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:37.744Z",
+      "sha256": "7f1168aa6098b4d1f508382360606a4c9e9092ae4bda731fe01d2af54134e2a3",
+      "zipBytes": 274503,
+      "dir": "transit/gtfs/kyushu-soedatown-soedamachibus",
+      "zip": "transit/gtfs/kyushu-soedatown-soedamachibus.zip",
+      "stats": {
+        "stops": 70,
+        "routes": 3,
+        "trips": 56,
+        "stopTimes": 940,
+        "calendar": 9,
+        "calendarDates": 134
+      },
+      "feedInfo": {
+        "publisher": "福岡県添田町",
+        "publisherUrl": "https://www.town.soeda.fukuoka.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "20260306"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "ひこさん平日",
+          "ひこさん火・金",
+          "まちなか平日",
+          "川﨑・田川",
+          "川﨑・田川月-土"
+        ],
+        "activeTripsOnQueryDate": 34,
+        "activeStopTimeRowsOnQueryDate": 628,
+        "servedStopsOnQueryDate": 66,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "f901a41b-751f-44e6-b6a4-c5602d215f68",
+        "createdAt": "2026-03-06T17:28:35.178756+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "まちなかコース、川崎・田川コース　バス停追加、時刻表変更"
+      }
+    },
+    {
+      "name": "kyushu-soocity-soo_omoiyari",
+      "title": "曽於市思いやりバス・思いやりタクシー",
+      "operator": "曽於市",
+      "publisher": "曽於市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.soo.kagoshima.jp/kurashi/koukyoukoutu/omoiyaribustaxi/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/soocity/feeds/soo_omoiyari",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/soocity/feeds/soo_omoiyari/files/feed.zip?uid=ad4e0f04-b3ac-42ef-9fd9-b4c55003ec8e",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:37.775Z",
+      "sha256": "61528cf6c0ac11705c48ba874185459716adb586a0cb18b6aa3f4c90e336df1c",
+      "zipBytes": 135108,
+      "dir": "transit/gtfs/kyushu-soocity-soo_omoiyari",
+      "zip": "transit/gtfs/kyushu-soocity-soo_omoiyari.zip",
+      "stats": {
+        "stops": 423,
+        "routes": 29,
+        "trips": 138,
+        "stopTimes": 3076,
+        "calendar": 21,
+        "calendarDates": 77
+      },
+      "feedInfo": {
+        "publisher": "曽於市",
+        "publisherUrl": "https://www.city.soo.kagoshima.jp/index.html",
+        "lang": "ja",
+        "startDate": "20261124",
+        "endDate": "20270331",
+        "version": "2026/10/05改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20261124",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "平日登校日",
+          "月水金",
+          "月水金日",
+          "月水金（上須田木線）",
+          "月水金（大迫線 財部地区）",
+          "月水金（大迫線）",
+          "月水金（清津野線）",
+          "月水金（荒谷線）",
+          "月水金（赤坂線）",
+          "月火水木金土",
+          "月金日",
+          "毎日"
+        ],
+        "activeTripsOnQueryDate": 83,
+        "activeStopTimeRowsOnQueryDate": 1984,
+        "servedStopsOnQueryDate": 310,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "ad4e0f04-b3ac-42ef-9fd9-b4c55003ec8e",
+        "createdAt": "2026-11-26T16:21:27.073311+09:00",
+        "fromDate": "2026-11-24",
+        "toDate": "2027-03-31",
+        "memo": "初期データ登録"
+      }
+    },
+    {
+      "name": "kyushu-suetown-SueTownCommunityBus",
+      "title": "須恵町コミュニティバス",
+      "operator": "須恵町",
+      "publisher": "須恵町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.sue.fukuoka.jp/kurashi_tetsuzuki/kokyokotu/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/suetown/feeds/SueTownCommunityBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/suetown/feeds/SueTownCommunityBus/files/feed.zip?uid=ae6f9046-dc3b-4fc0-9c92-d82b32d43bd3",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:37.798Z",
+      "sha256": "f708fd022a3e8be3bf7a6dde31d6694ff176f0a80fe5fbeb00cf25e9fccc2e6f",
+      "zipBytes": 89115,
+      "dir": "transit/gtfs/kyushu-suetown-SueTownCommunityBus",
+      "zip": "transit/gtfs/kyushu-suetown-SueTownCommunityBus.zip",
+      "stats": {
+        "stops": 107,
+        "routes": 8,
+        "trips": 122,
+        "stopTimes": 1620,
+        "calendar": 4,
+        "calendarDates": 42
+      },
+      "feedInfo": {
+        "publisher": "福岡県糟屋郡須恵町",
+        "publisherUrl": "https://www.town.sue.fukuoka.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "20260401"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 76,
+        "activeStopTimeRowsOnQueryDate": 1114,
+        "servedStopsOnQueryDate": 107,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "ae6f9046-dc3b-4fc0-9c92-d82b32d43bd3",
+        "createdAt": "2026-02-18T17:38:06.396404+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-tagawacity-TagawaCityCommunityBus",
+      "title": "田川市コミュニティバス",
+      "operator": "田川市",
+      "publisher": "田川市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.joho.tagawa.fukuoka.jp/kiji0032272/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tagawacity/feeds/TagawaCityCommunityBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tagawacity/feeds/TagawaCityCommunityBus/files/feed.zip?uid=d321e088-0021-4989-b1f9-d80d3996a433",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:38.096Z",
+      "sha256": "8d84b5adddb62443ff92552ddd3508c883d70ad050cb1635b3a991f97d20eb3d",
+      "zipBytes": 477089,
+      "dir": "transit/gtfs/kyushu-tagawacity-TagawaCityCommunityBus",
+      "zip": "transit/gtfs/kyushu-tagawacity-TagawaCityCommunityBus.zip",
+      "stats": {
+        "stops": 199,
+        "routes": 7,
+        "trips": 77,
+        "stopTimes": 2126,
+        "calendar": 2,
+        "calendarDates": 31
+      },
+      "feedInfo": {
+        "publisher": "福岡県田川市",
+        "publisherUrl": "https://www.joho.tagawa.fukuoka.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270930",
+        "version": "20261201"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "平日(月～金)"
+        ],
+        "activeTripsOnQueryDate": 71,
+        "activeStopTimeRowsOnQueryDate": 1904,
+        "servedStopsOnQueryDate": 199,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "d321e088-0021-4989-b1f9-d80d3996a433",
+        "createdAt": "2026-11-19T20:56:34.893576+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-09-30",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-taiyo-koutu-taiyo-koutu",
+      "title": "太陽交通株式会社",
+      "operator": "太陽交通株式会社",
+      "publisher": "太陽交通株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "http://www.taiyo-koutu.co.jp/bus/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/taiyo-koutu/feeds/taiyo-koutu",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/taiyo-koutu/feeds/taiyo-koutu/files/feed.zip?uid=4db542e6-45b9-4927-a0be-27e5abdfcd6c",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:38.181Z",
+      "sha256": "fa8f1d081a7668c247a63935a08a78a6ba73396da8ecfbf231cb7bf092cff0e8",
+      "zipBytes": 868803,
+      "dir": "transit/gtfs/kyushu-taiyo-koutu-taiyo-koutu",
+      "zip": "transit/gtfs/kyushu-taiyo-koutu-taiyo-koutu.zip",
+      "stats": {
+        "stops": 320,
+        "routes": 9,
+        "trips": 172,
+        "stopTimes": 3328,
+        "calendar": 3,
+        "calendarDates": 43
+      },
+      "feedInfo": {
+        "publisher": "太陽交通株式会社",
+        "publisherUrl": "http://www.taiyo-koutu.co.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "20261207"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日（月～金）"
+        ],
+        "activeTripsOnQueryDate": 101,
+        "activeStopTimeRowsOnQueryDate": 1935,
+        "servedStopsOnQueryDate": 320,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "4db542e6-45b9-4927-a0be-27e5abdfcd6c",
+        "createdAt": "2026-12-08T16:37:08.813547+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026-2027年末年始運行対応"
+      }
+    },
+    {
+      "name": "kyushu-yaesetown-yaese-town-bus",
+      "title": "八重瀬町バス",
+      "operator": "八重瀬町",
+      "publisher": "八重瀬町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.nantoku.org/access/bus",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/yaesetown/feeds/yaese-town-bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/yaesetown/feeds/yaese-town-bus/files/feed.zip?uid=b06279d1-5f8e-43d4-8ac6-1b2dc5e2849f",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:38.103Z",
+      "sha256": "ef0b9326c43784724d67a31047a3e283aa81abe66441aaa849f8a574c9fbefe5",
+      "zipBytes": 47885,
+      "dir": "transit/gtfs/kyushu-yaesetown-yaese-town-bus",
+      "zip": "transit/gtfs/kyushu-yaesetown-yaese-town-bus.zip",
+      "stats": {
+        "stops": 108,
+        "routes": 4,
+        "trips": 14,
+        "stopTimes": 362,
+        "calendar": 4,
+        "calendarDates": 107
+      },
+      "feedInfo": {
+        "publisher": "八重瀬町役場",
+        "publisherUrl": "https://www.town.yaese.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260301",
+        "endDate": "20270430",
+        "version": "20260301_0001"
+      },
+      "calendar": {
+        "startDate": "20260301",
+        "endDate": "20270430",
+        "activeServicesOnQueryDate": [
+          "平日（月〜金）"
+        ],
+        "activeTripsOnQueryDate": 9,
+        "activeStopTimeRowsOnQueryDate": 235,
+        "servedStopsOnQueryDate": 108,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "b06279d1-5f8e-43d4-8ac6-1b2dc5e2849f",
+        "createdAt": "2026-05-08T17:09:17.821600+09:00",
+        "fromDate": "2026-03-01",
+        "toDate": "2027-04-30",
+        "memo": "2026年5月11日データ公開"
+      }
+    },
+    {
+      "name": "kyushu-yanagawacity-YanagawaCityCommunityBus",
+      "title": "柳川市コミュニティバス",
+      "operator": "柳川市",
+      "publisher": "柳川市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.yanagawa.fukuoka.jp/kurashi/kotsu/communitybus/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/yanagawacity/feeds/YanagawaCityCommunityBus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/yanagawacity/feeds/YanagawaCityCommunityBus/files/feed.zip?uid=ef43f8dd-62fa-4e2a-8cf3-1be01ce9f65b",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:39.727Z",
+      "sha256": "fef7f3b2345aa027b4d7804e16f5d7cb767b03f2aa6fb3d2320efca586b757e0",
+      "zipBytes": 119793,
+      "dir": "transit/gtfs/kyushu-yanagawacity-YanagawaCityCommunityBus",
+      "zip": "transit/gtfs/kyushu-yanagawacity-YanagawaCityCommunityBus.zip",
+      "stats": {
+        "stops": 175,
+        "routes": 10,
+        "trips": 43,
+        "stopTimes": 1329,
+        "calendar": 3,
+        "calendarDates": 10
+      },
+      "feedInfo": {
+        "publisher": "福岡県柳川市",
+        "publisherUrl": "https://www.city.yanagawa.fukuoka.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "20261001"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "月水金",
+          "月～土"
+        ],
+        "activeTripsOnQueryDate": 30,
+        "activeStopTimeRowsOnQueryDate": 840,
+        "servedStopsOnQueryDate": 121,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "ef43f8dd-62fa-4e2a-8cf3-1be01ce9f65b",
+        "createdAt": "2026-07-22T15:37:08.524545+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": ""
+      }
+    },
+    {
+      "name": "kyushu-yanbaru-expressbus-yanbaru-express-bus",
+      "title": "やんばる急行バス",
+      "operator": "合同会社やんばる急行バス",
+      "publisher": "合同会社やんばる急行バス",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://yanbaru-expressbus.com/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/yanbaru-expressbus/feeds/yanbaru-express-bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/yanbaru-expressbus/feeds/yanbaru-express-bus/files/feed.zip?uid=a7c163a7-1744-4557-9e67-434f37e88f1c",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-23T18:24:39.772Z",
+      "sha256": "823c13ddca5f2ec315c6af96e2972575613c1b2cad45bac8757cc9688303d49d",
+      "zipBytes": 148883,
+      "dir": "transit/gtfs/kyushu-yanbaru-expressbus-yanbaru-express-bus",
+      "zip": "transit/gtfs/kyushu-yanbaru-expressbus-yanbaru-express-bus.zip",
+      "stats": {
+        "stops": 89,
+        "routes": 3,
+        "trips": 45,
+        "stopTimes": 898,
+        "calendar": 2,
+        "calendarDates": 12
+      },
+      "feedInfo": {
+        "publisher": "やんばる急行バス",
+        "publisherUrl": "http://yanbaru-expressbus.com/",
+        "lang": "ja",
+        "startDate": "20260421",
+        "endDate": "20261231",
+        "version": "（空港線臨時ダイヤ終了）"
+      },
+      "calendar": {
+        "startDate": "20260421",
+        "endDate": "20261231",
+        "activeServicesOnQueryDate": [
+          "ed",
+          "wd"
+        ],
+        "activeTripsOnQueryDate": 45,
+        "activeStopTimeRowsOnQueryDate": 898,
+        "servedStopsOnQueryDate": 89,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "a7c163a7-1744-4557-9e67-434f37e88f1c",
+        "createdAt": "2026-04-17T12:51:17.848042+09:00",
+        "fromDate": "2026-04-21",
+        "toDate": "2026-12-31",
+        "memo": "高速道路工事期間中の臨時ダイヤを、工事終了に伴い通常ダイヤに戻します。"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "name": "kyushu-kitakyushucity-hiraodai",
+      "title": "小倉南区平尾台地区",
+      "operator": "北九州市",
+      "license": "CC BY 4.0",
+      "reason": "カレンダーが queryDate 2026-12-18 を包含しない（20260320-20270331, activeServices=0, activeTrips=0）"
+    },
+    {
+      "name": "kyushu-munakatacity-MunakataCityOshimaFerry",
+      "title": "宗像市営渡船大島航路",
+      "operator": "宗像市",
+      "license": "CC BY 4.0",
+      "reason": "検証失敗: feed too small: {\"stops\":2,\"routes\":1,\"trips\":38,\"stopTimes\":76,\"calendar\":3,\"calendarDates\":270}"
+    },
+    {
+      "name": "kyushu-nakatsucity-Nishitani",
+      "title": "西谷線",
+      "operator": "中津市",
+      "license": "CC BY 4.0",
+      "reason": "カレンダーが queryDate 2026-12-18 を包含しない（20240815-20270331, activeServices=0, activeTrips=0）"
+    },
+    {
+      "name": "kyushu-shingutown-TownFerryShingu",
+      "title": "町営渡船しんぐう",
+      "operator": "新宮町",
+      "license": "CC BY 4.0",
+      "reason": "検証失敗: feed too small: {\"stops\":2,\"routes\":1,\"trips\":44,\"stopTimes\":88,\"calendar\":4,\"calendarDates\":32}"
+    }
+  ]
+}

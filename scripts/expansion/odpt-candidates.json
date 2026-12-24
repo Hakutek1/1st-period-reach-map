@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2026-12-23",
+  "policy": "ODPTは開発者登録および「公共交通オープンデータ基本ライセンス＋特定利用条件」の確認前に採用しない。認証情報・APIキーは保存しない。",
+  "catalog": "https://ckan.odpt.org/dataset",
+  "developerSite": "https://developer.odpt.org/",
+  "candidates": [
+    {
+      "id": "kyoto-city-bus",
+      "name": "京都市営バス / Kyoto City Bus",
+      "operator": "京都市交通局",
+      "region": "kansai",
+      "prefecture": "京都府",
+      "source": "ODPT",
+      "sourceUrl": "https://ckan.odpt.org/dataset",
+      "license": "公共交通オープンデータ基本ライセンス＋特定利用条件（要確認）",
+      "status": "needs-license-review",
+      "notes": "ODPTカタログにGTFS/GTFS-JPデータセットとして掲載されていることを2026-12-23に確認。利用登録・APIキー・特定利用条件の確認後に採用可否を判断する。"
+    }
+  ]
+}

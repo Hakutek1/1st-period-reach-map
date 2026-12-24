@@ -1,0 +1,1106 @@
+{
+  "generatedAt": "2026-12-23T16:17:58.454Z",
+  "region": "chubu",
+  "stops": 18058,
+  "railStops": 734,
+  "mergedClusters": 9763,
+  "feedCount": 136,
+  "feeds": [
+    "nagoya_subway",
+    "meitetsu",
+    "kintetsu",
+    "nagoya_bus",
+    "toyotetsu",
+    "aonami",
+    "linimo",
+    "aikan",
+    "johoku",
+    "nagakute_nbus",
+    "kariya_karimaru",
+    "aoi_kotsu",
+    "miyoshi_sansanbus",
+    "kasugai_citybus",
+    "seto_citybus",
+    "owariasahi_asapy",
+    "toyota_chiikibus",
+    "okazaki_bus",
+    "toyotetsu_bus",
+    "chubu-hashimacity-HashimaCityCommunityBus",
+    "chubu-gerocity-gerobus",
+    "chubu-kanicity-satsukibus",
+    "chubu-kaizucity-communitybus",
+    "chubu-kasamatsutown-communitybus",
+    "chubu-sekicity-itadorifureaibus",
+    "chubu-gifucity-communitybus",
+    "chubu-gujocity-citybus",
+    "chubu-enacity-communitybus",
+    "chubu-mitaketown-communitybus",
+    "chubu-takayamacity-takanego",
+    "chubu-takayamacity-noramaicar",
+    "chubu-gifu-yamagatacity-communitybus",
+    "chubu-hichisotown-choeibus",
+    "chubu-mizunamicity-communitybus",
+    "chubu-tajimicity-kikyobus",
+    "chubu-ogakicity-meihankintetsubus",
+    "chubu-nakatsugawacity-communitybus",
+    "chubu-tokicity-communitybus",
+    "chubu-tohtetsu-tohtetsu_kani",
+    "chubu-tohtetsu-tohtetsu_ena",
+    "chubu-tohtetsu-tohtetsu_tajimi",
+    "chubu-nouhibus-nouhibus",
+    "chubu-nouhibus-takayama_shuyu",
+    "chubu-shirotori-kotsu-shirotorikotsu",
+    "chubu-hachikanbus-hachimanbus",
+    "chubu-yaotsutown-yaobus",
+    "chubu-yaotsutown-communitybus",
+    "chubu-hidacity-communitybus",
+    "chubu-kitaena-kitaena",
+    "chubu-motosucity-shieibus",
+    "chubu-aketetsu-akechirailway",
+    "chubu-ibigawatown-communitybus",
+    "chubu-inabecity-fukushibus",
+    "chubu-igacity-communitybus",
+    "chubu-isecity-communitybus",
+    "chubu-isetetu-iserailway",
+    "chubu-kihotown-chominbus",
+    "chubu-kameyamacity-communitybus",
+    "chubu-kumanocity-communitybus",
+    "chubu-kuwanacity-communitybus",
+    "chubu-komonotown-communitybus",
+    "chubu-mie-kotsu-sancoiga",
+    "chubu-mie-kotsu-sancoise",
+    "chubu-mie-kotsu-sancokuwana",
+    "chubu-mie-kotsu-sancoyokkaichi",
+    "chubu-mie-kotsu-sancoshima",
+    "chubu-mie-kotsu-sancomatsusaka",
+    "chubu-mie-kotsu-sancoinanki",
+    "chubu-yokkaichicity-communitybus",
+    "chubu-shimacity-agowanteikisen",
+    "chubu-matsusakacity-communitybus",
+    "chubu-seikatsubus-yokkaichi-sbusyokkaichi",
+    "chubu-kawagoetown-fureaibus",
+    "chubu-takitown-choeibus",
+    "chubu-odaitown-choeibus",
+    "chubu-tobacity-communitybus",
+    "chubu-tobacity-teikisen",
+    "chubu-tsucity-communitybus",
+    "chubu-wataraitown-choeibus",
+    "chubu-tointown-communitybus",
+    "chubu-minamiisetown-choeibus",
+    "chubu-owasecity-fureaibus",
+    "chubu-nabaricity-communitybus",
+    "chubu-mie-meiwatown-chominbus",
+    "chubu-kisosakitown-communitybus",
+    "chubu-suzukacity-communitybus",
+    "chubu-kaicity-kaicitybus",
+    "chubu-ichikawamisatotown-ichikawamisatobus",
+    "chubu-kosugevillage-kosugesoneibus",
+    "chubu-yamanashi-hokutocity-hokuto-bus",
+    "chubu-shizuokacity-ikawa",
+    "chubu-shizuokacity-yui-kanbara",
+    "chubu-shizuokacity-yui",
+    "chubu-shizuokacity-ryougouchi",
+    "chubu-shimadacity-shimada_combus",
+    "chubu-fujiedacity-gtfsfjed",
+    "chubu-hakubavalley-bus-hakubavalley-nagano-jp",
+    "chubu-shiojiricity-suteppukunn",
+    "chubu-karuizawatown-junkan-bus",
+    "chubu-matsumotocity-guruttomatsumotobus1",
+    "chubu-matsumotocity-guruttomatsumotobus3",
+    "chubu-matsumotocity-guruttomatsumotobus2",
+    "chubu-agematsutown-agematu",
+    "chubu-uedabus-noriai_bus",
+    "chubu-uedacity-uedashigaitizyunkanbus",
+    "chubu-suwacity-karinchanbas",
+    "chubu-suzakicity-suzakashiminbus",
+    "chubu-aokivillage-aokisoneibus",
+    "chubu-chikuma-bus-rosenbus",
+    "chubu-chikumacity-chikumajunkanbus",
+    "chubu-nagano-kawakamivillage-kawakamibus",
+    "chubu-kusakarukotsu-kusakarubus",
+    "chubu-okuwavillage-kuwachan-bus",
+    "chubu-omachicity-omachisiminbus",
+    "chubu-omachicity-omachiraicholiner",
+    "chubu-nagano-ikedatown-IkedaTownBus",
+    "chubu-nagadenbus-nagadenbus-exp",
+    "chubu-nagadenbus-nagadenbus-nakano",
+    "chubu-nagadenbus-nagadenbus-nagano",
+    "chubu-nagadenbus-nagadenbus-iizuna",
+    "chubu-naganocity-shiei_noriaibus",
+    "chubu-toshinkanko-bus-rosenbus",
+    "chubu-minamishinshu-Minamishinshu-Iidacity-1",
+    "chubu-minamishinshu-Minamishinshu-seibu-1",
+    "chubu-minamishinshu-Minamishinshu-achi-1",
+    "chubu-minamishinshu-Minamishinshu-takagi-1",
+    "chubu-minamishinshu-Minamishinshu-takamori-1",
+    "chubu-minamishinshu-Minamishinshu-Matsukawa-1",
+    "chubu-minamishinshu-Minamishinshu-Shinnan-1",
+    "chubu-minamishinshu-Minamishinshu-Ooshika-1",
+    "chubu-minamishinshu-Minamishinshu-toyooka-1",
+    "chubu-minamishinshu-Minamishinshu-Nanbu-1",
+    "chubu-iiyamacity-nanohanabus",
+    "chubu-kisokoikirengo-kiso-bus",
+    "chubu-kisotown-kisotown",
+    "chubu-kisovillage-kisovill"
+  ],
+  "routes": 1490,
+  "trips": 74262,
+  "stopTimes": 1436123,
+  "calendarServices": 627,
+  "calendarDates": 21801,
+  "zipBytes": 10521727,
+  "feedSummaries": [
+    {
+      "name": "nagoya_subway",
+      "stops": 187,
+      "routes": 6,
+      "trips": 2908,
+      "stopTimes": 65209
+    },
+    {
+      "name": "meitetsu",
+      "stops": 295,
+      "routes": 14,
+      "trips": 7662,
+      "stopTimes": 100925
+    },
+    {
+      "name": "kintetsu",
+      "stops": 281,
+      "routes": 20,
+      "trips": 8816,
+      "stopTimes": 102936
+    },
+    {
+      "name": "nagoya_bus",
+      "stops": 3886,
+      "routes": 185,
+      "trips": 30417,
+      "stopTimes": 592164
+    },
+    {
+      "name": "toyotetsu",
+      "stops": 41,
+      "routes": 2,
+      "trips": 1133,
+      "stopTimes": 15837
+    },
+    {
+      "name": "aonami",
+      "stops": 11,
+      "routes": 1,
+      "trips": 304,
+      "stopTimes": 3334
+    },
+    {
+      "name": "linimo",
+      "stops": 9,
+      "routes": 1,
+      "trips": 521,
+      "stopTimes": 4685
+    },
+    {
+      "name": "aikan",
+      "stops": 23,
+      "routes": 1,
+      "trips": 326,
+      "stopTimes": 6113
+    },
+    {
+      "name": "johoku",
+      "stops": 6,
+      "routes": 1,
+      "trips": 88,
+      "stopTimes": 528
+    },
+    {
+      "name": "nagakute_nbus",
+      "stops": 164,
+      "routes": 8,
+      "trips": 74,
+      "stopTimes": 2396
+    },
+    {
+      "name": "kariya_karimaru",
+      "stops": 227,
+      "routes": 15,
+      "trips": 276,
+      "stopTimes": 6600
+    },
+    {
+      "name": "aoi_kotsu",
+      "stops": 87,
+      "routes": 5,
+      "trips": 190,
+      "stopTimes": 3285
+    },
+    {
+      "name": "miyoshi_sansanbus",
+      "stops": 137,
+      "routes": 3,
+      "trips": 92,
+      "stopTimes": 3002
+    },
+    {
+      "name": "kasugai_citybus",
+      "stops": 263,
+      "routes": 8,
+      "trips": 55,
+      "stopTimes": 2085
+    },
+    {
+      "name": "seto_citybus",
+      "stops": 231,
+      "routes": 19,
+      "trips": 104,
+      "stopTimes": 1693
+    },
+    {
+      "name": "owariasahi_asapy",
+      "stops": 169,
+      "routes": 4,
+      "trips": 76,
+      "stopTimes": 3599
+    },
+    {
+      "name": "toyota_chiikibus",
+      "stops": 499,
+      "routes": 31,
+      "trips": 264,
+      "stopTimes": 6115
+    },
+    {
+      "name": "okazaki_bus",
+      "stops": 100,
+      "routes": 4,
+      "trips": 24,
+      "stopTimes": 410
+    },
+    {
+      "name": "toyotetsu_bus",
+      "stops": 1216,
+      "routes": 216,
+      "trips": 3062,
+      "stopTimes": 67891
+    },
+    {
+      "name": "chubu-hashimacity-HashimaCityCommunityBus",
+      "stops": 105,
+      "routes": 5,
+      "trips": 130,
+      "stopTimes": 1906
+    },
+    {
+      "name": "chubu-gerocity-gerobus",
+      "stops": 188,
+      "routes": 7,
+      "trips": 70,
+      "stopTimes": 2089
+    },
+    {
+      "name": "chubu-kanicity-satsukibus",
+      "stops": 114,
+      "routes": 9,
+      "trips": 98,
+      "stopTimes": 1910
+    },
+    {
+      "name": "chubu-kaizucity-communitybus",
+      "stops": 55,
+      "routes": 5,
+      "trips": 146,
+      "stopTimes": 1695
+    },
+    {
+      "name": "chubu-kasamatsutown-communitybus",
+      "stops": 71,
+      "routes": 1,
+      "trips": 32,
+      "stopTimes": 1148
+    },
+    {
+      "name": "chubu-sekicity-itadorifureaibus",
+      "stops": 49,
+      "routes": 1,
+      "trips": 47,
+      "stopTimes": 2208
+    },
+    {
+      "name": "chubu-gifucity-communitybus",
+      "stops": 1032,
+      "routes": 20,
+      "trips": 201,
+      "stopTimes": 6996
+    },
+    {
+      "name": "chubu-gujocity-citybus",
+      "stops": 500,
+      "routes": 18,
+      "trips": 115,
+      "stopTimes": 2981
+    },
+    {
+      "name": "chubu-enacity-communitybus",
+      "stops": 364,
+      "routes": 23,
+      "trips": 221,
+      "stopTimes": 4809
+    },
+    {
+      "name": "chubu-mitaketown-communitybus",
+      "stops": 29,
+      "routes": 2,
+      "trips": 17,
+      "stopTimes": 249
+    },
+    {
+      "name": "chubu-takayamacity-takanego",
+      "stops": 23,
+      "routes": 1,
+      "trips": 4,
+      "stopTimes": 86
+    },
+    {
+      "name": "chubu-takayamacity-noramaicar",
+      "stops": 655,
+      "routes": 19,
+      "trips": 117,
+      "stopTimes": 4699
+    },
+    {
+      "name": "chubu-gifu-yamagatacity-communitybus",
+      "stops": 136,
+      "routes": 3,
+      "trips": 46,
+      "stopTimes": 1324
+    },
+    {
+      "name": "chubu-hichisotown-choeibus",
+      "stops": 62,
+      "routes": 3,
+      "trips": 46,
+      "stopTimes": 1399
+    },
+    {
+      "name": "chubu-mizunamicity-communitybus",
+      "stops": 202,
+      "routes": 9,
+      "trips": 33,
+      "stopTimes": 946
+    },
+    {
+      "name": "chubu-tajimicity-kikyobus",
+      "stops": 61,
+      "routes": 4,
+      "trips": 42,
+      "stopTimes": 821
+    },
+    {
+      "name": "chubu-ogakicity-meihankintetsubus",
+      "stops": 459,
+      "routes": 30,
+      "trips": 1017,
+      "stopTimes": 19349
+    },
+    {
+      "name": "chubu-nakatsugawacity-communitybus",
+      "stops": 193,
+      "routes": 13,
+      "trips": 27,
+      "stopTimes": 785
+    },
+    {
+      "name": "chubu-tokicity-communitybus",
+      "stops": 173,
+      "routes": 8,
+      "trips": 71,
+      "stopTimes": 1403
+    },
+    {
+      "name": "chubu-tohtetsu-tohtetsu_kani",
+      "stops": 190,
+      "routes": 11,
+      "trips": 280,
+      "stopTimes": 4312
+    },
+    {
+      "name": "chubu-tohtetsu-tohtetsu_ena",
+      "stops": 32,
+      "routes": 3,
+      "trips": 24,
+      "stopTimes": 370
+    },
+    {
+      "name": "chubu-tohtetsu-tohtetsu_tajimi",
+      "stops": 275,
+      "routes": 22,
+      "trips": 782,
+      "stopTimes": 11884
+    },
+    {
+      "name": "chubu-nouhibus-nouhibus",
+      "stops": 889,
+      "routes": 50,
+      "trips": 402,
+      "stopTimes": 15030
+    },
+    {
+      "name": "chubu-nouhibus-takayama_shuyu",
+      "stops": 69,
+      "routes": 5,
+      "trips": 122,
+      "stopTimes": 2211
+    },
+    {
+      "name": "chubu-shirotori-kotsu-shirotorikotsu",
+      "stops": 166,
+      "routes": 3,
+      "trips": 64,
+      "stopTimes": 2299
+    },
+    {
+      "name": "chubu-hachikanbus-hachimanbus",
+      "stops": 132,
+      "routes": 2,
+      "trips": 59,
+      "stopTimes": 2338
+    },
+    {
+      "name": "chubu-yaotsutown-yaobus",
+      "stops": 37,
+      "routes": 1,
+      "trips": 134,
+      "stopTimes": 2515
+    },
+    {
+      "name": "chubu-yaotsutown-communitybus",
+      "stops": 59,
+      "routes": 6,
+      "trips": 12,
+      "stopTimes": 306
+    },
+    {
+      "name": "chubu-hidacity-communitybus",
+      "stops": 196,
+      "routes": 14,
+      "trips": 87,
+      "stopTimes": 2068
+    },
+    {
+      "name": "chubu-kitaena-kitaena",
+      "stops": 317,
+      "routes": 16,
+      "trips": 334,
+      "stopTimes": 7577
+    },
+    {
+      "name": "chubu-motosucity-shieibus",
+      "stops": 161,
+      "routes": 7,
+      "trips": 53,
+      "stopTimes": 1291
+    },
+    {
+      "name": "chubu-aketetsu-akechirailway",
+      "stops": 11,
+      "routes": 3,
+      "trips": 28,
+      "stopTimes": 300
+    },
+    {
+      "name": "chubu-ibigawatown-communitybus",
+      "stops": 174,
+      "routes": 17,
+      "trips": 121,
+      "stopTimes": 1991
+    },
+    {
+      "name": "chubu-inabecity-fukushibus",
+      "stops": 438,
+      "routes": 13,
+      "trips": 115,
+      "stopTimes": 2939
+    },
+    {
+      "name": "chubu-igacity-communitybus",
+      "stops": 354,
+      "routes": 17,
+      "trips": 112,
+      "stopTimes": 3146
+    },
+    {
+      "name": "chubu-isecity-communitybus",
+      "stops": 205,
+      "routes": 7,
+      "trips": 150,
+      "stopTimes": 5637
+    },
+    {
+      "name": "chubu-isetetu-iserailway",
+      "stops": 27,
+      "routes": 3,
+      "trips": 83,
+      "stopTimes": 503
+    },
+    {
+      "name": "chubu-kihotown-chominbus",
+      "stops": 168,
+      "routes": 3,
+      "trips": 25,
+      "stopTimes": 1209
+    },
+    {
+      "name": "chubu-kameyamacity-communitybus",
+      "stops": 200,
+      "routes": 8,
+      "trips": 70,
+      "stopTimes": 1661
+    },
+    {
+      "name": "chubu-kumanocity-communitybus",
+      "stops": 236,
+      "routes": 6,
+      "trips": 52,
+      "stopTimes": 1863
+    },
+    {
+      "name": "chubu-kuwanacity-communitybus",
+      "stops": 312,
+      "routes": 15,
+      "trips": 54,
+      "stopTimes": 1591
+    },
+    {
+      "name": "chubu-komonotown-communitybus",
+      "stops": 99,
+      "routes": 6,
+      "trips": 61,
+      "stopTimes": 1643
+    },
+    {
+      "name": "chubu-mie-kotsu-sancoiga",
+      "stops": 580,
+      "routes": 19,
+      "trips": 823,
+      "stopTimes": 18714
+    },
+    {
+      "name": "chubu-mie-kotsu-sancoise",
+      "stops": 445,
+      "routes": 15,
+      "trips": 774,
+      "stopTimes": 20029
+    },
+    {
+      "name": "chubu-mie-kotsu-sancokuwana",
+      "stops": 439,
+      "routes": 15,
+      "trips": 1525,
+      "stopTimes": 33254
+    },
+    {
+      "name": "chubu-mie-kotsu-sancoyokkaichi",
+      "stops": 603,
+      "routes": 17,
+      "trips": 1374,
+      "stopTimes": 38059
+    },
+    {
+      "name": "chubu-mie-kotsu-sancoshima",
+      "stops": 373,
+      "routes": 17,
+      "trips": 622,
+      "stopTimes": 17374
+    },
+    {
+      "name": "chubu-mie-kotsu-sancomatsusaka",
+      "stops": 370,
+      "routes": 11,
+      "trips": 356,
+      "stopTimes": 11574
+    },
+    {
+      "name": "chubu-mie-kotsu-sancoinanki",
+      "stops": 254,
+      "routes": 4,
+      "trips": 121,
+      "stopTimes": 4471
+    },
+    {
+      "name": "chubu-yokkaichicity-communitybus",
+      "stops": 33,
+      "routes": 1,
+      "trips": 8,
+      "stopTimes": 248
+    },
+    {
+      "name": "chubu-shimacity-agowanteikisen",
+      "stops": 3,
+      "routes": 1,
+      "trips": 16,
+      "stopTimes": 48
+    },
+    {
+      "name": "chubu-matsusakacity-communitybus",
+      "stops": 229,
+      "routes": 10,
+      "trips": 127,
+      "stopTimes": 2874
+    },
+    {
+      "name": "chubu-seikatsubus-yokkaichi-sbusyokkaichi",
+      "stops": 40,
+      "routes": 1,
+      "trips": 8,
+      "stopTimes": 320
+    },
+    {
+      "name": "chubu-kawagoetown-fureaibus",
+      "stops": 32,
+      "routes": 3,
+      "trips": 24,
+      "stopTimes": 422
+    },
+    {
+      "name": "chubu-takitown-choeibus",
+      "stops": 51,
+      "routes": 1,
+      "trips": 9,
+      "stopTimes": 332
+    },
+    {
+      "name": "chubu-odaitown-choeibus",
+      "stops": 103,
+      "routes": 3,
+      "trips": 26,
+      "stopTimes": 1065
+    },
+    {
+      "name": "chubu-tobacity-communitybus",
+      "stops": 135,
+      "routes": 5,
+      "trips": 134,
+      "stopTimes": 3704
+    },
+    {
+      "name": "chubu-tobacity-teikisen",
+      "stops": 7,
+      "routes": 5,
+      "trips": 68,
+      "stopTimes": 165
+    },
+    {
+      "name": "chubu-tsucity-communitybus",
+      "stops": 373,
+      "routes": 19,
+      "trips": 159,
+      "stopTimes": 3242
+    },
+    {
+      "name": "chubu-wataraitown-choeibus",
+      "stops": 91,
+      "routes": 3,
+      "trips": 12,
+      "stopTimes": 376
+    },
+    {
+      "name": "chubu-tointown-communitybus",
+      "stops": 159,
+      "routes": 4,
+      "trips": 31,
+      "stopTimes": 1262
+    },
+    {
+      "name": "chubu-minamiisetown-choeibus",
+      "stops": 163,
+      "routes": 10,
+      "trips": 139,
+      "stopTimes": 2564
+    },
+    {
+      "name": "chubu-owasecity-fureaibus",
+      "stops": 146,
+      "routes": 6,
+      "trips": 63,
+      "stopTimes": 1216
+    },
+    {
+      "name": "chubu-nabaricity-communitybus",
+      "stops": 176,
+      "routes": 10,
+      "trips": 56,
+      "stopTimes": 1038
+    },
+    {
+      "name": "chubu-mie-meiwatown-chominbus",
+      "stops": 36,
+      "routes": 2,
+      "trips": 15,
+      "stopTimes": 281
+    },
+    {
+      "name": "chubu-kisosakitown-communitybus",
+      "stops": 69,
+      "routes": 2,
+      "trips": 46,
+      "stopTimes": 1266
+    },
+    {
+      "name": "chubu-suzukacity-communitybus",
+      "stops": 248,
+      "routes": 4,
+      "trips": 72,
+      "stopTimes": 3477
+    },
+    {
+      "name": "chubu-kaicity-kaicitybus",
+      "stops": 166,
+      "routes": 7,
+      "trips": 25,
+      "stopTimes": 702
+    },
+    {
+      "name": "chubu-ichikawamisatotown-ichikawamisatobus",
+      "stops": 32,
+      "routes": 2,
+      "trips": 16,
+      "stopTimes": 140
+    },
+    {
+      "name": "chubu-kosugevillage-kosugesoneibus",
+      "stops": 26,
+      "routes": 4,
+      "trips": 4,
+      "stopTimes": 87
+    },
+    {
+      "name": "chubu-yamanashi-hokutocity-hokuto-bus",
+      "stops": 205,
+      "routes": 11,
+      "trips": 78,
+      "stopTimes": 2176
+    },
+    {
+      "name": "chubu-shizuokacity-ikawa",
+      "stops": 20,
+      "routes": 2,
+      "trips": 25,
+      "stopTimes": 355
+    },
+    {
+      "name": "chubu-shizuokacity-yui-kanbara",
+      "stops": 42,
+      "routes": 2,
+      "trips": 17,
+      "stopTimes": 381
+    },
+    {
+      "name": "chubu-shizuokacity-yui",
+      "stops": 48,
+      "routes": 7,
+      "trips": 40,
+      "stopTimes": 651
+    },
+    {
+      "name": "chubu-shizuokacity-ryougouchi",
+      "stops": 39,
+      "routes": 3,
+      "trips": 146,
+      "stopTimes": 1941
+    },
+    {
+      "name": "chubu-shimadacity-shimada_combus",
+      "stops": 455,
+      "routes": 13,
+      "trips": 136,
+      "stopTimes": 4008
+    },
+    {
+      "name": "chubu-fujiedacity-gtfsfjed",
+      "stops": 201,
+      "routes": 7,
+      "trips": 154,
+      "stopTimes": 2973
+    },
+    {
+      "name": "chubu-hakubavalley-bus-hakubavalley-nagano-jp",
+      "stops": 23,
+      "routes": 2,
+      "trips": 105,
+      "stopTimes": 1013
+    },
+    {
+      "name": "chubu-shiojiricity-suteppukunn",
+      "stops": 363,
+      "routes": 8,
+      "trips": 75,
+      "stopTimes": 2826
+    },
+    {
+      "name": "chubu-karuizawatown-junkan-bus",
+      "stops": 133,
+      "routes": 3,
+      "trips": 59,
+      "stopTimes": 1627
+    },
+    {
+      "name": "chubu-matsumotocity-guruttomatsumotobus1",
+      "stops": 462,
+      "routes": 17,
+      "trips": 588,
+      "stopTimes": 15538
+    },
+    {
+      "name": "chubu-matsumotocity-guruttomatsumotobus3",
+      "stops": 903,
+      "routes": 34,
+      "trips": 948,
+      "stopTimes": 23780
+    },
+    {
+      "name": "chubu-matsumotocity-guruttomatsumotobus2",
+      "stops": 561,
+      "routes": 17,
+      "trips": 360,
+      "stopTimes": 8242
+    },
+    {
+      "name": "chubu-agematsutown-agematu",
+      "stops": 40,
+      "routes": 3,
+      "trips": 16,
+      "stopTimes": 176
+    },
+    {
+      "name": "chubu-uedabus-noriai_bus",
+      "stops": 358,
+      "routes": 10,
+      "trips": 307,
+      "stopTimes": 8033
+    },
+    {
+      "name": "chubu-uedacity-uedashigaitizyunkanbus",
+      "stops": 324,
+      "routes": 8,
+      "trips": 35,
+      "stopTimes": 1119
+    },
+    {
+      "name": "chubu-suwacity-karinchanbas",
+      "stops": 169,
+      "routes": 5,
+      "trips": 25,
+      "stopTimes": 1138
+    },
+    {
+      "name": "chubu-suzakicity-suzakashiminbus",
+      "stops": 172,
+      "routes": 29,
+      "trips": 71,
+      "stopTimes": 1870
+    },
+    {
+      "name": "chubu-aokivillage-aokisoneibus",
+      "stops": 92,
+      "routes": 4,
+      "trips": 13,
+      "stopTimes": 344
+    },
+    {
+      "name": "chubu-chikuma-bus-rosenbus",
+      "stops": 407,
+      "routes": 11,
+      "trips": 255,
+      "stopTimes": 11702
+    },
+    {
+      "name": "chubu-chikumacity-chikumajunkanbus",
+      "stops": 270,
+      "routes": 9,
+      "trips": 130,
+      "stopTimes": 5983
+    },
+    {
+      "name": "chubu-nagano-kawakamivillage-kawakamibus",
+      "stops": 44,
+      "routes": 1,
+      "trips": 40,
+      "stopTimes": 1573
+    },
+    {
+      "name": "chubu-kusakarukotsu-kusakarubus",
+      "stops": 111,
+      "routes": 13,
+      "trips": 141,
+      "stopTimes": 2616
+    },
+    {
+      "name": "chubu-okuwavillage-kuwachan-bus",
+      "stops": 29,
+      "routes": 1,
+      "trips": 3,
+      "stopTimes": 86
+    },
+    {
+      "name": "chubu-omachicity-omachisiminbus",
+      "stops": 469,
+      "routes": 11,
+      "trips": 98,
+      "stopTimes": 3198
+    },
+    {
+      "name": "chubu-omachicity-omachiraicholiner",
+      "stops": 15,
+      "routes": 1,
+      "trips": 6,
+      "stopTimes": 52
+    },
+    {
+      "name": "chubu-nagano-ikedatown-IkedaTownBus",
+      "stops": 118,
+      "routes": 5,
+      "trips": 66,
+      "stopTimes": 2008
+    },
+    {
+      "name": "chubu-nagadenbus-nagadenbus-exp",
+      "stops": 90,
+      "routes": 7,
+      "trips": 111,
+      "stopTimes": 1519
+    },
+    {
+      "name": "chubu-nagadenbus-nagadenbus-nakano",
+      "stops": 91,
+      "routes": 2,
+      "trips": 22,
+      "stopTimes": 686
+    },
+    {
+      "name": "chubu-nagadenbus-nagadenbus-nagano",
+      "stops": 424,
+      "routes": 13,
+      "trips": 803,
+      "stopTimes": 18742
+    },
+    {
+      "name": "chubu-nagadenbus-nagadenbus-iizuna",
+      "stops": 69,
+      "routes": 4,
+      "trips": 20,
+      "stopTimes": 463
+    },
+    {
+      "name": "chubu-naganocity-shiei_noriaibus",
+      "stops": 243,
+      "routes": 5,
+      "trips": 77,
+      "stopTimes": 2907
+    },
+    {
+      "name": "chubu-toshinkanko-bus-rosenbus",
+      "stops": 190,
+      "routes": 5,
+      "trips": 60,
+      "stopTimes": 1468
+    },
+    {
+      "name": "chubu-minamishinshu-Minamishinshu-Iidacity-1",
+      "stops": 284,
+      "routes": 7,
+      "trips": 44,
+      "stopTimes": 1482
+    },
+    {
+      "name": "chubu-minamishinshu-Minamishinshu-seibu-1",
+      "stops": 87,
+      "routes": 1,
+      "trips": 16,
+      "stopTimes": 685
+    },
+    {
+      "name": "chubu-minamishinshu-Minamishinshu-achi-1",
+      "stops": 162,
+      "routes": 5,
+      "trips": 35,
+      "stopTimes": 1252
+    },
+    {
+      "name": "chubu-minamishinshu-Minamishinshu-takagi-1",
+      "stops": 153,
+      "routes": 3,
+      "trips": 27,
+      "stopTimes": 593
+    },
+    {
+      "name": "chubu-minamishinshu-Minamishinshu-takamori-1",
+      "stops": 72,
+      "routes": 4,
+      "trips": 15,
+      "stopTimes": 421
+    },
+    {
+      "name": "chubu-minamishinshu-Minamishinshu-Matsukawa-1",
+      "stops": 53,
+      "routes": 3,
+      "trips": 22,
+      "stopTimes": 388
+    },
+    {
+      "name": "chubu-minamishinshu-Minamishinshu-Shinnan-1",
+      "stops": 288,
+      "routes": 8,
+      "trips": 94,
+      "stopTimes": 3533
+    },
+    {
+      "name": "chubu-minamishinshu-Minamishinshu-Ooshika-1",
+      "stops": 34,
+      "routes": 1,
+      "trips": 11,
+      "stopTimes": 227
+    },
+    {
+      "name": "chubu-minamishinshu-Minamishinshu-toyooka-1",
+      "stops": 114,
+      "routes": 6,
+      "trips": 30,
+      "stopTimes": 523
+    },
+    {
+      "name": "chubu-minamishinshu-Minamishinshu-Nanbu-1",
+      "stops": 145,
+      "routes": 3,
+      "trips": 32,
+      "stopTimes": 1138
+    },
+    {
+      "name": "chubu-iiyamacity-nanohanabus",
+      "stops": 39,
+      "routes": 1,
+      "trips": 6,
+      "stopTimes": 168
+    },
+    {
+      "name": "chubu-kisokoikirengo-kiso-bus",
+      "stops": 304,
+      "routes": 8,
+      "trips": 89,
+      "stopTimes": 4301
+    },
+    {
+      "name": "chubu-kisotown-kisotown",
+      "stops": 172,
+      "routes": 2,
+      "trips": 22,
+      "stopTimes": 969
+    },
+    {
+      "name": "chubu-kisovillage-kisovill",
+      "stops": 42,
+      "routes": 1,
+      "trips": 40,
+      "stopTimes": 651
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "generatedAt": "2026-12-23T18:41:07.499Z",
+  "region": "kyushu",
+  "stops": 8230,
+  "railStops": 52,
+  "mergedClusters": 3662,
+  "feedCount": 57,
+  "feeds": [
+    "kyushu-amagikankobus-AmagiKankoBus",
+    "kyushu-ashiyatown-AshiyaTownBus",
+    "kyushu-buzencity-BuzenCityBus",
+    "kyushu-chikugocity-HainuzukaStationAreaLoopBus",
+    "kyushu-chikujotown-ChikujoTownCommunityBus",
+    "kyushu-dazaifucity-DazaifuCityCommunityBus",
+    "kyushu-fukuoka-kawasakitown-KawasakiTownFureaiBus",
+    "kyushu-fukuoka-kogacity-KogaBus",
+    "kyushu-fukuokacity-ImajukuMeinohamaLine",
+    "kyushu-fukutsucity-minibus",
+    "kyushu-hiradocity-fureaibus",
+    "kyushu-hisayamatown-HisayamaIkoBus",
+    "kyushu-imaricity-imarinbus",
+    "kyushu-kagoshimacity-aibus",
+    "kyushu-kamacity-KamaCityBus",
+    "kyushu-kamizonokotsu-SuperBanpeiyu",
+    "kyushu-kandatown-KandaTownCommunityBus",
+    "kyushu-kasugacity-yayoi_kasuga",
+    "kyushu-kitakyushucity-edamitsu",
+    "kyushu-kitakyushucity-higashitani",
+    "kyushu-kitakyushucity-okura",
+    "kyushu-kitakyushucity-oma-dobaru",
+    "kyushu-kitakyushucity-tashiro-kawachi",
+    "kyushu-kitakyushucity-tsunemi-kitaku",
+    "kyushu-kuma-bus-kuma-bus",
+    "kyushu-kumamoto-shiden-kumamotoshiden",
+    "kyushu-kumamoto-toshibus-kumamoto-toshibus",
+    "kyushu-kumamotodentetsu-kumamotodentetsu",
+    "kyushu-kumamotodentetsu-kumamotodentetsu-bus",
+    "kyushu-kuratetown-KurateTownSmileBusMiyawakaLine",
+    "kyushu-kusutown-kusucommunity-bus",
+    "kyushu-miyamacity-MiyamaCityCommunityBus",
+    "kyushu-miyawakacity-MiyawakaMunakataLine",
+    "kyushu-mizumakitown-MizumakiTownBus",
+    "kyushu-munakatacity-MiyawakaMunakataLine",
+    "kyushu-munakatacity-MunakataCityCommunityBus",
+    "kyushu-munakatacity-MunakataCityFureaiBus",
+    "kyushu-munakatacity-MunakataCityJinoshimaFerry",
+    "kyushu-nakatsucity-BuzenNakatsu",
+    "kyushu-nakatsucity-Higashitani",
+    "kyushu-nakatsucity-Miho",
+    "kyushu-nakatsucity-Nishimakusa",
+    "kyushu-nakatsucity-Tsutami",
+    "kyushu-nakatsucity-UraYabakei",
+    "kyushu-nakatsucity-Yakata",
+    "kyushu-nogatacity-NogataCityCommunityBus",
+    "kyushu-ongatown-OngaTownCommunityBus",
+    "kyushu-sankobus-sankobus",
+    "kyushu-shingutown-ShinguTownCommunityBus",
+    "kyushu-soedatown-soedamachibus",
+    "kyushu-soocity-soo_omoiyari",
+    "kyushu-suetown-SueTownCommunityBus",
+    "kyushu-tagawacity-TagawaCityCommunityBus",
+    "kyushu-taiyo-koutu-taiyo-koutu",
+    "kyushu-yaesetown-yaese-town-bus",
+    "kyushu-yanagawacity-YanagawaCityCommunityBus",
+    "kyushu-yanbaru-expressbus-yanbaru-express-bus"
+  ],
+  "routes": 1728,
+  "trips": 26988,
+  "stopTimes": 867407,
+  "calendarServices": 361,
+  "calendarDates": 5145,
+  "zipBytes": 5993895,
+  "feedSummaries": [
+    {
+      "name": "kyushu-amagikankobus-AmagiKankoBus",
+      "stops": 68,
+      "routes": 2,
+      "trips": 138,
+      "stopTimes": 2578
+    },
+    {
+      "name": "kyushu-ashiyatown-AshiyaTownBus",
+      "stops": 88,
+      "routes": 8,
+      "trips": 116,
+      "stopTimes": 1945
+    },
+    {
+      "name": "kyushu-buzencity-BuzenCityBus",
+      "stops": 128,
+      "routes": 4,
+      "trips": 109,
+      "stopTimes": 4226
+    },
+    {
+      "name": "kyushu-chikugocity-HainuzukaStationAreaLoopBus",
+      "stops": 47,
+      "routes": 2,
+      "trips": 30,
+      "stopTimes": 930
+    },
+    {
+      "name": "kyushu-chikujotown-ChikujoTownCommunityBus",
+      "stops": 75,
+      "routes": 4,
+      "trips": 31,
+      "stopTimes": 747
+    },
+    {
+      "name": "kyushu-dazaifucity-DazaifuCityCommunityBus",
+      "stops": 46,
+      "routes": 3,
+      "trips": 21,
+      "stopTimes": 290
+    },
+    {
+      "name": "kyushu-fukuoka-kawasakitown-KawasakiTownFureaiBus",
+      "stops": 106,
+      "routes": 5,
+      "trips": 37,
+      "stopTimes": 857
+    },
+    {
+      "name": "kyushu-fukuoka-kogacity-KogaBus",
+      "stops": 26,
+      "routes": 2,
+      "trips": 36,
+      "stopTimes": 342
+    },
+    {
+      "name": "kyushu-fukuokacity-ImajukuMeinohamaLine",
+      "stops": 38,
+      "routes": 1,
+      "trips": 34,
+      "stopTimes": 658
+    },
+    {
+      "name": "kyushu-fukutsucity-minibus",
+      "stops": 241,
+      "routes": 6,
+      "trips": 44,
+      "stopTimes": 1699
+    },
+    {
+      "name": "kyushu-hiradocity-fureaibus",
+      "stops": 155,
+      "routes": 7,
+      "trips": 65,
+      "stopTimes": 1271
+    },
+    {
+      "name": "kyushu-hisayamatown-HisayamaIkoBus",
+      "stops": 87,
+      "routes": 2,
+      "trips": 194,
+      "stopTimes": 4395
+    },
+    {
+      "name": "kyushu-imaricity-imarinbus",
+      "stops": 148,
+      "routes": 6,
+      "trips": 32,
+      "stopTimes": 1265
+    },
+    {
+      "name": "kyushu-kagoshimacity-aibus",
+      "stops": 2037,
+      "routes": 77,
+      "trips": 165,
+      "stopTimes": 6629
+    },
+    {
+      "name": "kyushu-kamacity-KamaCityBus",
+      "stops": 257,
+      "routes": 16,
+      "trips": 195,
+      "stopTimes": 6990
+    },
+    {
+      "name": "kyushu-kamizonokotsu-SuperBanpeiyu",
+      "stops": 4,
+      "routes": 1,
+      "trips": 16,
+      "stopTimes": 35
+    },
+    {
+      "name": "kyushu-kandatown-KandaTownCommunityBus",
+      "stops": 150,
+      "routes": 4,
+      "trips": 35,
+      "stopTimes": 1391
+    },
+    {
+      "name": "kyushu-kasugacity-yayoi_kasuga",
+      "stops": 271,
+      "routes": 7,
+      "trips": 84,
+      "stopTimes": 2406
+    },
+    {
+      "name": "kyushu-kitakyushucity-edamitsu",
+      "stops": 63,
+      "routes": 5,
+      "trips": 120,
+      "stopTimes": 2565
+    },
+    {
+      "name": "kyushu-kitakyushucity-higashitani",
+      "stops": 38,
+      "routes": 1,
+      "trips": 11,
+      "stopTimes": 220
+    },
+    {
+      "name": "kyushu-kitakyushucity-okura",
+      "stops": 25,
+      "routes": 3,
+      "trips": 18,
+      "stopTimes": 352
+    },
+    {
+      "name": "kyushu-kitakyushucity-oma-dobaru",
+      "stops": 44,
+      "routes": 2,
+      "trips": 15,
+      "stopTimes": 188
+    },
+    {
+      "name": "kyushu-kitakyushucity-tashiro-kawachi",
+      "stops": 11,
+      "routes": 1,
+      "trips": 21,
+      "stopTimes": 213
+    },
+    {
+      "name": "kyushu-kitakyushucity-tsunemi-kitaku",
+      "stops": 22,
+      "routes": 1,
+      "trips": 30,
+      "stopTimes": 596
+    },
+    {
+      "name": "kyushu-kuma-bus-kuma-bus",
+      "stops": 541,
+      "routes": 67,
+      "trips": 1322,
+      "stopTimes": 45335
+    },
+    {
+      "name": "kyushu-kumamoto-shiden-kumamotoshiden",
+      "stops": 69,
+      "routes": 2,
+      "trips": 1139,
+      "stopTimes": 28779
+    },
+    {
+      "name": "kyushu-kumamoto-toshibus-kumamoto-toshibus",
+      "stops": 819,
+      "routes": 553,
+      "trips": 5340,
+      "stopTimes": 137256
+    },
+    {
+      "name": "kyushu-kumamotodentetsu-kumamotodentetsu",
+      "stops": 36,
+      "routes": 2,
+      "trips": 559,
+      "stopTimes": 5483
+    },
+    {
+      "name": "kyushu-kumamotodentetsu-kumamotodentetsu-bus",
+      "stops": 618,
+      "routes": 300,
+      "trips": 3490,
+      "stopTimes": 128140
+    },
+    {
+      "name": "kyushu-kuratetown-KurateTownSmileBusMiyawakaLine",
+      "stops": 58,
+      "routes": 1,
+      "trips": 24,
+      "stopTimes": 792
+    },
+    {
+      "name": "kyushu-kusutown-kusucommunity-bus",
+      "stops": 196,
+      "routes": 13,
+      "trips": 32,
+      "stopTimes": 875
+    },
+    {
+      "name": "kyushu-miyamacity-MiyamaCityCommunityBus",
+      "stops": 76,
+      "routes": 2,
+      "trips": 16,
+      "stopTimes": 562
+    },
+    {
+      "name": "kyushu-miyawakacity-MiyawakaMunakataLine",
+      "stops": 52,
+      "routes": 1,
+      "trips": 6,
+      "stopTimes": 116
+    },
+    {
+      "name": "kyushu-mizumakitown-MizumakiTownBus",
+      "stops": 114,
+      "routes": 4,
+      "trips": 40,
+      "stopTimes": 919
+    },
+    {
+      "name": "kyushu-munakatacity-MiyawakaMunakataLine",
+      "stops": 34,
+      "routes": 1,
+      "trips": 18,
+      "stopTimes": 342
+    },
+    {
+      "name": "kyushu-munakatacity-MunakataCityCommunityBus",
+      "stops": 261,
+      "routes": 15,
+      "trips": 115,
+      "stopTimes": 2134
+    },
+    {
+      "name": "kyushu-munakatacity-MunakataCityFureaiBus",
+      "stops": 180,
+      "routes": 6,
+      "trips": 55,
+      "stopTimes": 1438
+    },
+    {
+      "name": "kyushu-munakatacity-MunakataCityJinoshimaFerry",
+      "stops": 3,
+      "routes": 1,
+      "trips": 26,
+      "stopTimes": 76
+    },
+    {
+      "name": "kyushu-nakatsucity-BuzenNakatsu",
+      "stops": 45,
+      "routes": 1,
+      "trips": 8,
+      "stopTimes": 208
+    },
+    {
+      "name": "kyushu-nakatsucity-Higashitani",
+      "stops": 63,
+      "routes": 2,
+      "trips": 14,
+      "stopTimes": 484
+    },
+    {
+      "name": "kyushu-nakatsucity-Miho",
+      "stops": 19,
+      "routes": 1,
+      "trips": 5,
+      "stopTimes": 101
+    },
+    {
+      "name": "kyushu-nakatsucity-Nishimakusa",
+      "stops": 23,
+      "routes": 1,
+      "trips": 5,
+      "stopTimes": 70
+    },
+    {
+      "name": "kyushu-nakatsucity-Tsutami",
+      "stops": 57,
+      "routes": 1,
+      "trips": 2,
+      "stopTimes": 60
+    },
+    {
+      "name": "kyushu-nakatsucity-UraYabakei",
+      "stops": 46,
+      "routes": 1,
+      "trips": 2,
+      "stopTimes": 47
+    },
+    {
+      "name": "kyushu-nakatsucity-Yakata",
+      "stops": 79,
+      "routes": 2,
+      "trips": 14,
+      "stopTimes": 336
+    },
+    {
+      "name": "kyushu-nogatacity-NogataCityCommunityBus",
+      "stops": 154,
+      "routes": 6,
+      "trips": 66,
+      "stopTimes": 1269
+    },
+    {
+      "name": "kyushu-ongatown-OngaTownCommunityBus",
+      "stops": 80,
+      "routes": 12,
+      "trips": 41,
+      "stopTimes": 838
+    },
+    {
+      "name": "kyushu-sankobus-sankobus",
+      "stops": 4643,
+      "routes": 488,
+      "trips": 12209,
+      "stopTimes": 450292
+    },
+    {
+      "name": "kyushu-shingutown-ShinguTownCommunityBus",
+      "stops": 90,
+      "routes": 2,
+      "trips": 176,
+      "stopTimes": 4988
+    },
+    {
+      "name": "kyushu-soedatown-soedamachibus",
+      "stops": 70,
+      "routes": 3,
+      "trips": 56,
+      "stopTimes": 940
+    },
+    {
+      "name": "kyushu-soocity-soo_omoiyari",
+      "stops": 423,
+      "routes": 29,
+      "trips": 138,
+      "stopTimes": 3076
+    },
+    {
+      "name": "kyushu-suetown-SueTownCommunityBus",
+      "stops": 107,
+      "routes": 8,
+      "trips": 122,
+      "stopTimes": 1620
+    },
+    {
+      "name": "kyushu-tagawacity-TagawaCityCommunityBus",
+      "stops": 199,
+      "routes": 7,
+      "trips": 77,
+      "stopTimes": 2126
+    },
+    {
+      "name": "kyushu-taiyo-koutu-taiyo-koutu",
+      "stops": 320,
+      "routes": 9,
+      "trips": 172,
+      "stopTimes": 3328
+    },
+    {
+      "name": "kyushu-yaesetown-yaese-town-bus",
+      "stops": 108,
+      "routes": 4,
+      "trips": 14,
+      "stopTimes": 362
+    },
+    {
+      "name": "kyushu-yanagawacity-YanagawaCityCommunityBus",
+      "stops": 175,
+      "routes": 10,
+      "trips": 43,
+      "stopTimes": 1329
+    },
+    {
+      "name": "kyushu-yanbaru-expressbus-yanbaru-express-bus",
+      "stops": 89,
+      "routes": 3,
+      "trips": 45,
+      "stopTimes": 898
+    }
+  ]
+}

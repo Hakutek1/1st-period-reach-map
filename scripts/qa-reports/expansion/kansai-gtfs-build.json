@@ -1,0 +1,442 @@
+{
+  "generatedAt": "2026-12-23T15:52:13.699Z",
+  "region": "kansai",
+  "stops": 5582,
+  "railStops": 281,
+  "mergedClusters": 2894,
+  "feedCount": 53,
+  "feeds": [
+    "kintetsu",
+    "ks-omihachimancity-akakonbus",
+    "ks-rittocity-rittoukurichanbus",
+    "ks-shiga-konancity-konansimegurukun",
+    "ks-kokacity-sinaicommunitybus",
+    "ks-takashimacity-takasimasicommunitybus",
+    "ks-moriyamacity-kuruttobus",
+    "ks-kusatsucity-kusatsusimamebus",
+    "ks-nagahamacity-nishiazaiodekakewagon",
+    "ks-higashiomicity-higasiohmisicommunitybus",
+    "ks-shiga-hinotown-choueibus",
+    "ks-yasucity-onoriyasu",
+    "ks-shinkikanko-limonbus",
+    "ks-shinkikanko-kanibus",
+    "ks-yamatokoriyamacity-kingyobus",
+    "ks-yamatotakadacity-communitybuskibougou",
+    "ks-tatsunocity-communitybus",
+    "ks-kakogawacity-kakobuskakobusmini",
+    "ks-kasaicity-kasaineppihappybus",
+    "ks-kasaicity-unifureaitomi",
+    "ks-takasagocity-jotonbus",
+    "ks-sayotown-communitybus",
+    "ks-ichikawatown-communitybus",
+    "ks-shisocity-shitanbus",
+    "ks-shisocity-shitanbus-wingshinki",
+    "ks-sumotocity-communitybus",
+    "ks-hyogo-ono-ranranbus",
+    "ks-kobecity-kobe-shiokaze",
+    "ks-kobecity-kobe-satoyama",
+    "ks-nishinomiyacity-guruttonamaze",
+    "ks-nishinomiyacity-sakurayamanami",
+    "ks-nishinomiyacity-koyoen",
+    "ks-nishinomiyacity-najio-ikunokogen",
+    "ks-akocity-teijuurou",
+    "ks-akocity-yuranosuke",
+    "ks-awajicity-awajinawahimebus",
+    "ks-inagawatown-fureaibus",
+    "ks-minamiawajicity-lanrunbus",
+    "ks-himejicity-ieshima-boze-yukihiko",
+    "ks-fukusakitown-junkai-fukuhime-fukusakikasairenkei",
+    "ks-takarazukacity-runrunbus",
+    "ks-toyookacity-inacar",
+    "ks-toyookacity-kobus",
+    "ks-katsuragitown-community-bus",
+    "ks-kushimoto-bus-kushimotokankoshuyu-wakayama-jp",
+    "ks-iwadecity-junkaibus",
+    "ks-kinokawacity-kinokawa_bus",
+    "ks-kumanogobobus-kumanogobobus_kumano",
+    "ks-kumanogobobus-kumanogobobus_gobo",
+    "ks-chukibus-chukibus",
+    "ks-tanabecity-Jumin-Bus",
+    "ks-rinkan-koyasan",
+    "ks-aridagawatown-aridagawatownbus"
+  ],
+  "routes": 386,
+  "trips": 12490,
+  "stopTimes": 196568,
+  "calendarServices": 236,
+  "calendarDates": 11342,
+  "zipBytes": 1673251,
+  "feedSummaries": [
+    {
+      "name": "kintetsu",
+      "stops": 281,
+      "routes": 20,
+      "trips": 8816,
+      "stopTimes": 102936
+    },
+    {
+      "name": "ks-omihachimancity-akakonbus",
+      "stops": 449,
+      "routes": 12,
+      "trips": 133,
+      "stopTimes": 3720
+    },
+    {
+      "name": "ks-rittocity-rittoukurichanbus",
+      "stops": 135,
+      "routes": 2,
+      "trips": 20,
+      "stopTimes": 745
+    },
+    {
+      "name": "ks-shiga-konancity-konansimegurukun",
+      "stops": 189,
+      "routes": 10,
+      "trips": 87,
+      "stopTimes": 2002
+    },
+    {
+      "name": "ks-kokacity-sinaicommunitybus",
+      "stops": 436,
+      "routes": 15,
+      "trips": 271,
+      "stopTimes": 6989
+    },
+    {
+      "name": "ks-takashimacity-takasimasicommunitybus",
+      "stops": 305,
+      "routes": 18,
+      "trips": 181,
+      "stopTimes": 3592
+    },
+    {
+      "name": "ks-moriyamacity-kuruttobus",
+      "stops": 135,
+      "routes": 2,
+      "trips": 20,
+      "stopTimes": 745
+    },
+    {
+      "name": "ks-kusatsucity-kusatsusimamebus",
+      "stops": 138,
+      "routes": 5,
+      "trips": 82,
+      "stopTimes": 2702
+    },
+    {
+      "name": "ks-nagahamacity-nishiazaiodekakewagon",
+      "stops": 35,
+      "routes": 3,
+      "trips": 15,
+      "stopTimes": 282
+    },
+    {
+      "name": "ks-higashiomicity-higasiohmisicommunitybus",
+      "stops": 271,
+      "routes": 12,
+      "trips": 115,
+      "stopTimes": 3298
+    },
+    {
+      "name": "ks-shiga-hinotown-choueibus",
+      "stops": 106,
+      "routes": 3,
+      "trips": 56,
+      "stopTimes": 1427
+    },
+    {
+      "name": "ks-yasucity-onoriyasu",
+      "stops": 160,
+      "routes": 12,
+      "trips": 49,
+      "stopTimes": 1808
+    },
+    {
+      "name": "ks-shinkikanko-limonbus",
+      "stops": 11,
+      "routes": 6,
+      "trips": 6,
+      "stopTimes": 32
+    },
+    {
+      "name": "ks-shinkikanko-kanibus",
+      "stops": 9,
+      "routes": 2,
+      "trips": 2,
+      "stopTimes": 15
+    },
+    {
+      "name": "ks-yamatokoriyamacity-kingyobus",
+      "stops": 75,
+      "routes": 3,
+      "trips": 19,
+      "stopTimes": 489
+    },
+    {
+      "name": "ks-yamatotakadacity-communitybuskibougou",
+      "stops": 62,
+      "routes": 8,
+      "trips": 17,
+      "stopTimes": 533
+    },
+    {
+      "name": "ks-tatsunocity-communitybus",
+      "stops": 140,
+      "routes": 7,
+      "trips": 32,
+      "stopTimes": 1232
+    },
+    {
+      "name": "ks-kakogawacity-kakobuskakobusmini",
+      "stops": 404,
+      "routes": 13,
+      "trips": 500,
+      "stopTimes": 11755
+    },
+    {
+      "name": "ks-kasaicity-kasaineppihappybus",
+      "stops": 199,
+      "routes": 9,
+      "trips": 76,
+      "stopTimes": 1546
+    },
+    {
+      "name": "ks-kasaicity-unifureaitomi",
+      "stops": 125,
+      "routes": 4,
+      "trips": 30,
+      "stopTimes": 629
+    },
+    {
+      "name": "ks-takasagocity-jotonbus",
+      "stops": 119,
+      "routes": 6,
+      "trips": 139,
+      "stopTimes": 2240
+    },
+    {
+      "name": "ks-sayotown-communitybus",
+      "stops": 72,
+      "routes": 2,
+      "trips": 12,
+      "stopTimes": 240
+    },
+    {
+      "name": "ks-ichikawatown-communitybus",
+      "stops": 114,
+      "routes": 2,
+      "trips": 13,
+      "stopTimes": 532
+    },
+    {
+      "name": "ks-shisocity-shitanbus",
+      "stops": 104,
+      "routes": 2,
+      "trips": 16,
+      "stopTimes": 550
+    },
+    {
+      "name": "ks-shisocity-shitanbus-wingshinki",
+      "stops": 441,
+      "routes": 15,
+      "trips": 151,
+      "stopTimes": 3939
+    },
+    {
+      "name": "ks-sumotocity-communitybus",
+      "stops": 62,
+      "routes": 2,
+      "trips": 17,
+      "stopTimes": 419
+    },
+    {
+      "name": "ks-hyogo-ono-ranranbus",
+      "stops": 309,
+      "routes": 12,
+      "trips": 99,
+      "stopTimes": 2253
+    },
+    {
+      "name": "ks-kobecity-kobe-shiokaze",
+      "stops": 126,
+      "routes": 11,
+      "trips": 125,
+      "stopTimes": 1806
+    },
+    {
+      "name": "ks-kobecity-kobe-satoyama",
+      "stops": 16,
+      "routes": 1,
+      "trips": 15,
+      "stopTimes": 171
+    },
+    {
+      "name": "ks-nishinomiyacity-guruttonamaze",
+      "stops": 56,
+      "routes": 4,
+      "trips": 23,
+      "stopTimes": 462
+    },
+    {
+      "name": "ks-nishinomiyacity-sakurayamanami",
+      "stops": 76,
+      "routes": 9,
+      "trips": 104,
+      "stopTimes": 2822
+    },
+    {
+      "name": "ks-nishinomiyacity-koyoen",
+      "stops": 29,
+      "routes": 3,
+      "trips": 18,
+      "stopTimes": 270
+    },
+    {
+      "name": "ks-nishinomiyacity-najio-ikunokogen",
+      "stops": 31,
+      "routes": 5,
+      "trips": 18,
+      "stopTimes": 207
+    },
+    {
+      "name": "ks-akocity-teijuurou",
+      "stops": 154,
+      "routes": 2,
+      "trips": 8,
+      "stopTimes": 408
+    },
+    {
+      "name": "ks-akocity-yuranosuke",
+      "stops": 254,
+      "routes": 6,
+      "trips": 32,
+      "stopTimes": 1279
+    },
+    {
+      "name": "ks-awajicity-awajinawahimebus",
+      "stops": 223,
+      "routes": 6,
+      "trips": 124,
+      "stopTimes": 6359
+    },
+    {
+      "name": "ks-inagawatown-fureaibus",
+      "stops": 136,
+      "routes": 2,
+      "trips": 8,
+      "stopTimes": 440
+    },
+    {
+      "name": "ks-minamiawajicity-lanrunbus",
+      "stops": 274,
+      "routes": 10,
+      "trips": 87,
+      "stopTimes": 2687
+    },
+    {
+      "name": "ks-himejicity-ieshima-boze-yukihiko",
+      "stops": 110,
+      "routes": 5,
+      "trips": 74,
+      "stopTimes": 1138
+    },
+    {
+      "name": "ks-fukusakitown-junkai-fukuhime-fukusakikasairenkei",
+      "stops": 196,
+      "routes": 7,
+      "trips": 42,
+      "stopTimes": 1396
+    },
+    {
+      "name": "ks-takarazukacity-runrunbus",
+      "stops": 10,
+      "routes": 1,
+      "trips": 55,
+      "stopTimes": 605
+    },
+    {
+      "name": "ks-toyookacity-inacar",
+      "stops": 170,
+      "routes": 4,
+      "trips": 43,
+      "stopTimes": 959
+    },
+    {
+      "name": "ks-toyookacity-kobus",
+      "stops": 45,
+      "routes": 4,
+      "trips": 20,
+      "stopTimes": 671
+    },
+    {
+      "name": "ks-katsuragitown-community-bus",
+      "stops": 77,
+      "routes": 3,
+      "trips": 24,
+      "stopTimes": 420
+    },
+    {
+      "name": "ks-kushimoto-bus-kushimotokankoshuyu-wakayama-jp",
+      "stops": 7,
+      "routes": 1,
+      "trips": 11,
+      "stopTimes": 55
+    },
+    {
+      "name": "ks-iwadecity-junkaibus",
+      "stops": 177,
+      "routes": 3,
+      "trips": 24,
+      "stopTimes": 1048
+    },
+    {
+      "name": "ks-kinokawacity-kinokawa_bus",
+      "stops": 367,
+      "routes": 16,
+      "trips": 72,
+      "stopTimes": 2287
+    },
+    {
+      "name": "ks-kumanogobobus-kumanogobobus_kumano",
+      "stops": 329,
+      "routes": 25,
+      "trips": 206,
+      "stopTimes": 6553
+    },
+    {
+      "name": "ks-kumanogobobus-kumanogobobus_gobo",
+      "stops": 361,
+      "routes": 6,
+      "trips": 82,
+      "stopTimes": 2837
+    },
+    {
+      "name": "ks-chukibus-chukibus",
+      "stops": 148,
+      "routes": 6,
+      "trips": 60,
+      "stopTimes": 1156
+    },
+    {
+      "name": "ks-tanabecity-Jumin-Bus",
+      "stops": 249,
+      "routes": 10,
+      "trips": 34,
+      "stopTimes": 976
+    },
+    {
+      "name": "ks-rinkan-koyasan",
+      "stops": 68,
+      "routes": 14,
+      "trips": 174,
+      "stopTimes": 2453
+    },
+    {
+      "name": "ks-aridagawatown-aridagawatownbus",
+      "stops": 164,
+      "routes": 15,
+      "trips": 33,
+      "stopTimes": 453
+    }
+  ]
+}
