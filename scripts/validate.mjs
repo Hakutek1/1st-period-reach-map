@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath, pathToFileURL} from 'node:url';
+import {findOutlierSteps} from './tokai-rail/coord-utils.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..');
@@ -819,6 +820,89 @@ if (fs.existsSync(abs('transit/gtfs/nagoya_all')) || fs.existsSync(abs('transit/
       state.set(st.trip_id, {dep, seq: Number(st.stop_sequence)});
     }
     return `${stops.length} stops / ${routes.length} routes / ${trips.length} trips / ${stopTimes.length} stop_times`;
+  });
+  check('rail stop coordinate sanity', () => {
+    const gtfsRoot = abs('transit/gtfs');
+    if (!fs.existsSync(gtfsRoot)) {
+      skipped++;
+      return 'SKIP (not built)';
+    }
+    const feeds = fs
+      .readdirSync(gtfsRoot, {withFileTypes: true})
+      .filter((e) => e.isDirectory() && !e.name.includes('_all'))
+      .map((e) => e.name)
+      .filter((name) =>
+        ['stops.txt', 'routes.txt', 'trips.txt', 'stop_times.txt'].every((f) =>
+          fs.existsSync(path.join(gtfsRoot, name, f)),
+        ),
+      );
+    const violations = [];
+    const seen = new Set();
+    const checked = [];
+    const FEED_COORD_MAX_KM = {kintetsu: 120, chubu_tokai_kanto_rail: 100};
+    for (const name of feeds) {
+      const dir = path.join(gtfsRoot, name);
+      const routes = parseCsv(fs.readFileSync(path.join(dir, 'routes.txt'), 'utf8'));
+      const railRoutes = new Set(
+        routes
+          .filter((r) => ['0', '1', '2'].includes(String(r.route_type)))
+          .map((r) => r.route_id),
+      );
+      if (railRoutes.size === 0) continue;
+      const stops = parseCsv(fs.readFileSync(path.join(dir, 'stops.txt'), 'utf8'));
+      const trips = parseCsv(fs.readFileSync(path.join(dir, 'trips.txt'), 'utf8'));
+      const stopTimes = parseCsv(fs.readFileSync(path.join(dir, 'stop_times.txt'), 'utf8'));
+      const coords = new Map();
+      const names = new Map();
+      for (const s of stops) {
+        const lat = Number(s.stop_lat);
+        const lon = Number(s.stop_lon);
+        names.set(s.stop_id, s.stop_name);
+        if (!(lat >= 20 && lat <= 46 && lon >= 122 && lon <= 154)) {
+          const key = `${name}|range|${s.stop_id}`;
+          if (!seen.has(key)) {
+            seen.add(key);
+            violations.push(`${name}: out-of-range ${s.stop_id} ${s.stop_name} (${lat},${lon})`);
+          }
+          continue;
+        }
+        coords.set(s.stop_id, {lat, lon});
+      }
+      const railTripIds = new Set(
+        trips.filter((t) => railRoutes.has(t.route_id)).map((t) => t.trip_id),
+      );
+      const byTrip = new Map();
+      for (const st of stopTimes) {
+        if (!railTripIds.has(st.trip_id)) continue;
+        let arr = byTrip.get(st.trip_id);
+        if (!arr) {
+          arr = [];
+          byTrip.set(st.trip_id, arr);
+        }
+        arr.push({seq: Number(st.stop_sequence), stopId: st.stop_id});
+      }
+      const maxKm = FEED_COORD_MAX_KM[name] ?? 50;
+      for (const [tripId, arr] of byTrip) {
+        arr.sort((a, b) => a.seq - b.seq);
+        for (const o of findOutlierSteps(arr.map((x) => x.stopId), coords, maxKm)) {
+          const key = `${name}|${o.from}|${o.to}`;
+          if (seen.has(key)) continue;
+          seen.add(key);
+          violations.push(
+            `${name}: ${tripId} ${names.get(o.from) || o.from}->${names.get(o.to) || o.to} ${o.km}km`,
+          );
+        }
+      }
+      checked.push(name);
+    }
+    assert.equal(
+      violations.length,
+      0,
+      `coordinate outliers: ${violations.slice(0, 5).join(' | ')}${
+        violations.length > 5 ? ` (+${violations.length - 5} more)` : ''
+      }`,
+    );
+    return `${checked.length} rail feeds checked (threshold 50km; ${Object.entries(FEED_COORD_MAX_KM).map(([k, v]) => `${k} ${v}km`).join(', ')})`;
   });
 } else {
   skipped++;

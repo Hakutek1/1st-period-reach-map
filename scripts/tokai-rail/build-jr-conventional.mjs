@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {RAW_ROOT, ROOT, writeFeed} from './lib.mjs';
+import {resolveStationSequence} from './coord-utils.mjs';
 
 const RAW = path.join(RAW_ROOT, 'jr-central');
 const parsed = JSON.parse(fs.readFileSync(path.join(RAW, 'parsed-departures.json'), 'utf8'));
@@ -27,18 +28,55 @@ const junctionMap = {
   iida: {'岡谷':'辰野','上諏訪':'辰野','松本':'辰野','茅野':'辰野'},
 };
 
-// --- coordinates ---
+// --- coordinates (route-order sequential resolution to avoid same-name station collisions) ---
 const coordIndex = new Map();
 for (const o of osm) {
   const k = norm(o.name);
   if (!coordIndex.has(k)) coordIndex.set(k, []);
-  coordIndex.get(k).push({lat: Number(o.lat), lon: Number(o.lon)});
+  coordIndex.get(k).push({
+    lat: Number(o.lat),
+    lon: Number(o.lon),
+    operator: o.operator || '',
+    network: o.network || '',
+  });
 }
-function coordFor(name) {
-  if (extraCoords[name]) return {lat: extraCoords[name].lat, lon: extraCoords[name].lon};
-  const c = coordIndex.get(norm(name));
-  if (!c || !c.length) throw new Error(`missing coordinate: ${name}`);
-  return c[0];
+const LINE_ANCHORS = {
+  tokaido: {lat: 35.103852, lon: 139.078117}, // 熱海
+  gotemba: {lat: 35.2812092, lon: 139.2142253}, // 国府津
+  minobu: {lat: 35.151495, lon: 138.650923}, // 富士
+  kansai: {lat: 35.170729, lon: 136.881843}, // 名古屋
+  kisei: {lat: 34.8503, lon: 136.450333}, // 亀山
+  sangu: {lat: 34.516396, lon: 136.57277}, // 多気
+  takayama: {lat: 35.409486, lon: 136.756977}, // 岐阜
+  taita: {lat: 35.3352, lon: 137.120813}, // 多治見
+  chuo: {lat: 35.170729, lon: 136.881843}, // 名古屋
+  iida: {lat: 34.763055, lon: 137.382176}, // 豊橋
+  taketoyo: {lat: 35.008769, lon: 136.96176}, // 大府
+  meisho: {lat: 34.577022, lon: 136.536447}, // 松阪
+  tokaido_branch: {lat: 35.367084, lon: 136.6178}, // 大垣
+};
+const coordCache = new Map();
+const coordPicks = [];
+function isJrCandidate(c) {
+  const op = `${c.operator || ''} ${c.network || ''}`.trim();
+  if (!op) return true;
+  return /東海旅客鉄道|JR\s*東海(?!交通事業)|JR\s*Central/i.test(op);
+}
+function coordCandidates(name) {
+  if (extraCoords[name]) return [{lat: extraCoords[name].lat, lon: extraCoords[name].lon}];
+  const all = coordIndex.get(norm(name)) || [];
+  const jr = all.filter(isJrCandidate);
+  return jr.length ? jr : all;
+}
+function resolveCoordsForLine(stationNames, anchorKey) {
+  const {byName, picks} = resolveStationSequence(stationNames, coordCandidates, {
+    anchor: LINE_ANCHORS[anchorKey],
+    maxJumpKm: 20,
+    shared: coordCache,
+    keyOf: norm,
+  });
+  for (const p of picks) if (p.candidates > 1) coordPicks.push({...p, line: anchorKey});
+  return byName;
 }
 
 // --- official line orders ---
@@ -107,9 +145,10 @@ let tripSeq = 0;
 const report = { lines: {}, fallbackDest: {}, totalTrips: 0, totalStopTimes: 0 };
 
 function addLineStops(prefix, routeId, stationNames) {
+  const coords = resolveCoordsForLine(stationNames, prefix === 'tokaido' ? routeId === 'JR_TOKAIDO_BRANCH' ? 'tokaido_branch' : 'tokaido' : prefix);
   return stationNames.map((name, i) => {
     const id = `${routeId}_S${String(i + 1).padStart(3, '0')}`;
-    const c = coordFor(name);
+    const c = coords.get(name);
     stopList.push({id, name, lat: c.lat, lon: c.lon});
     stopIdFor.set(id, name);
     return id;
@@ -309,6 +348,8 @@ for (const r of routes) {
 }
 report.totalTrips = trips.length;
 report.totalStopTimes = trips.reduce((a,t)=>a+t.stops.length,0);
+report.coordinateResolved = coordCache.size;
+report.coordinateAmbiguous = coordPicks;
 writeFeed({
   dirName: 'jr_central_conventional',
   feedVersion: '20261224_JR東海在来線普通',

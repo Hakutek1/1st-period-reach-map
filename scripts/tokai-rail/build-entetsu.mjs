@@ -7,10 +7,18 @@ const STATIONS = [
   ['hachiman', '八幡'], ['sukenobu', '助信'], ['hikuma', '曳馬'], ['kamijima', '上島'],
   ['jidosyagakkomae', '自動車学校前'], ['saginomiya', 'さぎの宮'], ['sekishi', '積志'],
   ['nishigasaki', '西ヶ崎'], ['komatsu', '遠州小松'], ['hamakita', '浜北'],
-  ['misonochuokoen', '美薗中央公園'], ['kobayashi', '小林'], ['shibamoto', '芝本'],
-  ['gansuiji', '岩水寺'], ['nishikajima', '西鹿島'],
+  ['misonochuokoen', '美薗中央公園'], ['kobayashi', '遠州小林'], ['shibamoto', '遠州芝本'],
+  ['gansuiji', '遠州岩水寺'], ['nishikajima', '西鹿島'],
 ];
-const coords = makeCoordResolver({'西ヶ崎': [34.776757, 137.773843], '芝本': [34.823355, 137.798565]}, [34.77, 137.75]);
+const coords = makeCoordResolver(
+  {
+    西ヶ崎: [34.776757, 137.773843],
+    遠州小林: [34.808232, 137.795494],
+    遠州芝本: [34.823355, 137.798565],
+    遠州岩水寺: [34.834462, 137.801144],
+  },
+  [34.77, 137.75],
+);
 
 function parseRows(html) {
   const start = html.indexOf('class="timetable"');

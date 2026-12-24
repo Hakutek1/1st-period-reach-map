@@ -1,6 +1,6 @@
 {
   "lines": {
-    "gotemba|weekday|d": {
+    "JR_GOTEMBA|weekday|d": {
       "trips": 43,
       "dropped": 1,
       "stopTimes": 573,
@@ -30,7 +30,7 @@
         3
       ]
     },
-    "gotemba|weekday|u": {
+    "JR_GOTEMBA|weekday|u": {
       "trips": 39,
       "dropped": 0,
       "stopTimes": 542,
@@ -60,7 +60,7 @@
         4
       ]
     },
-    "gotemba|holiday|d": {
+    "JR_GOTEMBA|holiday|d": {
       "trips": 43,
       "dropped": 0,
       "stopTimes": 595,
@@ -90,7 +90,7 @@
         3
       ]
     },
-    "gotemba|holiday|u": {
+    "JR_GOTEMBA|holiday|u": {
       "trips": 38,
       "dropped": 0,
       "stopTimes": 545,
@@ -120,7 +120,7 @@
         4
       ]
     },
-    "minobu|weekday|d": {
+    "JR_MINOBU|weekday|d": {
       "trips": 63,
       "dropped": 0,
       "stopTimes": 1005,
@@ -170,7 +170,7 @@
         3
       ]
     },
-    "minobu|weekday|u": {
+    "JR_MINOBU|weekday|u": {
       "trips": 63,
       "dropped": 0,
       "stopTimes": 957,
@@ -220,7 +220,7 @@
         3
       ]
     },
-    "minobu|holiday|d": {
+    "JR_MINOBU|holiday|d": {
       "trips": 60,
       "dropped": 0,
       "stopTimes": 973,
@@ -270,7 +270,7 @@
         3
       ]
     },
-    "minobu|holiday|u": {
+    "JR_MINOBU|holiday|u": {
       "trips": 60,
       "dropped": 0,
       "stopTimes": 940,
@@ -320,7 +320,7 @@
         3
       ]
     },
-    "kansai|weekday|d": {
+    "JR_KANSAI|weekday|d": {
       "trips": 52,
       "dropped": 0,
       "stopTimes": 636,
@@ -349,7 +349,7 @@
         27
       ]
     },
-    "kansai|weekday|u": {
+    "JR_KANSAI|weekday|u": {
       "trips": 68,
       "dropped": 0,
       "stopTimes": 721,
@@ -378,7 +378,7 @@
         4
       ]
     },
-    "kansai|holiday|d": {
+    "JR_KANSAI|holiday|d": {
       "trips": 51,
       "dropped": 0,
       "stopTimes": 618,
@@ -407,7 +407,7 @@
         27
       ]
     },
-    "kansai|holiday|u": {
+    "JR_KANSAI|holiday|u": {
       "trips": 69,
       "dropped": 0,
       "stopTimes": 759,
@@ -436,7 +436,7 @@
         4
       ]
     },
-    "kisei|weekday|d": {
+    "JR_KISEI|weekday|d": {
       "trips": 30,
       "dropped": 0,
       "stopTimes": 450,
@@ -488,7 +488,7 @@
         4
       ]
     },
-    "kisei|weekday|u": {
+    "JR_KISEI|weekday|u": {
       "trips": 34,
       "dropped": 0,
       "stopTimes": 499,
@@ -540,7 +540,7 @@
         7
       ]
     },
-    "kisei|holiday|d": {
+    "JR_KISEI|holiday|d": {
       "trips": 30,
       "dropped": 0,
       "stopTimes": 450,
@@ -592,7 +592,7 @@
         4
       ]
     },
-    "kisei|holiday|u": {
+    "JR_KISEI|holiday|u": {
       "trips": 34,
       "dropped": 0,
       "stopTimes": 499,
@@ -644,7 +644,7 @@
         7
       ]
     },
-    "sangu|weekday|d": {
+    "JR_SANGU|weekday|d": {
       "trips": 25,
       "dropped": 0,
       "stopTimes": 190,
@@ -665,7 +665,7 @@
         4
       ]
     },
-    "sangu|weekday|u": {
+    "JR_SANGU|weekday|u": {
       "trips": 25,
       "dropped": 0,
       "stopTimes": 174,
@@ -686,7 +686,7 @@
         4
       ]
     },
-    "sangu|holiday|d": {
+    "JR_SANGU|holiday|d": {
       "trips": 25,
       "dropped": 0,
       "stopTimes": 190,
@@ -707,7 +707,7 @@
         4
       ]
     },
-    "sangu|holiday|u": {
+    "JR_SANGU|holiday|u": {
       "trips": 25,
       "dropped": 0,
       "stopTimes": 174,
@@ -728,7 +728,7 @@
         4
       ]
     },
-    "takayama|weekday|d": {
+    "JR_TAKAYAMA|weekday|d": {
       "trips": 53,
       "dropped": 0,
       "stopTimes": 602,
@@ -775,7 +775,7 @@
         5.5
       ]
     },
-    "takayama|weekday|u": {
+    "JR_TAKAYAMA|weekday|u": {
       "trips": 60,
       "dropped": 0,
       "stopTimes": 643,
@@ -822,7 +822,7 @@
         4
       ]
     },
-    "takayama|holiday|d": {
+    "JR_TAKAYAMA|holiday|d": {
       "trips": 52,
       "dropped": 0,
       "stopTimes": 594,
@@ -869,7 +869,7 @@
         5.5
       ]
     },
-    "takayama|holiday|u": {
+    "JR_TAKAYAMA|holiday|u": {
       "trips": 58,
       "dropped": 0,
       "stopTimes": 627,
@@ -916,7 +916,7 @@
         4
       ]
     },
-    "taita|weekday|d": {
+    "JR_TAITA|weekday|d": {
       "trips": 39,
       "dropped": 0,
       "stopTimes": 312,
@@ -935,7 +935,7 @@
         4
       ]
     },
-    "taita|weekday|u": {
+    "JR_TAITA|weekday|u": {
       "trips": 38,
       "dropped": 0,
       "stopTimes": 304,
@@ -954,7 +954,7 @@
         4
       ]
     },
-    "taita|holiday|d": {
+    "JR_TAITA|holiday|d": {
       "trips": 37,
       "dropped": 0,
       "stopTimes": 296,
@@ -973,7 +973,7 @@
         4
       ]
     },
-    "taita|holiday|u": {
+    "JR_TAITA|holiday|u": {
       "trips": 37,
       "dropped": 0,
       "stopTimes": 296,
@@ -992,7 +992,7 @@
         4
       ]
     },
-    "chuo|weekday|d": {
+    "JR_CHUO|weekday|d": {
       "trips": 116,
       "dropped": 0,
       "stopTimes": 1418,
@@ -1043,7 +1043,7 @@
         5
       ]
     },
-    "chuo|weekday|u": {
+    "JR_CHUO|weekday|u": {
       "trips": 122,
       "dropped": 1,
       "stopTimes": 1447,
@@ -1094,7 +1094,7 @@
         3
       ]
     },
-    "chuo|holiday|d": {
+    "JR_CHUO|holiday|d": {
       "trips": 111,
       "dropped": 0,
       "stopTimes": 1355,
@@ -1145,7 +1145,7 @@
         5
       ]
     },
-    "chuo|holiday|u": {
+    "JR_CHUO|holiday|u": {
       "trips": 116,
       "dropped": 1,
       "stopTimes": 1375,
@@ -1196,7 +1196,7 @@
         3
       ]
     },
-    "iida|weekday|d": {
+    "JR_IIDA|weekday|d": {
       "trips": 84,
       "dropped": 0,
       "stopTimes": 1606,
@@ -1301,7 +1301,7 @@
         3
       ]
     },
-    "iida|weekday|u": {
+    "JR_IIDA|weekday|u": {
       "trips": 61,
       "dropped": 0,
       "stopTimes": 1087,
@@ -1406,7 +1406,7 @@
         2
       ]
     },
-    "iida|holiday|d": {
+    "JR_IIDA|holiday|d": {
       "trips": 83,
       "dropped": 0,
       "stopTimes": 1600,
@@ -1511,7 +1511,7 @@
         3
       ]
     },
-    "iida|holiday|u": {
+    "JR_IIDA|holiday|u": {
       "trips": 60,
       "dropped": 0,
       "stopTimes": 1081,
@@ -1616,7 +1616,7 @@
         2
       ]
     },
-    "taketoyo|weekday|d": {
+    "JR_TAKETOYO|weekday|d": {
       "trips": 28,
       "dropped": 0,
       "stopTimes": 280,
@@ -1637,7 +1637,7 @@
         5
       ]
     },
-    "taketoyo|weekday|u": {
+    "JR_TAKETOYO|weekday|u": {
       "trips": 22,
       "dropped": 0,
       "stopTimes": 220,
@@ -1658,7 +1658,7 @@
         2
       ]
     },
-    "taketoyo|holiday|d": {
+    "JR_TAKETOYO|holiday|d": {
       "trips": 19,
       "dropped": 0,
       "stopTimes": 190,
@@ -1679,7 +1679,7 @@
         5
       ]
     },
-    "taketoyo|holiday|u": {
+    "JR_TAKETOYO|holiday|u": {
       "trips": 16,
       "dropped": 0,
       "stopTimes": 160,
@@ -1700,7 +1700,7 @@
         2
       ]
     },
-    "meisho|weekday|d": {
+    "JR_MEISHO|weekday|d": {
       "trips": 9,
       "dropped": 0,
       "stopTimes": 116,
@@ -1726,7 +1726,7 @@
         7
       ]
     },
-    "meisho|weekday|u": {
+    "JR_MEISHO|weekday|u": {
       "trips": 10,
       "dropped": 0,
       "stopTimes": 122,
@@ -1752,7 +1752,7 @@
         4
       ]
     },
-    "meisho|holiday|d": {
+    "JR_MEISHO|holiday|d": {
       "trips": 9,
       "dropped": 0,
       "stopTimes": 116,
@@ -1778,7 +1778,7 @@
         7
       ]
     },
-    "meisho|holiday|u": {
+    "JR_MEISHO|holiday|u": {
       "trips": 10,
       "dropped": 0,
       "stopTimes": 122,
@@ -1804,7 +1804,387 @@
         4
       ]
     },
-    "tokaido|weekday|d": {
+    "JR_TOKAIDO|weekday|d": {
+      "trips": 300,
+      "dropped": 1,
+      "stopTimes": 5233,
+      "depTotal": 4994,
+      "matched": 4687,
+      "failed": 6,
+      "startedMid": 252,
+      "closedByDest": 301,
+      "gaps": [
+        8,
+        5,
+        8,
+        4,
+        3,
+        6,
+        4,
+        5,
+        4,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        4,
+        3,
+        6,
+        3,
+        3,
+        4,
+        3,
+        5,
+        8,
+        6,
+        5,
+        3,
+        4,
+        3,
+        3,
+        4,
+        10,
+        5,
+        4,
+        3,
+        3,
+        4,
+        5,
+        4,
+        14.5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        10,
+        4,
+        3,
+        3,
+        2,
+        3,
+        8.5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        3,
+        2,
+        13,
+        4,
+        4,
+        3,
+        5,
+        4,
+        8,
+        3,
+        3,
+        13,
+        8,
+        6,
+        7,
+        5,
+        4,
+        4
+      ]
+    },
+    "JR_TOKAIDO|weekday|u": {
+      "trips": 306,
+      "dropped": 0,
+      "stopTimes": 5334,
+      "depTotal": 5112,
+      "matched": 4776,
+      "failed": 30,
+      "startedMid": 313,
+      "closedByDest": 306,
+      "gaps": [
+        5,
+        4,
+        5,
+        7,
+        5,
+        5,
+        6,
+        3.5,
+        3,
+        6,
+        5,
+        5,
+        4,
+        4,
+        11,
+        3,
+        2,
+        3,
+        4,
+        3,
+        2,
+        3,
+        4,
+        3,
+        8,
+        3,
+        2,
+        2,
+        3,
+        4,
+        13,
+        5,
+        3,
+        3,
+        3,
+        8,
+        3,
+        3,
+        3,
+        4,
+        7,
+        5,
+        4,
+        5,
+        4,
+        3,
+        3,
+        4,
+        10,
+        4,
+        4,
+        3,
+        3,
+        4,
+        3,
+        5,
+        6,
+        8,
+        5,
+        3,
+        4,
+        3,
+        3,
+        6,
+        3,
+        6,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        7,
+        5,
+        5,
+        5
+      ]
+    },
+    "JR_TOKAIDO|holiday|d": {
+      "trips": 285,
+      "dropped": 3,
+      "stopTimes": 5095,
+      "depTotal": 4918,
+      "matched": 4625,
+      "failed": 5,
+      "startedMid": 238,
+      "closedByDest": 288,
+      "gaps": [
+        8,
+        5,
+        8,
+        4,
+        3,
+        6,
+        4,
+        5,
+        4,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5.5,
+        4,
+        3,
+        6,
+        3,
+        3,
+        4,
+        3,
+        5,
+        8,
+        6,
+        5,
+        3,
+        4,
+        3,
+        3,
+        4,
+        10,
+        5,
+        4,
+        3,
+        3,
+        4,
+        5,
+        4,
+        14,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        10,
+        4,
+        4,
+        3,
+        3,
+        3,
+        9,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        3,
+        2,
+        13,
+        4,
+        4,
+        3,
+        5,
+        4,
+        8,
+        3,
+        3,
+        9,
+        8,
+        6,
+        7,
+        5,
+        4,
+        4
+      ]
+    },
+    "JR_TOKAIDO|holiday|u": {
+      "trips": 294,
+      "dropped": 0,
+      "stopTimes": 5227,
+      "depTotal": 5042,
+      "matched": 4717,
+      "failed": 31,
+      "startedMid": 311,
+      "closedByDest": 294,
+      "gaps": [
+        5,
+        4,
+        5,
+        6,
+        5,
+        5,
+        5.5,
+        3,
+        3,
+        6,
+        5,
+        5,
+        4,
+        4,
+        11,
+        3,
+        2,
+        3,
+        4,
+        3,
+        2,
+        3,
+        4,
+        3,
+        9,
+        3,
+        2,
+        2,
+        3,
+        4,
+        13,
+        4,
+        3,
+        3,
+        3,
+        7,
+        3,
+        3,
+        3,
+        4,
+        8.5,
+        5,
+        4,
+        5,
+        4,
+        3,
+        3,
+        4,
+        10,
+        4,
+        4,
+        3,
+        3,
+        4,
+        3,
+        5,
+        6,
+        8,
+        5,
+        3,
+        4,
+        3,
+        3,
+        6,
+        3,
+        6,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        7,
+        5,
+        5,
+        5
+      ]
+    },
+    "JR_TOKAIDO_BRANCH|weekday|d": {
       "trips": 18,
       "dropped": 0,
       "stopTimes": 54,
@@ -1818,7 +2198,7 @@
         4
       ]
     },
-    "tokaido|weekday|u": {
+    "JR_TOKAIDO_BRANCH|weekday|u": {
       "trips": 19,
       "dropped": 0,
       "stopTimes": 57,
@@ -1832,7 +2212,7 @@
         2
       ]
     },
-    "tokaido|holiday|d": {
+    "JR_TOKAIDO_BRANCH|holiday|d": {
       "trips": 18,
       "dropped": 0,
       "stopTimes": 54,
@@ -1846,7 +2226,7 @@
         4
       ]
     },
-    "tokaido|holiday|u": {
+    "JR_TOKAIDO_BRANCH|holiday|u": {
       "trips": 18,
       "dropped": 0,
       "stopTimes": 54,
@@ -1874,5 +2254,298 @@
   },
   "totalTrips": 3385,
   "totalStopTimes": 48567,
-  "coverageMissing": {}
+  "coverageMissing": {},
+  "coordinateResolved": 403,
+  "coordinateAmbiguous": [
+    {
+      "name": "柚木",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.157506,
+        "lon": 138.63926
+      },
+      "kmFromPrevious": 1.3,
+      "line": "minobu"
+    },
+    {
+      "name": "名古屋",
+      "candidates": 3,
+      "chosen": {
+        "lat": 35.170729,
+        "lon": 136.881843
+      },
+      "kmFromPrevious": 0,
+      "line": "kansai"
+    },
+    {
+      "name": "弥富",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.114185,
+        "lon": 136.725774
+      },
+      "kmFromPrevious": 4.1,
+      "line": "kansai"
+    },
+    {
+      "name": "桑名",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.06717,
+        "lon": 136.68377
+      },
+      "kmFromPrevious": 3.6,
+      "line": "kansai"
+    },
+    {
+      "name": "富田",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.007986,
+        "lon": 136.653244
+      },
+      "kmFromPrevious": 2.9,
+      "line": "kansai"
+    },
+    {
+      "name": "河原田",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.911046,
+        "lon": 136.599104
+      },
+      "kmFromPrevious": 3.5,
+      "line": "kansai"
+    },
+    {
+      "name": "亀山",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.8503,
+        "lon": 136.450333
+      },
+      "kmFromPrevious": 4.3,
+      "line": "kansai"
+    },
+    {
+      "name": "三瀬谷",
+      "candidates": 3,
+      "chosen": {
+        "lat": 34.394789,
+        "lon": 136.408633
+      },
+      "kmFromPrevious": 6.5,
+      "line": "kisei"
+    },
+    {
+      "name": "船津",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.142179,
+        "lon": 136.228601
+      },
+      "kmFromPrevious": 5.7,
+      "line": "kisei"
+    },
+    {
+      "name": "伊勢市",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.491135,
+        "lon": 136.709829
+      },
+      "kmFromPrevious": 1.5,
+      "line": "sangu"
+    },
+    {
+      "name": "渚",
+      "candidates": 2,
+      "chosen": {
+        "lat": 36.001555,
+        "lon": 137.288034
+      },
+      "kmFromPrevious": 6.3,
+      "line": "takayama"
+    },
+    {
+      "name": "金山",
+      "candidates": 3,
+      "chosen": {
+        "lat": 35.143924,
+        "lon": 136.901966
+      },
+      "kmFromPrevious": 3.5,
+      "line": "chuo"
+    },
+    {
+      "name": "鶴舞",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.156192,
+        "lon": 136.915338
+      },
+      "kmFromPrevious": 1.8,
+      "line": "chuo"
+    },
+    {
+      "name": "大曽根",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.18961,
+        "lon": 136.937158
+      },
+      "kmFromPrevious": 2.2,
+      "line": "chuo"
+    },
+    {
+      "name": "豊橋",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.763055,
+        "lon": 137.382176
+      },
+      "kmFromPrevious": 0,
+      "line": "iida"
+    },
+    {
+      "name": "天竜峡",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.440891,
+        "lon": 137.817414
+      },
+      "kmFromPrevious": 1.3,
+      "line": "iida"
+    },
+    {
+      "name": "下島",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.812825,
+        "lon": 137.940099
+      },
+      "kmFromPrevious": 1,
+      "line": "iida"
+    },
+    {
+      "name": "三島",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.126297,
+        "lon": 138.911516
+      },
+      "kmFromPrevious": 5.8,
+      "line": "tokaido"
+    },
+    {
+      "name": "原",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.124814,
+        "lon": 138.793707
+      },
+      "kmFromPrevious": 2.5,
+      "line": "tokaido"
+    },
+    {
+      "name": "清水",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.023334,
+        "lon": 138.489049
+      },
+      "kmFromPrevious": 4.4,
+      "line": "tokaido"
+    },
+    {
+      "name": "草薙",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.001429,
+        "lon": 138.442615
+      },
+      "kmFromPrevious": 4.9,
+      "line": "tokaido"
+    },
+    {
+      "name": "静岡",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.971685,
+        "lon": 138.389315
+      },
+      "kmFromPrevious": 2.6,
+      "line": "tokaido"
+    },
+    {
+      "name": "掛川",
+      "candidates": 3,
+      "chosen": {
+        "lat": 34.769115,
+        "lon": 138.014939
+      },
+      "kmFromPrevious": 6.5,
+      "line": "tokaido"
+    },
+    {
+      "name": "浜松",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.704006,
+        "lon": 137.734814
+      },
+      "kmFromPrevious": 4.3,
+      "line": "tokaido"
+    },
+    {
+      "name": "蒲郡",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.822999,
+        "lon": 137.226039
+      },
+      "kmFromPrevious": 2.2,
+      "line": "tokaido"
+    },
+    {
+      "name": "三河安城",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.968668,
+        "lon": 137.060749
+      },
+      "kmFromPrevious": 2.6,
+      "line": "tokaido"
+    },
+    {
+      "name": "刈谷",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.99082,
+        "lon": 137.00872
+      },
+      "kmFromPrevious": 2,
+      "line": "tokaido"
+    },
+    {
+      "name": "枇杷島",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.199397,
+        "lon": 136.861324
+      },
+      "kmFromPrevious": 3.7,
+      "line": "tokaido"
+    },
+    {
+      "name": "柏原",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.34479,
+        "lon": 136.402833
+      },
+      "kmFromPrevious": 6.5,
+      "line": "tokaido"
+    }
+  ]
 }

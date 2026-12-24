@@ -2,7 +2,7 @@ import path from 'node:path';
 import {RAW_ROOT, fetchCached, makeCoordResolver, norm, writeFeed} from './lib.mjs';
 
 const BASE = 'https://train.shizutetsu.co.jp';
-const coords = makeCoordResolver();
+const coords = makeCoordResolver({}, [34.99, 138.44]);
 const parseTime = (s) => {
   const m = /(\d{1,2}):(\d{2})/.exec(s);
   if (!m) return null;

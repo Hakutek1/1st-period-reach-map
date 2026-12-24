@@ -39,6 +39,14 @@ export function loadOsm() {
   return osm;
 }
 
+const MAX_ROUTE_CENTER_KM = 50;
+
+function distanceKm(a, b) {
+  const dLat = (b.lat - a.lat) * 110.57;
+  const dLon = (b.lon - a.lon) * 111.32 * Math.cos((((a.lat + b.lat) / 2) * Math.PI) / 180);
+  return Math.hypot(dLat, dLon);
+}
+
 export function makeCoordResolver(extra = {}, center = null) {
   const all = loadOsm();
   const idx = new Map();
@@ -50,18 +58,30 @@ export function makeCoordResolver(extra = {}, center = null) {
   return (name) => {
     if (extra[name]) return {lat: extra[name][0], lon: extra[name][1]};
     const cands = idx.get(norm(name)) || [];
-    if (cands.length) {
-      let pick = cands[0];
-      if (cands.length > 1 && center) {
-        let best = Infinity;
-        for (const c of cands) {
-          const d = Math.hypot(Number(c.lat) - center[0], Number(c.lon) - center[1]);
-          if (d < best) { best = d; pick = c; }
+    if (!cands.length) {
+      throw new Error(`Unresolved station coordinates: ${name}`);
+    }
+    let pick = cands[0];
+    if (cands.length > 1) {
+      if (!center) {
+        throw new Error(`Ambiguous station coordinates without center hint: ${name} (${cands.length} candidates)`);
+      }
+      let best = Infinity;
+      for (const c of cands) {
+        const d = distanceKm({lat: Number(c.lat), lon: Number(c.lon)}, {lat: center[0], lon: center[1]});
+        if (d < best) {
+          best = d;
+          pick = c;
         }
       }
-      return {lat: Number(pick.lat), lon: Number(pick.lon)};
     }
-    throw new Error(`Unresolved station coordinates: ${name}`);
+    if (center) {
+      const d = distanceKm({lat: Number(pick.lat), lon: Number(pick.lon)}, {lat: center[0], lon: center[1]});
+      if (d > MAX_ROUTE_CENTER_KM) {
+        throw new Error(`Station coordinate too far from route center: ${name} (${d.toFixed(1)}km)`);
+      }
+    }
+    return {lat: Number(pick.lat), lon: Number(pick.lon)};
   };
 }
 
