@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T17:24:55.787Z",
+  "generatedAt": "2026-12-24T17:59:33.430Z",
   "region": "chubu",
   "stops": 18630,
   "railStops": 1346,
-  "mergedClusters": 9819,
+  "mergedClusters": 9838,
   "feedCount": 144,
   "feeds": [
     "nagoya_subway",
@@ -151,12 +151,12 @@
     "chubu-kisotown-kisotown",
     "chubu-kisovillage-kisovill"
   ],
-  "routes": 1518,
-  "trips": 81979,
-  "stopTimes": 1540459,
+  "routes": 1522,
+  "trips": 82191,
+  "stopTimes": 1543611,
   "calendarServices": 641,
   "calendarDates": 21833,
-  "zipBytes": 11319733,
+  "zipBytes": 11341462,
   "feedSummaries": [
     {
       "name": "nagoya_subway",
@@ -293,10 +293,10 @@
     },
     {
       "name": "jr_central_conventional",
-      "stops": 417,
-      "routes": 13,
-      "trips": 3385,
-      "stopTimes": 48567
+      "stops": 476,
+      "routes": 17,
+      "trips": 3597,
+      "stopTimes": 51719
     },
     {
       "name": "chubu_tokai_kanto_rail",

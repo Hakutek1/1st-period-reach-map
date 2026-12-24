@@ -1,0 +1,92 @@
+{
+  "results": [
+    {
+      "name": "聖路加国際大学",
+      "campus": "聖路加国際大学",
+      "start": "",
+      "end": "",
+      "sourceLabel": "聖路加国際大学 看護学部 カリキュラム／シラバスページ（1限の開始・終了時刻の記載は確認できず）",
+      "sourceUrl": "https://university.luke.ac.jp/college_of_nursing/curriculum/curriculum.html",
+      "fetchedAt": "2026-12-25",
+      "confidence": "needsReview",
+      "note": "公式サイト内のカリキュラム・シラバス・学生生活ページ等を確認したが、1限の時刻を明記した公式資料を特定できず。学内限定の履修ガイド等に記載の可能性があり、要追加調査。"
+    },
+    {
+      "name": "神田外語大学",
+      "campus": "神田外語大学",
+      "start": "09:00",
+      "end": "10:30",
+      "sourceLabel": "神田外語大学 2026年度 科目一覧「2. 時限・授業時間」：1限 9:00～10:30",
+      "sourceUrl": "https://www.kandagaigo.ac.jp/kuis/cms/wp-content/uploads/2024/03/kamokuichiran_2026_09.pdf",
+      "fetchedAt": "2026-12-25",
+      "confidence": "confirmed",
+      "note": "全学的な時限表：1限 9:00～10:30、2限 10:40～12:10、3限 13:10～14:40、4限 14:50～16:20、5限 16:30～18:00（昼休み60分）。2026年度版の科目一覧PDF。"
+    },
+    {
+      "name": "千葉商科大学",
+      "campus": "千葉商科大学",
+      "start": "09:00",
+      "end": "10:45",
+      "sourceLabel": "千葉商科大学 履修ガイド（2025-2026）「授業時間」：授業は1回105分、1時限 9:00–10:45",
+      "sourceUrl": "https://www.cuc.ac.jp/campus/syllabus/mstsps000000bo22-att/course_guide2025_2026.pdf",
+      "fetchedAt": "2026-12-25",
+      "confidence": "confirmed",
+      "note": "同表で2限 10:55–12:40、3限 13:30–15:15、4限 15:25–17:10、5限 17:20–19:05。2026年度履修ハンドブック（handbook2026.pdf）にも同じ1時限 9:00～10:45の記載を確認。"
+    },
+    {
+      "name": "獨協大学",
+      "campus": "獨協大学",
+      "start": "09:00",
+      "end": "10:40",
+      "sourceLabel": "獨協大学「授業時間帯」：1時限 9:00～10:40",
+      "sourceUrl": "https://www.dokkyo.ac.jp/campuslife/schedule/post_3.html",
+      "fetchedAt": "2026-12-25",
+      "confidence": "confirmed",
+      "note": "1時限100分。同内容が学則関連PDF（4-6-1_jyugyo.pdf「授業時間は1時限100分」）にも記載。2限 10:55～12:35、3限 13:35～15:15、4限 15:30～17:10、5限 17:20～19:00。"
+    },
+    {
+      "name": "駒沢女子大学",
+      "campus": "駒沢女子大学",
+      "start": "09:00",
+      "end": "10:30",
+      "sourceLabel": "駒沢女子大学 学修ガイド「2）授業時間」：本学の1時限は90分、1時限 9:00〜10:30",
+      "sourceUrl": "https://www.komajo.ac.jp/uni/guidance/pdf/study-guide/university.pdf",
+      "fetchedAt": "2026-12-25",
+      "confidence": "confirmed",
+      "note": "時限表：1限 9:00〜10:30、2限 10:40〜12:10、3限 13:00〜14:30、4限 14:40〜16:10、5限 16:20〜17:50。"
+    },
+    {
+      "name": "駒沢女子短期大学",
+      "campus": "駒沢女子短期大学",
+      "start": "09:00",
+      "end": "10:30",
+      "sourceLabel": "駒沢女子大学 学修ガイド「2）授業時間」：1時限 9:00〜10:30（同一キャンパス・同一時限）",
+      "sourceUrl": "https://www.komajo.ac.jp/uni/guidance/pdf/study-guide/university.pdf",
+      "fetchedAt": "2026-12-25",
+      "confidence": "confirmed",
+      "note": "公式の学修ガイドページに短期大学専用ガイド junior_college.pdf へのリンクを確認。短期大学は駒沢女子大学と同一キャンパス（稲城市坂浜）・同一時限で、専用ガイド本文は未取得のため大学の学修ガイドを根拠とした。必要なら短期大学版PDFで再確認。"
+    },
+    {
+      "name": "東京家政大学",
+      "campus": "東京家政大学",
+      "start": "09:00",
+      "end": "10:40",
+      "sourceLabel": "東京家政大学 板橋キャンパス キャンパスガイド「授業時間」：1時限 9:00～10:40",
+      "sourceUrl": "https://www.tokyo-kasei.ac.jp/campus_support/cumpus_guide/itabashi.html",
+      "fetchedAt": "2026-12-25",
+      "confidence": "confirmed",
+      "note": "同表：2限 10:55～12:35、3限 13:25～15:05、4限 15:20～17:00、5限 17:15～18:55。ダイレクトアクセスが403だったため外部プロキシ経由で公式ページ本文を確認。"
+    },
+    {
+      "name": "東京女子医科大学",
+      "campus": "河田町キャンパス",
+      "start": "09:00",
+      "end": "10:10",
+      "sourceLabel": "東京女子医科大学 医学部 学修の手引き（2026年度シラバス）「授業予定表」：1時限 9:00-10:10",
+      "sourceUrl": "https://www.twmu.ac.jp/doc/about/corporation/2026/2026-syllabus1-1.pdf",
+      "fetchedAt": "2026-12-25",
+      "confidence": "confirmed",
+      "note": "2026年度シラバスの授業予定表で1時限の開始終了時間が9:00-10:10と記載（例：2026/04/16 1限 9:00-10:10、3限 12:30-13:40）。1時限70分制。看護学部は別時限の可能性があるため別途確認が必要。"
+    }
+  ]
+}

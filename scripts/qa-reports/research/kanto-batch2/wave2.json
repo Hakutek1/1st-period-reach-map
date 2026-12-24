@@ -1,0 +1,92 @@
+{
+  "results": [
+    {
+      "name": "武蔵野音楽大学",
+      "campus": "武蔵野音楽大学",
+      "start": "",
+      "end": "",
+      "sourceLabel": "武蔵野音楽大学 令和8年度大学学則・教育研究情報(履修例)を確認したが時限時刻の記載なし",
+      "sourceUrl": "https://www.musashino-music.ac.jp/about/education/",
+      "fetchedAt": "2026-12-24",
+      "confidence": "needsReview",
+      "note": "公式サイト内(学則PDF・履修例PDF・シラバスページ・教育研究情報)に1時限の開始/終了時刻の明記を確認できず。在学生向け資料 students_infomation2026.pdf(https://www.musashino-music.ac.jp/wordpress/wp-content/uploads/2026/05/students_infomation2026.pdf) に時間割・時限情報が含まれる可能性があり、要追加確認。"
+    },
+    {
+      "name": "東京慈恵会医科大学",
+      "campus": "国領キャンパス",
+      "start": "",
+      "end": "",
+      "sourceLabel": "東京慈恵会医科大学 公式サイト(学生・教職員ページ)に時限時刻の公開資料なし",
+      "sourceUrl": "https://www.jikei.ac.jp/students/",
+      "fetchedAt": "2026-12-24",
+      "confidence": "needsReview",
+      "note": "公式サイトの公開ページ・サイトマップを確認したが、1時限の時刻を記載した公開資料は見つからず。学生便覧/履修要項は学内ポータル限定の可能性が高い。"
+    },
+    {
+      "name": "東京薬科大学",
+      "campus": "八王子キャンパス",
+      "start": "09:10",
+      "end": "10:20",
+      "sourceLabel": "東京薬科大学 薬学部 2025年度 1-3年次《前期》時間割表「時限・時間 Ⅰ 9:10～10:20」",
+      "sourceUrl": "https://www.toyaku.ac.jp/pharmacy/pdf/pharmacy_timetable_2025.pdf",
+      "fetchedAt": "2026-12-24",
+      "confidence": "confirmed",
+      "note": "同PDFの「時限・時間」表より Ⅰ 9:10～10:20(70分)、Ⅱ 10:30～11:40、Ⅲ 11:50～13:00、Ⅳ 14:00～15:10、Ⅴ 15:20～16:30、Ⅵ 16:40～17:50。ただし同PDF内の「1年次4～7月時間割表」は90分4限制で Ⅰ 9:40～11:10、Ⅱ 11:30～13:00、Ⅲ 14:00～15:30、Ⅳ 15:50～17:20 と別体系(学科/年次により時限割が異なる可能性)。生命科学部・生命薬科学科の時限は未確認。"
+    },
+    {
+      "name": "日本獣医生命科学大学",
+      "campus": "日本獣医生命科学大学",
+      "start": "08:40",
+      "end": "10:20",
+      "sourceLabel": "日本獣医生命科学大学 CAMPUS 2026(令和8年度 時間割) 1時限 8:40-10:20",
+      "sourceUrl": "https://www.nvlu.ac.jp/wp-content/uploads/2026/07/CAMPUS-2026-for-Web.pdf",
+      "fetchedAt": "2026-12-24",
+      "confidence": "confirmed",
+      "note": "CAMPUS 2026(時間割・年間行事予定 等、ページ https://www.nvlu.ac.jp/campuslife/campus2026.html/ からリンク)内の令和8年度 各学科時間割で時限は 8:40-10:20、10:30-12:10、13:00-14:40、14:50-16:30、16:40-18:20(100分×5限)。獣医学科・動物科学科等の複数学科の時間割で同一時刻を確認(8:40-10:20 が36箇所)。"
+    },
+    {
+      "name": "日本医科大学",
+      "campus": "日本医科大学",
+      "start": "08:40",
+      "end": "10:10",
+      "sourceLabel": "日本医科大学医療健康科学部履修細則(令和8年4月1日細則) 第6条「1限 8時40分～10時10分」",
+      "sourceUrl": "https://www.nms.ac.jp/college/mchs/assets/files/faculty/rules/course_regulations.pdf",
+      "fetchedAt": "2026-12-24",
+      "confidence": "confirmed",
+      "note": "「授業時間は、1時限90分とする」とし、1限 8:40～10:10、2限 10:20～11:50、3限 13:00～14:30、4限 14:40～16:10、5限 16:20～17:50。本細則は医療健康科学部(武蔵境キャンパス＝当該座標)のもの。医学部(千駄木)は別規程の可能性あり。"
+    },
+    {
+      "name": "日本歯科大学",
+      "campus": "東京キャンパス",
+      "start": "",
+      "end": "",
+      "sourceLabel": "日本歯科大学 生命歯学部 東京キャンパス「シラバス・学生便覧」ページ(学生便覧PDFの時限時刻は未確認)",
+      "sourceUrl": "https://www.tky.ndu.ac.jp/campuslife/syllabus.html",
+      "fetchedAt": "2026-12-24",
+      "confidence": "needsReview",
+      "note": "東京キャンパス(生命歯学部)の公開ページには時限時刻の記載なし。同ページに学生便覧PDFへのリンク(https://www.tky.ndu.ac.jp/docs/9ae283cc50f4391bb35d618b802e9dc3811d9456.pdf ほか)があるが、時刻の記載確認まで至っていない。"
+    },
+    {
+      "name": "北里大学",
+      "campus": "白金キャンパス",
+      "start": "09:00",
+      "end": "10:20",
+      "sourceLabel": "北里大学「授業時間について」1時限目 9:00～10:20(80分)",
+      "sourceUrl": "https://www.kitasato-u.ac.jp/med/albums/abm.php?f=abm00024819.pdf&n=%E6%8E%88%E6%A5%AD%E6%99%82%E9%96%93%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+      "fetchedAt": "2026-12-24",
+      "confidence": "confirmed",
+      "note": "1時限目 9:00～10:20(80分)、2時限目 10:40～12:00、3時限目 13:00～14:20、4時限目 14:40～16:00、5時限目 16:20～17:40。※第1学年の1群科目講義は90分。この文書は医学部(白金キャンパス)向け。同キャンパスの薬学部等は別体系の可能性あり(参考: 相模原キャンパス理学部は1時限 9:00～10:30/90分)。"
+    },
+    {
+      "name": "麻布大学",
+      "campus": "麻布大学",
+      "start": "",
+      "end": "",
+      "sourceLabel": "麻布大学 履修ガイド・シラバスページ等を確認したが時限時刻の記載なし",
+      "sourceUrl": "https://www.azabu-u.ac.jp/for_student/guide/",
+      "fetchedAt": "2026-12-24",
+      "confidence": "needsReview",
+      "note": "公式サイトの履修ガイド(学科別ガイド含む)・シラバスページには時限時刻の記載を確認できず。学則・履修要項等の学内資料での要確認が必要。"
+    }
+  ]
+}

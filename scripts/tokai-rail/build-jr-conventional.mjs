@@ -92,6 +92,7 @@ for (const p of Object.keys(lines)) {
 
 // --- parsed cells ---
 const cells = {};
+const allCells = {};
 for (const f of parsed) {
   const base = f.file.split('/').pop();
   const m = /^([^_]+)_(.+)_([A-Za-z]+_(w|h|wh|e)_(u|d|ud))\.pdf$/.exec(base);
@@ -120,9 +121,11 @@ for (const f of parsed) {
     for (const svc of services) {
       const k = `${key}|${svc}|${dir}`;
       cells[k] = cells[k] || new Map();
+      allCells[k] = allCells[k] || new Map();
       for (const r of s.records) {
-        if (!isLocal(r.type)) continue;
         const rk = [r.hour, r.minute, r.type, r.dest].join('|');
+        allCells[k].set(rk, r);
+        if (!isLocal(r.type)) continue;
         cells[k].set(rk, r);
       }
     }
@@ -328,6 +331,181 @@ for (const [lineName, prefix] of Object.entries(LINE_PREFIX)) {
   }
 }
 
+// --- rapid/semi-rapid services (subset of stops, reconstructed from station PDFs) ---
+const stationKeyByLine = new Map();
+for (const [k, info] of Object.entries(stationMap)) stationKeyByLine.set(`${info.prefix}|${info.ja}`, k);
+
+const RAPID_SPECS = [
+  {prefix: 'chuo', family: '快速', routeId: 'JR_CHUO_RAPID', shortName: '中央線（快速）', longName: 'JR東海 中央線（快速）'},
+  {prefix: 'chuo', family: '区間快速', routeId: 'JR_CHUO_SECTION_RAPID', shortName: '中央線（区間快速）', longName: 'JR東海 中央線（区間快速）'},
+  {prefix: 'kansai', family: '快速', routeId: 'JR_KANSAI_RAPID', shortName: '関西線（快速）', longName: 'JR東海 関西線（快速）'},
+  {prefix: 'kansai', family: '区間快速', routeId: 'JR_KANSAI_SECTION_RAPID', shortName: '関西線（区間快速）', longName: 'JR東海 関西線（区間快速）'},
+];
+report.rapid = {};
+for (const spec of RAPID_SPECS) {
+  const {prefix, family, routeId} = spec;
+  const names = mainOrder[prefix];
+  const famNorm = norm(family);
+  const lineIdx = new Map(names.map((n, i) => [n, i]));
+  const stopSet = new Set();
+  const unknownDests = new Map();
+  const findDestName = (dest) => {
+    const nd = norm(dest);
+    let found = names.find((n) => norm(n) === nd);
+    if (!found) found = names.find((n) => norm(n).length >= 2 && (nd.includes(norm(n)) || norm(n).includes(nd)));
+    return found || null;
+  };
+  for (const svc of services) for (const dir of ['d', 'u']) {
+    for (const name of names) {
+      const sk = stationKeyByLine.get(`${prefix}|${name}`);
+      if (!sk) continue;
+      for (const r of allCells[`${sk}|${svc}|${dir}`]?.values() || []) {
+        if (norm(r.type) !== famNorm) continue;
+        const destName = findDestName(r.dest);
+        if (!destName) { unknownDests.set(r.dest, (unknownDests.get(r.dest) || 0) + 1); continue; }
+        stopSet.add(name);
+        stopSet.add(destName);
+      }
+    }
+  }
+  const ascNames = [...stopSet].sort((a, b) => lineIdx.get(a) - lineIdx.get(b));
+  if (ascNames.length < 2) continue;
+  const stopIds = addLineStops(prefix, routeId, ascNames);
+  const stopIdByName = new Map(ascNames.map((n, i) => [n, stopIds[i]]));
+  routes.push({id: routeId, agencyId: 'JRCONV', agencyName: '東海旅客鉄道（JR東海）', agencyUrl: 'https://jr-central.co.jp/', shortName: spec.shortName, longName: spec.longName, routeType: 2});
+  const specReport = {family, stops: ascNames, services: {}, unknownDests: Object.fromEntries(unknownDests)};
+  for (const svc of services) for (const dir of ['d', 'u']) {
+    const order = dir === 'd' ? ascNames.slice() : ascNames.slice().reverse();
+    const posOf = new Map(order.map((n, i) => [n, i]));
+    let skippedDests = 0;
+    const deps = order.map((name) => {
+      const sk = stationKeyByLine.get(`${prefix}|${name}`);
+      const raw = sk ? [...(allCells[`${sk}|${svc}|${dir}`]?.values() || [])] : [];
+      const arr = [];
+      const here = posOf.get(name);
+      for (const r of raw) {
+        if (norm(r.type) !== famNorm) continue;
+        const destName = findDestName(r.dest);
+        const dp = destName ? posOf.get(destName) : undefined;
+        if (dp === undefined || dp <= here) { skippedDests++; continue; }
+        arr.push({minutes: r.hour * 60 + r.minute, destPos: dp, destName, type: r.type, rawDest: r.dest});
+      }
+      arr.sort((a, b) => a.minutes - b.minutes);
+      return arr;
+    });
+    const gaps = [];
+    for (let j = 0; j < order.length - 1; j++) {
+      const diffs = [];
+      for (const a of deps[j]) {
+        let best = null;
+        for (const b of deps[j + 1]) {
+          if (b.destPos !== a.destPos) continue;
+          if (b.minutes > a.minutes && b.minutes - a.minutes <= 45) {
+            const d = b.minutes - a.minutes;
+            if (best === null || d < best) best = d;
+          }
+        }
+        if (best !== null) diffs.push(best);
+      }
+      if (!diffs.length) {
+        for (const a of deps[j]) {
+          for (const b of deps[j + 1]) {
+            if (b.minutes > a.minutes && b.minutes - a.minutes <= 45) { diffs.push(b.minutes - a.minutes); break; }
+          }
+        }
+      }
+      gaps.push(diffs.length ? median(diffs) : null);
+    }
+    const defined = gaps.filter((g) => g !== null);
+    const fallback = defined.length ? median(defined) : 3;
+    for (let j = 0; j < gaps.length; j++) if (gaps[j] === null) {
+      let nearest = null;
+      for (let d = 1; d < gaps.length; d++) {
+        if (j - d >= 0 && gaps[j - d] !== null) { nearest = gaps[j - d]; break; }
+        if (j + d < gaps.length && gaps[j + d] !== null) { nearest = gaps[j + d]; break; }
+      }
+      gaps[j] = nearest ?? fallback;
+    }
+    let active = [], matched = 0, failed = 0, startedMid = 0;
+    const complete = [];
+    for (let pos = 0; pos < order.length; pos++) {
+      if (pos > 0) {
+        const still = [];
+        for (const c of active) {
+          if (c.destPos === pos) { c.stops.push({pos, minutes: c.last + gaps[pos - 1]}); c.complete = true; complete.push(c); }
+          else still.push(c);
+        }
+        active = still;
+      }
+      const arr = deps[pos];
+      const used = new Array(arr.length).fill(false);
+      if (pos > 0) {
+        const nextActive = [];
+        active.sort((a, b) => a.last - b.last);
+        for (const c of active) {
+          const gap = gaps[pos - 1];
+          const expected = c.last + gap;
+          const tol = Math.max(10, Math.min(25, Math.round(gap * 2)));
+          let best = -1, bd = Infinity;
+          for (let k = 0; k < arr.length; k++) {
+            if (used[k]) continue;
+            const d = arr[k];
+            if (d.destPos !== c.destPos) continue;
+            const diff = Math.abs(d.minutes - expected);
+            if (diff <= tol && diff < bd) { bd = diff; best = k; }
+          }
+          if (best < 0) {
+            bd = Infinity;
+            for (let k = 0; k < arr.length; k++) {
+              if (used[k]) continue;
+              const d = arr[k];
+              if (d.destPos < pos) continue;
+              const diff = Math.abs(d.minutes - expected);
+              if (diff <= Math.max(4, Math.round(gap * 0.6)) && diff < bd) { bd = diff; best = k; }
+            }
+          }
+          if (best >= 0) {
+            used[best] = true;
+            const d = arr[best];
+            c.stops.push({pos, minutes: d.minutes});
+            c.last = d.minutes;
+            nextActive.push(c);
+            matched++;
+          } else failed++;
+        }
+        active = nextActive;
+      }
+      for (let k = 0; k < arr.length; k++) {
+        if (used[k]) continue;
+        if (pos > 0) startedMid++;
+        active.push({destPos: arr[k].destPos, last: arr[k].minutes, stops: [{pos, minutes: arr[k].minutes}]});
+      }
+    }
+    let kept = 0, dropped = 0, stopTimes = 0;
+    for (const c of complete) {
+      let ok = c.stops.length >= 2;
+      for (let i = 1; i < c.stops.length; i++) {
+        if (c.stops[i].minutes <= c.stops[i - 1].minutes) ok = false;
+        if (c.stops[i].pos <= c.stops[i - 1].pos) ok = false;
+      }
+      if (!ok) { dropped++; continue; }
+      tripSeq++; kept++;
+      const tripStops = c.stops.map((s) => ({stopId: stopIdByName.get(order[s.pos]), minutes: s.minutes}));
+      stopTimes += tripStops.length;
+      trips.push({
+        id: `JR_T${String(tripSeq).padStart(5, '0')}`, routeId,
+        serviceId: svc === 'weekday' ? 'JR_WEEKDAY' : 'JR_HOLIDAY',
+        directionId: dir === 'd' ? '0' : '1', headsign: order[c.destPos], stops: tripStops,
+      });
+    }
+    const stats = {trips: kept, dropped, stopTimes, depTotal: deps.reduce((a, d) => a + d.length, 0), matched, failed, startedMid, skippedDests, gaps: gaps.map((g) => Math.round(g * 10) / 10)};
+    specReport.services[`${svc}|${dir}`] = stats;
+    report.lines[`${routeId}|${svc}|${dir}`] = stats;
+  }
+  report.rapid[routeId] = specReport;
+  console.log(`rapid ${routeId}: stops=${ascNames.length} trips=${Object.values(specReport.services).reduce((a, s) => a + s.trips, 0)} unknownDests=${JSON.stringify(specReport.unknownDests)}`);
+}
+
 // coverage check: all stations with local departures vs stops in complete trips
 const covMiss = {};
 for (const t of trips) {
@@ -338,7 +516,8 @@ for (const t of trips) {
 report.coverageMissing = {};
 const lineStopCounts = new Map();
 for (const r of routes) {
-  const ids = stopList.filter(s => s.id.startsWith(r.id + '_S')).map(s => s.id);
+  if (r.id.includes('_RAPID')) continue;
+  const ids = stopList.filter(s => s.id.startsWith(r.id + '_S') && /^S\d{3}$/.test(s.id.slice(r.id.length + 1))).map(s => s.id);
   for (const svc of ['weekday','holiday']) for (const dir of ['d','u']) {
     const k = r.id + '|' + svc + '|' + dir;
     const used = covMiss[k] || new Set();
@@ -352,7 +531,7 @@ report.coordinateResolved = coordCache.size;
 report.coordinateAmbiguous = coordPicks;
 writeFeed({
   dirName: 'jr_central_conventional',
-  feedVersion: '20261224_JR東海在来線普通',
+  feedVersion: '20261224_JR東海在来線普通・快速',
   stopList,
   routes,
   calendar: [
@@ -362,8 +541,9 @@ writeFeed({
   trips,
   attribution: [
     '東海旅客鉄道（JR東海）在来線12路線（東海道線・御殿場線・身延線・関西線・紀勢線・参宮線・高山線・太多線・中央線・飯田線・武豊線・名松線＋美濃赤坂線）',
+    '収録列車: 普通・ワンマン（全駅停車）列車、中央線 快速・区間快速、関西線 快速・区間快速',
     '出典: JR東海公式「各駅の時刻表」静止PDF https://railway.jr-central.co.jp/time-schedule/srch/_pdf/（2026年3月14日改正、取得日 2026-12-24）',
-    '公式PDFの駅別発車時刻表から普通・ワンマン（全駅停車）列車を再構成。快速・新快速・区間快速・特急・ホームライナー等は未収録。終着駅の到着時刻は区間所要時間の中央値から推定。',
+    '公式PDFの駅別発車時刻表から列車を再構成。東海道線の快速・新快速・区間快速・特別快速等、特急・ホームライナー等は未収録。終着駅の到着時刻は区間所要時間の中央値から推定。',
     '非公式・非提携。時刻表の権利は東海旅客鉄道株式会社に帰属します。',
   ],
 });
