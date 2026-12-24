@@ -1,0 +1,3405 @@
+{
+  "generatedAt": "2026-12-24T05:20:15.960Z",
+  "queryDate": "2026-12-18",
+  "source": {
+    "name": "GTFSデータリポジトリ",
+    "api": "https://api.gtfs-data.jp/v2",
+    "licenseNote": "各フィードの license / licenseUrl に従う"
+  },
+  "summary": {
+    "defined": 63,
+    "fetched": 61,
+    "skipped": 2
+  },
+  "feeds": [
+    {
+      "name": "tohoku-fukauratown-fukaura-town-communitybus",
+      "title": "深浦町コミュニティバス",
+      "operator": "深浦町",
+      "publisher": "深浦町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.fukaura.lg.jp/doc/2023040300013/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/fukauratown/feeds/fukaura-town-communitybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/fukauratown/feeds/fukaura-town-communitybus/files/feed.zip?uid=1ca121d1-aaaa-438e-85a7-31ecce6236a9",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:10.278Z",
+      "sha256": "77d749bf1fb9c10824fb4d4e3a6e3d29cf22fd8f4a39a42a21d9fdf4db184a91",
+      "zipBytes": 182574,
+      "dir": "transit/gtfs/tohoku-fukauratown-fukaura-town-communitybus",
+      "zip": "transit/gtfs/tohoku-fukauratown-fukaura-town-communitybus.zip",
+      "stats": {
+        "stops": 131,
+        "routes": 5,
+        "trips": 68,
+        "stopTimes": 1782,
+        "calendar": 5,
+        "calendarDates": 25
+      },
+      "feedInfo": {
+        "publisher": "深浦町",
+        "publisherUrl": "https://www.town.fukaura.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "金曜"
+        ],
+        "activeTripsOnQueryDate": 16,
+        "activeStopTimeRowsOnQueryDate": 458,
+        "servedStopsOnQueryDate": 89,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "1ca121d1-aaaa-438e-85a7-31ecce6236a9",
+        "createdAt": "2026-04-20T15:58:44.792875+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026年4月1日ダイヤ改正。岩崎線に「沢辺Y字路前」を追加。岩坂線に「新広戸橋前」と「広戸福祉センター前」を追加"
+      }
+    },
+    {
+      "name": "tohoku-goshogawaracity-goshogawara-communitybus",
+      "title": "五所川原市コミュニティバス",
+      "operator": "五所川原市",
+      "publisher": "五所川原市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.goshogawara.lg.jp/kurashi/machi/2020-1002-1614-111.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/goshogawaracity/feeds/goshogawara-communitybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/goshogawaracity/feeds/goshogawara-communitybus/files/feed.zip?uid=0e89ea00-d14e-4f71-b999-81f3893e4b3a",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:10.309Z",
+      "sha256": "0b7cb4d3c4d74b90e9f380b0c0b0e819e3c5559b844ba7d004401cf519db8503",
+      "zipBytes": 125753,
+      "dir": "transit/gtfs/tohoku-goshogawaracity-goshogawara-communitybus",
+      "zip": "transit/gtfs/tohoku-goshogawaracity-goshogawara-communitybus.zip",
+      "stats": {
+        "stops": 123,
+        "routes": 6,
+        "trips": 18,
+        "stopTimes": 384,
+        "calendar": 5,
+        "calendarDates": 42
+      },
+      "feedInfo": {
+        "publisher": "五所川原市",
+        "publisherUrl": "https://www.city.goshogawara.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260701",
+        "endDate": "20270331",
+        "version": "2025/05/26改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260701",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "金曜"
+        ],
+        "activeTripsOnQueryDate": 3,
+        "activeStopTimeRowsOnQueryDate": 42,
+        "servedStopsOnQueryDate": 22,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "0e89ea00-d14e-4f71-b999-81f3893e4b3a",
+        "createdAt": "2026-07-15T09:05:53.777519+09:00",
+        "fromDate": "2026-07-01",
+        "toDate": "2027-03-31",
+        "memo": "新規登録、2025年5月ダイヤ、停留所フリガナの修正"
+      }
+    },
+    {
+      "name": "tohoku-hachinohe-hachinohe-citybus",
+      "title": "八戸市営バス",
+      "operator": "八戸市交通部",
+      "publisher": "八戸市交通部",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.hachinohe.aomori.jp/section/bus/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/hachinohe/feeds/hachinohe-citybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/hachinohe/feeds/hachinohe-citybus/files/feed.zip?uid=fc95c59f-b15c-4b57-9b1a-db751b1363fe",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:10.755Z",
+      "sha256": "c4f24a5cdb12102093fa0d78718d0c8688fbf50c45aa15696f2ea399d9ce4b5f",
+      "zipBytes": 1373845,
+      "dir": "transit/gtfs/tohoku-hachinohe-hachinohe-citybus",
+      "zip": "transit/gtfs/tohoku-hachinohe-hachinohe-citybus.zip",
+      "stats": {
+        "stops": 679,
+        "routes": 44,
+        "trips": 2118,
+        "stopTimes": 62683,
+        "calendar": 9,
+        "calendarDates": 4
+      },
+      "feedInfo": {
+        "publisher": "八戸市交通部",
+        "publisherUrl": "https://www.city.hachinohe.aomori.jp/section/bus/",
+        "lang": "ja",
+        "startDate": "20261212",
+        "endDate": "20261230",
+        "version": "令和8年12月12日改正"
+      },
+      "calendar": {
+        "startDate": "20261212",
+        "endDate": "20261230",
+        "activeServicesOnQueryDate": [
+          "1_平日",
+          "1_平日_2_こどもの国閉園"
+        ],
+        "activeTripsOnQueryDate": 764,
+        "activeStopTimeRowsOnQueryDate": 22911,
+        "servedStopsOnQueryDate": 662,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "fc95c59f-b15c-4b57-9b1a-db751b1363fe",
+        "createdAt": "2026-12-12T08:17:06.390196+09:00",
+        "fromDate": "2026-12-12",
+        "toDate": "2026-12-30",
+        "memo": "12月土日一部迂回運転対応、2026年4月1日改正ダイヤ"
+      }
+    },
+    {
+      "name": "tohoku-hachinohecity-hachinohe-nango",
+      "title": "八戸市南郷コミュニティバス",
+      "operator": "八戸市",
+      "publisher": "八戸市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.hachinohe.aomori.jp/soshikikarasagasu/nangojimusho/1/4673.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/hachinohecity/feeds/hachinohe-nango",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/hachinohecity/feeds/hachinohe-nango/files/feed.zip?uid=830c4e68-052b-4055-9934-5ba8cf7a0ae4",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:10.328Z",
+      "sha256": "3ea3c9c4d040707504a77b39f46583ca06f2240b3775c56e5a64ed059b14fcf8",
+      "zipBytes": 296705,
+      "dir": "transit/gtfs/tohoku-hachinohecity-hachinohe-nango",
+      "zip": "transit/gtfs/tohoku-hachinohecity-hachinohe-nango.zip",
+      "stats": {
+        "stops": 171,
+        "routes": 6,
+        "trips": 12,
+        "stopTimes": 312,
+        "calendar": 2,
+        "calendarDates": 29
+      },
+      "feedInfo": {
+        "publisher": "八戸市",
+        "publisherUrl": "https://www.city.hachinohe.aomori.jp/",
+        "lang": "ja",
+        "startDate": "20260310",
+        "endDate": "20270331",
+        "version": "2025/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260310",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "月・水・金曜日"
+        ],
+        "activeTripsOnQueryDate": 6,
+        "activeStopTimeRowsOnQueryDate": 166,
+        "servedStopsOnQueryDate": 114,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "830c4e68-052b-4055-9934-5ba8cf7a0ae4",
+        "createdAt": "2026-03-25T17:37:37.234376+09:00",
+        "fromDate": "2026-03-10",
+        "toDate": "2027-03-31",
+        "memo": "2025年4月ダイヤ"
+      }
+    },
+    {
+      "name": "tohoku-hanamakicity-hanamaki",
+      "title": "花巻市コミュニティバス",
+      "operator": "花巻市",
+      "publisher": "花巻市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.hanamaki.iwate.jp/kurashi/douro_kotsu/bus_parking_airport/1001114/1008653/1011460.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/hanamakicity/feeds/hanamaki",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/hanamakicity/feeds/hanamaki/files/feed.zip?uid=b7e5fe72-c765-411a-8357-056a15390427",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:10.805Z",
+      "sha256": "901f43f0fb30a704e41de03ec050e2d14d7f9ca5d4315bbae57969b55fe3c5e1",
+      "zipBytes": 54539,
+      "dir": "transit/gtfs/tohoku-hanamakicity-hanamaki",
+      "zip": "transit/gtfs/tohoku-hanamakicity-hanamaki.zip",
+      "stats": {
+        "stops": 201,
+        "routes": 5,
+        "trips": 82,
+        "stopTimes": 2528,
+        "calendar": 3,
+        "calendarDates": 37
+      },
+      "feedInfo": {
+        "publisher": "花巻市",
+        "publisherUrl": "https://www.city.hanamaki.iwate.jp/welcometohanamaki.html",
+        "lang": "ja",
+        "startDate": "20261204",
+        "endDate": "20270331",
+        "version": "2026/11/30改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20261204",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "月～金",
+          "毎日運行"
+        ],
+        "activeTripsOnQueryDate": 44,
+        "activeStopTimeRowsOnQueryDate": 1390,
+        "servedStopsOnQueryDate": 201,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "b7e5fe72-c765-411a-8357-056a15390427",
+        "createdAt": "2026-12-16T14:13:47.915142+09:00",
+        "fromDate": "2026-12-04",
+        "toDate": "2027-03-31",
+        "memo": "年末年始の運行情報を更新"
+      }
+    },
+    {
+      "name": "tohoku-hashikamitown-hashikamibus",
+      "title": "階上町コミュニティバス",
+      "operator": "階上町",
+      "publisher": "階上町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.hashikami.lg.jp/index.cfm/7,0,72,225,html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/hashikamitown/feeds/hashikamibus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/hashikamitown/feeds/hashikamibus/files/feed.zip?uid=dd11d134-0273-4034-ac83-54eef4323c21",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:10.816Z",
+      "sha256": "7c1ed90e5df930853233748c6c38279bc9672ff4453de4e6df4036053aed31cd",
+      "zipBytes": 129953,
+      "dir": "transit/gtfs/tohoku-hashikamitown-hashikamibus",
+      "zip": "transit/gtfs/tohoku-hashikamitown-hashikamibus.zip",
+      "stats": {
+        "stops": 97,
+        "routes": 4,
+        "trips": 42,
+        "stopTimes": 1303,
+        "calendar": 2,
+        "calendarDates": 48
+      },
+      "feedInfo": {
+        "publisher": "階上町",
+        "publisherUrl": "https://www.town.hashikami.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026_4_1ダイヤ改正対応-2026年03月27日 16時38分34秒-西沢ツールver8.31"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 26,
+        "activeStopTimeRowsOnQueryDate": 790,
+        "servedStopsOnQueryDate": 97,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "dd11d134-0273-4034-ac83-54eef4323c21",
+        "createdAt": "2026-03-27T20:03:15.443513+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "tohoku-higashinecity-HigashineCity",
+      "title": "東根市営バス",
+      "operator": "東根市",
+      "publisher": "東根市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.higashine.yamagata.jp/section_list/section008/shiminbus/196",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/higashinecity/feeds/HigashineCity",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/higashinecity/feeds/HigashineCity/files/feed.zip?uid=cb94e464-7e31-4ca6-baef-ee06bed164b2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:10.824Z",
+      "sha256": "965c91a010b7117dc9d941ce0a9a701640cb780fc4969f6c92140fe5fe833a07",
+      "zipBytes": 13319,
+      "dir": "transit/gtfs/tohoku-higashinecity-HigashineCity",
+      "zip": "transit/gtfs/tohoku-higashinecity-HigashineCity.zip",
+      "stats": {
+        "stops": 176,
+        "routes": 8,
+        "trips": 16,
+        "stopTimes": 475,
+        "calendar": 3,
+        "calendarDates": 44
+      },
+      "feedInfo": {
+        "publisher": "東根市",
+        "publisherUrl": "https://www.city.higashine.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "火・金"
+        ],
+        "activeTripsOnQueryDate": 14,
+        "activeStopTimeRowsOnQueryDate": 423,
+        "servedStopsOnQueryDate": 156,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "cb94e464-7e31-4ca6-baef-ee06bed164b2",
+        "createdAt": "2026-03-09T14:58:36.593413+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026/4/1データ有効期間の更新"
+      }
+    },
+    {
+      "name": "tohoku-hirakawacity-hirakawa-sharedtaxi",
+      "title": "予約型乗り合いタクシー東部・平賀線",
+      "operator": "平川市",
+      "publisher": "平川市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.hirakawa.lg.jp/kurashi/koutsu/hirakawashibasu.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/hirakawacity/feeds/hirakawa-sharedtaxi",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/hirakawacity/feeds/hirakawa-sharedtaxi/files/feed.zip?uid=0b6b6fb6-8170-48a0-9f20-e4dbd5de3d6c",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:11.093Z",
+      "sha256": "c984ba271c59157464e67f09731a900df97ba572dac13c9b97f6b08a5a614b84",
+      "zipBytes": 17164,
+      "dir": "transit/gtfs/tohoku-hirakawacity-hirakawa-sharedtaxi",
+      "zip": "transit/gtfs/tohoku-hirakawacity-hirakawa-sharedtaxi.zip",
+      "stats": {
+        "stops": 18,
+        "routes": 1,
+        "trips": 4,
+        "stopTimes": 72,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "平川市",
+        "publisherUrl": "https://www.city.hirakawa.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261022",
+        "endDate": "20270331",
+        "version": "2023/10/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20261022",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日"
+        ],
+        "activeTripsOnQueryDate": 4,
+        "activeStopTimeRowsOnQueryDate": 72,
+        "servedStopsOnQueryDate": 18,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "0b6b6fb6-8170-48a0-9f20-e4dbd5de3d6c",
+        "createdAt": "2026-10-22T13:08:48.750078+09:00",
+        "fromDate": "2026-10-22",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "tohoku-hiranaitown-hiranaitownbus",
+      "title": "平内町民バス",
+      "operator": "平内町",
+      "publisher": "平内町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.hiranai.aomori.jp/kurashi/doro_chominbus_kotsuanzen/2/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/hiranaitown/feeds/hiranaitownbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/hiranaitown/feeds/hiranaitownbus/files/feed.zip?uid=7103d940-ec40-408f-ad44-12ceef42d287",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:11.123Z",
+      "sha256": "8e63d06330a50faa75eb9d285079643d6db9022c6592f800a76e2e1914686aca",
+      "zipBytes": 165986,
+      "dir": "transit/gtfs/tohoku-hiranaitown-hiranaitownbus",
+      "zip": "transit/gtfs/tohoku-hiranaitown-hiranaitownbus.zip",
+      "stats": {
+        "stops": 177,
+        "routes": 7,
+        "trips": 51,
+        "stopTimes": 1606,
+        "calendar": 2,
+        "calendarDates": 18
+      },
+      "feedInfo": {
+        "publisher": "平内町",
+        "publisherUrl": "https://www.town.hiranai.aomori.jp/",
+        "lang": "ja",
+        "startDate": "20260314",
+        "endDate": "20270331",
+        "version": "2026/03/14改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260314",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "日・祝運休"
+        ],
+        "activeTripsOnQueryDate": 51,
+        "activeStopTimeRowsOnQueryDate": 1606,
+        "servedStopsOnQueryDate": 177,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "7103d940-ec40-408f-ad44-12ceef42d287",
+        "createdAt": "2026-03-23T11:12:52.694649+09:00",
+        "fromDate": "2026-03-14",
+        "toDate": "2027-03-31",
+        "memo": "2026年3月14日ダイヤ改正対応"
+      }
+    },
+    {
+      "name": "tohoku-hirosakicity-hokusei-noriai",
+      "title": "弘前市乗合タクシー（北星交通）",
+      "operator": "弘前市",
+      "publisher": "弘前市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.hirosaki.aomori.jp/kurashi/kotsu/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/hirosakicity/feeds/hokusei-noriai",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/hirosakicity/feeds/hokusei-noriai/files/feed.zip?uid=27bd40be-1eb5-4e86-8620-b76f5ed7bb31",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:11.151Z",
+      "sha256": "d41fb15acba6810a858892fc4505858c6968ade8eb4654c65931b936735ea721",
+      "zipBytes": 44535,
+      "dir": "transit/gtfs/tohoku-hirosakicity-hokusei-noriai",
+      "zip": "transit/gtfs/tohoku-hirosakicity-hokusei-noriai.zip",
+      "stats": {
+        "stops": 564,
+        "routes": 16,
+        "trips": 76,
+        "stopTimes": 1265,
+        "calendar": 3,
+        "calendarDates": 36
+      },
+      "feedInfo": {
+        "publisher": "北星交通株式会社",
+        "publisherUrl": "https://www.hokuseikotsu.co.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "新規作成"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "毎日"
+        ],
+        "activeTripsOnQueryDate": 76,
+        "activeStopTimeRowsOnQueryDate": 1265,
+        "servedStopsOnQueryDate": 264,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "27bd40be-1eb5-4e86-8620-b76f5ed7bb31",
+        "createdAt": "2026-09-24T13:24:17.748296+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "tohoku-hirosakicity-kounan-tetsudou",
+      "title": "弘南鉄道",
+      "operator": "弘前市",
+      "publisher": "弘前市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.hirosaki.aomori.jp/kurashi/kotsu/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/hirosakicity/feeds/kounan-tetsudou",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/hirosakicity/feeds/kounan-tetsudou/files/feed.zip?uid=04d1bd16-8c79-4046-802c-4ef82747583a",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:11.447Z",
+      "sha256": "fbb497f55635fbe85bbf251b567a525906c33f0d96cb3c3c235a1d1a7405bac2",
+      "zipBytes": 17382,
+      "dir": "transit/gtfs/tohoku-hirosakicity-kounan-tetsudou",
+      "zip": "transit/gtfs/tohoku-hirosakicity-kounan-tetsudou.zip",
+      "stats": {
+        "stops": 54,
+        "routes": 6,
+        "trips": 100,
+        "stopTimes": 1286,
+        "calendar": 5,
+        "calendarDates": 401
+      },
+      "feedInfo": {
+        "publisher": "弘南鉄道株式会社",
+        "publisherUrl": "https://konantetsudo.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": ""
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "毎日",
+          "毎日（12～3月）"
+        ],
+        "activeTripsOnQueryDate": 78,
+        "activeStopTimeRowsOnQueryDate": 1000,
+        "servedStopsOnQueryDate": 26,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "04d1bd16-8c79-4046-802c-4ef82747583a",
+        "createdAt": "2026-09-24T13:23:08.716551+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "tohoku-ichinosekicity-Ichinosekibus",
+      "title": "一関市市営バス",
+      "operator": "一関市",
+      "publisher": "一関市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.ichinoseki.iwate.jp/index.cfm/8,0,100,html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/ichinosekicity/feeds/Ichinosekibus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/ichinosekicity/feeds/Ichinosekibus/files/feed.zip?uid=432db21a-ff1f-404a-bf2b-1359b09d02ff",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:11.486Z",
+      "sha256": "8fbf649096e47f6cd540179b2e93c0ce60d8515b92c4d392690b4048b2d1c54b",
+      "zipBytes": 109311,
+      "dir": "transit/gtfs/tohoku-ichinosekicity-Ichinosekibus",
+      "zip": "transit/gtfs/tohoku-ichinosekicity-Ichinosekibus.zip",
+      "stats": {
+        "stops": 575,
+        "routes": 24,
+        "trips": 223,
+        "stopTimes": 6988,
+        "calendar": 27,
+        "calendarDates": 290
+      },
+      "feedInfo": {
+        "publisher": "ジョルダン株式会社",
+        "publisherUrl": "https://www.jorudan.co.jp",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "8.00-2026年03月23日 09時19分08秒-西沢ツールver8.11 (GTFSクラウド)"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日月～金（祝日運休）",
+          "平日（冬季祝日運休）",
+          "平日（夏季祝日運休）",
+          "平日（祝日運休）",
+          "月・水・金（大籠線）",
+          "月～土（祝日運休）",
+          "毎日月～日（祝日運行）",
+          "水・金（冬季祝日運行）",
+          "水・金（祝日運休）",
+          "火・金（冬季祝日運行）",
+          "火・金（祝日運休）",
+          "火・金（祝日運行）",
+          "金（祝日運休）"
+        ],
+        "activeTripsOnQueryDate": 150,
+        "activeStopTimeRowsOnQueryDate": 4664,
+        "servedStopsOnQueryDate": 483,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "432db21a-ff1f-404a-bf2b-1359b09d02ff",
+        "createdAt": "2026-12-22T09:16:45.989501+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "小猪岡・山谷線、萩荘線、外山・宮沢線　既存のバス停位置を微調整（時刻変更なし）"
+      }
+    },
+    {
+      "name": "tohoku-jr-east-morioka-JR-east_tsugaruline",
+      "title": "JR津軽線代行バス（蟹田駅～三厩体育館）",
+      "operator": "JR東日本盛岡支社",
+      "publisher": "JR東日本盛岡支社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://traininfo.jreast.co.jp/train_info/tohoku.aspx",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/jr-east-morioka/feeds/JR-east_tsugaruline",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/jr-east-morioka/feeds/JR-east_tsugaruline/files/feed.zip?uid=c52391bd-b072-4619-8b3c-934b38b87bf8",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:11.492Z",
+      "sha256": "0e7d25fc6c3d17e581ef8d39e5d276741ac78ce6f54bb2c4ecf80877f5863627",
+      "zipBytes": 6129,
+      "dir": "transit/gtfs/tohoku-jr-east-morioka-JR-east_tsugaruline",
+      "zip": "transit/gtfs/tohoku-jr-east-morioka-JR-east_tsugaruline.zip",
+      "stats": {
+        "stops": 19,
+        "routes": 1,
+        "trips": 8,
+        "stopTimes": 152,
+        "calendar": 2,
+        "calendarDates": 24
+      },
+      "feedInfo": {
+        "publisher": "東日本旅客鉄道株式会社",
+        "publisherUrl": "https://www.jreast.co.jp/",
+        "lang": "ja",
+        "startDate": "20260501",
+        "endDate": "20270430",
+        "version": "2026/05/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260501",
+        "endDate": "20270430",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "毎日"
+        ],
+        "activeTripsOnQueryDate": 8,
+        "activeStopTimeRowsOnQueryDate": 152,
+        "servedStopsOnQueryDate": 19,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "c52391bd-b072-4619-8b3c-934b38b87bf8",
+        "createdAt": "2026-04-17T18:43:28.525738+09:00",
+        "fromDate": "2026-05-01",
+        "toDate": "2027-04-30",
+        "memo": "2026年5月1日～ダイヤ改正・バス停の追加"
+      }
+    },
+    {
+      "name": "tohoku-jr-east-morioka-JReast_wandotaxi",
+      "title": "わんタク定時便",
+      "operator": "JR東日本盛岡支社",
+      "publisher": "JR東日本盛岡支社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://traininfo.jreast.co.jp/train_info/tohoku.aspx",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/jr-east-morioka/feeds/JReast_wandotaxi",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/jr-east-morioka/feeds/JReast_wandotaxi/files/feed.zip?uid=dab54534-ae4e-40cb-9f55-14c22467cff8",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:11.498Z",
+      "sha256": "61623cb3f202bed7227f2ed09a456a4da528ba8b2b23d9ec99c6e231f667114f",
+      "zipBytes": 7510,
+      "dir": "transit/gtfs/tohoku-jr-east-morioka-JReast_wandotaxi",
+      "zip": "transit/gtfs/tohoku-jr-east-morioka-JReast_wandotaxi.zip",
+      "stats": {
+        "stops": 42,
+        "routes": 1,
+        "trips": 8,
+        "stopTimes": 330,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "東日本旅客鉄道株式会社",
+        "publisherUrl": "https://www.jreast.co.jp/",
+        "lang": "ja",
+        "startDate": "20261214",
+        "endDate": "20270401",
+        "version": "2026/12/14改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20261214",
+        "endDate": "20270401",
+        "activeServicesOnQueryDate": [
+          "毎日"
+        ],
+        "activeTripsOnQueryDate": 8,
+        "activeStopTimeRowsOnQueryDate": 330,
+        "servedStopsOnQueryDate": 42,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "dab54534-ae4e-40cb-9f55-14c22467cff8",
+        "createdAt": "2026-12-07T14:14:10.611155+09:00",
+        "fromDate": "2026-12-14",
+        "toDate": "2027-04-01",
+        "memo": ""
+      }
+    },
+    {
+      "name": "tohoku-kahokutown-KahokuTown",
+      "title": "河北町営バス",
+      "operator": "河北町",
+      "publisher": "河北町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.kahoku.yamagata.jp/5939.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kahokutown/feeds/KahokuTown",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kahokutown/feeds/KahokuTown/files/feed.zip?uid=5fce754e-3bef-4e58-a70e-1d05d685b6a1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:11.752Z",
+      "sha256": "fb13d9bf8e92d75eebde07a790aaae8bfe40526b7ae58f4549171becec189841",
+      "zipBytes": 13699,
+      "dir": "transit/gtfs/tohoku-kahokutown-KahokuTown",
+      "zip": "transit/gtfs/tohoku-kahokutown-KahokuTown.zip",
+      "stats": {
+        "stops": 83,
+        "routes": 8,
+        "trips": 35,
+        "stopTimes": 574,
+        "calendar": 2,
+        "calendarDates": 10
+      },
+      "feedInfo": {
+        "publisher": "河北町",
+        "publisherUrl": "http://www.town.kahoku.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270331",
+        "version": "2026/12/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 23,
+        "activeStopTimeRowsOnQueryDate": 432,
+        "servedStopsOnQueryDate": 74,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "5fce754e-3bef-4e58-a70e-1d05d685b6a1",
+        "createdAt": "2026-10-21T10:41:44.331783+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-03-31",
+        "memo": "2026/12/1「寒河江線」路線新設、「東根線」運行時刻変更、バス停位置（冬用）の変更（田植え踊りの里両所駅、両所島）"
+      }
+    },
+    {
+      "name": "tohoku-kaminoyamacity-KaminoyamaCity",
+      "title": "上山市営バス",
+      "operator": "上山市",
+      "publisher": "上山市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kaminoyama.yamagata.jp/soshiki/3/km201300216.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kaminoyamacity/feeds/KaminoyamaCity",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kaminoyamacity/feeds/KaminoyamaCity/files/feed.zip?uid=5ee7aa37-939b-4d70-86eb-c5f6f1f10dab",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:11.791Z",
+      "sha256": "2682c85c99bf3e93f304c5b626abecc56571fec15333beb13b2355fd16be259d",
+      "zipBytes": 11235,
+      "dir": "transit/gtfs/tohoku-kaminoyamacity-KaminoyamaCity",
+      "zip": "transit/gtfs/tohoku-kaminoyamacity-KaminoyamaCity.zip",
+      "stats": {
+        "stops": 58,
+        "routes": 2,
+        "trips": 17,
+        "stopTimes": 574,
+        "calendar": 1,
+        "calendarDates": 10
+      },
+      "feedInfo": {
+        "publisher": "上山市",
+        "publisherUrl": "https://www.city.kaminoyama.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "2026/10/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "全日"
+        ],
+        "activeTripsOnQueryDate": 17,
+        "activeStopTimeRowsOnQueryDate": 574,
+        "servedStopsOnQueryDate": 58,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "5ee7aa37-939b-4d70-86eb-c5f6f1f10dab",
+        "createdAt": "2026-10-01T11:51:35.726055+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": "2026/10/1ダイヤ改正データ（市営バス北部循環線新規運行、市内循環線の南部循環線への改称）のバス停名変更「三本松（久保手）」→「三本松」"
+      }
+    },
+    {
+      "name": "tohoku-kuroishicity-kuroishi",
+      "title": "ぷらっと号",
+      "operator": "黒石市",
+      "publisher": "黒石市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kuroishi.aomori.jp/kurashi/transportation/pra_main.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kuroishicity/feeds/kuroishi",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kuroishicity/feeds/kuroishi/files/feed.zip?uid=ee210fac-111b-4924-9793-6c62f82d22c9",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:11.804Z",
+      "sha256": "ec416bf009ce0a54b9d5945a7eab7a18a8af554a1252271ad237bbaa7d6590c7",
+      "zipBytes": 15068,
+      "dir": "transit/gtfs/tohoku-kuroishicity-kuroishi",
+      "zip": "transit/gtfs/tohoku-kuroishicity-kuroishi.zip",
+      "stats": {
+        "stops": 72,
+        "routes": 4,
+        "trips": 28,
+        "stopTimes": 541,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "黒石市",
+        "publisherUrl": "http://www.city.kuroishi.aomori.jp/",
+        "lang": "ja",
+        "startDate": "20260613",
+        "endDate": "20270331",
+        "version": "2026/06/13改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260613",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "毎日"
+        ],
+        "activeTripsOnQueryDate": 28,
+        "activeStopTimeRowsOnQueryDate": 541,
+        "servedStopsOnQueryDate": 72,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "ee210fac-111b-4924-9793-6c62f82d22c9",
+        "createdAt": "2026-06-03T15:23:51.104199+09:00",
+        "fromDate": "2026-06-13",
+        "toDate": "2027-03-31",
+        "memo": "2026.06.13名称変更 ・追子野木公民館前→追子野木地区センター前 ・西部地区センター前→黒石アートBOX前"
+      }
+    },
+    {
+      "name": "tohoku-misawacity-misawacity-mebus",
+      "title": "三沢市コミュニティバス「みーばす」",
+      "operator": "三沢市",
+      "publisher": "三沢市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.misawa.lg.jp/index.cfm/22,2370,66,295,html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/misawacity/feeds/misawacity-mebus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/misawacity/feeds/misawacity-mebus/files/feed.zip?uid=44d904c3-915e-4209-8ad2-73fc981dda51",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:11.817Z",
+      "sha256": "fb2ae36410cee581f33e0bb9b2f95a0ddb5f5ad72a0a2dcbbaace6756a6c4d77",
+      "zipBytes": 117270,
+      "dir": "transit/gtfs/tohoku-misawacity-misawacity-mebus",
+      "zip": "transit/gtfs/tohoku-misawacity-misawacity-mebus.zip",
+      "stats": {
+        "stops": 237,
+        "routes": 6,
+        "trips": 43,
+        "stopTimes": 1391,
+        "calendar": 4,
+        "calendarDates": 51
+      },
+      "feedInfo": {
+        "publisher": "三沢市",
+        "publisherUrl": "https://www.city.misawa.lg.jp/index.cfm/1,html",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "月～土",
+          "登校日"
+        ],
+        "activeTripsOnQueryDate": 40,
+        "activeStopTimeRowsOnQueryDate": 1278,
+        "servedStopsOnQueryDate": 233,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "44d904c3-915e-4209-8ad2-73fc981dda51",
+        "createdAt": "2026-03-24T17:44:30.228916+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "停留所名の変更（三川目小学校前→北三川目）"
+      }
+    },
+    {
+      "name": "tohoku-mogamigawakotsu-MOGAMIGAWAKOTSU",
+      "title": "最上川交通",
+      "operator": "最上川交通",
+      "publisher": "最上川交通",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.mogamigawakotsu.jp/route_bus",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/mogamigawakotsu/feeds/MOGAMIGAWAKOTSU",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/mogamigawakotsu/feeds/MOGAMIGAWAKOTSU/files/feed.zip?uid=8bf4db10-3523-44cc-b038-2c726e6900e9",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:12.043Z",
+      "sha256": "f6c7fa108470611c677db76e8aabe3b21136f184fe91bcdf905bf9f166fc09c5",
+      "zipBytes": 3409,
+      "dir": "transit/gtfs/tohoku-mogamigawakotsu-MOGAMIGAWAKOTSU",
+      "zip": "transit/gtfs/tohoku-mogamigawakotsu-MOGAMIGAWAKOTSU.zip",
+      "stats": {
+        "stops": 5,
+        "routes": 2,
+        "trips": 10,
+        "stopTimes": 35,
+        "calendar": 2,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "最上川交通",
+        "publisherUrl": "https://www.mogamigawakotsu.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "臨時便"
+        ],
+        "activeTripsOnQueryDate": 10,
+        "activeStopTimeRowsOnQueryDate": 35,
+        "servedStopsOnQueryDate": 5,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "8bf4db10-3523-44cc-b038-2c726e6900e9",
+        "createdAt": "2026-04-01T16:21:10.224493+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026/4/1運賃改定"
+      }
+    },
+    {
+      "name": "tohoku-motomiyacity-motomiyashibus",
+      "title": "本宮市コミュニティバス",
+      "operator": "本宮市",
+      "publisher": "本宮市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.motomiya.lg.jp/soshiki/10/combus.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/motomiyacity/feeds/motomiyashibus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/motomiyacity/feeds/motomiyashibus/files/feed.zip?uid=e0b8f8c8-31a9-4d73-8d66-bf89fd218de8",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:12.080Z",
+      "sha256": "02e89cd9e0896a1619b0cc88c688f8d836418f982c1fe69d3106d2c00232be07",
+      "zipBytes": 15432,
+      "dir": "transit/gtfs/tohoku-motomiyacity-motomiyashibus",
+      "zip": "transit/gtfs/tohoku-motomiyacity-motomiyashibus.zip",
+      "stats": {
+        "stops": 108,
+        "routes": 5,
+        "trips": 43,
+        "stopTimes": 869,
+        "calendar": 5,
+        "calendarDates": 42
+      },
+      "feedInfo": {
+        "publisher": "本宮市",
+        "publisherUrl": "https://www.city.motomiya.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261125",
+        "endDate": "20270331",
+        "version": "2026/03/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20261125",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "平日・土曜",
+          "毎日"
+        ],
+        "activeTripsOnQueryDate": 37,
+        "activeStopTimeRowsOnQueryDate": 724,
+        "servedStopsOnQueryDate": 108,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "e0b8f8c8-31a9-4d73-8d66-bf89fd218de8",
+        "createdAt": "2026-12-22T11:26:58.479944+09:00",
+        "fromDate": "2026-11-25",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "tohoku-murayamacity-MurayamaCity",
+      "title": "村山市営バス",
+      "operator": "村山市",
+      "publisher": "村山市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.murayama.lg.jp/kurashi/koukyoukoutsuu/shimin20161205.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/murayamacity/feeds/MurayamaCity",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/murayamacity/feeds/MurayamaCity/files/feed.zip?uid=7c294fdd-03bd-4656-a8b2-46ebb846d18a",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:12.138Z",
+      "sha256": "60b3057067f8e8de15aa1b71b35d8cf5060e55f0863535229c811e482cde5156",
+      "zipBytes": 11872,
+      "dir": "transit/gtfs/tohoku-murayamacity-MurayamaCity",
+      "zip": "transit/gtfs/tohoku-murayamacity-MurayamaCity.zip",
+      "stats": {
+        "stops": 159,
+        "routes": 4,
+        "trips": 19,
+        "stopTimes": 490,
+        "calendar": 1,
+        "calendarDates": 22
+      },
+      "feedInfo": {
+        "publisher": "村山市",
+        "publisherUrl": "https://www.city.murayama.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 19,
+        "activeStopTimeRowsOnQueryDate": 490,
+        "servedStopsOnQueryDate": 159,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "7c294fdd-03bd-4656-a8b2-46ebb846d18a",
+        "createdAt": "2026-02-27T10:23:14.451673+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026/4/1「里」「河島山ニュータウン」停留所の位置変更"
+      }
+    },
+    {
+      "name": "tohoku-nagaicity-NagaiCity",
+      "title": "長井市営バス",
+      "operator": "長井市",
+      "publisher": "長井市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.nagai.yamagata.jp/soshiki/chiikidukuri/3/1/1/1433.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nagaicity/feeds/NagaiCity",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nagaicity/feeds/NagaiCity/files/feed.zip?uid=efd745b2-afea-4545-a5ae-efecf80ed3d6",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:12.224Z",
+      "sha256": "be21f1fe228f591382f4074f6b141139a3bd0b0623a37037e64dc83d51673c1e",
+      "zipBytes": 60080,
+      "dir": "transit/gtfs/tohoku-nagaicity-NagaiCity",
+      "zip": "transit/gtfs/tohoku-nagaicity-NagaiCity.zip",
+      "stats": {
+        "stops": 302,
+        "routes": 9,
+        "trips": 54,
+        "stopTimes": 1756,
+        "calendar": 1,
+        "calendarDates": 25
+      },
+      "feedInfo": {
+        "publisher": "長井市",
+        "publisherUrl": "https://www.city.nagai.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "2026/10/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 54,
+        "activeStopTimeRowsOnQueryDate": 1756,
+        "servedStopsOnQueryDate": 302,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "efd745b2-afea-4545-a5ae-efecf80ed3d6",
+        "createdAt": "2026-09-25T11:52:29.317080+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": "2026/10/1置賜総合病院・豊田・中央線１便のダイヤ改正"
+      }
+    },
+    {
+      "name": "tohoku-nakayamatown-NakayamaTown",
+      "title": "中山町営バス",
+      "operator": "中山町",
+      "publisher": "中山町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.nakayama.yamagata.jp/soshiki/3/choebus2.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nakayamatown/feeds/NakayamaTown",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nakayamatown/feeds/NakayamaTown/files/feed.zip?uid=70032ec6-605e-4eb1-a6e2-5db7039cbdce",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:12.376Z",
+      "sha256": "e6e79dd34f7cb73004168ef8f62121eb3427fff0cf94d4ab43fc1f1f73c08c48",
+      "zipBytes": 7312,
+      "dir": "transit/gtfs/tohoku-nakayamatown-NakayamaTown",
+      "zip": "transit/gtfs/tohoku-nakayamatown-NakayamaTown.zip",
+      "stats": {
+        "stops": 64,
+        "routes": 1,
+        "trips": 8,
+        "stopTimes": 272,
+        "calendar": 1,
+        "calendarDates": 18
+      },
+      "feedInfo": {
+        "publisher": "中山町",
+        "publisherUrl": "https://www.town.nakayama.yamagata.jp",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日"
+        ],
+        "activeTripsOnQueryDate": 8,
+        "activeStopTimeRowsOnQueryDate": 272,
+        "servedStopsOnQueryDate": 64,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "70032ec6-605e-4eb1-a6e2-5db7039cbdce",
+        "createdAt": "2026-03-12T09:24:36.545197+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026/4/1データ有効期間の更新"
+      }
+    },
+    {
+      "name": "tohoku-nanyocity-NanyoCity",
+      "title": "南陽市営バス",
+      "operator": "南陽市",
+      "publisher": "南陽市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "http://www.city.nanyo.yamagata.jp/bus/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nanyocity/feeds/NanyoCity",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nanyocity/feeds/NanyoCity/files/feed.zip?uid=204f3fd1-526c-4a92-9a48-973563c98be0",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:12.405Z",
+      "sha256": "996723550db305fc4e4bcddbe99a0116f1494176050d130b9a063d07f5b23e36",
+      "zipBytes": 14416,
+      "dir": "transit/gtfs/tohoku-nanyocity-NanyoCity",
+      "zip": "transit/gtfs/tohoku-nanyocity-NanyoCity.zip",
+      "stats": {
+        "stops": 114,
+        "routes": 4,
+        "trips": 39,
+        "stopTimes": 737,
+        "calendar": 4,
+        "calendarDates": 428
+      },
+      "feedInfo": {
+        "publisher": "南陽市",
+        "publisherUrl": "http://www.city.nanyo.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "2026/10/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "中川月金",
+          "北部月金",
+          "西部冬季"
+        ],
+        "activeTripsOnQueryDate": 28,
+        "activeStopTimeRowsOnQueryDate": 594,
+        "servedStopsOnQueryDate": 108,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "204f3fd1-526c-4a92-9a48-973563c98be0",
+        "createdAt": "2026-09-14T16:24:23.955221+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": "2026/10/1北部地区連絡バスの小滝不動尊前行最終便の時刻変更"
+      }
+    },
+    {
+      "name": "tohoku-nishikawatown-NishikawaTown",
+      "title": "西川町営バス",
+      "operator": "西川町",
+      "publisher": "西川町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.nishikawa.yamagata.jp/chomin/11/chomin11020001.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nishikawatown/feeds/NishikawaTown",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nishikawatown/feeds/NishikawaTown/files/feed.zip?uid=546aaf3b-91f4-4951-a009-291eaf233ff8",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:12.467Z",
+      "sha256": "fa589b10cae589b51ea8f3a37580103e90cb58e8bbb4b1473fb03f9d9a5b990c",
+      "zipBytes": 43143,
+      "dir": "transit/gtfs/tohoku-nishikawatown-NishikawaTown",
+      "zip": "transit/gtfs/tohoku-nishikawatown-NishikawaTown.zip",
+      "stats": {
+        "stops": 221,
+        "routes": 7,
+        "trips": 56,
+        "stopTimes": 1214,
+        "calendar": 24,
+        "calendarDates": 4399
+      },
+      "feedInfo": {
+        "publisher": "西川町",
+        "publisherUrl": "https://www.town.nishikawa.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "入間線　冬季",
+          "全日",
+          "全日2",
+          "冬季志津　全日",
+          "冬季志津　平日",
+          "冬季志津　月～土",
+          "平日",
+          "平日2",
+          "月～土"
+        ],
+        "activeTripsOnQueryDate": 29,
+        "activeStopTimeRowsOnQueryDate": 807,
+        "servedStopsOnQueryDate": 209,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "546aaf3b-91f4-4951-a009-291eaf233ff8",
+        "createdAt": "2026-03-06T15:11:54.341104+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026/4/1ダイヤ改正、岩根線：町立病院バス停の降車のみ定義削除、坂下バス停廃止、旧西部中学校バス停の名称変更"
+      }
+    },
+    {
+      "name": "tohoku-obanazawacity-ObanazawaCity",
+      "title": "尾花沢市営バス",
+      "operator": "尾花沢市",
+      "publisher": "尾花沢市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "http://www.city.obanazawa.yamagata.jp/kurashi/kotsu/rosen-bus-service/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/obanazawacity/feeds/ObanazawaCity",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/obanazawacity/feeds/ObanazawaCity/files/feed.zip?uid=10168dfe-d37d-473f-b7b8-eb9dcaa2452f",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:12.577Z",
+      "sha256": "2e206bdeecd77c61ba0edc186f3f910ec581d31e2b3c3c6c71857876e72d9008",
+      "zipBytes": 34171,
+      "dir": "transit/gtfs/tohoku-obanazawacity-ObanazawaCity",
+      "zip": "transit/gtfs/tohoku-obanazawacity-ObanazawaCity.zip",
+      "stats": {
+        "stops": 258,
+        "routes": 5,
+        "trips": 54,
+        "stopTimes": 1943,
+        "calendar": 6,
+        "calendarDates": 407
+      },
+      "feedInfo": {
+        "publisher": "尾花沢市",
+        "publisherUrl": "http://www.city.obanazawa.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "2026/10/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "全日　正月除",
+          "冬　全日",
+          "平日",
+          "平日土"
+        ],
+        "activeTripsOnQueryDate": 48,
+        "activeStopTimeRowsOnQueryDate": 1683,
+        "servedStopsOnQueryDate": 258,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "10168dfe-d37d-473f-b7b8-eb9dcaa2452f",
+        "createdAt": "2026-09-28T11:16:11.324902+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": "2026/10/1休止中の路線削除（市内循環線、原田線）、データ有効期間更新"
+      }
+    },
+    {
+      "name": "tohoku-oetown-Oetown",
+      "title": "大江町営バス",
+      "operator": "大江町",
+      "publisher": "大江町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "http://www.town.oe.yamagata.jp/government/ooe-overview/koutu/236",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/oetown/feeds/Oetown",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/oetown/feeds/Oetown/files/feed.zip?uid=b44ea82f-69a7-47a9-926d-4f31b3089b56",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:12.692Z",
+      "sha256": "156e6e589776596cc2753b892a20eac64ce1a59d76d89847666e40762c7f0895",
+      "zipBytes": 9726,
+      "dir": "transit/gtfs/tohoku-oetown-Oetown",
+      "zip": "transit/gtfs/tohoku-oetown-Oetown.zip",
+      "stats": {
+        "stops": 68,
+        "routes": 1,
+        "trips": 13,
+        "stopTimes": 471,
+        "calendar": 2,
+        "calendarDates": 22
+      },
+      "feedInfo": {
+        "publisher": "大江町",
+        "publisherUrl": "http://www.town.oe.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 13,
+        "activeStopTimeRowsOnQueryDate": 471,
+        "servedStopsOnQueryDate": 68,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "b44ea82f-69a7-47a9-926d-4f31b3089b56",
+        "createdAt": "2026-03-09T14:53:26.658537+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026/4/1ダイヤ改正"
+      }
+    },
+    {
+      "name": "tohoku-oshucity-bus-oshucity-iwate-jp",
+      "title": "奥州市コミュニティバス",
+      "operator": "奥州市",
+      "publisher": "奥州市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.oshu.iwate.jp/kurashi_tetsuzuki/bus/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/oshucity/feeds/bus-oshucity-iwate-jp",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/oshucity/feeds/bus-oshucity-iwate-jp/files/feed.zip?uid=42dc3f6c-03e5-4b07-a8d2-60d3c3a80cf6",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:12.723Z",
+      "sha256": "bc0089483dd590c51c8ac5f634fa6f53066973d319e9f0fe98cf14adcd5bbe78",
+      "zipBytes": 140307,
+      "dir": "transit/gtfs/tohoku-oshucity-bus-oshucity-iwate-jp",
+      "zip": "transit/gtfs/tohoku-oshucity-bus-oshucity-iwate-jp.zip",
+      "stats": {
+        "stops": 367,
+        "routes": 12,
+        "trips": 90,
+        "stopTimes": 2611,
+        "calendar": 12,
+        "calendarDates": 94
+      },
+      "feedInfo": {
+        "publisher": "奥州市",
+        "publisherUrl": "https://www.city.oshu.iwate.jp",
+        "lang": "ja",
+        "startDate": "20261209",
+        "endDate": "20270331",
+        "version": "2026/12/09改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20261209",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "平日(12月～3月)",
+          "平日(通年)",
+          "平日・土",
+          "平日（衣里線・胆沢水沢線）",
+          "月・水・金",
+          "毎日",
+          "火・木・金"
+        ],
+        "activeTripsOnQueryDate": 85,
+        "activeStopTimeRowsOnQueryDate": 2526,
+        "servedStopsOnQueryDate": 367,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "42dc3f6c-03e5-4b07-a8d2-60d3c3a80cf6",
+        "createdAt": "2026-12-09T18:42:19.838863+09:00",
+        "fromDate": "2026-12-09",
+        "toDate": "2027-03-31",
+        "memo": "運行日設定の誤り修正、および 年末年始の運休予定日の追加更新"
+      }
+    },
+    {
+      "name": "tohoku-otamavillage-otamavillage-bus",
+      "title": "大玉村通勤通学バス",
+      "operator": "大玉村",
+      "publisher": "大玉村",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.vill.otama.fukushima.jp/profile/access/otamabus/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/otamavillage/feeds/otamavillage-bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/otamavillage/feeds/otamavillage-bus/files/feed.zip?uid=57b2dfb0-e7ec-47bd-a062-54475d969a4f",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:12.797Z",
+      "sha256": "590af8a95b5ceb8233d1c96fed40e6325076b9d7e070fb4a496390c8de6b2b11",
+      "zipBytes": 5157,
+      "dir": "transit/gtfs/tohoku-otamavillage-otamavillage-bus",
+      "zip": "transit/gtfs/tohoku-otamavillage-otamavillage-bus.zip",
+      "stats": {
+        "stops": 21,
+        "routes": 4,
+        "trips": 4,
+        "stopTimes": 42,
+        "calendar": 1,
+        "calendarDates": 26
+      },
+      "feedInfo": {
+        "publisher": "大玉村",
+        "publisherUrl": "https://www.vill.otama.fukushima.jp/",
+        "lang": "ja",
+        "startDate": "20260304",
+        "endDate": "20270331",
+        "version": "2025/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260304",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日(通年)"
+        ],
+        "activeTripsOnQueryDate": 4,
+        "activeStopTimeRowsOnQueryDate": 42,
+        "servedStopsOnQueryDate": 21,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "57b2dfb0-e7ec-47bd-a062-54475d969a4f",
+        "createdAt": "2026-05-28T16:18:00.341973+09:00",
+        "fromDate": "2026-03-04",
+        "toDate": "2027-03-31",
+        "memo": "2026年5月28日データ公開"
+      }
+    },
+    {
+      "name": "tohoku-sagaecity-SagaeCity",
+      "title": "寒河江市営バス",
+      "operator": "寒河江市",
+      "publisher": "寒河江市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.sagae.yamagata.jp/kurashi/koutsu/sinaijyunkanbass1.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/sagaecity/feeds/SagaeCity",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/sagaecity/feeds/SagaeCity/files/feed.zip?uid=25c7aa8f-d43b-470f-8943-777c93d5827e",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:12.866Z",
+      "sha256": "332b65f6428c5a0be18b246dfa08d72ba46877b7463a497725a9b961a474768b",
+      "zipBytes": 7406,
+      "dir": "transit/gtfs/tohoku-sagaecity-SagaeCity",
+      "zip": "transit/gtfs/tohoku-sagaecity-SagaeCity.zip",
+      "stats": {
+        "stops": 62,
+        "routes": 4,
+        "trips": 8,
+        "stopTimes": 232,
+        "calendar": 1,
+        "calendarDates": 25
+      },
+      "feedInfo": {
+        "publisher": "寒河江市",
+        "publisherUrl": "http://www.city.sagae.yamagata.jp/index.html",
+        "lang": "ja",
+        "startDate": "20261014",
+        "endDate": "20271031",
+        "version": "2025/11/17改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20261014",
+        "endDate": "20271031",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 8,
+        "activeStopTimeRowsOnQueryDate": 232,
+        "servedStopsOnQueryDate": 62,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "25c7aa8f-d43b-470f-8943-777c93d5827e",
+        "createdAt": "2026-10-14T13:54:23.697017+09:00",
+        "fromDate": "2026-10-14",
+        "toDate": "2027-10-31",
+        "memo": "2026/10/14データ有効期間の更新"
+      }
+    },
+    {
+      "name": "tohoku-sakatacity-SakataCity",
+      "title": "酒田市営バス",
+      "operator": "酒田市",
+      "publisher": "酒田市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.sakata.lg.jp/sangyo/kotsu/runrunbas/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/sakatacity/feeds/SakataCity",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/sakatacity/feeds/SakataCity/files/feed.zip?uid=100f8749-cf04-4af0-a4cc-092fda5ff417",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:13.014Z",
+      "sha256": "22c2e00e138b3d50792bf8d97b640e18d5ae3ef3e1b724129f3fc435d1725f31",
+      "zipBytes": 28893,
+      "dir": "transit/gtfs/tohoku-sakatacity-SakataCity",
+      "zip": "transit/gtfs/tohoku-sakatacity-SakataCity.zip",
+      "stats": {
+        "stops": 252,
+        "routes": 6,
+        "trips": 49,
+        "stopTimes": 1961,
+        "calendar": 3,
+        "calendarDates": 24
+      },
+      "feedInfo": {
+        "publisher": "酒田市",
+        "publisherUrl": "https://www.city.sakata.lg.jp/index.html",
+        "lang": "ja",
+        "startDate": "20260409",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260409",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日",
+          "月・水・金"
+        ],
+        "activeTripsOnQueryDate": 49,
+        "activeStopTimeRowsOnQueryDate": 1961,
+        "servedStopsOnQueryDate": 252,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "100f8749-cf04-4af0-a4cc-092fda5ff417",
+        "createdAt": "2026-04-09T16:09:26.842681+09:00",
+        "fromDate": "2026-04-09",
+        "toDate": "2027-03-31",
+        "memo": "2026/4/9市街地循環Ａ線、Ｂ線のstop_headsign修正"
+      }
+    },
+    {
+      "name": "tohoku-sakegawavillage-SakegawaVillage",
+      "title": "鮭川村営バス",
+      "operator": "鮭川村",
+      "publisher": "鮭川村",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.vill.sakegawa.yamagata.jp/seikatsu/traffic/1075",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/sakegawavillage/feeds/SakegawaVillage",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/sakegawavillage/feeds/SakegawaVillage/files/feed.zip?uid=34ba2958-2468-47ab-afa4-4cc70a43b282",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:13.041Z",
+      "sha256": "918cb9c6b3228949cc82dff69b62bbcc29ec334719daea398eb97bad120de3d0",
+      "zipBytes": 12996,
+      "dir": "transit/gtfs/tohoku-sakegawavillage-SakegawaVillage",
+      "zip": "transit/gtfs/tohoku-sakegawavillage-SakegawaVillage.zip",
+      "stats": {
+        "stops": 129,
+        "routes": 3,
+        "trips": 28,
+        "stopTimes": 687,
+        "calendar": 2,
+        "calendarDates": 27
+      },
+      "feedInfo": {
+        "publisher": "鮭川村",
+        "publisherUrl": "https://www.vill.sakegawa.yamagata.jp",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "2026/10/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 24,
+        "activeStopTimeRowsOnQueryDate": 587,
+        "servedStopsOnQueryDate": 129,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "34ba2958-2468-47ab-afa4-4cc70a43b282",
+        "createdAt": "2026-10-01T09:32:47.793070+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": "2026/10/1羽根沢新庄線ダイヤ改正、バス停新設（志誠館高校前）、バス停名変更（北高口→志誠館高校口）"
+      }
+    },
+    {
+      "name": "tohoku-sembokucity-bus-city-semboku",
+      "title": "仙北市民バス（たっこちゃんバス・スマイルバス）",
+      "operator": "仙北市",
+      "publisher": "仙北市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.semboku.akita.jp/citizens/10_01.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/sembokucity/feeds/bus-city-semboku",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/sembokucity/feeds/bus-city-semboku/files/feed.zip?uid=c550be29-f0f3-45ed-b13f-d58ecbf8c6cb",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:13.109Z",
+      "sha256": "4e0aa0c4eccfef9673492a70d4b397bacfdd3a14dd04f5a6ae0828f83a8aca58",
+      "zipBytes": 18093,
+      "dir": "transit/gtfs/tohoku-sembokucity-bus-city-semboku",
+      "zip": "transit/gtfs/tohoku-sembokucity-bus-city-semboku.zip",
+      "stats": {
+        "stops": 108,
+        "routes": 4,
+        "trips": 25,
+        "stopTimes": 1061,
+        "calendar": 7,
+        "calendarDates": 812
+      },
+      "feedInfo": {
+        "publisher": "秋田県仙北市",
+        "publisherUrl": "https://www.city.semboku.akita.jp/index.php",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平",
+          "平冬",
+          "平土",
+          "平土冬"
+        ],
+        "activeTripsOnQueryDate": 19,
+        "activeStopTimeRowsOnQueryDate": 802,
+        "servedStopsOnQueryDate": 104,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "c550be29-f0f3-45ed-b13f-d58ecbf8c6cb",
+        "createdAt": "2026-04-02T18:52:31.743292+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026年3月1日ダイヤ改正データから新規登録 田沢湖エリア　たっこちゃんバス（向生保内線4/1～11/30ダイヤ・向生保内線12/1～3/31ダイヤ） 角館エリア　スマイルバス（下延線・八割線）"
+      }
+    },
+    {
+      "name": "tohoku-shichigahamatown-Gururinko",
+      "title": "七ヶ浜町民バス「ぐるりんこ」",
+      "operator": "七ヶ浜町",
+      "publisher": "七ヶ浜町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.shichigahama.com/access/gururinko/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shichigahamatown/feeds/Gururinko",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shichigahamatown/feeds/Gururinko/files/feed.zip?uid=9f27ca42-a94a-4d63-a3ab-2c335b248f81",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:13.173Z",
+      "sha256": "02c6c14ca5a298352250ddeddc7ca1322556bf7c438da694bd9a170534d57946",
+      "zipBytes": 58288,
+      "dir": "transit/gtfs/tohoku-shichigahamatown-Gururinko",
+      "zip": "transit/gtfs/tohoku-shichigahamatown-Gururinko.zip",
+      "stats": {
+        "stops": 154,
+        "routes": 8,
+        "trips": 81,
+        "stopTimes": 2688,
+        "calendar": 2,
+        "calendarDates": 34
+      },
+      "feedInfo": {
+        "publisher": "七ヶ浜町",
+        "publisherUrl": "https://www.shichigahama.com/",
+        "lang": "ja",
+        "startDate": "20260819",
+        "endDate": "20270331",
+        "version": "2.0-2026年11月19日 18時16分45秒-西沢ツールver9.10"
+      },
+      "calendar": {
+        "startDate": "20260819",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 81,
+        "activeStopTimeRowsOnQueryDate": 2688,
+        "servedStopsOnQueryDate": 154,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "9f27ca42-a94a-4d63-a3ab-2c335b248f81",
+        "createdAt": "2026-11-19T18:29:02.563020+09:00",
+        "fromDate": "2026-08-19",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "tohoku-shichinohetown-shichinohe_community-bus",
+      "title": "七戸町コミュニティバス・シャトルバス",
+      "operator": "七戸町",
+      "publisher": "七戸町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.shichinohe.lg.jp/gyosei/syoukai/access/community-bus.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shichinohetown/feeds/shichinohe_community-bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shichinohetown/feeds/shichinohe_community-bus/files/feed.zip?uid=fe68025e-da8b-4b46-b02c-dfe58b2be0ca",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:13.338Z",
+      "sha256": "de1fbdda7659669ce1b4255918ed91af5502302a62ff806a6e4ed97ac1a2f2b5",
+      "zipBytes": 18137,
+      "dir": "transit/gtfs/tohoku-shichinohetown-shichinohe_community-bus",
+      "zip": "transit/gtfs/tohoku-shichinohetown-shichinohe_community-bus.zip",
+      "stats": {
+        "stops": 155,
+        "routes": 8,
+        "trips": 29,
+        "stopTimes": 795,
+        "calendar": 7,
+        "calendarDates": 150
+      },
+      "feedInfo": {
+        "publisher": "七戸町役場",
+        "publisherUrl": "http://www.town.shichinohe.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260817",
+        "endDate": "20280331",
+        "version": "2023-2-2026年08月20日 11時42分25秒-西沢ツールver8.10"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20280331",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "月水金",
+          "火木金",
+          "火水金"
+        ],
+        "activeTripsOnQueryDate": 23,
+        "activeStopTimeRowsOnQueryDate": 615,
+        "servedStopsOnQueryDate": 117,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "fe68025e-da8b-4b46-b02c-dfe58b2be0ca",
+        "createdAt": "2026-08-20T11:43:02.536495+09:00",
+        "fromDate": "2026-08-17",
+        "toDate": "2028-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "tohoku-shimoko-shimokitakotsu",
+      "title": "下北交通",
+      "operator": "下北交通株式会社",
+      "publisher": "下北交通株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://shimoko.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shimoko/feeds/shimokitakotsu",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shimoko/feeds/shimokitakotsu/files/feed.zip?uid=2752e184-8561-47c6-a18e-3f732dde5e3b",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:13.410Z",
+      "sha256": "5246e3beb9a35c0f5e74afdb12573d609e8e2f3a63fd1991605a47213d476d00",
+      "zipBytes": 372902,
+      "dir": "transit/gtfs/tohoku-shimoko-shimokitakotsu",
+      "zip": "transit/gtfs/tohoku-shimoko-shimokitakotsu.zip",
+      "stats": {
+        "stops": 697,
+        "routes": 14,
+        "trips": 81,
+        "stopTimes": 4568,
+        "calendar": 10,
+        "calendarDates": 720
+      },
+      "feedInfo": {
+        "publisher": "下北交通",
+        "publisherUrl": "https://shimoko.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270331",
+        "version": "2026/10/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "土・日・祝運休",
+          "大間高校運休",
+          "平日",
+          "風間浦病院"
+        ],
+        "activeTripsOnQueryDate": 61,
+        "activeStopTimeRowsOnQueryDate": 3682,
+        "servedStopsOnQueryDate": 680,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "2752e184-8561-47c6-a18e-3f732dde5e3b",
+        "createdAt": "2026-09-20T14:26:21.666075+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-03-31",
+        "memo": "泊線→便数減少 六ヶ所線→時刻変更 運賃修正"
+      }
+    },
+    {
+      "name": "tohoku-shingovillage-shingo-mizubashogo",
+      "title": "新郷村営バス",
+      "operator": "新郷村",
+      "publisher": "新郷村",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.vill.shingo.aomori.jp/sight/sight_main/sight-map/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shingovillage/feeds/shingo-mizubashogo",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shingovillage/feeds/shingo-mizubashogo/files/feed.zip?uid=9aea77ca-932e-4482-be16-9c814ce5b4a8",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:13.491Z",
+      "sha256": "3f5cac7ced6b0ff3790387e1dbefe4b25002e84c16dc63c654e9e745e2a47d87",
+      "zipBytes": 210772,
+      "dir": "transit/gtfs/tohoku-shingovillage-shingo-mizubashogo",
+      "zip": "transit/gtfs/tohoku-shingovillage-shingo-mizubashogo.zip",
+      "stats": {
+        "stops": 88,
+        "routes": 3,
+        "trips": 80,
+        "stopTimes": 1265,
+        "calendar": 7,
+        "calendarDates": 95
+      },
+      "feedInfo": {
+        "publisher": "新郷村",
+        "publisherUrl": "https://www.vill.shingo.aomori.jp/",
+        "lang": "ja",
+        "startDate": "20251208",
+        "endDate": "20261231",
+        "version": "2025/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20251208",
+        "endDate": "20261231",
+        "activeServicesOnQueryDate": [
+          "月曜～金曜",
+          "金曜"
+        ],
+        "activeTripsOnQueryDate": 20,
+        "activeStopTimeRowsOnQueryDate": 326,
+        "servedStopsOnQueryDate": 73,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "9aea77ca-932e-4482-be16-9c814ce5b4a8",
+        "createdAt": "2026-03-27T18:15:40.059174+09:00",
+        "fromDate": "2025-12-08",
+        "toDate": "2026-12-31",
+        "memo": "新規登録、2025年4月ダイヤ"
+      }
+    },
+    {
+      "name": "tohoku-shinjobankotsu-SHINJOBANKOTSU",
+      "title": "新常磐交通",
+      "operator": "新常磐交通株式会社",
+      "publisher": "新常磐交通株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.joko.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shinjobankotsu/feeds/SHINJOBANKOTSU",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shinjobankotsu/feeds/SHINJOBANKOTSU/files/feed.zip?uid=a7da0dc6-c2ca-47df-9833-7c62a90b39ea",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:14.145Z",
+      "sha256": "f30e5e21d395f3e2815bac16e7ec034e8832c5398fc3c1e407a73da9622769a9",
+      "zipBytes": 8733317,
+      "dir": "transit/gtfs/tohoku-shinjobankotsu-SHINJOBANKOTSU",
+      "zip": "transit/gtfs/tohoku-shinjobankotsu-SHINJOBANKOTSU.zip",
+      "stats": {
+        "stops": 1416,
+        "routes": 65,
+        "trips": 1536,
+        "stopTimes": 48044,
+        "calendar": 3,
+        "calendarDates": 126
+      },
+      "feedInfo": {
+        "publisher": "新常磐交通株式会社",
+        "publisherUrl": "https://www.joko.co.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270430",
+        "version": "SJI026"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270430",
+        "activeServicesOnQueryDate": [
+          "00"
+        ],
+        "activeTripsOnQueryDate": 567,
+        "activeStopTimeRowsOnQueryDate": 17164,
+        "servedStopsOnQueryDate": 1416,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "a7da0dc6-c2ca-47df-9833-7c62a90b39ea",
+        "createdAt": "2026-03-26T16:25:27.243050+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-04-30",
+        "memo": "2026年4月1日　春のダイヤ改正"
+      }
+    },
+    {
+      "name": "tohoku-shinjocity-ShinjoCity",
+      "title": "新庄市営バス",
+      "operator": "新庄市",
+      "publisher": "新庄市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.shinjo.yamagata.jp/s002/080/machinakajunkanbus.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shinjocity/feeds/ShinjoCity",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shinjocity/feeds/ShinjoCity/files/feed.zip?uid=7d028444-d623-400f-81c5-9a1689f288a2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:13.647Z",
+      "sha256": "0b9044389d68dc4e411db84982414e187d5cbf123aad81695d16ec00968cad24",
+      "zipBytes": 16025,
+      "dir": "transit/gtfs/tohoku-shinjocity-ShinjoCity",
+      "zip": "transit/gtfs/tohoku-shinjocity-ShinjoCity.zip",
+      "stats": {
+        "stops": 132,
+        "routes": 4,
+        "trips": 39,
+        "stopTimes": 718,
+        "calendar": 3,
+        "calendarDates": 410
+      },
+      "feedInfo": {
+        "publisher": "新庄市",
+        "publisherUrl": "http://www.city.shinjo.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20261130",
+        "endDate": "20271129",
+        "version": "2026/11/30改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20261130",
+        "endDate": "20271129",
+        "activeServicesOnQueryDate": [
+          "まちなか循環線",
+          "芦沢線・土内線"
+        ],
+        "activeTripsOnQueryDate": 31,
+        "activeStopTimeRowsOnQueryDate": 546,
+        "servedStopsOnQueryDate": 132,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "7d028444-d623-400f-81c5-9a1689f288a2",
+        "createdAt": "2026-11-19T09:47:59.882409+09:00",
+        "fromDate": "2026-11-30",
+        "toDate": "2027-11-29",
+        "memo": "2026/11/30まちなか循環線　運行経路変更・ダイヤ改正"
+      }
+    },
+    {
+      "name": "tohoku-shiratakatown-ShiratakaTown",
+      "title": "白鷹町営バス",
+      "operator": "白鷹町",
+      "publisher": "白鷹町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.shirataka.lg.jp/1198.htm",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shiratakatown/feeds/ShiratakaTown",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shiratakatown/feeds/ShiratakaTown/files/feed.zip?uid=1469c791-b0dc-4cfe-8ec9-b5f6c0aa986e",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:13.727Z",
+      "sha256": "15c5768e5e803fd8f9b08c05fa4f87473339b4fb8018e682e02ac71fd4a80d17",
+      "zipBytes": 6648,
+      "dir": "transit/gtfs/tohoku-shiratakatown-ShiratakaTown",
+      "zip": "transit/gtfs/tohoku-shiratakatown-ShiratakaTown.zip",
+      "stats": {
+        "stops": 69,
+        "routes": 2,
+        "trips": 10,
+        "stopTimes": 220,
+        "calendar": 2,
+        "calendarDates": 242
+      },
+      "feedInfo": {
+        "publisher": "白鷹町",
+        "publisherUrl": "http://www.town.shirataka.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 5,
+        "activeStopTimeRowsOnQueryDate": 110,
+        "servedStopsOnQueryDate": 69,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "1469c791-b0dc-4cfe-8ec9-b5f6c0aa986e",
+        "createdAt": "2026-02-25T09:46:38.746859+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026/4/1データ有効期間の更新"
+      }
+    },
+    {
+      "name": "tohoku-shonaikotsu-SHONAIKOTSU",
+      "title": "庄内交通",
+      "operator": "庄内交通",
+      "publisher": "庄内交通",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.shonaikotsu.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shonaikotsu/feeds/SHONAIKOTSU",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shonaikotsu/feeds/SHONAIKOTSU/files/feed.zip?uid=283a5ce4-5759-4e98-8fb0-ac313c8020b0",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:13.892Z",
+      "sha256": "feffa11f152fb051ceab21b8406789fb0eb80144f6deab530ded37a48045ac8a",
+      "zipBytes": 354283,
+      "dir": "transit/gtfs/tohoku-shonaikotsu-SHONAIKOTSU",
+      "zip": "transit/gtfs/tohoku-shonaikotsu-SHONAIKOTSU.zip",
+      "stats": {
+        "stops": 668,
+        "routes": 51,
+        "trips": 305,
+        "stopTimes": 9236,
+        "calendar": 48,
+        "calendarDates": 443
+      },
+      "feedInfo": {
+        "publisher": "庄内交通",
+        "publisherUrl": "http://www.shonaikotsu.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270331",
+        "version": "令和８年１２月１日_冬ダイヤ_空港線修正"
+      },
+      "calendar": {
+        "startDate": "20250401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "11_毎日運行",
+          "2_学校登校日",
+          "41_毎日運行_鶴岡市内循環",
+          "44_毎日_12月～3月_正月運休",
+          "4_毎日運行_正月運休",
+          "54_平日_12月～3月",
+          "57_平日_12月～3月■延伸あり",
+          "58_平日_12月～3月■延伸なし",
+          "5_平日運行",
+          "67_空港線５便運行日W（10月25日～3月27日）",
+          "772_学校登校日（7月1日から）",
+          "775_平日運行（7月1日から）"
+        ],
+        "activeTripsOnQueryDate": 176,
+        "activeStopTimeRowsOnQueryDate": 5625,
+        "servedStopsOnQueryDate": 568,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "283a5ce4-5759-4e98-8fb0-ac313c8020b0",
+        "createdAt": "2026-12-14T16:22:12.534312+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-03-31",
+        "memo": "2026/12/1一部路線バスの冬期間ダイヤ改正、「庄内空港連絡バス」の庄内空港発鶴岡・酒田行きの時刻設定に関する注意書き追記"
+      }
+    },
+    {
+      "name": "tohoku-shonaitown-ShonaiTown",
+      "title": "庄内町営バス",
+      "operator": "庄内町",
+      "publisher": "庄内町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.shonai.lg.jp/kurashi/koutsu/bus_course.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shonaitown/feeds/ShonaiTown",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shonaitown/feeds/ShonaiTown/files/feed.zip?uid=214b8a12-6c62-45bf-96ed-8bc92934f518",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:14.160Z",
+      "sha256": "a6fe236a2a1ea686fd8de196f2043eae0fdaed2ceffcd8f9eb0ea945538ce7b2",
+      "zipBytes": 29082,
+      "dir": "transit/gtfs/tohoku-shonaitown-ShonaiTown",
+      "zip": "transit/gtfs/tohoku-shonaitown-ShonaiTown.zip",
+      "stats": {
+        "stops": 130,
+        "routes": 8,
+        "trips": 38,
+        "stopTimes": 1236,
+        "calendar": 19,
+        "calendarDates": 916
+      },
+      "feedInfo": {
+        "publisher": "庄内町",
+        "publisherUrl": "http://www.town.shonai.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260413",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260413",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "幹線1便（鉢子（往路））月～金",
+          "幹線1便（鉢子（復路））月水金日",
+          "幹線2便（鉢子）月水金",
+          "幹線3便（鉢子）月水金日",
+          "月水金",
+          "月～土",
+          "月～金の平日（スクールバス冬季運行）",
+          "水金（循環1コース3便）",
+          "立川中（立川小）スクールバス冬季運行日"
+        ],
+        "activeTripsOnQueryDate": 22,
+        "activeStopTimeRowsOnQueryDate": 672,
+        "servedStopsOnQueryDate": 98,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "214b8a12-6c62-45bf-96ed-8bc92934f518",
+        "createdAt": "2026-04-13T15:15:45.191371+09:00",
+        "fromDate": "2026-04-13",
+        "toDate": "2027-03-31",
+        "memo": "2026/4/1幹線路線（立谷沢余目線）ダイヤ改正、「奥山クリニック前バス停」新設"
+      }
+    },
+    {
+      "name": "tohoku-sotogahamatown-sotogahama-townbus",
+      "title": "外ヶ浜町営バス",
+      "operator": "外ヶ浜町",
+      "publisher": "外ヶ浜町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.sotogahama.lg.jp/kurashi/koutsuu/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/sotogahamatown/feeds/sotogahama-townbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/sotogahamatown/feeds/sotogahama-townbus/files/feed.zip?uid=25f8e981-a261-4733-82d5-5fce9749f3dd",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:14.170Z",
+      "sha256": "835378e30aa7eea6f2f7312edfe870c5c6fc38e17b0e67b2a84f030077a990b8",
+      "zipBytes": 155408,
+      "dir": "transit/gtfs/tohoku-sotogahamatown-sotogahama-townbus",
+      "zip": "transit/gtfs/tohoku-sotogahamatown-sotogahama-townbus.zip",
+      "stats": {
+        "stops": 135,
+        "routes": 9,
+        "trips": 41,
+        "stopTimes": 707,
+        "calendar": 3,
+        "calendarDates": 30
+      },
+      "feedInfo": {
+        "publisher": "外ヶ浜町",
+        "publisherUrl": "https://www.town.sotogahama.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20261231",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20261231",
+        "activeServicesOnQueryDate": [
+          "土日祝運休",
+          "日祝運休",
+          "通年"
+        ],
+        "activeTripsOnQueryDate": 41,
+        "activeStopTimeRowsOnQueryDate": 707,
+        "servedStopsOnQueryDate": 135,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "25f8e981-a261-4733-82d5-5fce9749f3dd",
+        "createdAt": "2026-03-18T13:34:45.990122+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2026-12-31",
+        "memo": "2026年4月ダイヤ"
+      }
+    },
+    {
+      "name": "tohoku-takeyakoutu-takeyakotsu",
+      "title": "株式会社タケヤ交通",
+      "operator": "株式会社タケヤ交通",
+      "publisher": "株式会社タケヤ交通",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.takeyakotsu.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/takeyakoutu/feeds/takeyakotsu",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/takeyakoutu/feeds/takeyakotsu/files/feed.zip?uid=44f88d5c-5d53-406f-baea-6ff3f63dc925",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:14.410Z",
+      "sha256": "8c22a0d808289f644defa7442a20d3dd6449e2f5ce14f92f8616c1f1d59e0eef",
+      "zipBytes": 324972,
+      "dir": "transit/gtfs/tohoku-takeyakoutu-takeyakotsu",
+      "zip": "transit/gtfs/tohoku-takeyakoutu-takeyakotsu.zip",
+      "stats": {
+        "stops": 87,
+        "routes": 6,
+        "trips": 87,
+        "stopTimes": 1224,
+        "calendar": 16,
+        "calendarDates": 59
+      },
+      "feedInfo": {
+        "publisher": "株式会社タケヤ交通",
+        "publisherUrl": "https://www.takeyakotsu.jp",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270331",
+        "version": "2026-2026年10月29日 20時33分07秒-西沢ツールver9.05"
+      },
+      "calendar": {
+        "startDate": "20260901",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "天開",
+          "平日Ａ",
+          "平日Ｂ",
+          "月火木金土日",
+          "毎日",
+          "毎日B",
+          "毎日C"
+        ],
+        "activeTripsOnQueryDate": 44,
+        "activeStopTimeRowsOnQueryDate": 646,
+        "servedStopsOnQueryDate": 70,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "44f88d5c-5d53-406f-baea-6ff3f63dc925",
+        "createdAt": "2026-10-30T11:36:08.708201+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-03-31",
+        "memo": "「みやぎ蔵王山麓アクセス線」の路線バスの追加"
+      }
+    },
+    {
+      "name": "tohoku-tendocity-TendoCity",
+      "title": "天童市営バス",
+      "operator": "天童市",
+      "publisher": "天童市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.tendo.yamagata.jp/lifeinfo/shisetsu/siminnbasu.html#%E5%A4%A9%E7%AB%A5%E5%B8%82%E5%B8%82%E5%96%B6%E3%83%90%E3%82%B9%E6%99%82%E5%88%BB%E8%A1%A8",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tendocity/feeds/TendoCity",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tendocity/feeds/TendoCity/files/feed.zip?uid=51db5de0-3040-485b-8fe4-521ee8618da0",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:14.458Z",
+      "sha256": "ac17ae3cc1053c299f4dbedd2ab15f93dad2ecda2fb7063ba403d4a281144154",
+      "zipBytes": 12943,
+      "dir": "transit/gtfs/tohoku-tendocity-TendoCity",
+      "zip": "transit/gtfs/tohoku-tendocity-TendoCity.zip",
+      "stats": {
+        "stops": 66,
+        "routes": 1,
+        "trips": 16,
+        "stopTimes": 520,
+        "calendar": 6,
+        "calendarDates": 834
+      },
+      "feedInfo": {
+        "publisher": "天童市",
+        "publisherUrl": "https://www.city.tendo.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "12月1日～2月末日のうち月～土運行(R8)",
+          "12月1日～2月末日のうち月～金運行(R8)",
+          "月～土運行(R8)",
+          "月～金運行(R8)"
+        ],
+        "activeTripsOnQueryDate": 13,
+        "activeStopTimeRowsOnQueryDate": 419,
+        "servedStopsOnQueryDate": 66,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "51db5de0-3040-485b-8fe4-521ee8618da0",
+        "createdAt": "2026-03-06T11:55:17.251283+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026/4/1小矢の目バス停移設"
+      }
+    },
+    {
+      "name": "tohoku-tohokutown-tohoku-town-bus",
+      "title": "東北町町民バス",
+      "operator": "東北町",
+      "publisher": "東北町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.tohoku.lg.jp/kurashi/life/bus.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tohokutown/feeds/tohoku-town-bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tohokutown/feeds/tohoku-town-bus/files/feed.zip?uid=57e031d3-5ec8-48fa-bda7-8a905e73ee6c",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:14.473Z",
+      "sha256": "f45134d1391f8cdbd480c1f7c4442766fa965ae4dcd688ff8e3c0a0707580a17",
+      "zipBytes": 22787,
+      "dir": "transit/gtfs/tohoku-tohokutown-tohoku-town-bus",
+      "zip": "transit/gtfs/tohoku-tohokutown-tohoku-town-bus.zip",
+      "stats": {
+        "stops": 320,
+        "routes": 13,
+        "trips": 34,
+        "stopTimes": 909,
+        "calendar": 2,
+        "calendarDates": 31
+      },
+      "feedInfo": {
+        "publisher": "東北町",
+        "publisherUrl": "https://www.town.tohoku.lg.jp/kurashi/life/bus.html",
+        "lang": "ja",
+        "startDate": "20260331",
+        "endDate": "20270331",
+        "version": "2026/03/09改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260331",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 26,
+        "activeStopTimeRowsOnQueryDate": 717,
+        "servedStopsOnQueryDate": 303,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "57e031d3-5ec8-48fa-bda7-8a905e73ee6c",
+        "createdAt": "2026-03-31T09:38:49.021314+09:00",
+        "fromDate": "2026-03-31",
+        "toDate": "2027-03-31",
+        "memo": "町民バス浜台線の時刻表一部修正"
+      }
+    },
+    {
+      "name": "tohoku-towadacity-towadacity_communitybus",
+      "title": "十和田市コミュニティバス",
+      "operator": "十和田市",
+      "publisher": "十和田市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.towada.lg.jp/kurashi/koutsuu/honkakuenyou.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/towadacity/feeds/towadacity_communitybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/towadacity/feeds/towadacity_communitybus/files/feed.zip?uid=587d341b-106e-48e6-b6ff-9af93efbbd61",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:14.483Z",
+      "sha256": "7b80ce4cd65d1b5dbb6fa8d766c2af9906aeac0a5e891035a1e12e7fe12efa53",
+      "zipBytes": 32497,
+      "dir": "transit/gtfs/tohoku-towadacity-towadacity_communitybus",
+      "zip": "transit/gtfs/tohoku-towadacity-towadacity_communitybus.zip",
+      "stats": {
+        "stops": 134,
+        "routes": 4,
+        "trips": 30,
+        "stopTimes": 794,
+        "calendar": 2,
+        "calendarDates": 24
+      },
+      "feedInfo": {
+        "publisher": "十和田市",
+        "publisherUrl": "https://www.city.towada.lg.jp/",
+        "lang": "ja",
+        "startDate": "20251106",
+        "endDate": "20261231",
+        "version": "2025/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20251106",
+        "endDate": "20261231",
+        "activeServicesOnQueryDate": [
+          "東地区シャトルバス",
+          "毎日運行"
+        ],
+        "activeTripsOnQueryDate": 30,
+        "activeStopTimeRowsOnQueryDate": 794,
+        "servedStopsOnQueryDate": 134,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "587d341b-106e-48e6-b6ff-9af93efbbd61",
+        "createdAt": "2026-03-18T11:46:07.863487+09:00",
+        "fromDate": "2025-11-06",
+        "toDate": "2026-12-31",
+        "memo": "新規登録、2025年4月改正ダイヤ"
+      }
+    },
+    {
+      "name": "tohoku-towadakankodentetsu-toutetsu",
+      "title": "十和田観光電鉄（一般路線）",
+      "operator": "十和田観光電鉄株式会社",
+      "publisher": "十和田観光電鉄株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.toutetsu.co.jp",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/towadakankodentetsu/feeds/toutetsu",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/towadakankodentetsu/feeds/toutetsu/files/feed.zip?uid=cf903418-1593-4a4d-8a4d-8fdcb28c1f1d",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:14.805Z",
+      "sha256": "2e7e98e7fba0dca4294e37c3f92205cf8d3d51ca4f972936bca945780472f22e",
+      "zipBytes": 619404,
+      "dir": "transit/gtfs/tohoku-towadakankodentetsu-toutetsu",
+      "zip": "transit/gtfs/tohoku-towadakankodentetsu-toutetsu.zip",
+      "stats": {
+        "stops": 935,
+        "routes": 19,
+        "trips": 183,
+        "stopTimes": 8035,
+        "calendar": 19,
+        "calendarDates": 1228
+      },
+      "feedInfo": {
+        "publisher": "十和田観光電鉄",
+        "publisherUrl": "https://www.toutetsu.co.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270331",
+        "version": "2026/10/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "休校日休（三沢）",
+          "休校日休（冬期）",
+          "休校日運休",
+          "全日",
+          "全日（冬期）",
+          "土・日・祝運休",
+          "土日祝休（万冬）",
+          "土日祝休（冬期）",
+          "土日祝休（十冬）",
+          "金土日祝運行"
+        ],
+        "activeTripsOnQueryDate": 131,
+        "activeStopTimeRowsOnQueryDate": 5658,
+        "servedStopsOnQueryDate": 914,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "cf903418-1593-4a4d-8a4d-8fdcb28c1f1d",
+        "createdAt": "2026-09-16T16:11:59.295898+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-03-31",
+        "memo": "2026年10月1日運賃改定・青森市内線バス停追加"
+      }
+    },
+    {
+      "name": "tohoku-tozawavillage-tozawavillagebus",
+      "title": "戸沢村営バス",
+      "operator": "戸沢村",
+      "publisher": "戸沢村",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "http://www.vill.tozawa.yamagata.jp/life/seikatsu_kotsu_jutaku/bus/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tozawavillage/feeds/tozawavillagebus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tozawavillage/feeds/tozawavillagebus/files/feed.zip?uid=a1f9f554-d8ff-4be1-88f0-6d4e65089fea",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:14.813Z",
+      "sha256": "4bcae1661012ff370862f0a98f04053631cb4984e5a1cc731ec654e0641da4b1",
+      "zipBytes": 13025,
+      "dir": "transit/gtfs/tohoku-tozawavillage-tozawavillagebus",
+      "zip": "transit/gtfs/tohoku-tozawavillage-tozawavillagebus.zip",
+      "stats": {
+        "stops": 97,
+        "routes": 2,
+        "trips": 31,
+        "stopTimes": 616,
+        "calendar": 1,
+        "calendarDates": 21
+      },
+      "feedInfo": {
+        "publisher": "戸沢村",
+        "publisherUrl": "http://www.vill.tozawa.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "2026/10/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "月～土運行"
+        ],
+        "activeTripsOnQueryDate": 31,
+        "activeStopTimeRowsOnQueryDate": 616,
+        "servedStopsOnQueryDate": 97,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "a1f9f554-d8ff-4be1-88f0-6d4e65089fea",
+        "createdAt": "2026-09-15T11:29:59.239592+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": "2026/10/1ダイヤ改正"
+      }
+    },
+    {
+      "name": "tohoku-tsugarucity-tsugarucity_localtransportation",
+      "title": "つがる市地域内交通",
+      "operator": "つがる市",
+      "publisher": "つがる市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.tsugaru.aomori.jp/soshiki/somu/tiikisousei/kikakusinnkou/kokyokotu/7587.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tsugarucity/feeds/tsugarucity_localtransportation",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tsugarucity/feeds/tsugarucity_localtransportation/files/feed.zip?uid=babfa0b7-0308-420a-bec4-dec36caade17",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:14.820Z",
+      "sha256": "6b908f385855c1bec88dd90c96b7f8d130090f76fc7c94ca75ade4bb7bd38ed9",
+      "zipBytes": 26868,
+      "dir": "transit/gtfs/tohoku-tsugarucity-tsugarucity_localtransportation",
+      "zip": "transit/gtfs/tohoku-tsugarucity-tsugarucity_localtransportation.zip",
+      "stats": {
+        "stops": 121,
+        "routes": 3,
+        "trips": 16,
+        "stopTimes": 310,
+        "calendar": 1,
+        "calendarDates": 18
+      },
+      "feedInfo": {
+        "publisher": "つがる市",
+        "publisherUrl": "https://www.city.tsugaru.aomori.jp/",
+        "lang": "ja",
+        "startDate": "20261211",
+        "endDate": "20280331",
+        "version": "2026/10/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20261211",
+        "endDate": "20280331",
+        "activeServicesOnQueryDate": [
+          "月曜～土曜"
+        ],
+        "activeTripsOnQueryDate": 16,
+        "activeStopTimeRowsOnQueryDate": 310,
+        "servedStopsOnQueryDate": 121,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "babfa0b7-0308-420a-bec4-dec36caade17",
+        "createdAt": "2026-12-11T14:49:10.013858+09:00",
+        "fromDate": "2026-12-11",
+        "toDate": "2028-03-31",
+        "memo": "2026/10/1柏線　乗降場所追加　「上相野」「笹木・小中野」"
+      }
+    },
+    {
+      "name": "tohoku-tsuruokacity-TsuruokaCity",
+      "title": "鶴岡市営バス",
+      "operator": "鶴岡市",
+      "publisher": "鶴岡市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.tsuruoka.lg.jp/seibi/tiikikoukyoukoutu/tiikikoukyoukoutu.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tsuruokacity/feeds/TsuruokaCity",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tsuruokacity/feeds/TsuruokaCity/files/feed.zip?uid=8021ccdd-a7b4-4636-a961-dab02ed61993",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:14.890Z",
+      "sha256": "c66ee54eb04de432dd0227e1ae70f90921d3f5e66d5140f8e165cb1e879bbd50",
+      "zipBytes": 30572,
+      "dir": "transit/gtfs/tohoku-tsuruokacity-TsuruokaCity",
+      "zip": "transit/gtfs/tohoku-tsuruokacity-TsuruokaCity.zip",
+      "stats": {
+        "stops": 303,
+        "routes": 7,
+        "trips": 32,
+        "stopTimes": 795,
+        "calendar": 7,
+        "calendarDates": 105
+      },
+      "feedInfo": {
+        "publisher": "鶴岡市",
+        "publisherUrl": "http://city.tsuruoka.lg.jp",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "2026/10/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "平日",
+          "平日２",
+          "平日３",
+          "月・水・金",
+          "月～土"
+        ],
+        "activeTripsOnQueryDate": 27,
+        "activeStopTimeRowsOnQueryDate": 714,
+        "servedStopsOnQueryDate": 285,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "8021ccdd-a7b4-4636-a961-dab02ed61993",
+        "createdAt": "2026-09-25T12:02:28.018552+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": "2026/10/1にこにこバスダイヤ改正、バス停の新設・廃止、運賃改定"
+      }
+    },
+    {
+      "name": "tohoku-ugokotsu-ugokotsu_tazawako",
+      "title": "羽後交通（田沢湖地区）",
+      "operator": "羽後交通株式会社",
+      "publisher": "羽後交通株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://ugokotsu.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/ugokotsu/feeds/ugokotsu_tazawako",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/ugokotsu/feeds/ugokotsu_tazawako/files/feed.zip?uid=51e79a8f-6dcc-4b86-8312-c2f9563dfd21",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:15.206Z",
+      "sha256": "3b35b570b654e1a9761ae787a6e96da41a9307465224a97f5c4349e718b24206",
+      "zipBytes": 58047,
+      "dir": "transit/gtfs/tohoku-ugokotsu-ugokotsu_tazawako",
+      "zip": "transit/gtfs/tohoku-ugokotsu-ugokotsu_tazawako.zip",
+      "stats": {
+        "stops": 74,
+        "routes": 5,
+        "trips": 138,
+        "stopTimes": 4562,
+        "calendar": 3,
+        "calendarDates": 30
+      },
+      "feedInfo": {
+        "publisher": "羽後交通株式会社",
+        "publisherUrl": "https://ugokotsu.co.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270331",
+        "version": "20260401_2026年04月01日（6-1.田沢湖_04.01~04.15_12.01~03.31） その筋屋 2.005 ●ライセンス CC BY4.0"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 36,
+        "activeStopTimeRowsOnQueryDate": 1205,
+        "servedStopsOnQueryDate": 74,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "51e79a8f-6dcc-4b86-8312-c2f9563dfd21",
+        "createdAt": "2026-08-10T14:48:42.140291+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-03-31",
+        "memo": "期間：2026年12月1日～2027年3月31日 収録路線：乳頭線・田沢湖一周線・新玉川線 （※2026年8月1日現在予定）"
+      }
+    },
+    {
+      "name": "tohoku-yamagata-asahitown-AsahiTown",
+      "title": "朝日町営バス",
+      "operator": "朝日町",
+      "publisher": "朝日町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.asahi.yamagata.jp/portal/life/sumai_doro_kasen/kokyokotsu/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/yamagata-asahitown/feeds/AsahiTown",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/yamagata-asahitown/feeds/AsahiTown/files/feed.zip?uid=13348b23-4242-4d16-bed6-0f1de3dd5abc",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:15.136Z",
+      "sha256": "ad0955fd92b9b45e6096cab053f305b5956224457c598efd08074cb91ec0b4e1",
+      "zipBytes": 14687,
+      "dir": "transit/gtfs/tohoku-yamagata-asahitown-AsahiTown",
+      "zip": "transit/gtfs/tohoku-yamagata-asahitown-AsahiTown.zip",
+      "stats": {
+        "stops": 59,
+        "routes": 3,
+        "trips": 14,
+        "stopTimes": 351,
+        "calendar": 6,
+        "calendarDates": 444
+      },
+      "feedInfo": {
+        "publisher": "朝日町",
+        "publisherUrl": "https://www.town.asahi.yamagata.jp/portal/index.html",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日、土冬季",
+          "平日（寒）",
+          "平日（山2、3）",
+          "平日（山１）"
+        ],
+        "activeTripsOnQueryDate": 5,
+        "activeStopTimeRowsOnQueryDate": 126,
+        "servedStopsOnQueryDate": 53,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "13348b23-4242-4d16-bed6-0f1de3dd5abc",
+        "createdAt": "2026-03-04T12:13:38.177563+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026/4/1「朝日町・左沢駅間バス」新路線追加、「朝日町・山形市間直行バス」土曜減便減便、バス停移設・名称変更（城北高校前→城北）、バス停廃止（北山形駅、西小前、発電所前）"
+      }
+    },
+    {
+      "name": "tohoku-yamagata-kaneyamatown-KaneyamaTown",
+      "title": "金山町営バス",
+      "operator": "山形県金山町",
+      "publisher": "山形県金山町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.kaneyama.yamagata.jp/machinososhiki/chominzeimuka/kurashianzenkakari/2/2/482.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/yamagata-kaneyamatown/feeds/KaneyamaTown",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/yamagata-kaneyamatown/feeds/KaneyamaTown/files/feed.zip?uid=e0cbbc85-705c-45bc-ac19-0edf3630789a",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:15.214Z",
+      "sha256": "7c4a0287c42ff60930f92553430de8ee815db7c97677b2076e401d773993de13",
+      "zipBytes": 11297,
+      "dir": "transit/gtfs/tohoku-yamagata-kaneyamatown-KaneyamaTown",
+      "zip": "transit/gtfs/tohoku-yamagata-kaneyamatown-KaneyamaTown.zip",
+      "stats": {
+        "stops": 128,
+        "routes": 6,
+        "trips": 23,
+        "stopTimes": 627,
+        "calendar": 3,
+        "calendarDates": 50
+      },
+      "feedInfo": {
+        "publisher": "金山町",
+        "publisherUrl": "https://www.town.kaneyama.yamagata.jp/index.html",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 20,
+        "activeStopTimeRowsOnQueryDate": 498,
+        "servedStopsOnQueryDate": 128,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "e0cbbc85-705c-45bc-ac19-0edf3630789a",
+        "createdAt": "2026-03-13T09:31:49.374407+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026/4/1「中学校前」バス停移設"
+      }
+    },
+    {
+      "name": "tohoku-yamagata-ogunitown-OguniTown",
+      "title": "小国町営バス",
+      "operator": "山形県小国町",
+      "publisher": "山形県小国町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.oguni.yamagata.jp/soshiki/chouminzeimu/1609.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/yamagata-ogunitown/feeds/OguniTown",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/yamagata-ogunitown/feeds/OguniTown/files/feed.zip?uid=5fe8468b-bcdf-4923-aaf2-2d9c66cc3b08",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:15.466Z",
+      "sha256": "9e43ce6f5de17cf1ab86f613ee193a5e36409d9d0f8c1f817fdc27639a993d66",
+      "zipBytes": 34938,
+      "dir": "transit/gtfs/tohoku-yamagata-ogunitown-OguniTown",
+      "zip": "transit/gtfs/tohoku-yamagata-ogunitown-OguniTown.zip",
+      "stats": {
+        "stops": 133,
+        "routes": 5,
+        "trips": 46,
+        "stopTimes": 1354,
+        "calendar": 26,
+        "calendarDates": 2011
+      },
+      "feedInfo": {
+        "publisher": "小国町",
+        "publisherUrl": "http://www.town.oguni.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20260701",
+        "endDate": "20270630",
+        "version": "2026/07/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260701",
+        "endDate": "20270630",
+        "activeServicesOnQueryDate": [
+          "北部中野-りふれ",
+          "北部全日運転",
+          "北部全日運転（焼山通過）",
+          "北部平日、幸町・小学校前経由",
+          "北部平日のみ",
+          "北部線",
+          "北部線（焼山通過）",
+          "南部平日のみ・小学校前経由",
+          "南部平日のみ・小学校前通過",
+          "南部火曜無し",
+          "南部線",
+          "循環線宮の台",
+          "循環線宮の台あけぼの止まり",
+          "循環線田沢頭",
+          "循環線田沢頭あけぼの止まり",
+          "循環線田沢頭（午後便）"
+        ],
+        "activeTripsOnQueryDate": 26,
+        "activeStopTimeRowsOnQueryDate": 818,
+        "servedStopsOnQueryDate": 124,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "5fe8468b-bcdf-4923-aaf2-2d9c66cc3b08",
+        "createdAt": "2026-06-10T09:20:34.095021+09:00",
+        "fromDate": "2026-07-01",
+        "toDate": "2027-06-30",
+        "memo": "2026/7/1ダイヤ改正、一部バス停名（）書き追加、"
+      }
+    },
+    {
+      "name": "tohoku-yamagata-yamagatacity-YamagataCity",
+      "title": "山形市営バス",
+      "operator": "山形市",
+      "publisher": "山形市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.yamagata-yamagata.lg.jp/kurashi/kotsu/1006588/1006590/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/yamagata-yamagatacity/feeds/YamagataCity",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/yamagata-yamagatacity/feeds/YamagataCity/files/feed.zip?uid=a329e905-2409-4dea-ae40-e54f26d04a88",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:15.477Z",
+      "sha256": "ec89bb4c6e0b6f94278df01ddb510c736d6bc8af748423e826a6b99363e20b37",
+      "zipBytes": 44497,
+      "dir": "transit/gtfs/tohoku-yamagata-yamagatacity-YamagataCity",
+      "zip": "transit/gtfs/tohoku-yamagata-yamagatacity-YamagataCity.zip",
+      "stats": {
+        "stops": 225,
+        "routes": 11,
+        "trips": 89,
+        "stopTimes": 2006,
+        "calendar": 6,
+        "calendarDates": 193
+      },
+      "feedInfo": {
+        "publisher": "山形市",
+        "publisherUrl": "https://www.city.yamagata-yamagata.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260902",
+        "endDate": "20270331",
+        "version": "2026/09/02改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260902",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日",
+          "平日（通学便）"
+        ],
+        "activeTripsOnQueryDate": 56,
+        "activeStopTimeRowsOnQueryDate": 1536,
+        "servedStopsOnQueryDate": 118,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "a329e905-2409-4dea-ae40-e54f26d04a88",
+        "createdAt": "2026-08-10T09:57:11.108359+09:00",
+        "fromDate": "2026-09-02",
+        "toDate": "2027-03-31",
+        "memo": "2026/9/2～2026/11/27実証運行路線（北くるりん）追加"
+      }
+    },
+    {
+      "name": "tohoku-yamagatatetsudo-flowerliner",
+      "title": "山形鉄道",
+      "operator": "山形鉄道株式会社",
+      "publisher": "山形鉄道株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://flower-liner.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/yamagatatetsudo/feeds/flowerliner",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/yamagatatetsudo/feeds/flowerliner/files/feed.zip?uid=f62087b1-e6f3-4d37-b6fa-b3fc18020d75",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:15.525Z",
+      "sha256": "245af967b8cee8d06e9e568c7ca15e70f17f0fbdd56f10d97a6f5adde2e1b6c1",
+      "zipBytes": 6616,
+      "dir": "transit/gtfs/tohoku-yamagatatetsudo-flowerliner",
+      "zip": "transit/gtfs/tohoku-yamagatatetsudo-flowerliner.zip",
+      "stats": {
+        "stops": 17,
+        "routes": 1,
+        "trips": 16,
+        "stopTimes": 272,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "山形鉄道株式会社",
+        "publisherUrl": "https://flower-liner.jp",
+        "lang": "ja",
+        "startDate": "20260314",
+        "endDate": "20270313",
+        "version": "2026/03/14改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260314",
+        "endDate": "20270313",
+        "activeServicesOnQueryDate": [
+          "全日"
+        ],
+        "activeTripsOnQueryDate": 16,
+        "activeStopTimeRowsOnQueryDate": 272,
+        "servedStopsOnQueryDate": 17,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "f62087b1-e6f3-4d37-b6fa-b3fc18020d75",
+        "createdAt": "2026-03-09T15:42:30.678381+09:00",
+        "fromDate": "2026-03-14",
+        "toDate": "2027-03-13",
+        "memo": "2026/3/14ダイヤ改正"
+      }
+    },
+    {
+      "name": "tohoku-yamakobus-YAMAKOBUS",
+      "title": "山交バス",
+      "operator": "山形交通",
+      "publisher": "山形交通",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.yamakobus.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/yamakobus/feeds/YAMAKOBUS",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/yamakobus/feeds/YAMAKOBUS/files/feed.zip?uid=d906f637-f479-4d37-90e7-6100bd0d4222",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:15.715Z",
+      "sha256": "78d65e6da91ebcdcb81d658535c8181b09d803181504e31b09f1c3f90b0e7d7c",
+      "zipBytes": 1275469,
+      "dir": "transit/gtfs/tohoku-yamakobus-YAMAKOBUS",
+      "zip": "transit/gtfs/tohoku-yamakobus-YAMAKOBUS.zip",
+      "stats": {
+        "stops": 1434,
+        "routes": 130,
+        "trips": 1079,
+        "stopTimes": 31159,
+        "calendar": 20,
+        "calendarDates": 594
+      },
+      "feedInfo": {
+        "publisher": "ジョルダン株式会社",
+        "publisherUrl": "https://www.jorudan.co.jp",
+        "lang": "ja",
+        "startDate": "20261031",
+        "endDate": "20270429",
+        "version": "2.0"
+      },
+      "calendar": {
+        "startDate": "20261031",
+        "endDate": "20270430",
+        "activeServicesOnQueryDate": [
+          "S000001",
+          "S000007",
+          "S000017",
+          "S000021",
+          "S000023",
+          "S000025",
+          "S000026",
+          "S000027",
+          "S000028",
+          "S000029",
+          "S000030"
+        ],
+        "activeTripsOnQueryDate": 738,
+        "activeStopTimeRowsOnQueryDate": 21049,
+        "servedStopsOnQueryDate": 1411,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "d906f637-f479-4d37-90e7-6100bd0d4222",
+        "createdAt": "2026-11-06T11:33:18.544713+09:00",
+        "fromDate": "2026-10-31",
+        "toDate": "2027-04-29",
+        "memo": "2026/11/2データ有効期間の更新"
+      }
+    },
+    {
+      "name": "tohoku-yamanobetown-YamanobeTown",
+      "title": "山辺町営バス",
+      "operator": "山辺町",
+      "publisher": "山辺町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.yamanobe.yamagata.jp/life/2/19/90/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/yamanobetown/feeds/YamanobeTown",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/yamanobetown/feeds/YamanobeTown/files/feed.zip?uid=d6dbb780-51ad-4989-a838-ebfeac7a4bc9",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:15.815Z",
+      "sha256": "bd84b3acaabb6c77abc9bdf56a820d9eb48d99dc3daed85e3e45fd43275f8dcc",
+      "zipBytes": 4161,
+      "dir": "transit/gtfs/tohoku-yamanobetown-YamanobeTown",
+      "zip": "transit/gtfs/tohoku-yamanobetown-YamanobeTown.zip",
+      "stats": {
+        "stops": 34,
+        "routes": 1,
+        "trips": 2,
+        "stopTimes": 39,
+        "calendar": 1,
+        "calendarDates": 24
+      },
+      "feedInfo": {
+        "publisher": "山辺町",
+        "publisherUrl": "https://www.town.yamanobe.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20260318",
+        "endDate": "20270317",
+        "version": "2025/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260318",
+        "endDate": "20270317",
+        "activeServicesOnQueryDate": [
+          "月～土"
+        ],
+        "activeTripsOnQueryDate": 2,
+        "activeStopTimeRowsOnQueryDate": 39,
+        "servedStopsOnQueryDate": 34,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "d6dbb780-51ad-4989-a838-ebfeac7a4bc9",
+        "createdAt": "2026-03-30T11:20:04.221430+09:00",
+        "fromDate": "2026-03-18",
+        "toDate": "2027-03-17",
+        "memo": "2026/3/18データ期間更新"
+      }
+    },
+    {
+      "name": "tohoku-yomogitavillage-yomogita-communitybus",
+      "title": "蓬田村コミュニティバス",
+      "operator": "蓬田村",
+      "publisher": "蓬田村",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.vill.yomogita.lg.jp/kurashi/kotsu/bus.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/yomogitavillage/feeds/yomogita-communitybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/yomogitavillage/feeds/yomogita-communitybus/files/feed.zip?uid=8ca6acae-cc64-45ba-abcd-892cc6aa5b13",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:15.943Z",
+      "sha256": "cc98f119879aa61ee1a31a601201a58f8eb17dfe7e7e2944662efe2de55059f4",
+      "zipBytes": 82622,
+      "dir": "transit/gtfs/tohoku-yomogitavillage-yomogita-communitybus",
+      "zip": "transit/gtfs/tohoku-yomogitavillage-yomogita-communitybus.zip",
+      "stats": {
+        "stops": 78,
+        "routes": 2,
+        "trips": 7,
+        "stopTimes": 272,
+        "calendar": 1,
+        "calendarDates": 21
+      },
+      "feedInfo": {
+        "publisher": "蓬田村",
+        "publisherUrl": "https://www.vill.yomogita.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260317",
+        "endDate": "20270331",
+        "version": "2026/03/17改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260317",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "月曜日～土曜日"
+        ],
+        "activeTripsOnQueryDate": 7,
+        "activeStopTimeRowsOnQueryDate": 272,
+        "servedStopsOnQueryDate": 78,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "8ca6acae-cc64-45ba-abcd-892cc6aa5b13",
+        "createdAt": "2026-04-08T16:28:34.895716+09:00",
+        "fromDate": "2026-03-17",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "tohoku-yonezawacity-Yonezawa",
+      "title": "米沢市営バス",
+      "operator": "米沢市",
+      "publisher": "米沢市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.yonezawa.yamagata.jp/2559.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/yonezawacity/feeds/Yonezawa",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/yonezawacity/feeds/Yonezawa/files/feed.zip?uid=be34d058-22c0-4421-8418-7925e6e12378",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:20:15.954Z",
+      "sha256": "fcfdc3b597389231ac9e245b27ee5a5431fc8bf858cb9ee0c8d0d60a58dc3032",
+      "zipBytes": 30056,
+      "dir": "transit/gtfs/tohoku-yonezawacity-Yonezawa",
+      "zip": "transit/gtfs/tohoku-yonezawacity-Yonezawa.zip",
+      "stats": {
+        "stops": 152,
+        "routes": 5,
+        "trips": 52,
+        "stopTimes": 1899,
+        "calendar": 8,
+        "calendarDates": 393
+      },
+      "feedInfo": {
+        "publisher": "米沢市",
+        "publisherUrl": "https://www.city.yonezawa.yamagata.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270331",
+        "version": "2026/12/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "全日冬期",
+          "平日",
+          "平日土曜",
+          "平日土曜冬期"
+        ],
+        "activeTripsOnQueryDate": 48,
+        "activeStopTimeRowsOnQueryDate": 1758,
+        "servedStopsOnQueryDate": 149,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "be34d058-22c0-4421-8418-7925e6e12378",
+        "createdAt": "2026-11-19T10:25:02.029001+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-03-31",
+        "memo": "2026/12/1学園都市線（ルート改正・平日と土日祝便の設定）、市街地循環線、万世線（冬ダイヤ改正）"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "name": "tohoku-hirakawacity-hirakwacitybus",
+      "title": "平川市碇ヶ関・平賀線バス",
+      "operator": "平川市",
+      "license": "CC BY 4.0",
+      "reason": "カレンダーが queryDate 2026-12-18 を包含しない（20260309-20270331, activeServices=0, activeTrips=0）"
+    },
+    {
+      "name": "tohoku-tsurutatown-tsuruta-townbus",
+      "title": "鶴田町地域巡回バス",
+      "operator": "鶴田町",
+      "license": "CC BY 4.0",
+      "reason": "カレンダーが queryDate 2026-12-18 を包含しない（20261126-20270331, activeServices=0, activeTrips=0）"
+    }
+  ]
+}

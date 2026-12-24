@@ -1,7 +1,7 @@
 # 地域別GTFS拡張テンプレート
 
 全国カバレッジ拡張（Phase 1以降）で地域を追加する際の共通ルールとテンプレートです。
-関西圏（Phase 1）の実例は `scripts/expansion/feeds.kansai.mjs`、`scripts/fetch-kansai-gtfs.mjs`、`scripts/build-kansai-combined-gtfs.mjs` を、中部・東海圏（Phase 2）は `feeds.chubu.mjs` / `fetch-chubu-gtfs.mjs` / `build-chubu-combined-gtfs.mjs` を、九州・沖縄圏（Phase 3）は `feeds.kyushu.mjs` / `fetch-kyushu-gtfs.mjs` / `build-kyushu-combined-gtfs.mjs` を参照してください。
+関西圏（Phase 1）の実例は `scripts/expansion/feeds.kansai.mjs`、`scripts/fetch-kansai-gtfs.mjs`、`scripts/build-kansai-combined-gtfs.mjs` を、中部・東海圏（Phase 2）は `feeds.chubu.mjs` / `fetch-chubu-gtfs.mjs` / `build-chubu-combined-gtfs.mjs` を、九州・沖縄圏（Phase 3）は `feeds.kyushu.mjs` / `fetch-kyushu-gtfs.mjs` / `build-kyushu-combined-gtfs.mjs` を参照してください。 東北圏（Phase 4）は `feeds.tohoku.mjs` / `fetch-tohoku-gtfs.mjs` / `build-tohoku-combined-gtfs.mjs` を、四国圏（Phase 4）は `feeds.shikoku.mjs` / `fetch-shikoku-gtfs.mjs` / `build-shikoku-combined-gtfs.mjs` を参照してください。
 
 ## 1. 地域設定
 

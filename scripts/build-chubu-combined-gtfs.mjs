@@ -78,7 +78,8 @@ const NAGOYA_FEEDS = [
   'kasugai_citybus', 'seto_citybus', 'owariasahi_asapy', 'toyota_chiikibus',
   'okazaki_bus', 'toyotetsu_bus',
 ];
-const FEED_NAMES = [...NAGOYA_FEEDS, ...FEEDS.map((feed) => feed.name)];
+const EXTRA_RAIL_FEEDS = ['jr_central_conventional', 'chubu_tokai_kanto_rail', 'shizutetsu', 'entetsu', 'tarumi', 'gakunan', 'yoro', 'nagaragawa'];
+const FEED_NAMES = [...NAGOYA_FEEDS, ...EXTRA_RAIL_FEEDS, ...FEEDS.map((feed) => feed.name)];
 const feeds = FEED_NAMES.map((name) => ({name, dir: path.join(GTFS, name)}))
   .filter((f) => fs.existsSync(path.join(f.dir, 'stops.txt')))
   .map((f) => ({...f, data: readFeed(f.dir)}));

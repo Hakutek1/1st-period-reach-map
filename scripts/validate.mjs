@@ -654,6 +654,130 @@ if (fs.existsSync(abs('transit/gtfs/nagoya_all')) || fs.existsSync(abs('transit/
     assert.equal(bad.length, 0, `rail stop missing from stops: ${bad.slice(0, 3).join(', ')}`);
     return `${stops.length} stops / ${rail.railStopIds.length} rail stops / ${routes.length} routes / ${trips.length} trips / ${stopTimes.length} stop_times`;
   });
+
+  check('unified Tohoku GTFS structure', () => {
+    const dir = abs('transit/gtfs/tohoku_all');
+    if (!fs.existsSync(dir)) {
+      skipped++;
+      return 'SKIP (not built)';
+    }
+    for (const file of ['agency.txt', 'stops.txt', 'routes.txt', 'trips.txt', 'stop_times.txt', 'calendar.txt', 'calendar_dates.txt', 'feed_info.txt', 'ATTRIBUTION.txt']) {
+      assert.ok(fs.existsSync(path.join(dir, file)), `missing ${file}`);
+    }
+    const stops = parseCsv(fs.readFileSync(path.join(dir, 'stops.txt'), 'utf8'));
+    const routes = parseCsv(fs.readFileSync(path.join(dir, 'routes.txt'), 'utf8'));
+    const trips = parseCsv(fs.readFileSync(path.join(dir, 'trips.txt'), 'utf8'));
+    const stopTimes = parseCsv(fs.readFileSync(path.join(dir, 'stop_times.txt'), 'utf8'));
+    const calendars = parseCsv(fs.readFileSync(path.join(dir, 'calendar.txt'), 'utf8'));
+    const calendarDates = parseCsv(fs.readFileSync(path.join(dir, 'calendar_dates.txt'), 'utf8'));
+    const stopIds = new Set(stops.map((s) => s.stop_id));
+    const routeIds = new Set(routes.map((r) => r.route_id));
+    const serviceIds = new Set([
+      ...calendars.map((c) => c.service_id),
+      ...calendarDates.map((c) => c.service_id),
+    ]);
+    for (const s of stops) {
+      const lat = Number(s.stop_lat);
+      const lon = Number(s.stop_lon);
+      assert.ok(lat >= 20 && lat <= 46, `bad stop latitude: ${s.stop_id}`);
+      assert.ok(lon >= 122 && lon <= 154, `bad stop longitude: ${s.stop_id}`);
+    }
+    for (const cd of calendarDates) {
+      assert.ok(/^\d{8}$/.test(cd.date), `bad calendar_dates date: ${cd.date}`);
+      assert.ok(['1', '2'].includes(cd.exception_type), `bad exception_type: ${cd.exception_type}`);
+    }
+    const tripIds = new Set(trips.map((t) => t.trip_id));
+    assert.equal(stopIds.size, stops.length, 'duplicate stop_id');
+    assert.equal(tripIds.size, trips.length, 'duplicate trip_id');
+    for (const t of trips) {
+      assert.ok(routeIds.has(t.route_id), `missing route ${t.route_id} for trip ${t.trip_id}`);
+      assert.ok(serviceIds.has(t.service_id), `missing service ${t.service_id} for trip ${t.trip_id}`);
+    }
+    const lastByTrip = new Map();
+    for (const st of stopTimes) {
+      assert.ok(tripIds.has(st.trip_id), `missing trip ${st.trip_id}`);
+      assert.ok(stopIds.has(st.stop_id), `missing stop ${st.stop_id}`);
+      const arr = parseTime(st.arrival_time);
+      const dep = parseTime(st.departure_time);
+      assert.ok(arr !== null && dep !== null && dep >= arr, `bad time ${st.arrival_time}/${st.departure_time}`);
+      const prev = lastByTrip.get(st.trip_id);
+      if (prev) {
+        assert.ok(arr >= prev.dep, `non-monotonic stop_times in ${st.trip_id}`);
+        assert.ok(Number(st.stop_sequence) > prev.seq, `non-increasing stop_sequence in ${st.trip_id}`);
+      } else {
+        assert.ok(Number(st.stop_sequence) >= 1, `trip must start at valid sequence: ${st.trip_id}`);
+      }
+      lastByTrip.set(st.trip_id, {dep, seq: Number(st.stop_sequence)});
+    }
+    const railPath = abs('transit/gtfs/tohoku_all.rail-stops.json');
+    const rail = JSON.parse(fs.readFileSync(railPath, 'utf8'));
+    assert.ok(Array.isArray(rail.railStopIds) && rail.railStopIds.length > 0, 'railStopIds missing');
+    const bad = rail.railStopIds.filter((id) => !stopIds.has(id));
+    assert.equal(bad.length, 0, `rail stop missing from stops: ${bad.slice(0, 3).join(', ')}`);
+    return `${stops.length} stops / ${rail.railStopIds.length} rail stops / ${routes.length} routes / ${trips.length} trips / ${stopTimes.length} stop_times`;
+  });
+
+  check('unified Shikoku GTFS structure', () => {
+    const dir = abs('transit/gtfs/shikoku_all');
+    if (!fs.existsSync(dir)) {
+      skipped++;
+      return 'SKIP (not built)';
+    }
+    for (const file of ['agency.txt', 'stops.txt', 'routes.txt', 'trips.txt', 'stop_times.txt', 'calendar.txt', 'calendar_dates.txt', 'feed_info.txt', 'ATTRIBUTION.txt']) {
+      assert.ok(fs.existsSync(path.join(dir, file)), `missing ${file}`);
+    }
+    const stops = parseCsv(fs.readFileSync(path.join(dir, 'stops.txt'), 'utf8'));
+    const routes = parseCsv(fs.readFileSync(path.join(dir, 'routes.txt'), 'utf8'));
+    const trips = parseCsv(fs.readFileSync(path.join(dir, 'trips.txt'), 'utf8'));
+    const stopTimes = parseCsv(fs.readFileSync(path.join(dir, 'stop_times.txt'), 'utf8'));
+    const calendars = parseCsv(fs.readFileSync(path.join(dir, 'calendar.txt'), 'utf8'));
+    const calendarDates = parseCsv(fs.readFileSync(path.join(dir, 'calendar_dates.txt'), 'utf8'));
+    const stopIds = new Set(stops.map((s) => s.stop_id));
+    const routeIds = new Set(routes.map((r) => r.route_id));
+    const serviceIds = new Set([
+      ...calendars.map((c) => c.service_id),
+      ...calendarDates.map((c) => c.service_id),
+    ]);
+    for (const s of stops) {
+      const lat = Number(s.stop_lat);
+      const lon = Number(s.stop_lon);
+      assert.ok(lat >= 20 && lat <= 46, `bad stop latitude: ${s.stop_id}`);
+      assert.ok(lon >= 122 && lon <= 154, `bad stop longitude: ${s.stop_id}`);
+    }
+    for (const cd of calendarDates) {
+      assert.ok(/^\d{8}$/.test(cd.date), `bad calendar_dates date: ${cd.date}`);
+      assert.ok(['1', '2'].includes(cd.exception_type), `bad exception_type: ${cd.exception_type}`);
+    }
+    const tripIds = new Set(trips.map((t) => t.trip_id));
+    assert.equal(stopIds.size, stops.length, 'duplicate stop_id');
+    assert.equal(tripIds.size, trips.length, 'duplicate trip_id');
+    for (const t of trips) {
+      assert.ok(routeIds.has(t.route_id), `missing route ${t.route_id} for trip ${t.trip_id}`);
+      assert.ok(serviceIds.has(t.service_id), `missing service ${t.service_id} for trip ${t.trip_id}`);
+    }
+    const lastByTrip = new Map();
+    for (const st of stopTimes) {
+      assert.ok(tripIds.has(st.trip_id), `missing trip ${st.trip_id}`);
+      assert.ok(stopIds.has(st.stop_id), `missing stop ${st.stop_id}`);
+      const arr = parseTime(st.arrival_time);
+      const dep = parseTime(st.departure_time);
+      assert.ok(arr !== null && dep !== null && dep >= arr, `bad time ${st.arrival_time}/${st.departure_time}`);
+      const prev = lastByTrip.get(st.trip_id);
+      if (prev) {
+        assert.ok(arr >= prev.dep, `non-monotonic stop_times in ${st.trip_id}`);
+        assert.ok(Number(st.stop_sequence) > prev.seq, `non-increasing stop_sequence in ${st.trip_id}`);
+      } else {
+        assert.ok(Number(st.stop_sequence) >= 1, `trip must start at valid sequence: ${st.trip_id}`);
+      }
+      lastByTrip.set(st.trip_id, {dep, seq: Number(st.stop_sequence)});
+    }
+    const railPath = abs('transit/gtfs/shikoku_all.rail-stops.json');
+    const rail = JSON.parse(fs.readFileSync(railPath, 'utf8'));
+    assert.ok(Array.isArray(rail.railStopIds) && rail.railStopIds.length > 0, 'railStopIds missing');
+    const bad = rail.railStopIds.filter((id) => !stopIds.has(id));
+    assert.equal(bad.length, 0, `rail stop missing from stops: ${bad.slice(0, 3).join(', ')}`);
+    return `${stops.length} stops / ${rail.railStopIds.length} rail stops / ${routes.length} routes / ${trips.length} trips / ${stopTimes.length} stop_times`;
+  });
   check('Meitetsu GTFS integrity', () => {
     const dir = abs('transit/gtfs/meitetsu');
     if (!fs.existsSync(dir)) {

@@ -72,10 +72,11 @@ export const REGIONS = {
     port: envPort('CHUBU_OTP_PORT', 8083),
     heap: '8g',
     railStopsFile: path.join(ROOT, 'transit/gtfs/chubu_all.rail-stops.json'),
-    description: '中部・東海圏（名古屋圏・近鉄・岐阜・三重・静岡・長野・山梨のオープンGTFS）',
+    description: '中部・東海圏（名古屋圏・近鉄・岐阜・三重・静岡・長野・山梨のオープンGTFS＋JR東海在来線普通・静鉄・遠鉄・樽見・岳南・養老・長良川鉄道・TokyoGTFS一部）',
     sources: [
       {name: '名古屋圏19フィード（地下鉄・名鉄・近鉄・市バス・愛知県内交通）', license: '各フィードの条件に従う'},
       {name: '中部・東海圏オープンGTFS 117フィード', license: 'CC BY 4.0 / CC BY 2.1 JP / CC0 1.0'},
+      {name: 'JR東海在来線13路線（公式静止PDF・普通/ワンマン列車）・静岡鉄道・遠州鉄道・樽見鉄道・岳南電車・養老鉄道・長良川鉄道（各社公式時刻表の非公式変換）／TokyoGTFS一部（JR東海東海道・御殿場、JR東日本中央本線・中央線快速・伊東線、伊豆箱根、伊豆急、富士急）', license: '各社公式時刻表（非公式変換）／TokyoGTFS GPL-3.0-or-later'},
     ],
   },
   kyushu: {
@@ -91,6 +92,36 @@ export const REGIONS = {
     description: '九州・沖縄圏（熊本市電・熊本電鉄・熊本/九州各地のオープンGTFS）',
     sources: [
       {name: '九州・沖縄圏オープンGTFS 57フィード（熊本市電・熊本電鉄・地域バス等）', license: 'CC BY 4.0 / CC BY 2.1 JP / CC0 1.0'},
+    ],
+  },
+  tohoku: {
+    id: 'tohoku',
+    label: '東北圏',
+    status: 'active',
+    prefectures: ['青森県', '岩手県', '宮城県', '秋田県', '山形県', '福島県'],
+    gtfsZips: [path.join(ROOT, 'transit/gtfs/tohoku_all.zip')],
+    otpDir: path.join(ROOT, 'transit/tohoku-otpdata'),
+    port: envPort('TOHOKU_OTP_PORT', 8085),
+    heap: '8g',
+    railStopsFile: path.join(ROOT, 'transit/gtfs/tohoku_all.rail-stops.json'),
+    description: '東北圏（弘南鉄道・山形鉄道・地域バス等のオープンGTFS）',
+    sources: [
+      {name: '東北圏オープンGTFS 61フィード（弘南鉄道・山形鉄道・地域バス等）', license: 'CC BY 4.0 / CC BY 2.1 JP / CC0 1.0'},
+    ],
+  },
+  shikoku: {
+    id: 'shikoku',
+    label: '四国圏',
+    status: 'active',
+    prefectures: ['徳島県', '香川県', '愛媛県', '高知県'],
+    gtfsZips: [path.join(ROOT, 'transit/gtfs/shikoku_all.zip')],
+    otpDir: path.join(ROOT, 'transit/shikoku-otpdata'),
+    port: envPort('SHIKOKU_OTP_PORT', 8086),
+    heap: '8g',
+    railStopsFile: path.join(ROOT, 'transit/gtfs/shikoku_all.rail-stops.json'),
+    description: '四国圏（とさでん路面電車・阿佐海岸鉄道・地域バス等のオープンGTFS）',
+    sources: [
+      {name: '四国圏オープンGTFS 64フィード（とさでん路面電車・阿佐海岸鉄道・地域バス等）', license: 'CC BY 4.0 / CC BY 2.1 JP / CC0 1.0'},
     ],
   },
 };

@@ -1,0 +1,3516 @@
+{
+  "generatedAt": "2026-12-24T05:22:58.162Z",
+  "queryDate": "2026-12-18",
+  "source": {
+    "name": "GTFSデータリポジトリ",
+    "api": "https://api.gtfs-data.jp/v2",
+    "licenseNote": "各フィードの license / licenseUrl に従う"
+  },
+  "summary": {
+    "defined": 70,
+    "fetched": 64,
+    "skipped": 6
+  },
+  "feeds": [
+    {
+      "name": "shikoku-akicity-GTFS-Akicity_Bus",
+      "title": "安芸市「元気バス」",
+      "operator": "安芸市",
+      "publisher": "安芸市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.aki.kochi.jp/life/dtl.php?hdnKey=7285",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/akicity/feeds/GTFS-Akicity_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/akicity/feeds/GTFS-Akicity_Bus/files/feed.zip?uid=fc1c9cff-52f3-47fa-87ab-266a7117871b",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:52.064Z",
+      "sha256": "1f6e0154e690ec277b4e7955b64b5a1a49fbca76a6a74801264cfdb0fa06fdbf",
+      "zipBytes": 116199,
+      "dir": "transit/gtfs/shikoku-akicity-GTFS-Akicity_Bus",
+      "zip": "transit/gtfs/shikoku-akicity-GTFS-Akicity_Bus.zip",
+      "stats": {
+        "stops": 100,
+        "routes": 8,
+        "trips": 44,
+        "stopTimes": 843,
+        "calendar": 6,
+        "calendarDates": 18
+      },
+      "feedInfo": {
+        "publisher": "安芸市",
+        "publisherUrl": "https://www.city.aki.kochi.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270930",
+        "version": "ODPT初版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "市役所線",
+          "平日",
+          "月金"
+        ],
+        "activeTripsOnQueryDate": 34,
+        "activeStopTimeRowsOnQueryDate": 653,
+        "servedStopsOnQueryDate": 86,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "fc1c9cff-52f3-47fa-87ab-266a7117871b",
+        "createdAt": "2026-12-23T04:05:21.412803+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-09-30",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-asatetu-asakaigantetsudo",
+      "title": "阿佐海岸鉄道株式会社【DMV】",
+      "operator": "阿佐海岸鉄道株式会社",
+      "publisher": "阿佐海岸鉄道株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://asatetu.com/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/asatetu/feeds/asakaigantetsudo",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/asatetu/feeds/asakaigantetsudo/files/feed.zip?uid=ab83931e-1e5f-4f79-b5f7-5577778a0ff8",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:52.053Z",
+      "sha256": "d6c150065303d90885551d9a78449946a816ed308e40cd57d3243a7a4a2830f8",
+      "zipBytes": 34395,
+      "dir": "transit/gtfs/shikoku-asatetu-asakaigantetsudo",
+      "zip": "transit/gtfs/shikoku-asatetu-asakaigantetsudo.zip",
+      "stats": {
+        "stops": 16,
+        "routes": 2,
+        "trips": 40,
+        "stopTimes": 286,
+        "calendar": 4,
+        "calendarDates": 51
+      },
+      "feedInfo": {
+        "publisher": "阿佐海岸鉄道株式会社",
+        "publisherUrl": "https://asatetu.com/",
+        "lang": "ja",
+        "startDate": "20260611",
+        "endDate": "20270610",
+        "version": "2025/03/15改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260611",
+        "endDate": "20270610",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日",
+          "平日（臨時便）"
+        ],
+        "activeTripsOnQueryDate": 26,
+        "activeStopTimeRowsOnQueryDate": 182,
+        "servedStopsOnQueryDate": 11,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "ab83931e-1e5f-4f79-b5f7-5577778a0ff8",
+        "createdAt": "2026-06-11T15:30:33.322431+09:00",
+        "fromDate": "2026-06-11",
+        "toDate": "2027-06-10",
+        "memo": "有効期間の更新のみ"
+      }
+    },
+    {
+      "name": "shikoku-geiseivillage-GTFS-Geiseivill_Bus",
+      "title": "芸西村「おでかけバス」",
+      "operator": "芸西村",
+      "publisher": "芸西村",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.vill.geisei.kochi.jp/pages/m000780.php",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/geiseivillage/feeds/GTFS-Geiseivill_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/geiseivillage/feeds/GTFS-Geiseivill_Bus/files/feed.zip?uid=8fa0bebd-6840-4239-a829-f4cecb5b32df",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:52.042Z",
+      "sha256": "ad47b79ac22e3d83bade29c427bb7bb763eaeb50d67e39550d532e18f4e62642",
+      "zipBytes": 35385,
+      "dir": "transit/gtfs/shikoku-geiseivillage-GTFS-Geiseivill_Bus",
+      "zip": "transit/gtfs/shikoku-geiseivillage-GTFS-Geiseivill_Bus.zip",
+      "stats": {
+        "stops": 43,
+        "routes": 3,
+        "trips": 21,
+        "stopTimes": 274,
+        "calendar": 3,
+        "calendarDates": 32
+      },
+      "feedInfo": {
+        "publisher": "芸西村",
+        "publisherUrl": "http://www.vill.geisei.kochi.jp/",
+        "lang": "ja",
+        "startDate": "20260301",
+        "endDate": "20270401",
+        "version": "2026年年次更新"
+      },
+      "calendar": {
+        "startDate": "20260301",
+        "endDate": "20270401",
+        "activeServicesOnQueryDate": [
+          "瓜生谷"
+        ],
+        "activeTripsOnQueryDate": 7,
+        "activeStopTimeRowsOnQueryDate": 89,
+        "servedStopsOnQueryDate": 15,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "8fa0bebd-6840-4239-a829-f4cecb5b32df",
+        "createdAt": "2026-02-20T10:57:28.000532+09:00",
+        "fromDate": "2026-03-01",
+        "toDate": "2027-04-01",
+        "memo": "年次更新"
+      }
+    },
+    {
+      "name": "shikoku-higashimiyoshitown-higashimiyoshitownbus",
+      "title": "東みよし町営バス",
+      "operator": "東みよし町",
+      "publisher": "東みよし町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.higashimiyoshi.lg.jp/docs/984.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/higashimiyoshitown/feeds/higashimiyoshitownbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/higashimiyoshitown/feeds/higashimiyoshitownbus/files/feed.zip?uid=562261bd-ad37-4593-ba2f-1ba51d7a4ed2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:52.353Z",
+      "sha256": "ea2e70bdbc0d25c1367fdc8aade6d9cf9c7154133eebebcb1a915fc615d05515",
+      "zipBytes": 33010,
+      "dir": "transit/gtfs/shikoku-higashimiyoshitown-higashimiyoshitownbus",
+      "zip": "transit/gtfs/shikoku-higashimiyoshitown-higashimiyoshitownbus.zip",
+      "stats": {
+        "stops": 63,
+        "routes": 2,
+        "trips": 15,
+        "stopTimes": 478,
+        "calendar": 2,
+        "calendarDates": 25
+      },
+      "feedInfo": {
+        "publisher": "東みよし町",
+        "publisherUrl": "https://www.town.higashimiyoshi.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260311",
+        "endDate": "20270331",
+        "version": "2025/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260311",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日・土曜"
+        ],
+        "activeTripsOnQueryDate": 15,
+        "activeStopTimeRowsOnQueryDate": 478,
+        "servedStopsOnQueryDate": 63,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "562261bd-ad37-4593-ba2f-1ba51d7a4ed2",
+        "createdAt": "2026-03-11T10:03:40.713414+09:00",
+        "fromDate": "2026-03-11",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "shikoku-inotown-GTFS-Inotown_HongawaArea",
+      "title": "いの町営バス「本川地区」",
+      "operator": "いの町",
+      "publisher": "いの町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.ino.kochi.jp/kurashi/traffic/1756/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/inotown/feeds/GTFS-Inotown_HongawaArea",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/inotown/feeds/GTFS-Inotown_HongawaArea/files/feed.zip?uid=c334ac07-9625-4500-a4b0-2de86fc55792",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:52.371Z",
+      "sha256": "6d4ce31c560d3d8c4342ecf37dda16f2b1e32df5c50f3b4b3249a9f2fdd1c264",
+      "zipBytes": 53698,
+      "dir": "transit/gtfs/shikoku-inotown-GTFS-Inotown_HongawaArea",
+      "zip": "transit/gtfs/shikoku-inotown-GTFS-Inotown_HongawaArea.zip",
+      "stats": {
+        "stops": 19,
+        "routes": 2,
+        "trips": 22,
+        "stopTimes": 188,
+        "calendar": 2,
+        "calendarDates": 48
+      },
+      "feedInfo": {
+        "publisher": "いの町",
+        "publisherUrl": "https://www.town.ino.kochi.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20271231",
+        "version": "2027年版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20271231",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 11,
+        "activeStopTimeRowsOnQueryDate": 94,
+        "servedStopsOnQueryDate": 19,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "c334ac07-9625-4500-a4b0-2de86fc55792",
+        "createdAt": "2026-12-07T08:30:27.974557+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-12-31",
+        "memo": "年次更新"
+      }
+    },
+    {
+      "name": "shikoku-inotown-GTFS-Inotown_Loopbus",
+      "title": "いの町営バス「伊野循環線」",
+      "operator": "いの町",
+      "publisher": "いの町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.ino.kochi.jp/kurashi/traffic/1756/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/inotown/feeds/GTFS-Inotown_Loopbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/inotown/feeds/GTFS-Inotown_Loopbus/files/feed.zip?uid=cd86820d-e756-49c5-8f6a-aecd60ee2d63",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:52.364Z",
+      "sha256": "e3bae51271c978056aad34aa38a659cdaa10045af5d0239e60a513878b3f5eff",
+      "zipBytes": 25334,
+      "dir": "transit/gtfs/shikoku-inotown-GTFS-Inotown_Loopbus",
+      "zip": "transit/gtfs/shikoku-inotown-GTFS-Inotown_Loopbus.zip",
+      "stats": {
+        "stops": 67,
+        "routes": 1,
+        "trips": 11,
+        "stopTimes": 494,
+        "calendar": 2,
+        "calendarDates": 40
+      },
+      "feedInfo": {
+        "publisher": "いの町",
+        "publisherUrl": "https://www.town.ino.kochi.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20271231",
+        "version": "2027年版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20271231",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 6,
+        "activeStopTimeRowsOnQueryDate": 270,
+        "servedStopsOnQueryDate": 67,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "cd86820d-e756-49c5-8f6a-aecd60ee2d63",
+        "createdAt": "2026-12-07T08:30:09.178454+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-12-31",
+        "memo": "年次更新"
+      }
+    },
+    {
+      "name": "shikoku-jr-shikoku-bus-kochi-GTFS-JRbus_Otochi",
+      "title": "路線バス",
+      "operator": "ジェイアール四国バス株式会社 高知支店",
+      "publisher": "ジェイアール四国バス株式会社 高知支店",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.jr-shikokubus.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/jr-shikoku-bus-kochi/feeds/GTFS-JRbus_Otochi",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/jr-shikoku-bus-kochi/feeds/GTFS-JRbus_Otochi/files/feed.zip?uid=e7a178f6-ec5e-457a-9c4d-dbb04bf50165",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:52.403Z",
+      "sha256": "15e9c0e617e1732f031d2d1f72e7b152331b9a99407d27af487cd8c5124e8aab",
+      "zipBytes": 20725,
+      "dir": "transit/gtfs/shikoku-jr-shikoku-bus-kochi-GTFS-JRbus_Otochi",
+      "zip": "transit/gtfs/shikoku-jr-shikoku-bus-kochi-GTFS-JRbus_Otochi.zip",
+      "stats": {
+        "stops": 58,
+        "routes": 1,
+        "trips": 22,
+        "stopTimes": 641,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "ジェイアール四国バス株式会社",
+        "publisherUrl": "https://www.jr-shikokubus.co.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270331",
+        "version": "年次更新版"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "通年"
+        ],
+        "activeTripsOnQueryDate": 22,
+        "activeStopTimeRowsOnQueryDate": 641,
+        "servedStopsOnQueryDate": 58,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "e7a178f6-ec5e-457a-9c4d-dbb04bf50165",
+        "createdAt": "2026-08-18T11:33:27.689759+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "shikoku-kaiyotown-kaiyotownbus",
+      "title": "海陽町営バス",
+      "operator": "海陽町",
+      "publisher": "海陽町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.kaiyo.lg.jp/docs/2016011800049/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kaiyotown/feeds/kaiyotownbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kaiyotown/feeds/kaiyotownbus/files/feed.zip?uid=c1132145-798f-4f42-85bd-9817bcc2eb3d",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:52.668Z",
+      "sha256": "a45196e7e1c7efe04caf747db81b408621bb4882f1be4a7649bdf8ecee058241",
+      "zipBytes": 16873,
+      "dir": "transit/gtfs/shikoku-kaiyotown-kaiyotownbus",
+      "zip": "transit/gtfs/shikoku-kaiyotown-kaiyotownbus.zip",
+      "stats": {
+        "stops": 68,
+        "routes": 3,
+        "trips": 21,
+        "stopTimes": 547,
+        "calendar": 2,
+        "calendarDates": 8
+      },
+      "feedInfo": {
+        "publisher": "海陽町",
+        "publisherUrl": "https://www.town.kaiyo.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "日曜運休",
+          "毎日運行"
+        ],
+        "activeTripsOnQueryDate": 21,
+        "activeStopTimeRowsOnQueryDate": 547,
+        "servedStopsOnQueryDate": 68,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "c1132145-798f-4f42-85bd-9817bcc2eb3d",
+        "createdAt": "2026-03-10T14:27:22.223556+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "令和8年度祝日更新"
+      }
+    },
+    {
+      "name": "shikoku-kamicity-GTFS-Kamicity_Bus",
+      "title": "香美市営バス",
+      "operator": "香美市",
+      "publisher": "香美市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kami.lg.jp/soshiki/11/shiei-bus03.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kamicity/feeds/GTFS-Kamicity_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kamicity/feeds/GTFS-Kamicity_Bus/files/feed.zip?uid=b99a362a-6a08-4f33-88be-ebf9835f856b",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:52.724Z",
+      "sha256": "4f0fe0e235c5f53720469001adef33469ab16a298599e65d6c119d830cdb98ae",
+      "zipBytes": 186602,
+      "dir": "transit/gtfs/shikoku-kamicity-GTFS-Kamicity_Bus",
+      "zip": "transit/gtfs/shikoku-kamicity-GTFS-Kamicity_Bus.zip",
+      "stats": {
+        "stops": 313,
+        "routes": 11,
+        "trips": 91,
+        "stopTimes": 2138,
+        "calendar": 13,
+        "calendarDates": 118
+      },
+      "feedInfo": {
+        "publisher": "香美市",
+        "publisherUrl": "https://www.city.kami.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20271001",
+        "version": "ODPT初版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20271001",
+        "activeServicesOnQueryDate": [
+          "不寒冬",
+          "佐岡",
+          "別府",
+          "平日",
+          "影",
+          "町田",
+          "白川",
+          "美良布・大栃",
+          "蕨野",
+          "谷相"
+        ],
+        "activeTripsOnQueryDate": 74,
+        "activeStopTimeRowsOnQueryDate": 1705,
+        "servedStopsOnQueryDate": 301,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "b99a362a-6a08-4f33-88be-ebf9835f856b",
+        "createdAt": "2026-12-23T04:05:36.041757+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-10-01",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-kamicity-GTFS-Kamicity_Demandbus",
+      "title": "香美市営バス デマンド",
+      "operator": "香美市",
+      "publisher": "香美市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kami.lg.jp/soshiki/11/shiei-bus03.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kamicity/feeds/GTFS-Kamicity_Demandbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kamicity/feeds/GTFS-Kamicity_Demandbus/files/feed.zip?uid=81427661-7bb3-467d-bb48-69d649c9db78",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:52.683Z",
+      "sha256": "c8c9f3ca5fe8ba805c8ed56197715d23dbc32b4def6b2333bd1f7d0145318b53",
+      "zipBytes": 31334,
+      "dir": "transit/gtfs/shikoku-kamicity-GTFS-Kamicity_Demandbus",
+      "zip": "transit/gtfs/shikoku-kamicity-GTFS-Kamicity_Demandbus.zip",
+      "stats": {
+        "stops": 49,
+        "routes": 2,
+        "trips": 9,
+        "stopTimes": 180,
+        "calendar": 2,
+        "calendarDates": 17
+      },
+      "feedInfo": {
+        "publisher": "香美市",
+        "publisherUrl": "https://www.city.kami.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20271001",
+        "version": "ODPT初版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20271001",
+        "activeServicesOnQueryDate": [
+          "栃本線"
+        ],
+        "activeTripsOnQueryDate": 6,
+        "activeStopTimeRowsOnQueryDate": 132,
+        "servedStopsOnQueryDate": 38,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "81427661-7bb3-467d-bb48-69d649c9db78",
+        "createdAt": "2026-12-23T04:05:38.081281+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-10-01",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-kanonjicity-kanonjishi-noriaibus",
+      "title": "観音寺市のりあいバス",
+      "operator": "観音寺市",
+      "publisher": "観音寺市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kanonji.kagawa.jp/soshiki/7/206.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kanonjicity/feeds/kanonjishi-noriaibus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kanonjicity/feeds/kanonjishi-noriaibus/files/feed.zip?uid=cfeeae5e-a1e1-4178-b139-fb567e8655f8",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:52.735Z",
+      "sha256": "41cd27125a03983a11db4e381325f4628acdace61801d1760860c9d537ceba12",
+      "zipBytes": 16046,
+      "dir": "transit/gtfs/shikoku-kanonjicity-kanonjishi-noriaibus",
+      "zip": "transit/gtfs/shikoku-kanonjicity-kanonjishi-noriaibus.zip",
+      "stats": {
+        "stops": 77,
+        "routes": 6,
+        "trips": 31,
+        "stopTimes": 942,
+        "calendar": 2,
+        "calendarDates": 151
+      },
+      "feedInfo": {
+        "publisher": "観音寺市",
+        "publisherUrl": "http://www.jorudan.co.jp",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": ""
+      },
+      "calendar": {
+        "startDate": "20230429",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "S1",
+          "S2"
+        ],
+        "activeTripsOnQueryDate": 31,
+        "activeStopTimeRowsOnQueryDate": 942,
+        "servedStopsOnQueryDate": 77,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "cfeeae5e-a1e1-4178-b139-fb567e8655f8",
+        "createdAt": "2026-03-26T16:20:16.963864+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "shikoku-khkhokubu-kotsu-GTFS-Hokubutraffic_Localbus",
+      "title": "路線バス",
+      "operator": "株式会社県交北部交通",
+      "publisher": "株式会社県交北部交通",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.khkhokubu.com/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/khkhokubu-kotsu/feeds/GTFS-Hokubutraffic_Localbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/khkhokubu-kotsu/feeds/GTFS-Hokubutraffic_Localbus/files/feed.zip?uid=620e5ecf-c58f-47da-8eb5-6e6d493bd9d9",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:53.124Z",
+      "sha256": "c9e5044e971b9a81c14e0501dd51b95c9cebfe00321a3ec21ad0113e855ee333",
+      "zipBytes": 453236,
+      "dir": "transit/gtfs/shikoku-khkhokubu-kotsu-GTFS-Hokubutraffic_Localbus",
+      "zip": "transit/gtfs/shikoku-khkhokubu-kotsu-GTFS-Hokubutraffic_Localbus.zip",
+      "stats": {
+        "stops": 437,
+        "routes": 2,
+        "trips": 101,
+        "stopTimes": 10436,
+        "calendar": 3,
+        "calendarDates": 38
+      },
+      "feedInfo": {
+        "publisher": "株式会社県交北部交通",
+        "publisherUrl": "https://www.khkhokubu.com/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "2026年10月1日改正・ODPT初版"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 45,
+        "activeStopTimeRowsOnQueryDate": 4340,
+        "servedStopsOnQueryDate": 437,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "620e5ecf-c58f-47da-8eb5-6e6d493bd9d9",
+        "createdAt": "2026-11-03T04:05:20.390360+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-kitagawavillage-GTFS-Kitagawavill_Bus",
+      "title": "北川村営バス",
+      "operator": "北川村",
+      "publisher": "北川村",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.kitagawamura.jp/life/dtl.php?hdnKey=932",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kitagawavillage/feeds/GTFS-Kitagawavill_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kitagawavillage/feeds/GTFS-Kitagawavill_Bus/files/feed.zip?uid=f1b40119-ff93-47be-9c6c-6861c3514f78",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:53.137Z",
+      "sha256": "09a815a07fdd8f14b37e1dfd1a629e77a1f0e719b1451da2ad84d1fc94c9b947",
+      "zipBytes": 86630,
+      "dir": "transit/gtfs/shikoku-kitagawavillage-GTFS-Kitagawavill_Bus",
+      "zip": "transit/gtfs/shikoku-kitagawavillage-GTFS-Kitagawavill_Bus.zip",
+      "stats": {
+        "stops": 42,
+        "routes": 7,
+        "trips": 31,
+        "stopTimes": 326,
+        "calendar": 2,
+        "calendarDates": 23
+      },
+      "feedInfo": {
+        "publisher": "北川村",
+        "publisherUrl": "http://www.kitagawamura.jp/",
+        "lang": "ja",
+        "startDate": "20261101",
+        "endDate": "20270930",
+        "version": "改正"
+      },
+      "calendar": {
+        "startDate": "20261101",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "平土",
+          "通年"
+        ],
+        "activeTripsOnQueryDate": 31,
+        "activeStopTimeRowsOnQueryDate": 326,
+        "servedStopsOnQueryDate": 42,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "f1b40119-ff93-47be-9c6c-6861c3514f78",
+        "createdAt": "2026-10-23T15:51:53.405276+09:00",
+        "fromDate": "2026-11-01",
+        "toDate": "2027-09-30",
+        "memo": "全面改正 新規：北川村温泉"
+      }
+    },
+    {
+      "name": "shikoku-kitajimatown-kitajimatownfukushibus",
+      "title": "北島町福祉バス",
+      "operator": "北島町",
+      "publisher": "北島町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.kitajima.lg.jp/docs/2806850.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kitajimatown/feeds/kitajimatownfukushibus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kitajimatown/feeds/kitajimatownfukushibus/files/feed.zip?uid=b3fa88e4-a688-4e7c-88de-1795f10bcfe3",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:53.051Z",
+      "sha256": "87112c679502831471a0a6a6779422d21ee15db820082a4313f5ca496037de85",
+      "zipBytes": 10615,
+      "dir": "transit/gtfs/shikoku-kitajimatown-kitajimatownfukushibus",
+      "zip": "transit/gtfs/shikoku-kitajimatown-kitajimatownfukushibus.zip",
+      "stats": {
+        "stops": 80,
+        "routes": 8,
+        "trips": 20,
+        "stopTimes": 280,
+        "calendar": 4,
+        "calendarDates": 16
+      },
+      "feedInfo": {
+        "publisher": "北島町",
+        "publisherUrl": "https://www.town.kitajima.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260219",
+        "endDate": "20270218",
+        "version": "2026/02/19改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260219",
+        "endDate": "20270218",
+        "activeServicesOnQueryDate": [
+          "金"
+        ],
+        "activeTripsOnQueryDate": 4,
+        "activeStopTimeRowsOnQueryDate": 46,
+        "servedStopsOnQueryDate": 32,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "b3fa88e4-a688-4e7c-88de-1795f10bcfe3",
+        "createdAt": "2026-02-19T13:12:02.899730+09:00",
+        "fromDate": "2026-02-19",
+        "toDate": "2027-02-18",
+        "memo": ""
+      }
+    },
+    {
+      "name": "shikoku-kochi-ekimae-kanko-GTFS-Ekimae_Expressbus",
+      "title": "高速バス",
+      "operator": "株式会社高知駅前観光",
+      "publisher": "株式会社高知駅前観光",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://kochiekimaekanko.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kochi-ekimae-kanko/feeds/GTFS-Ekimae_Expressbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kochi-ekimae-kanko/feeds/GTFS-Ekimae_Expressbus/files/feed.zip?uid=78ad0760-238f-4b0e-89e3-279341c2d7f0",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:53.385Z",
+      "sha256": "3556c1f6df69715c2e31feb1f9cd27418b2058e1ce43da973ba107ea93da7ec1",
+      "zipBytes": 227125,
+      "dir": "transit/gtfs/shikoku-kochi-ekimae-kanko-GTFS-Ekimae_Expressbus",
+      "zip": "transit/gtfs/shikoku-kochi-ekimae-kanko-GTFS-Ekimae_Expressbus.zip",
+      "stats": {
+        "stops": 16,
+        "routes": 4,
+        "trips": 4,
+        "stopTimes": 20,
+        "calendar": 4,
+        "calendarDates": 6
+      },
+      "feedInfo": {
+        "publisher": "株式会社高知駅前観光",
+        "publisherUrl": "https://kochiekimaekanko.jp/",
+        "lang": "ja",
+        "startDate": "20261203",
+        "endDate": "20270313",
+        "version": "2026年12月版V2"
+      },
+      "calendar": {
+        "startDate": "20261203",
+        "endDate": "20270313",
+        "activeServicesOnQueryDate": [
+          "スマ東京発",
+          "スマ高知発",
+          "フラ東京発",
+          "フラ高知発"
+        ],
+        "activeTripsOnQueryDate": 4,
+        "activeStopTimeRowsOnQueryDate": 20,
+        "servedStopsOnQueryDate": 16,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "78ad0760-238f-4b0e-89e3-279341c2d7f0",
+        "createdAt": "2026-11-21T11:46:50.160254+09:00",
+        "fromDate": "2026-12-03",
+        "toDate": "2027-03-13",
+        "memo": "calendar_datesの訂正"
+      }
+    },
+    {
+      "name": "shikoku-kochi-kanko-convention-GTFS-KVCA_MY-YUbus",
+      "title": "MY遊バス",
+      "operator": "公益財団法人高知県観光コンベンション協会",
+      "publisher": "公益財団法人高知県観光コンベンション協会",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://kochi-tabi.jp/lp/my-bus/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kochi-kanko-convention/feeds/GTFS-KVCA_MY-YUbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kochi-kanko-convention/feeds/GTFS-KVCA_MY-YUbus/files/feed.zip?uid=8e601498-1e1c-4501-a5de-828db64b2a97",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:53.478Z",
+      "sha256": "055a72632388dee014b014a2e0e777aa9b9a9702c513b5d66c517e0c0e2368b5",
+      "zipBytes": 31285,
+      "dir": "transit/gtfs/shikoku-kochi-kanko-convention-GTFS-KVCA_MY-YUbus",
+      "zip": "transit/gtfs/shikoku-kochi-kanko-convention-GTFS-KVCA_MY-YUbus.zip",
+      "stats": {
+        "stops": 16,
+        "routes": 1,
+        "trips": 96,
+        "stopTimes": 912,
+        "calendar": 2,
+        "calendarDates": 77
+      },
+      "feedInfo": {
+        "publisher": "とさでん交通株式会社",
+        "publisherUrl": "https://www.tosaden.co.jp/",
+        "lang": "ja",
+        "startDate": "20261103",
+        "endDate": "20270331",
+        "version": "2026年11月版(ODPT初版)"
+      },
+      "calendar": {
+        "startDate": "20261103",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 12,
+        "activeStopTimeRowsOnQueryDate": 114,
+        "servedStopsOnQueryDate": 14,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "8e601498-1e1c-4501-a5de-828db64b2a97",
+        "createdAt": "2026-12-04T04:05:19.522197+09:00",
+        "fromDate": "2026-11-03",
+        "toDate": "2027-03-31",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-kochi-konancity-GTFS-Konancity_Bus",
+      "title": "香南市営バス",
+      "operator": "香南市",
+      "publisher": "香南市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.kochi-konan.lg.jp/bus/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kochi-konancity/feeds/GTFS-Konancity_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kochi-konancity/feeds/GTFS-Konancity_Bus/files/feed.zip?uid=064dbcf9-df74-488f-a136-c4b09d529a38",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:53.468Z",
+      "sha256": "e8c8c474ce0d0e74acbebb1c7191d021d7874da150b2cd14789d835fcd5f4493",
+      "zipBytes": 107221,
+      "dir": "transit/gtfs/shikoku-kochi-konancity-GTFS-Konancity_Bus",
+      "zip": "transit/gtfs/shikoku-kochi-konancity-GTFS-Konancity_Bus.zip",
+      "stats": {
+        "stops": 202,
+        "routes": 12,
+        "trips": 117,
+        "stopTimes": 2857,
+        "calendar": 4,
+        "calendarDates": 48
+      },
+      "feedInfo": {
+        "publisher": "香南市",
+        "publisherUrl": "https://www.city.kochi-konan.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20271001",
+        "version": "ODPT初版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20271001",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 70,
+        "activeStopTimeRowsOnQueryDate": 1741,
+        "servedStopsOnQueryDate": 200,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "064dbcf9-df74-488f-a136-c4b09d529a38",
+        "createdAt": "2026-12-23T04:05:36.289592+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-10-01",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-kochi-koryo-kotsu-GTFS-Koryotraffic_Localbus",
+      "title": "路線バス",
+      "operator": "高知高陵交通株式会社",
+      "publisher": "高知高陵交通株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "http://koryokoutsu.net/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kochi-koryo-kotsu/feeds/GTFS-Koryotraffic_Localbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kochi-koryo-kotsu/feeds/GTFS-Koryotraffic_Localbus/files/feed.zip?uid=e544aec4-35fd-4b61-a185-c2efda8eb2fc",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:53.551Z",
+      "sha256": "869a65f12547c9de16ab2e552f3b37f00fdd4bda700063eb65ed03d9a35fc3b0",
+      "zipBytes": 414526,
+      "dir": "transit/gtfs/shikoku-kochi-koryo-kotsu-GTFS-Koryotraffic_Localbus",
+      "zip": "transit/gtfs/shikoku-kochi-koryo-kotsu-GTFS-Koryotraffic_Localbus.zip",
+      "stats": {
+        "stops": 583,
+        "routes": 8,
+        "trips": 255,
+        "stopTimes": 14986,
+        "calendar": 2,
+        "calendarDates": 21
+      },
+      "feedInfo": {
+        "publisher": "高知高陵交通株式会社",
+        "publisherUrl": "http://koryokoutsu.net/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270320",
+        "version": "年末年始対応版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270320",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 67,
+        "activeStopTimeRowsOnQueryDate": 3758,
+        "servedStopsOnQueryDate": 583,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "e544aec4-35fd-4b61-a185-c2efda8eb2fc",
+        "createdAt": "2026-12-04T04:05:21.116279+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-03-20",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-kochi-seinan-kotsu-GTFS-Seinan_Expressbus",
+      "title": "高速バス",
+      "operator": "高知西南交通株式会社",
+      "publisher": "高知西南交通株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "http://www.kochi-seinan.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kochi-seinan-kotsu/feeds/GTFS-Seinan_Expressbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kochi-seinan-kotsu/feeds/GTFS-Seinan_Expressbus/files/feed.zip?uid=4e9a76ee-f5bb-4134-866e-95c9d313713b",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:53.709Z",
+      "sha256": "d9ba4c468c14ee66cfbdb0254cea24107803ce9fe75728574b3f7b0a793dfa04",
+      "zipBytes": 108402,
+      "dir": "transit/gtfs/shikoku-kochi-seinan-kotsu-GTFS-Seinan_Expressbus",
+      "zip": "transit/gtfs/shikoku-kochi-seinan-kotsu-GTFS-Seinan_Expressbus.zip",
+      "stats": {
+        "stops": 20,
+        "routes": 1,
+        "trips": 2,
+        "stopTimes": 28,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "高知西南交通株式会社",
+        "publisherUrl": "http://www.kochi-seinan.co.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "ODPT初版"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "通年"
+        ],
+        "activeTripsOnQueryDate": 2,
+        "activeStopTimeRowsOnQueryDate": 28,
+        "servedStopsOnQueryDate": 20,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "4e9a76ee-f5bb-4134-866e-95c9d313713b",
+        "createdAt": "2026-10-11T04:05:19.646987+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-kochi-seinan-kotsu-GTFS-Seinantraffic_Localbus",
+      "title": "路線バス",
+      "operator": "高知西南交通株式会社",
+      "publisher": "高知西南交通株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "http://www.kochi-seinan.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kochi-seinan-kotsu/feeds/GTFS-Seinantraffic_Localbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kochi-seinan-kotsu/feeds/GTFS-Seinantraffic_Localbus/files/feed.zip?uid=db37bfd1-b78c-4195-b79d-a1ad96f74fb5",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:53.887Z",
+      "sha256": "c52c660daf5246ab190d139e6a2e71d6ae1ddc9a8efde80a3015ecbbd683560d",
+      "zipBytes": 647164,
+      "dir": "transit/gtfs/shikoku-kochi-seinan-kotsu-GTFS-Seinantraffic_Localbus",
+      "zip": "transit/gtfs/shikoku-kochi-seinan-kotsu-GTFS-Seinantraffic_Localbus.zip",
+      "stats": {
+        "stops": 1009,
+        "routes": 23,
+        "trips": 314,
+        "stopTimes": 16215,
+        "calendar": 3,
+        "calendarDates": 18
+      },
+      "feedInfo": {
+        "publisher": "高知西南交通株式会社",
+        "publisherUrl": "http://www.kochi-seinan.co.jp/",
+        "lang": "ja",
+        "startDate": "20261101",
+        "endDate": "20270331",
+        "version": "窪津線冬ダイヤ-土日祝修正版"
+      },
+      "calendar": {
+        "startDate": "20261101",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 149,
+        "activeStopTimeRowsOnQueryDate": 7167,
+        "servedStopsOnQueryDate": 1009,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "db37bfd1-b78c-4195-b79d-a1ad96f74fb5",
+        "createdAt": "2026-11-22T04:05:20.427060+09:00",
+        "fromDate": "2026-11-01",
+        "toDate": "2027-03-31",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-kochi-suzakicity-GTFS-Susakicity_Bus",
+      "title": "須崎市営バス",
+      "operator": "須崎市",
+      "publisher": "須崎市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.susaki.lg.jp/life/list.php?hdnSKBN=B&hdnKeyword=公共交通等&hdnJPN=日本語",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kochi-suzakicity/feeds/GTFS-Susakicity_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kochi-suzakicity/feeds/GTFS-Susakicity_Bus/files/feed.zip?uid=75e4717f-11a2-4d55-8bf7-fbf977cf5813",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:54.108Z",
+      "sha256": "d8792a7ba87ee0c06d21b8fd4619358ab240f370f37f52e2c1c5a82383c2a671",
+      "zipBytes": 27499,
+      "dir": "transit/gtfs/shikoku-kochi-suzakicity-GTFS-Susakicity_Bus",
+      "zip": "transit/gtfs/shikoku-kochi-suzakicity-GTFS-Susakicity_Bus.zip",
+      "stats": {
+        "stops": 47,
+        "routes": 1,
+        "trips": 14,
+        "stopTimes": 406,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "須崎市",
+        "publisherUrl": "https://www.city.susaki.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270331",
+        "version": "年次更新版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "通年"
+        ],
+        "activeTripsOnQueryDate": 14,
+        "activeStopTimeRowsOnQueryDate": 406,
+        "servedStopsOnQueryDate": 47,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "75e4717f-11a2-4d55-8bf7-fbf977cf5813",
+        "createdAt": "2026-12-08T04:05:32.900464+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-03-31",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-kochi-suzakicity-GTFS-Susakicity_Ferry",
+      "title": "須崎市営巡航船",
+      "operator": "須崎市",
+      "publisher": "須崎市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.susaki.lg.jp/life/list.php?hdnSKBN=B&hdnKeyword=公共交通等&hdnJPN=日本語",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kochi-suzakicity/feeds/GTFS-Susakicity_Ferry",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kochi-suzakicity/feeds/GTFS-Susakicity_Ferry/files/feed.zip?uid=787f00d5-82b1-45e0-9b56-85449e089853",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:54.266Z",
+      "sha256": "4445b9a283406016a73e51ea603d234f2263f830d3b8c85d2bd96a9e77d5f746",
+      "zipBytes": 10327,
+      "dir": "transit/gtfs/shikoku-kochi-suzakicity-GTFS-Susakicity_Ferry",
+      "zip": "transit/gtfs/shikoku-kochi-suzakicity-GTFS-Susakicity_Ferry.zip",
+      "stats": {
+        "stops": 9,
+        "routes": 1,
+        "trips": 54,
+        "stopTimes": 146,
+        "calendar": 1,
+        "calendarDates": 28
+      },
+      "feedInfo": {
+        "publisher": "須崎市",
+        "publisherUrl": "https://www.city.susaki.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20280104",
+        "version": "2027年版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20280104",
+        "activeServicesOnQueryDate": [
+          "標準"
+        ],
+        "activeTripsOnQueryDate": 6,
+        "activeStopTimeRowsOnQueryDate": 50,
+        "servedStopsOnQueryDate": 9,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "787f00d5-82b1-45e0-9b56-85449e089853",
+        "createdAt": "2026-12-08T04:05:31.030668+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2028-01-04",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-kochi-tobu-kotsu-GTFS-Tobutraffic_Localbus",
+      "title": "路線バス",
+      "operator": "高知東部交通株式会社",
+      "publisher": "高知東部交通株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "http://www.tobukoutsu.net/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kochi-tobu-kotsu/feeds/GTFS-Tobutraffic_Localbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kochi-tobu-kotsu/feeds/GTFS-Tobutraffic_Localbus/files/feed.zip?uid=fec97f61-4204-429d-b9f3-69b814212005",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:54.259Z",
+      "sha256": "1867b3950a0f1936a7c3693e0c7905a6b35d4af1e34d1895631e432eea2f91ac",
+      "zipBytes": 521678,
+      "dir": "transit/gtfs/shikoku-kochi-tobu-kotsu-GTFS-Tobutraffic_Localbus",
+      "zip": "transit/gtfs/shikoku-kochi-tobu-kotsu-GTFS-Tobutraffic_Localbus.zip",
+      "stats": {
+        "stops": 603,
+        "routes": 5,
+        "trips": 150,
+        "stopTimes": 14388,
+        "calendar": 2,
+        "calendarDates": 36
+      },
+      "feedInfo": {
+        "publisher": "高知東部交通株式会社",
+        "publisherUrl": "https://toubukoutuu.jimdofree.com/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "堀詰運用変更"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 81,
+        "activeStopTimeRowsOnQueryDate": 7783,
+        "servedStopsOnQueryDate": 603,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "fec97f61-4204-429d-b9f3-69b814212005",
+        "createdAt": "2026-08-31T16:13:59.270432+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": "堀詰運用変更 学校便の記載方法変更（route_long_name） "
+      }
+    },
+    {
+      "name": "shikoku-kochi-tsunotown-GTFS-Tsunotown_Bus",
+      "title": "津野町コミュニティバス「つのバス」",
+      "operator": "津野町",
+      "publisher": "津野町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://town.kochi-tsuno.lg.jp/section/post_3690",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kochi-tsunotown/feeds/GTFS-Tsunotown_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kochi-tsunotown/feeds/GTFS-Tsunotown_Bus/files/feed.zip?uid=7f4ae560-4146-4a0a-a6a2-e5c19ef6078f",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:54.395Z",
+      "sha256": "5126815f4bc90c3005f69eabdd7909499d43d0d39f598512cf8f65f4c170d8fa",
+      "zipBytes": 235995,
+      "dir": "transit/gtfs/shikoku-kochi-tsunotown-GTFS-Tsunotown_Bus",
+      "zip": "transit/gtfs/shikoku-kochi-tsunotown-GTFS-Tsunotown_Bus.zip",
+      "stats": {
+        "stops": 283,
+        "routes": 17,
+        "trips": 81,
+        "stopTimes": 3236,
+        "calendar": 9,
+        "calendarDates": 3
+      },
+      "feedInfo": {
+        "publisher": "津野町",
+        "publisherUrl": "https://town.kochi-tsuno.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270228",
+        "version": "2026年12月版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270228",
+        "activeServicesOnQueryDate": [
+          "月金曜",
+          "火金曜",
+          "金曜"
+        ],
+        "activeTripsOnQueryDate": 25,
+        "activeStopTimeRowsOnQueryDate": 725,
+        "servedStopsOnQueryDate": 145,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "7f4ae560-4146-4a0a-a6a2-e5c19ef6078f",
+        "createdAt": "2026-12-15T04:05:33.907349+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-02-28",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-kochiap-GTFS-KochIAP_AirportShare",
+      "title": "高知県航空利用促進協議会「空港乗合タクシー」",
+      "operator": "高知県航空利用促進協議会",
+      "publisher": "高知県航空利用促進協議会",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.kochiap.co.jp/taxi/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kochiap/feeds/GTFS-KochIAP_AirportShare",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kochiap/feeds/GTFS-KochIAP_AirportShare/files/feed.zip?uid=b5868bb3-12aa-4249-bca7-b8eb7dafc5d1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:54.402Z",
+      "sha256": "4d456ede6f1cc6c407f97f4e32d6b7fd74bdbb95024a4d7ff42202d8ef2db2f7",
+      "zipBytes": 5983,
+      "dir": "transit/gtfs/shikoku-kochiap-GTFS-KochIAP_AirportShare",
+      "zip": "transit/gtfs/shikoku-kochiap-GTFS-KochIAP_AirportShare.zip",
+      "stats": {
+        "stops": 3,
+        "routes": 1,
+        "trips": 38,
+        "stopTimes": 76,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "高知県",
+        "publisherUrl": "https://www.pref.kochi.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026年度版"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "通年"
+        ],
+        "activeTripsOnQueryDate": 38,
+        "activeStopTimeRowsOnQueryDate": 76,
+        "servedStopsOnQueryDate": 3,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "b5868bb3-12aa-4249-bca7-b8eb7dafc5d1",
+        "createdAt": "2026-02-20T14:59:23.190741+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "年次更新"
+      }
+    },
+    {
+      "name": "shikoku-kotosan-marugame-community",
+      "title": "丸亀コミュニティバス",
+      "operator": "琴参バス株式会社",
+      "publisher": "琴参バス株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.kotosan.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kotosan/feeds/marugame-community",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kotosan/feeds/marugame-community/files/feed.zip?uid=76dd67e6-c0af-4487-9f76-15551e2caf9b",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:54.601Z",
+      "sha256": "d40368ba10c6eb481299f910dcbe7f1008ae976527d1c4974e345ad993d4b87b",
+      "zipBytes": 184428,
+      "dir": "transit/gtfs/shikoku-kotosan-marugame-community",
+      "zip": "transit/gtfs/shikoku-kotosan-marugame-community.zip",
+      "stats": {
+        "stops": 311,
+        "routes": 12,
+        "trips": 212,
+        "stopTimes": 9951,
+        "calendar": 3,
+        "calendarDates": 54
+      },
+      "feedInfo": {
+        "publisher": "琴参バス株式会社",
+        "publisherUrl": "http://www.kotosan.co.jp/",
+        "lang": "ja",
+        "startDate": "20260906",
+        "endDate": "20270905",
+        "version": "2026/08/19 18:55:41 （GTFS出力日時） 付加情報：20260906_2026年09月06日（改正-丸亀コミュニティバス） その筋屋 2.510【日本バス情報協会の関係者・支持者は利用禁止。GTFSデータリポジトリへのCCライセンスでの登録禁止】 https://gtfs-jp.org/bus/ ※一般のバス利用者への案内利用はバス会社に公開許可を得ましょう。"
+      },
+      "calendar": {
+        "startDate": "20260906",
+        "endDate": "20270905",
+        "activeServicesOnQueryDate": [
+          "1-平日"
+        ],
+        "activeTripsOnQueryDate": 62,
+        "activeStopTimeRowsOnQueryDate": 2910,
+        "servedStopsOnQueryDate": 311,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "76dd67e6-c0af-4487-9f76-15551e2caf9b",
+        "createdAt": "2026-08-21T17:21:12.190445+09:00",
+        "fromDate": "2026-09-06",
+        "toDate": "2027-09-05",
+        "memo": ""
+      }
+    },
+    {
+      "name": "shikoku-kotosan-sakaide-local",
+      "title": "坂出路線",
+      "operator": "琴参バス株式会社",
+      "publisher": "琴参バス株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.kotosan.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kotosan/feeds/sakaide-local",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kotosan/feeds/sakaide-local/files/feed.zip?uid=72ada60a-7a5a-4316-8776-b505efbd836c",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:54.634Z",
+      "sha256": "0b17a8b4d7f8ef34c5ac45aa50477084fff9442a43496c442267cae7e6a74cf8",
+      "zipBytes": 142916,
+      "dir": "transit/gtfs/shikoku-kotosan-sakaide-local",
+      "zip": "transit/gtfs/shikoku-kotosan-sakaide-local.zip",
+      "stats": {
+        "stops": 295,
+        "routes": 19,
+        "trips": 250,
+        "stopTimes": 7627,
+        "calendar": 3,
+        "calendarDates": 54
+      },
+      "feedInfo": {
+        "publisher": "琴参バス株式会社",
+        "publisherUrl": "https://www.kotosan.co.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "2026/09/29 11:18:43 （GTFS出力日時） 付加情報：20261001_2026年10月01日（改正-坂出路線） その筋屋 2.601【日本バス情報協会の関係者・支持者は利用禁止。GTFSデータリポジトリへのCCライセンスでの登録禁止】 https://gtfs-jp.org/bus/ ※一般のバス利用者への案内利用はバス会社に公開許可を得ましょう。"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "1-平日"
+        ],
+        "activeTripsOnQueryDate": 98,
+        "activeStopTimeRowsOnQueryDate": 3002,
+        "servedStopsOnQueryDate": 295,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "72ada60a-7a5a-4316-8776-b505efbd836c",
+        "createdAt": "2026-09-30T18:14:55.363637+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": ""
+      }
+    },
+    {
+      "name": "shikoku-kuroiwa-kanko-GTFS-Kuroiwakanko_Localbus",
+      "title": "路線バス",
+      "operator": "有限会社黒岩観光",
+      "publisher": "有限会社黒岩観光",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "http://kurokan.net/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/kuroiwa-kanko/feeds/GTFS-Kuroiwakanko_Localbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/kuroiwa-kanko/feeds/GTFS-Kuroiwakanko_Localbus/files/feed.zip?uid=32833e32-8361-4631-921e-67541648ccd4",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:54.733Z",
+      "sha256": "98d199e40485eb796e55519a3faafd94927e1c9795df8f9b60827fc4793a7a09",
+      "zipBytes": 97659,
+      "dir": "transit/gtfs/shikoku-kuroiwa-kanko-GTFS-Kuroiwakanko_Localbus",
+      "zip": "transit/gtfs/shikoku-kuroiwa-kanko-GTFS-Kuroiwakanko_Localbus.zip",
+      "stats": {
+        "stops": 181,
+        "routes": 4,
+        "trips": 55,
+        "stopTimes": 1660,
+        "calendar": 7,
+        "calendarDates": 53
+      },
+      "feedInfo": {
+        "publisher": "有限会社黒岩観光",
+        "publisherUrl": "http://kurokan.net/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270326",
+        "version": "冬休み対応版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270326",
+        "activeServicesOnQueryDate": [
+          "▲",
+          "○",
+          "☆",
+          "標準",
+          "通年"
+        ],
+        "activeTripsOnQueryDate": 48,
+        "activeStopTimeRowsOnQueryDate": 1464,
+        "servedStopsOnQueryDate": 181,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "32833e32-8361-4631-921e-67541648ccd4",
+        "createdAt": "2026-12-03T10:51:25.732865+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-03-26",
+        "memo": "冬休み（12/28～1/7）対応"
+      }
+    },
+    {
+      "name": "shikoku-matsushigetown-matsushigetownbus",
+      "title": "松茂町地域コミュニティバス",
+      "operator": "松茂町",
+      "publisher": "松茂町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.matsushige.tokushima.jp/docs/2023083000017/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/matsushigetown/feeds/matsushigetownbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/matsushigetown/feeds/matsushigetownbus/files/feed.zip?uid=83a40230-70ac-4670-9d07-af2557d20bd0",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:54.688Z",
+      "sha256": "dc8bcb9b0b3bf6edc24e5d8c17dec299a2cb10078ad003e03ee109116c5b962f",
+      "zipBytes": 60898,
+      "dir": "transit/gtfs/shikoku-matsushigetown-matsushigetownbus",
+      "zip": "transit/gtfs/shikoku-matsushigetown-matsushigetownbus.zip",
+      "stats": {
+        "stops": 59,
+        "routes": 4,
+        "trips": 56,
+        "stopTimes": 729,
+        "calendar": 4,
+        "calendarDates": 93
+      },
+      "feedInfo": {
+        "publisher": "松茂町",
+        "publisherUrl": "https://www.town.matsushige.tokushima.jp/",
+        "lang": "ja",
+        "startDate": "20260601",
+        "endDate": "20271231",
+        "version": "2026/05/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260601",
+        "endDate": "20271231",
+        "activeServicesOnQueryDate": [
+          "平・土",
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 37,
+        "activeStopTimeRowsOnQueryDate": 498,
+        "servedStopsOnQueryDate": 59,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "83a40230-70ac-4670-9d07-af2557d20bd0",
+        "createdAt": "2026-06-11T11:59:27.119420+09:00",
+        "fromDate": "2026-06-01",
+        "toDate": "2027-12-31",
+        "memo": "バス停２か所追加（中喜来西組お地蔵さん、芳川病院）"
+      }
+    },
+    {
+      "name": "shikoku-miharavillage-GTFS-Miharavill_Bus",
+      "title": "三原村「三原バス」",
+      "operator": "三原村",
+      "publisher": "三原村",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "http://www.vill.mihara.kochi.jp/kurasi/life/basu.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/miharavillage/feeds/GTFS-Miharavill_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/miharavillage/feeds/GTFS-Miharavill_Bus/files/feed.zip?uid=23ac2868-817e-458c-a039-dc045d707d31",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:54.903Z",
+      "sha256": "0ef59fabab605ca85b7d2f57720f23cb7c33e90d3ce29ffb61d4c8d168035222",
+      "zipBytes": 75060,
+      "dir": "transit/gtfs/shikoku-miharavillage-GTFS-Miharavill_Bus",
+      "zip": "transit/gtfs/shikoku-miharavillage-GTFS-Miharavill_Bus.zip",
+      "stats": {
+        "stops": 44,
+        "routes": 9,
+        "trips": 45,
+        "stopTimes": 402,
+        "calendar": 2,
+        "calendarDates": 56
+      },
+      "feedInfo": {
+        "publisher": "三原村",
+        "publisherUrl": "http://www.vill.mihara.kochi.jp/",
+        "lang": "ja",
+        "startDate": "20261103",
+        "endDate": "20271101",
+        "version": "年末年始対応版(ODPT初版)"
+      },
+      "calendar": {
+        "startDate": "20261103",
+        "endDate": "20271101",
+        "activeServicesOnQueryDate": [
+          "平日1便",
+          "平日2便以降"
+        ],
+        "activeTripsOnQueryDate": 16,
+        "activeStopTimeRowsOnQueryDate": 212,
+        "servedStopsOnQueryDate": 44,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "23ac2868-817e-458c-a039-dc045d707d31",
+        "createdAt": "2026-12-19T04:05:19.794355+09:00",
+        "fromDate": "2026-11-03",
+        "toDate": "2027-11-01",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-mitoyocity-mitoyocommunitybus",
+      "title": "三豊市コミュニティバス",
+      "operator": "三豊市",
+      "publisher": "三豊市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.mitoyo.lg.jp/kakuka/seisaku/koutsuu/index.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/mitoyocity/feeds/mitoyocommunitybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/mitoyocity/feeds/mitoyocommunitybus/files/feed.zip?uid=efb46afc-b6ba-4cc2-a190-7677e1c9de60",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:54.935Z",
+      "sha256": "0005146d65101522711d88568496593b1fcd56d3b2d7c452cb7be32035c6abc7",
+      "zipBytes": 187376,
+      "dir": "transit/gtfs/shikoku-mitoyocity-mitoyocommunitybus",
+      "zip": "transit/gtfs/shikoku-mitoyocity-mitoyocommunitybus.zip",
+      "stats": {
+        "stops": 372,
+        "routes": 12,
+        "trips": 185,
+        "stopTimes": 5678,
+        "calendar": 4,
+        "calendarDates": 72
+      },
+      "feedInfo": {
+        "publisher": "三豊市コミュニティバス",
+        "publisherUrl": "https://www.city.mitoyo.lg.jp/kurashi/kotsu/index.html",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6d"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平日・土曜",
+          "月・水・金曜日"
+        ],
+        "activeTripsOnQueryDate": 150,
+        "activeStopTimeRowsOnQueryDate": 4743,
+        "servedStopsOnQueryDate": 370,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "efb46afc-b6ba-4cc2-a190-7677e1c9de60",
+        "createdAt": "2026-04-23T16:28:48.578180+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "2026年4月1日ダイヤ改正"
+      }
+    },
+    {
+      "name": "shikoku-motoyamatown-GTFS-Motoyamatown_Bus",
+      "title": "本山町コミュニティバス「さくらバス」",
+      "operator": "本山町",
+      "publisher": "本山町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.motoyama.kochi.jp/soshikikarasagasu/seisakukikakuka/1_1/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/motoyamatown/feeds/GTFS-Motoyamatown_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/motoyamatown/feeds/GTFS-Motoyamatown_Bus/files/feed.zip?uid=c27a72a7-71bd-4647-a49f-5a5d4e8972b0",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:54.980Z",
+      "sha256": "da2776609fa8391233a83ed90b429109f3936cefe4e5eb2b7b13c1c28b40e5c4",
+      "zipBytes": 59719,
+      "dir": "transit/gtfs/shikoku-motoyamatown-GTFS-Motoyamatown_Bus",
+      "zip": "transit/gtfs/shikoku-motoyamatown-GTFS-Motoyamatown_Bus.zip",
+      "stats": {
+        "stops": 93,
+        "routes": 4,
+        "trips": 28,
+        "stopTimes": 1062,
+        "calendar": 5,
+        "calendarDates": 30
+      },
+      "feedInfo": {
+        "publisher": "本山町",
+        "publisherUrl": "https://www.town.motoyama.kochi.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20271001",
+        "version": "2026年10月1日版(ODPT初版)"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20271001",
+        "activeServicesOnQueryDate": [
+          "金曜"
+        ],
+        "activeTripsOnQueryDate": 9,
+        "activeStopTimeRowsOnQueryDate": 279,
+        "servedStopsOnQueryDate": 50,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "c27a72a7-71bd-4647-a49f-5a5d4e8972b0",
+        "createdAt": "2026-12-15T04:05:22.883986+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-10-01",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-murotocity-GTFS-Murotocity_Bus",
+      "title": "室戸市コミュニティバス「むろはぴ号」",
+      "operator": "室戸市",
+      "publisher": "室戸市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.muroto.kochi.jp/pages/page1816.php",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/murotocity/feeds/GTFS-Murotocity_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/murotocity/feeds/GTFS-Murotocity_Bus/files/feed.zip?uid=a5f75476-5748-4c2a-94bb-50e09a7c112f",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:55.072Z",
+      "sha256": "76bd960f27a02f715c30cf0f91400184f133d5ad5c0c6c4598186c28ebef1cae",
+      "zipBytes": 95118,
+      "dir": "transit/gtfs/shikoku-murotocity-GTFS-Murotocity_Bus",
+      "zip": "transit/gtfs/shikoku-murotocity-GTFS-Murotocity_Bus.zip",
+      "stats": {
+        "stops": 193,
+        "routes": 8,
+        "trips": 50,
+        "stopTimes": 1938,
+        "calendar": 5,
+        "calendarDates": 30
+      },
+      "feedInfo": {
+        "publisher": "室戸市",
+        "publisherUrl": "https://www.city.muroto.kochi.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270930",
+        "version": "2026年10月路線再編(ODPT初版)"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "金曜"
+        ],
+        "activeTripsOnQueryDate": 8,
+        "activeStopTimeRowsOnQueryDate": 267,
+        "servedStopsOnQueryDate": 62,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "a5f75476-5748-4c2a-94bb-50e09a7c112f",
+        "createdAt": "2026-12-15T04:05:20.685974+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-09-30",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-nakatosatown-GTFS-Nakatosatown_Bus",
+      "title": "中土佐町コミュニティバス",
+      "operator": "中土佐町",
+      "publisher": "中土佐町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.nakatosa.lg.jp/life/detail.php?hdnKey=1248",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nakatosatown/feeds/GTFS-Nakatosatown_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nakatosatown/feeds/GTFS-Nakatosatown_Bus/files/feed.zip?uid=51a74ff9-463f-4117-a560-1866baf7d099",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:55.217Z",
+      "sha256": "448da65b1a2e40b24e5dcf0b414e77b7d9903be0963a93ec808d711d0c4818f2",
+      "zipBytes": 87271,
+      "dir": "transit/gtfs/shikoku-nakatosatown-GTFS-Nakatosatown_Bus",
+      "zip": "transit/gtfs/shikoku-nakatosatown-GTFS-Nakatosatown_Bus.zip",
+      "stats": {
+        "stops": 125,
+        "routes": 7,
+        "trips": 44,
+        "stopTimes": 1107,
+        "calendar": 5,
+        "calendarDates": 10
+      },
+      "feedInfo": {
+        "publisher": "中土佐町",
+        "publisherUrl": "https://www.town.nakatosa.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270401",
+        "version": "楠ノ川線・萩原･大野線の改正"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270401",
+        "activeServicesOnQueryDate": [
+          "月金",
+          "火金"
+        ],
+        "activeTripsOnQueryDate": 15,
+        "activeStopTimeRowsOnQueryDate": 293,
+        "servedStopsOnQueryDate": 55,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "51a74ff9-463f-4117-a560-1866baf7d099",
+        "createdAt": "2026-02-05T15:50:19.959923+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-04-01",
+        "memo": "楠ノ川線、萩原･大野線の改正 松の川バス停の新設"
+      }
+    },
+    {
+      "name": "shikoku-nakatown-nakatownbus",
+      "title": "那賀町営バス",
+      "operator": "那賀町",
+      "publisher": "那賀町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.tokushima-naka.lg.jp/gyosei/kurashi/kotsu/2812.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nakatown/feeds/nakatownbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nakatown/feeds/nakatownbus/files/feed.zip?uid=5cc94205-1b4f-4729-8371-ebb6a8214a40",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:55.273Z",
+      "sha256": "c30eb8579d0b95b28f27e4adff2db66c1edc7318edce18ea1cf41896611edd89",
+      "zipBytes": 19911,
+      "dir": "transit/gtfs/shikoku-nakatown-nakatownbus",
+      "zip": "transit/gtfs/shikoku-nakatown-nakatownbus.zip",
+      "stats": {
+        "stops": 99,
+        "routes": 7,
+        "trips": 34,
+        "stopTimes": 790,
+        "calendar": 7,
+        "calendarDates": 354
+      },
+      "feedInfo": {
+        "publisher": "那賀町",
+        "publisherUrl": "https://www.town.tokushima-naka.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260430",
+        "endDate": "20270331",
+        "version": "2026/04/16改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260430",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "冬時間",
+          "平日のみ",
+          "日～金曜"
+        ],
+        "activeTripsOnQueryDate": 20,
+        "activeStopTimeRowsOnQueryDate": 458,
+        "servedStopsOnQueryDate": 99,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "5cc94205-1b4f-4729-8371-ebb6a8214a40",
+        "createdAt": "2026-05-13T17:25:40.974897+09:00",
+        "fromDate": "2026-04-30",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "shikoku-nangokucity-GTFS-Nankokucity_AirportShare",
+      "title": "南国市「空港乗合タクシー」",
+      "operator": "南国市",
+      "publisher": "南国市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.nankoku.lg.jp/life/life_dtl.php?hdnKey=8231",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nangokucity/feeds/GTFS-Nankokucity_AirportShare",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nangokucity/feeds/GTFS-Nankokucity_AirportShare/files/feed.zip?uid=796a7131-0762-4648-a997-f417c56ab049",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:55.289Z",
+      "sha256": "494d5fe7e4d093936e63c3a1b03eeeb5ca6786123bad57449e7c39f10d0adc3c",
+      "zipBytes": 7748,
+      "dir": "transit/gtfs/shikoku-nangokucity-GTFS-Nankokucity_AirportShare",
+      "zip": "transit/gtfs/shikoku-nangokucity-GTFS-Nankokucity_AirportShare.zip",
+      "stats": {
+        "stops": 6,
+        "routes": 1,
+        "trips": 32,
+        "stopTimes": 128,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "南国市",
+        "publisherUrl": "https://www.city.nankoku.lg.jp/",
+        "lang": "ja",
+        "startDate": "20251001",
+        "endDate": "20270331",
+        "version": "本格運行開始とルート変更"
+      },
+      "calendar": {
+        "startDate": "20251001",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "通年"
+        ],
+        "activeTripsOnQueryDate": 32,
+        "activeStopTimeRowsOnQueryDate": 128,
+        "servedStopsOnQueryDate": 6,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "796a7131-0762-4648-a997-f417c56ab049",
+        "createdAt": "2025-10-07T16:19:04.447398+09:00",
+        "fromDate": "2025-10-01",
+        "toDate": "2027-03-31",
+        "memo": "feed_info.txtの訂正"
+      }
+    },
+    {
+      "name": "shikoku-nangokucity-GTFS-Nankokucity_Bus",
+      "title": "南国市コミュニティバス「NACOバス」",
+      "operator": "南国市",
+      "publisher": "南国市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.nankoku.lg.jp/life/life_dtl.php?hdnKey=8231",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/nangokucity/feeds/GTFS-Nankokucity_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/nangokucity/feeds/GTFS-Nankokucity_Bus/files/feed.zip?uid=431b3e15-edcc-4d8e-92f4-3867de80dab2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:55.400Z",
+      "sha256": "50bd0609170504d545068978be24a796dbc2293a5b56013ded96658ee372bf96",
+      "zipBytes": 96055,
+      "dir": "transit/gtfs/shikoku-nangokucity-GTFS-Nankokucity_Bus",
+      "zip": "transit/gtfs/shikoku-nangokucity-GTFS-Nankokucity_Bus.zip",
+      "stats": {
+        "stops": 241,
+        "routes": 4,
+        "trips": 52,
+        "stopTimes": 1880,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "南国市",
+        "publisherUrl": "https://www.city.nankoku.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270220",
+        "version": "前浜車庫の運用変更"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270220",
+        "activeServicesOnQueryDate": [
+          "通年"
+        ],
+        "activeTripsOnQueryDate": 52,
+        "activeStopTimeRowsOnQueryDate": 1880,
+        "servedStopsOnQueryDate": 241,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "431b3e15-edcc-4d8e-92f4-3867de80dab2",
+        "createdAt": "2026-09-25T10:36:52.880795+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-02-20",
+        "memo": "前浜車庫の運用変更"
+      }
+    },
+    {
+      "name": "shikoku-naoshimatown-naoshima",
+      "title": "直島町",
+      "operator": "直島町",
+      "publisher": "直島町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.naoshima.lg.jp/about/naoshima/access.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/naoshimatown/feeds/naoshima",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/naoshimatown/feeds/naoshima/files/feed.zip?uid=c53814cf-6ac6-4ac9-99e1-47aa4663fbe0",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:55.556Z",
+      "sha256": "07df0ef926368eed3f2b053fe3135c53355d0577fbb64bc78f8c82fa7d914d94",
+      "zipBytes": 58020,
+      "dir": "transit/gtfs/shikoku-naoshimatown-naoshima",
+      "zip": "transit/gtfs/shikoku-naoshimatown-naoshima.zip",
+      "stats": {
+        "stops": 39,
+        "routes": 2,
+        "trips": 89,
+        "stopTimes": 1024,
+        "calendar": 4,
+        "calendarDates": 102
+      },
+      "feedInfo": {
+        "publisher": "直島町",
+        "publisherUrl": "http://www.town.naoshima.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260823",
+        "endDate": "20270531",
+        "version": "2025/04/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260823",
+        "endDate": "20270531",
+        "activeServicesOnQueryDate": [
+          "【開館日】福祉センター経由する",
+          "ベネッセシャトルバス",
+          "毎日"
+        ],
+        "activeTripsOnQueryDate": 75,
+        "activeStopTimeRowsOnQueryDate": 851,
+        "servedStopsOnQueryDate": 39,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "c53814cf-6ac6-4ac9-99e1-47aa4663fbe0",
+        "createdAt": "2026-08-27T14:15:35.836120+09:00",
+        "fromDate": "2026-08-23",
+        "toDate": "2027-05-31",
+        "memo": "2026/6/1改正が実施されなかったため運行ダイヤを元に戻した。"
+      }
+    },
+    {
+      "name": "shikoku-narutocity-narutocitychiikibus",
+      "title": "鳴門市地域バス",
+      "operator": "鳴門市",
+      "publisher": "鳴門市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.naruto.tokushima.jp/kurashi/sumai/kotsu/bus/tiiki.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/narutocity/feeds/narutocitychiikibus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/narutocity/feeds/narutocitychiikibus/files/feed.zip?uid=e39cb738-dd54-4c4d-96a8-632c49487826",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:55.630Z",
+      "sha256": "af2100e4a0ae4abca35804e542886fa5465261f9d44a772fc84dd43d41813989",
+      "zipBytes": 31685,
+      "dir": "transit/gtfs/shikoku-narutocity-narutocitychiikibus",
+      "zip": "transit/gtfs/shikoku-narutocity-narutocitychiikibus.zip",
+      "stats": {
+        "stops": 69,
+        "routes": 3,
+        "trips": 39,
+        "stopTimes": 671,
+        "calendar": 3,
+        "calendarDates": 44
+      },
+      "feedInfo": {
+        "publisher": "鳴門市",
+        "publisherUrl": "https://www.city.naruto.tokushima.jp/",
+        "lang": "ja",
+        "startDate": "20260407",
+        "endDate": "20270406",
+        "version": "2026/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260407",
+        "endDate": "20270406",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 29,
+        "activeStopTimeRowsOnQueryDate": 487,
+        "servedStopsOnQueryDate": 69,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "e39cb738-dd54-4c4d-96a8-632c49487826",
+        "createdAt": "2026-04-14T14:35:58.163959+09:00",
+        "fromDate": "2026-04-07",
+        "toDate": "2027-04-06",
+        "memo": ""
+      }
+    },
+    {
+      "name": "shikoku-narutocity-narutocitytosen",
+      "title": "鳴門市営渡船",
+      "operator": "鳴門市",
+      "publisher": "鳴門市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.naruto.tokushima.jp/kurashi/sumai/kotsu/bus/tiiki.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/narutocity/feeds/narutocitytosen",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/narutocity/feeds/narutocitytosen/files/feed.zip?uid=82c395a8-d8e6-4dcf-b5b8-e1b4e366be50",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:55.619Z",
+      "sha256": "df1332823bfef32aea6f1ba38fc78211cee02ebb1b8a767edf0442c74447ec56",
+      "zipBytes": 6462,
+      "dir": "transit/gtfs/shikoku-narutocity-narutocitytosen",
+      "zip": "transit/gtfs/shikoku-narutocity-narutocitytosen.zip",
+      "stats": {
+        "stops": 6,
+        "routes": 3,
+        "trips": 118,
+        "stopTimes": 236,
+        "calendar": 3,
+        "calendarDates": 34
+      },
+      "feedInfo": {
+        "publisher": "鳴門市",
+        "publisherUrl": "https://www.city.naruto.tokushima.jp/",
+        "lang": "ja",
+        "startDate": "20260407",
+        "endDate": "20270406",
+        "version": "2026/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260407",
+        "endDate": "20270406",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 118,
+        "activeStopTimeRowsOnQueryDate": 236,
+        "servedStopsOnQueryDate": 6,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "82c395a8-d8e6-4dcf-b5b8-e1b4e366be50",
+        "createdAt": "2026-04-14T14:42:02.306054+09:00",
+        "fromDate": "2026-04-07",
+        "toDate": "2027-04-06",
+        "memo": "令和7年7月1日、岡崎渡船・黒崎渡船の運航時刻が変更。"
+      }
+    },
+    {
+      "name": "shikoku-otsukitown-GTFS-Otsukitown_Bus",
+      "title": "大月町「まちなか循環線」",
+      "operator": "大月町",
+      "publisher": "大月町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.otsuki.kochi.jp/life/dtl.php?hdnKey=1794",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/otsukitown/feeds/GTFS-Otsukitown_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/otsukitown/feeds/GTFS-Otsukitown_Bus/files/feed.zip?uid=2a63b087-72e2-4fd3-96dd-ecc8c09757e0",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:55.692Z",
+      "sha256": "67743f8a98431ed2866b753d4ef335cb1cb079f71cac06189b28342aee469a5a",
+      "zipBytes": 9730,
+      "dir": "transit/gtfs/shikoku-otsukitown-GTFS-Otsukitown_Bus",
+      "zip": "transit/gtfs/shikoku-otsukitown-GTFS-Otsukitown_Bus.zip",
+      "stats": {
+        "stops": 22,
+        "routes": 1,
+        "trips": 6,
+        "stopTimes": 198,
+        "calendar": 1,
+        "calendarDates": 20
+      },
+      "feedInfo": {
+        "publisher": "大月町",
+        "publisherUrl": "https://www.town.otsuki.kochi.jp/",
+        "lang": "ja",
+        "startDate": "20260220",
+        "endDate": "20270401",
+        "version": "2026年年次更新"
+      },
+      "calendar": {
+        "startDate": "20260220",
+        "endDate": "20270401",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 6,
+        "activeStopTimeRowsOnQueryDate": 198,
+        "servedStopsOnQueryDate": 22,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "2a63b087-72e2-4fd3-96dd-ecc8c09757e0",
+        "createdAt": "2026-02-20T09:40:44.911902+09:00",
+        "fromDate": "2026-02-20",
+        "toDate": "2027-04-01",
+        "memo": "年次更新"
+      }
+    },
+    {
+      "name": "shikoku-reihoku-kanko-GTFS-Reihokukanko_Localbus",
+      "title": "路線バス",
+      "operator": "有限会社嶺北観光自動車",
+      "publisher": "有限会社嶺北観光自動車",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://reihoku-kanko.net/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/reihoku-kanko/feeds/GTFS-Reihokukanko_Localbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/reihoku-kanko/feeds/GTFS-Reihokukanko_Localbus/files/feed.zip?uid=7720edf6-28a6-4780-b331-e013a14c1be2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:55.882Z",
+      "sha256": "d354d9c39439d48eff328b0444fdbbb9fb486772fa639dbaf3def9c4ff551d35",
+      "zipBytes": 264640,
+      "dir": "transit/gtfs/shikoku-reihoku-kanko-GTFS-Reihokukanko_Localbus",
+      "zip": "transit/gtfs/shikoku-reihoku-kanko-GTFS-Reihokukanko_Localbus.zip",
+      "stats": {
+        "stops": 468,
+        "routes": 7,
+        "trips": 101,
+        "stopTimes": 3294,
+        "calendar": 8,
+        "calendarDates": 44
+      },
+      "feedInfo": {
+        "publisher": "有限会社嶺北観光自動車",
+        "publisherUrl": "https://reihoku-kanko.net/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270325",
+        "version": "冬休み対応"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270325",
+        "activeServicesOnQueryDate": [
+          "□",
+          "△",
+          "◇",
+          "○",
+          "通年"
+        ],
+        "activeTripsOnQueryDate": 90,
+        "activeStopTimeRowsOnQueryDate": 2902,
+        "servedStopsOnQueryDate": 468,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "7720edf6-28a6-4780-b331-e013a14c1be2",
+        "createdAt": "2026-11-29T15:40:24.730803+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-03-25",
+        "memo": "冬休み（12/26～1/7の間）対応"
+      }
+    },
+    {
+      "name": "shikoku-sakawatown-GTFS-Sakawatown_Bus",
+      "title": "佐川町コミュニティバス「さかわぐるぐるバス」",
+      "operator": "佐川町",
+      "publisher": "佐川町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.sakawa.lg.jp/life/dtl.php?hdnKey=1605",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/sakawatown/feeds/GTFS-Sakawatown_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/sakawatown/feeds/GTFS-Sakawatown_Bus/files/feed.zip?uid=b707d758-18fd-432f-bd39-c464f22912da",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:55.983Z",
+      "sha256": "8b5df227dd7395c95e2a1bd26fb76e42cff34e45beddeec613089ae16a21a7b6",
+      "zipBytes": 149722,
+      "dir": "transit/gtfs/shikoku-sakawatown-GTFS-Sakawatown_Bus",
+      "zip": "transit/gtfs/shikoku-sakawatown-GTFS-Sakawatown_Bus.zip",
+      "stats": {
+        "stops": 167,
+        "routes": 10,
+        "trips": 71,
+        "stopTimes": 2098,
+        "calendar": 7,
+        "calendarDates": 42
+      },
+      "feedInfo": {
+        "publisher": "佐川町",
+        "publisherUrl": "https://www.town.sakawa.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260316",
+        "endDate": "20270331",
+        "version": "20260316改正"
+      },
+      "calendar": {
+        "startDate": "20260316",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "平",
+          "金"
+        ],
+        "activeTripsOnQueryDate": 22,
+        "activeStopTimeRowsOnQueryDate": 607,
+        "servedStopsOnQueryDate": 74,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "b707d758-18fd-432f-bd39-c464f22912da",
+        "createdAt": "2026-02-05T16:16:54.553256+09:00",
+        "fromDate": "2026-03-16",
+        "toDate": "2027-03-31",
+        "memo": "路線再編"
+      }
+    },
+    {
+      "name": "shikoku-seisan-kanko-seisankanko_limousine",
+      "title": "西讃観光（高松空港リムジンバス）",
+      "operator": "西讃観光",
+      "publisher": "西讃観光",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://k-sss.com/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/seisan-kanko/feeds/seisankanko_limousine",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/seisan-kanko/feeds/seisankanko_limousine/files/feed.zip?uid=7975d45a-f66f-4b36-81cc-60a058226e52",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:55.940Z",
+      "sha256": "4688b03ab1339ec6b7383172052034727edeeb5f1e980797dbf1d6b3f826cd91",
+      "zipBytes": 75115,
+      "dir": "transit/gtfs/shikoku-seisan-kanko-seisankanko_limousine",
+      "zip": "transit/gtfs/shikoku-seisan-kanko-seisankanko_limousine.zip",
+      "stats": {
+        "stops": 12,
+        "routes": 2,
+        "trips": 14,
+        "stopTimes": 115,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "西讃観光",
+        "publisherUrl": "https://seisan-bus.co.jp/",
+        "lang": "ja",
+        "startDate": "20260827",
+        "endDate": "20270331",
+        "version": "2026/08/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20260827",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "毎日"
+        ],
+        "activeTripsOnQueryDate": 14,
+        "activeStopTimeRowsOnQueryDate": 115,
+        "servedStopsOnQueryDate": 12,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "7975d45a-f66f-4b36-81cc-60a058226e52",
+        "createdAt": "2026-08-28T13:57:39.136602+09:00",
+        "fromDate": "2026-08-27",
+        "toDate": "2027-03-31",
+        "memo": "公式WEBサイトのURL変更に対応"
+      }
+    },
+    {
+      "name": "shikoku-shimanto-kotsu-GTFS-Shimantotraffic_Feederbus",
+      "title": "路線バス フィーダー線",
+      "operator": "株式会社四万十交通",
+      "publisher": "株式会社四万十交通",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://konankanko.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shimanto-kotsu/feeds/GTFS-Shimantotraffic_Feederbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shimanto-kotsu/feeds/GTFS-Shimantotraffic_Feederbus/files/feed.zip?uid=d70b63bf-0f60-4210-b59c-2825322ef377",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:55.990Z",
+      "sha256": "5c9936b92a2a250da40aff971827acec92f1d736848825df3b325025dd905bdd",
+      "zipBytes": 26908,
+      "dir": "transit/gtfs/shikoku-shimanto-kotsu-GTFS-Shimantotraffic_Feederbus",
+      "zip": "transit/gtfs/shikoku-shimanto-kotsu-GTFS-Shimantotraffic_Feederbus.zip",
+      "stats": {
+        "stops": 40,
+        "routes": 1,
+        "trips": 6,
+        "stopTimes": 192,
+        "calendar": 1,
+        "calendarDates": 1
+      },
+      "feedInfo": {
+        "publisher": "株式会社四万十交通",
+        "publisherUrl": "http://konankanko.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20271001",
+        "version": "ODPT初版"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20271001",
+        "activeServicesOnQueryDate": [
+          "月水金"
+        ],
+        "activeTripsOnQueryDate": 6,
+        "activeStopTimeRowsOnQueryDate": 192,
+        "servedStopsOnQueryDate": 40,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "d70b63bf-0f60-4210-b59c-2825322ef377",
+        "createdAt": "2026-10-14T04:05:30.891341+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-10-01",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-shimanto-kotsu-GTFS-Shimantotraffic_Localbus",
+      "title": "路線バス",
+      "operator": "株式会社四万十交通",
+      "publisher": "株式会社四万十交通",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://konankanko.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shimanto-kotsu/feeds/GTFS-Shimantotraffic_Localbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shimanto-kotsu/feeds/GTFS-Shimantotraffic_Localbus/files/feed.zip?uid=da2733a6-3d93-4e04-abf8-349264469eeb",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:56.272Z",
+      "sha256": "d6c144b5ec2cfede077fc47fa557eb8d6a7e7307b602e8be171268840a90c387",
+      "zipBytes": 371299,
+      "dir": "transit/gtfs/shikoku-shimanto-kotsu-GTFS-Shimantotraffic_Localbus",
+      "zip": "transit/gtfs/shikoku-shimanto-kotsu-GTFS-Shimantotraffic_Localbus.zip",
+      "stats": {
+        "stops": 505,
+        "routes": 10,
+        "trips": 273,
+        "stopTimes": 10019,
+        "calendar": 3,
+        "calendarDates": 159
+      },
+      "feedInfo": {
+        "publisher": "株式会社四万十交通",
+        "publisherUrl": "http://konankanko.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "系統番号の訂正"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "○",
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 70,
+        "activeStopTimeRowsOnQueryDate": 2507,
+        "servedStopsOnQueryDate": 493,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "da2733a6-3d93-4e04-abf8-349264469eeb",
+        "createdAt": "2026-11-03T04:05:22.176465+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-shimantocity-GTFS-Shimantocity_Bus",
+      "title": "四万十市営バス",
+      "operator": "四万十市",
+      "publisher": "四万十市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.shimanto.lg.jp/life/1/7/35/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shimantocity/feeds/GTFS-Shimantocity_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shimantocity/feeds/GTFS-Shimantocity_Bus/files/feed.zip?uid=114938d4-c532-448f-b30d-f6089e5dd20a",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:56.282Z",
+      "sha256": "a2fed5c87c48c31f22c88bd3804bf8443544dde6c5317a0ebf9359349be5ed90",
+      "zipBytes": 74693,
+      "dir": "transit/gtfs/shikoku-shimantocity-GTFS-Shimantocity_Bus",
+      "zip": "transit/gtfs/shikoku-shimantocity-GTFS-Shimantocity_Bus.zip",
+      "stats": {
+        "stops": 149,
+        "routes": 4,
+        "trips": 18,
+        "stopTimes": 459,
+        "calendar": 4,
+        "calendarDates": 21
+      },
+      "feedInfo": {
+        "publisher": "四万十市",
+        "publisherUrl": "http://www.city.shimanto.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270401",
+        "version": "ODPT初版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270401",
+        "activeServicesOnQueryDate": [
+          "勝間標準",
+          "江ノ村標準",
+          "黒尊標準"
+        ],
+        "activeTripsOnQueryDate": 12,
+        "activeStopTimeRowsOnQueryDate": 243,
+        "servedStopsOnQueryDate": 103,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "114938d4-c532-448f-b30d-f6089e5dd20a",
+        "createdAt": "2026-12-19T04:05:35.211219+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-04-01",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-shimantotown-GTFS-Shimantotown_Bus",
+      "title": "四万十町コミュニティバス",
+      "operator": "四万十町",
+      "publisher": "四万十町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.shimanto.lg.jp/outer/kanko_dtl.php?hdnKey=1707",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/shimantotown/feeds/GTFS-Shimantotown_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/shimantotown/feeds/GTFS-Shimantotown_Bus/files/feed.zip?uid=b4529439-7728-438e-9e24-8b59204a7216",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:56.354Z",
+      "sha256": "d798eab728abb0e01311bb30a5e7a6c46e5ac2130bf732ec95a551da1d7c4266",
+      "zipBytes": 314554,
+      "dir": "transit/gtfs/shikoku-shimantotown-GTFS-Shimantotown_Bus",
+      "zip": "transit/gtfs/shikoku-shimantotown-GTFS-Shimantotown_Bus.zip",
+      "stats": {
+        "stops": 487,
+        "routes": 25,
+        "trips": 184,
+        "stopTimes": 4339,
+        "calendar": 5,
+        "calendarDates": 5
+      },
+      "feedInfo": {
+        "publisher": "四万十町",
+        "publisherUrl": "https://www.town.shimanto.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270401",
+        "version": "ODPT初版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270401",
+        "activeServicesOnQueryDate": [
+          "金曜"
+        ],
+        "activeTripsOnQueryDate": 37,
+        "activeStopTimeRowsOnQueryDate": 1061,
+        "servedStopsOnQueryDate": 156,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "b4529439-7728-438e-9e24-8b59204a7216",
+        "createdAt": "2026-12-19T04:05:35.979677+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-04-01",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-sukumocity-GTFS-Sukumocity_Ferry",
+      "title": "宿毛市営定期船航路「沖の島航路」",
+      "operator": "宿毛市",
+      "publisher": "宿毛市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.sukumo.kochi.jp/01/10/01/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/sukumocity/feeds/GTFS-Sukumocity_Ferry",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/sukumocity/feeds/GTFS-Sukumocity_Ferry/files/feed.zip?uid=16133f3a-14b6-4dca-9cab-db5cd6cb5203",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:56.331Z",
+      "sha256": "0f8a36aa3cf56812202ede15c1b0b1f3f0c8a4980423555d1c579b501235ee5f",
+      "zipBytes": 6800,
+      "dir": "transit/gtfs/shikoku-sukumocity-GTFS-Sukumocity_Ferry",
+      "zip": "transit/gtfs/shikoku-sukumocity-GTFS-Sukumocity_Ferry.zip",
+      "stats": {
+        "stops": 4,
+        "routes": 1,
+        "trips": 3,
+        "stopTimes": 14,
+        "calendar": 1,
+        "calendarDates": 7
+      },
+      "feedInfo": {
+        "publisher": "宿毛市",
+        "publisherUrl": "http://www.city.sukumo.kochi.jp/",
+        "lang": "ja",
+        "startDate": "20260810",
+        "endDate": "20270811",
+        "version": "年次更新2026(ODPT初版)"
+      },
+      "calendar": {
+        "startDate": "20260810",
+        "endDate": "20270811",
+        "activeServicesOnQueryDate": [
+          "通年"
+        ],
+        "activeTripsOnQueryDate": 2,
+        "activeStopTimeRowsOnQueryDate": 10,
+        "servedStopsOnQueryDate": 4,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "16133f3a-14b6-4dca-9cab-db5cd6cb5203",
+        "createdAt": "2026-12-23T04:05:35.525444+09:00",
+        "fromDate": "2026-08-10",
+        "toDate": "2027-08-11",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-sukumocity-GTFS-Sukumocity_Hanabus",
+      "title": "宿毛市コミュニティバス「はなちゃんバス」",
+      "operator": "宿毛市",
+      "publisher": "宿毛市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.sukumo.kochi.jp/01/10/01/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/sukumocity/feeds/GTFS-Sukumocity_Hanabus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/sukumocity/feeds/GTFS-Sukumocity_Hanabus/files/feed.zip?uid=36698dc6-2755-4580-b538-12b7b44d5c28",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:56.566Z",
+      "sha256": "20b0ecfb67cb5c8dec2d4bc9721f8a85f9ced952a422901f4e4b76ead930c648",
+      "zipBytes": 95038,
+      "dir": "transit/gtfs/shikoku-sukumocity-GTFS-Sukumocity_Hanabus",
+      "zip": "transit/gtfs/shikoku-sukumocity-GTFS-Sukumocity_Hanabus.zip",
+      "stats": {
+        "stops": 57,
+        "routes": 5,
+        "trips": 40,
+        "stopTimes": 550,
+        "calendar": 5,
+        "calendarDates": 30
+      },
+      "feedInfo": {
+        "publisher": "宿毛市",
+        "publisherUrl": "http://www.city.sukumo.kochi.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270410",
+        "version": "ODPT初版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270410",
+        "activeServicesOnQueryDate": [
+          "平",
+          "水金",
+          "火金"
+        ],
+        "activeTripsOnQueryDate": 24,
+        "activeStopTimeRowsOnQueryDate": 334,
+        "servedStopsOnQueryDate": 37,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "36698dc6-2755-4580-b538-12b7b44d5c28",
+        "createdAt": "2026-12-23T04:05:34.805191+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-04-10",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-sukumocity-GTFS-Sukumocity_Yururinbus",
+      "title": "宿毛市「ゆるりんバス」",
+      "operator": "宿毛市",
+      "publisher": "宿毛市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.sukumo.kochi.jp/01/10/01/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/sukumocity/feeds/GTFS-Sukumocity_Yururinbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/sukumocity/feeds/GTFS-Sukumocity_Yururinbus/files/feed.zip?uid=1330ae53-6103-4f71-a94a-dcfb6817afbb",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:56.605Z",
+      "sha256": "39c0d236f15f7f3bfa28f440017a6f6d67edcba978d24b50efc0a2c35871b146",
+      "zipBytes": 33135,
+      "dir": "transit/gtfs/shikoku-sukumocity-GTFS-Sukumocity_Yururinbus",
+      "zip": "transit/gtfs/shikoku-sukumocity-GTFS-Sukumocity_Yururinbus.zip",
+      "stats": {
+        "stops": 8,
+        "routes": 2,
+        "trips": 9,
+        "stopTimes": 45,
+        "calendar": 3,
+        "calendarDates": 168
+      },
+      "feedInfo": {
+        "publisher": "宿毛市",
+        "publisherUrl": "https://www.city.sukumo.kochi.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270430",
+        "version": "2026年度(ODPT初版)"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270430",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 4,
+        "activeStopTimeRowsOnQueryDate": 20,
+        "servedStopsOnQueryDate": 7,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "1330ae53-6103-4f71-a94a-dcfb6817afbb",
+        "createdAt": "2026-12-23T04:05:37.135935+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-04-30",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-tanotown-GTFS-Tanotown_Bus",
+      "title": "田野町コミュニティーバス「たのくるバス」",
+      "operator": "田野町",
+      "publisher": "田野町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://tanocho.jp/living/traffic_bus",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tanotown/feeds/GTFS-Tanotown_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tanotown/feeds/GTFS-Tanotown_Bus/files/feed.zip?uid=126734ed-c13f-48a2-bb80-5fffd04d1404",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:56.647Z",
+      "sha256": "e5b322b67e4872b57d34ab10f688baf2859fc1ee75f49e258cc2e0b18a1fe83b",
+      "zipBytes": 19174,
+      "dir": "transit/gtfs/shikoku-tanotown-GTFS-Tanotown_Bus",
+      "zip": "transit/gtfs/shikoku-tanotown-GTFS-Tanotown_Bus.zip",
+      "stats": {
+        "stops": 37,
+        "routes": 2,
+        "trips": 18,
+        "stopTimes": 380,
+        "calendar": 2,
+        "calendarDates": 8
+      },
+      "feedInfo": {
+        "publisher": "田野町",
+        "publisherUrl": "https://tanocho.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20271001",
+        "version": "ODPT初版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20271001",
+        "activeServicesOnQueryDate": [
+          "大野線"
+        ],
+        "activeTripsOnQueryDate": 10,
+        "activeStopTimeRowsOnQueryDate": 260,
+        "servedStopsOnQueryDate": 32,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "126734ed-c13f-48a2-bb80-5fffd04d1404",
+        "createdAt": "2026-12-19T04:05:34.113464+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-10-01",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-tokubus-nanbu-tokushimabusnanbu",
+      "title": "徳島バス南部株式会社",
+      "operator": "徳島バス南部株式会社",
+      "publisher": "徳島バス南部株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://nanbu.tokubus.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tokubus-nanbu/feeds/tokushimabusnanbu",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tokubus-nanbu/feeds/tokushimabusnanbu/files/feed.zip?uid=af217a35-bbfb-4f11-b6d9-a9dcfab7c712",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:56.682Z",
+      "sha256": "629fd86b1192370389f2373d7d601efb55771e882a72875cd672ef85b2eb70a8",
+      "zipBytes": 309313,
+      "dir": "transit/gtfs/shikoku-tokubus-nanbu-tokushimabusnanbu",
+      "zip": "transit/gtfs/shikoku-tokubus-nanbu-tokushimabusnanbu.zip",
+      "stats": {
+        "stops": 376,
+        "routes": 13,
+        "trips": 77,
+        "stopTimes": 3613,
+        "calendar": 1,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "徳島バス南部",
+        "publisherUrl": "https://nanbu.tokubus.co.jp/",
+        "lang": "ja",
+        "startDate": "20251001",
+        "endDate": "20261231",
+        "version": "2025/10/01改正-見える化ver2.6e"
+      },
+      "calendar": {
+        "startDate": "20251001",
+        "endDate": "20261231",
+        "activeServicesOnQueryDate": [
+          "全日"
+        ],
+        "activeTripsOnQueryDate": 77,
+        "activeStopTimeRowsOnQueryDate": 3613,
+        "servedStopsOnQueryDate": 376,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "af217a35-bbfb-4f11-b6d9-a9dcfab7c712",
+        "createdAt": "2025-10-06T12:39:18.142500+09:00",
+        "fromDate": "2025-10-01",
+        "toDate": "2026-12-31",
+        "memo": "牟岐駅前乗り入れ 調剤薬局前新設 時刻の変更"
+      }
+    },
+    {
+      "name": "shikoku-tokubus-tokushimabus",
+      "title": "徳島バス株式会社",
+      "operator": "徳島バス株式会社",
+      "publisher": "徳島バス株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.tokubus.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tokubus/feeds/tokushimabus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tokubus/feeds/tokushimabus/files/feed.zip?uid=d6b7a3ae-3501-4040-9d50-060bb872b27c",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:57.223Z",
+      "sha256": "216ff5dcb6c00c9e06f38fc223474aa26078b66d569c7a0127bd299c007d5c99",
+      "zipBytes": 2123134,
+      "dir": "transit/gtfs/shikoku-tokubus-tokushimabus",
+      "zip": "transit/gtfs/shikoku-tokubus-tokushimabus.zip",
+      "stats": {
+        "stops": 1626,
+        "routes": 85,
+        "trips": 1884,
+        "stopTimes": 64819,
+        "calendar": 14,
+        "calendarDates": 420
+      },
+      "feedInfo": {
+        "publisher": "徳島バス",
+        "publisherUrl": "https://www.tokubus.co.jp/",
+        "lang": "ja",
+        "startDate": "20261014",
+        "endDate": "20271231",
+        "version": "2026/10/01改正"
+      },
+      "calendar": {
+        "startDate": "20261014",
+        "endDate": "20271231",
+        "activeServicesOnQueryDate": [
+          "O_0010_1",
+          "O_0020_1",
+          "O_0030_1",
+          "O_0040_1",
+          "O_0050_1",
+          "O_0070_1",
+          "O_0080_1"
+        ],
+        "activeTripsOnQueryDate": 1008,
+        "activeStopTimeRowsOnQueryDate": 34953,
+        "servedStopsOnQueryDate": 1626,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "d6b7a3ae-3501-4040-9d50-060bb872b27c",
+        "createdAt": "2026-12-17T01:17:40.109550+09:00",
+        "fromDate": "2026-10-14",
+        "toDate": "2027-12-31",
+        "memo": "金比羅前停留所移設（上下とも、10月14日実施予定）対応、 貞方北停留所増設（南行、10月13日実施予定）対応、 2026年10月1日改正ダイヤ"
+      }
+    },
+    {
+      "name": "shikoku-tokushima-miyoshicity-miyoshicitybus",
+      "title": "三好市営バス",
+      "operator": "三好市",
+      "publisher": "三好市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.miyoshi.i-tokushima.jp/docs/4287.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tokushima-miyoshicity/feeds/miyoshicitybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tokushima-miyoshicity/feeds/miyoshicitybus/files/feed.zip?uid=12c810bc-1183-4fff-917b-88bf14a127c1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:56.935Z",
+      "sha256": "41b42f717cf8d744bcbc69e1f0b010e15c881154b593ff1351cf901308e48960",
+      "zipBytes": 255396,
+      "dir": "transit/gtfs/shikoku-tokushima-miyoshicity-miyoshicitybus",
+      "zip": "transit/gtfs/shikoku-tokushima-miyoshicity-miyoshicitybus.zip",
+      "stats": {
+        "stops": 548,
+        "routes": 15,
+        "trips": 166,
+        "stopTimes": 4566,
+        "calendar": 15,
+        "calendarDates": 2070
+      },
+      "feedInfo": {
+        "publisher": "三好市",
+        "publisherUrl": "https://www.miyoshi.i-tokushima.jp/docs/4287.html",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "全日（元旦休）",
+          "冬季（名頃）",
+          "平日",
+          "平日・土曜",
+          "平日・土曜（冬）",
+          "平日（冬季）",
+          "平日（晦日休）"
+        ],
+        "activeTripsOnQueryDate": 118,
+        "activeStopTimeRowsOnQueryDate": 3319,
+        "servedStopsOnQueryDate": 545,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "12c810bc-1183-4fff-917b-88bf14a127c1",
+        "createdAt": "2026-03-23T14:00:08.567319+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "〇令和8年4月1日ダイヤ改正 １：野呂内線（新規路線） 四国交通の路線廃止に伴い、市営バスとして新たに運行 ２：佐野池田線（既存路線） 朝の１往復について、運行ルートを一部変更して他の便と統一 また、路線の延長（池田バスターミナル～三好病院玄関前）と運賃の変更 ３：井内線（既存路線） 一部の便のダイヤ変更 ４：名頃線の剣山行き便の運行予定日  〇令和7年度ダイヤ改正の反映 漆川線、出合線、吾橋・有瀬線"
+      }
+    },
+    {
+      "name": "shikoku-tokushima-shiei-tokushimacitybus",
+      "title": "徳島市営バス",
+      "operator": "徳島市交通局",
+      "publisher": "徳島市交通局",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.tokushima.tokushima.jp/bus/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tokushima-shiei/feeds/tokushimacitybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tokushima-shiei/feeds/tokushimacitybus/files/feed.zip?uid=414de2ed-3de0-412e-a1e0-438f62759bb1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:56.956Z",
+      "sha256": "45846a05c031bbb110cd982fbf58b30102a4d21df627ae76914311941e3d87f6",
+      "zipBytes": 80825,
+      "dir": "transit/gtfs/shikoku-tokushima-shiei-tokushimacitybus",
+      "zip": "transit/gtfs/shikoku-tokushima-shiei-tokushimacitybus.zip",
+      "stats": {
+        "stops": 106,
+        "routes": 5,
+        "trips": 241,
+        "stopTimes": 5313,
+        "calendar": 2,
+        "calendarDates": 52
+      },
+      "feedInfo": {
+        "publisher": "徳島市交通局",
+        "publisherUrl": "https://www.city.tokushima.tokushima.jp/bus/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/4/01改正"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "O_0201_1"
+        ],
+        "activeTripsOnQueryDate": 107,
+        "activeStopTimeRowsOnQueryDate": 2635,
+        "servedStopsOnQueryDate": 106,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "414de2ed-3de0-412e-a1e0-438f62759bb1",
+        "createdAt": "2026-03-27T11:42:16.144554+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": ""
+      }
+    },
+    {
+      "name": "shikoku-tokushimacity-kamihachimanbus",
+      "title": "上八万コミュニティバス",
+      "operator": "徳島市",
+      "publisher": "徳島市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.tokushima.tokushima.jp/smph/kurashi/koutsu/kotsu/jishuunko_bus/chiikijisyuunkosien.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tokushimacity/feeds/kamihachimanbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tokushimacity/feeds/kamihachimanbus/files/feed.zip?uid=ca69ee7b-4ac2-454c-84ad-082890e87564",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:57.230Z",
+      "sha256": "c94ae4ebdaf1e301d77f7ffdf93c6fc3a102fd25652ed953827792e3b974f79b",
+      "zipBytes": 23843,
+      "dir": "transit/gtfs/shikoku-tokushimacity-kamihachimanbus",
+      "zip": "transit/gtfs/shikoku-tokushimacity-kamihachimanbus.zip",
+      "stats": {
+        "stops": 31,
+        "routes": 3,
+        "trips": 15,
+        "stopTimes": 260,
+        "calendar": 3,
+        "calendarDates": 30
+      },
+      "feedInfo": {
+        "publisher": "徳島市",
+        "publisherUrl": "https://www.city.tokushima.tokushima.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "金曜日"
+        ],
+        "activeTripsOnQueryDate": 5,
+        "activeStopTimeRowsOnQueryDate": 90,
+        "servedStopsOnQueryDate": 18,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "ca69ee7b-4ac2-454c-84ad-082890e87564",
+        "createdAt": "2026-03-11T09:37:01.770820+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "廃止バス停：あおばの杜、吉岡宅前 新規バス停：八万温泉、中川宅前"
+      }
+    },
+    {
+      "name": "shikoku-tosacity-GTFS-Tosacity_Bus",
+      "title": "土佐市コミュニティバス「ドラゴンバス」",
+      "operator": "土佐市",
+      "publisher": "土佐市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=5707",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tosacity/feeds/GTFS-Tosacity_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tosacity/feeds/GTFS-Tosacity_Bus/files/feed.zip?uid=22c146c9-9e7f-480d-bb84-de8c5211947d",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:57.492Z",
+      "sha256": "37195a5b498b6cefbc40ddfb26446821500c5a1af7e15d8fc5617b51f74f4bee",
+      "zipBytes": 211369,
+      "dir": "transit/gtfs/shikoku-tosacity-GTFS-Tosacity_Bus",
+      "zip": "transit/gtfs/shikoku-tosacity-GTFS-Tosacity_Bus.zip",
+      "stats": {
+        "stops": 177,
+        "routes": 3,
+        "trips": 104,
+        "stopTimes": 6596,
+        "calendar": 3,
+        "calendarDates": 46
+      },
+      "feedInfo": {
+        "publisher": "土佐市",
+        "publisherUrl": "http://www.city.tosa.lg.jp/",
+        "lang": "ja",
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "version": "改正"
+      },
+      "calendar": {
+        "startDate": "20261001",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 30,
+        "activeStopTimeRowsOnQueryDate": 1821,
+        "servedStopsOnQueryDate": 177,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "22c146c9-9e7f-480d-bb84-de8c5211947d",
+        "createdAt": "2026-09-05T04:05:23.695692+09:00",
+        "fromDate": "2026-10-01",
+        "toDate": "2027-09-30",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Airportbus",
+      "title": "空港連絡バス",
+      "operator": "とさでん交通株式会社",
+      "publisher": "とさでん交通株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.tosaden.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tosaden-kotsu/feeds/GTFS-Tosadentraffic_Airportbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tosaden-kotsu/feeds/GTFS-Tosadentraffic_Airportbus/files/feed.zip?uid=317db5c4-cc3b-41d2-a9f4-8300c9032ec3",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:57.499Z",
+      "sha256": "1bf9fa0614c306e20c39ea412c20a58c8cb8b0bf1432155f5f035f0ad03a3757",
+      "zipBytes": 14120,
+      "dir": "transit/gtfs/shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Airportbus",
+      "zip": "transit/gtfs/shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Airportbus.zip",
+      "stats": {
+        "stops": 27,
+        "routes": 2,
+        "trips": 44,
+        "stopTimes": 474,
+        "calendar": 2,
+        "calendarDates": 0
+      },
+      "feedInfo": {
+        "publisher": "とさでん交通株式会社",
+        "publisherUrl": "https://www.tosaden.co.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20270115",
+        "version": "2026月12月1日版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270115",
+        "activeServicesOnQueryDate": [
+          "特別ダイヤ１"
+        ],
+        "activeTripsOnQueryDate": 22,
+        "activeStopTimeRowsOnQueryDate": 237,
+        "servedStopsOnQueryDate": 27,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "317db5c4-cc3b-41d2-a9f4-8300c9032ec3",
+        "createdAt": "2026-12-01T04:05:19.186270+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-01-15",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Regularbus",
+      "title": "路線バス",
+      "operator": "とさでん交通株式会社",
+      "publisher": "とさでん交通株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.tosaden.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tosaden-kotsu/feeds/GTFS-Tosadentraffic_Regularbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tosaden-kotsu/feeds/GTFS-Tosadentraffic_Regularbus/files/feed.zip?uid=a64425d4-67dc-449a-ade6-576717fa6785",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:57.861Z",
+      "sha256": "1b67f14c25081ad8444c3f9ed329b33a6f7a4882f759f23364508d63113bcbe8",
+      "zipBytes": 748687,
+      "dir": "transit/gtfs/shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Regularbus",
+      "zip": "transit/gtfs/shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Regularbus.zip",
+      "stats": {
+        "stops": 820,
+        "routes": 25,
+        "trips": 718,
+        "stopTimes": 31924,
+        "calendar": 2,
+        "calendarDates": 30
+      },
+      "feedInfo": {
+        "publisher": "とさでん交通株式会社",
+        "publisherUrl": "https://www.tosaden.co.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20271003",
+        "version": "要分見直し"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20270930",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 398,
+        "activeStopTimeRowsOnQueryDate": 17358,
+        "servedStopsOnQueryDate": 819,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "a64425d4-67dc-449a-ade6-576717fa6785",
+        "createdAt": "2026-12-01T04:05:19.393535+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-10-03",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Streetcar",
+      "title": "路面電車",
+      "operator": "とさでん交通株式会社",
+      "publisher": "とさでん交通株式会社",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.tosaden.co.jp/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tosaden-kotsu/feeds/GTFS-Tosadentraffic_Streetcar",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tosaden-kotsu/feeds/GTFS-Tosadentraffic_Streetcar/files/feed.zip?uid=e30063ee-668f-4a14-b280-743910b85c51",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:57.714Z",
+      "sha256": "212b51162d6b4aac6c0f8a2c80543f6699126e11c098ba519d663932c43501a2",
+      "zipBytes": 292027,
+      "dir": "transit/gtfs/shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Streetcar",
+      "zip": "transit/gtfs/shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Streetcar.zip",
+      "stats": {
+        "stops": 152,
+        "routes": 4,
+        "trips": 1024,
+        "stopTimes": 27485,
+        "calendar": 2,
+        "calendarDates": 156
+      },
+      "feedInfo": {
+        "publisher": "とさでん交通株式会社",
+        "publisherUrl": "https://www.tosaden.co.jp/",
+        "lang": "ja",
+        "startDate": "20260801",
+        "endDate": "20270430",
+        "version": "calendar_datesの訂正"
+      },
+      "calendar": {
+        "startDate": "20260801",
+        "endDate": "20270430",
+        "activeServicesOnQueryDate": [
+          "●",
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 537,
+        "activeStopTimeRowsOnQueryDate": 14292,
+        "servedStopsOnQueryDate": 152,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "e30063ee-668f-4a14-b280-743910b85c51",
+        "createdAt": "2026-09-28T04:05:28.249608+09:00",
+        "fromDate": "2026-08-01",
+        "toDate": "2027-04-30",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-tosashimizucity-GTFS-Tosashimizucity_Bus",
+      "title": "土佐清水市デマンド交通「おでかけ号」",
+      "operator": "土佐清水市",
+      "publisher": "土佐清水市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.tosashimizu.kochi.jp/kurashi/section/kikaku/12668.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tosashimizucity/feeds/GTFS-Tosashimizucity_Bus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tosashimizucity/feeds/GTFS-Tosashimizucity_Bus/files/feed.zip?uid=b5f3483f-14eb-44a4-a488-4e5bec7c0837",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:57.927Z",
+      "sha256": "12bcaeb60946dd7af2646a519b25ab151cb80616223baec03095e28c01cc7f4c",
+      "zipBytes": 7763,
+      "dir": "transit/gtfs/shikoku-tosashimizucity-GTFS-Tosashimizucity_Bus",
+      "zip": "transit/gtfs/shikoku-tosashimizucity-GTFS-Tosashimizucity_Bus.zip",
+      "stats": {
+        "stops": 36,
+        "routes": 3,
+        "trips": 16,
+        "stopTimes": 168,
+        "calendar": 1,
+        "calendarDates": 15
+      },
+      "feedInfo": {
+        "publisher": "土佐清水市",
+        "publisherUrl": "https://www.city.tosashimizu.kochi.jp/",
+        "lang": "ja",
+        "startDate": "20261201",
+        "endDate": "20271001",
+        "version": "2026年12月版"
+      },
+      "calendar": {
+        "startDate": "20261201",
+        "endDate": "20271001",
+        "activeServicesOnQueryDate": [
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 16,
+        "activeStopTimeRowsOnQueryDate": 168,
+        "servedStopsOnQueryDate": 36,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "b5f3483f-14eb-44a4-a488-4e5bec7c0837",
+        "createdAt": "2026-12-15T04:05:32.244316+09:00",
+        "fromDate": "2026-12-01",
+        "toDate": "2027-10-01",
+        "memo": "自動取り込み"
+      }
+    },
+    {
+      "name": "shikoku-tsurugitown-tsurugitownbus",
+      "title": "つるぎ町コミュニティーバス",
+      "operator": "つるぎ町",
+      "publisher": "つるぎ町",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.town.tokushima-tsurugi.lg.jp/docs/3550.html",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/tsurugitown/feeds/tsurugitownbus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/tsurugitown/feeds/tsurugitownbus/files/feed.zip?uid=e52f729e-eaf1-47ca-959a-bf399d186237",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:58.081Z",
+      "sha256": "49dfb0bad06606e98170cb22d62997fac7c9c064d94e392087a511e48df1da48",
+      "zipBytes": 23933,
+      "dir": "transit/gtfs/shikoku-tsurugitown-tsurugitownbus",
+      "zip": "transit/gtfs/shikoku-tsurugitown-tsurugitownbus.zip",
+      "stats": {
+        "stops": 120,
+        "routes": 2,
+        "trips": 27,
+        "stopTimes": 809,
+        "calendar": 4,
+        "calendarDates": 241
+      },
+      "feedInfo": {
+        "publisher": "つるぎ町",
+        "publisherUrl": "https://www.town.tokushima-tsurugi.lg.jp/",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日",
+          "平日"
+        ],
+        "activeTripsOnQueryDate": 16,
+        "activeStopTimeRowsOnQueryDate": 646,
+        "servedStopsOnQueryDate": 117,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "e52f729e-eaf1-47ca-959a-bf399d186237",
+        "createdAt": "2026-03-04T15:20:29.514488+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "20260401ダイヤ改正"
+      }
+    },
+    {
+      "name": "shikoku-yoshinogawacity-yoshinogawacitybus",
+      "title": "吉野川市代替バス",
+      "operator": "吉野川市",
+      "publisher": "吉野川市",
+      "sourceType": "GTFSデータリポジトリ",
+      "datasetPage": "https://www.city.yoshinogawa.lg.jp/docs/2025030300034/",
+      "sitePage": "https://gtfs-data.jp/",
+      "apiEndpoint": "https://api.gtfs-data.jp/v2/organizations/yoshinogawacity/feeds/yoshinogawacitybus",
+      "feedUrl": "https://api.gtfs-data.jp/v2/organizations/yoshinogawacity/feeds/yoshinogawacitybus/files/feed.zip?uid=557df7f5-8546-4cd9-b4c9-b5f6af9eed9e",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "fetchedAt": "2026-12-24T05:22:58.156Z",
+      "sha256": "dafeb1152c594dbe44cd7277b633178db8ab699eabae42fca2960e8f7643eaa3",
+      "zipBytes": 20125,
+      "dir": "transit/gtfs/shikoku-yoshinogawacity-yoshinogawacitybus",
+      "zip": "transit/gtfs/shikoku-yoshinogawacity-yoshinogawacitybus.zip",
+      "stats": {
+        "stops": 29,
+        "routes": 1,
+        "trips": 8,
+        "stopTimes": 203,
+        "calendar": 1,
+        "calendarDates": 1
+      },
+      "feedInfo": {
+        "publisher": "吉野川市",
+        "publisherUrl": "https://www.city.yoshinogawa.lg.jp/top.html",
+        "lang": "ja",
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "version": "2026/04/01改正-見える化ver2.6h"
+      },
+      "calendar": {
+        "startDate": "20260401",
+        "endDate": "20270331",
+        "activeServicesOnQueryDate": [
+          "全日"
+        ],
+        "activeTripsOnQueryDate": 8,
+        "activeStopTimeRowsOnQueryDate": 203,
+        "servedStopsOnQueryDate": 29,
+        "coversQueryDate": true
+      },
+      "sourceVersion": {
+        "rid": "current",
+        "uid": "557df7f5-8546-4cd9-b4c9-b5f6af9eed9e",
+        "createdAt": "2026-03-16T10:53:34.198138+09:00",
+        "fromDate": "2026-04-01",
+        "toDate": "2027-03-31",
+        "memo": "年次更新（ダイヤ改正なし）"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "name": "shikoku-hidakavillage-GTFS-Hidakavill_Bus",
+      "title": "日高村「周遊バス」",
+      "operator": "日高村",
+      "license": "CC BY 4.0",
+      "reason": "検証失敗: non-monotonic stop_times: 月木_08時30分_系統111001"
+    },
+    {
+      "name": "shikoku-kochi_pref-GTFS-Kochipref_Ferry",
+      "title": "高知県営渡船",
+      "operator": "高知県",
+      "license": "CC BY 4.0",
+      "reason": "検証失敗: feed too small: {\"stops\":2,\"routes\":1,\"trips\":74,\"stopTimes\":148,\"calendar\":2,\"calendarDates\":0}"
+    },
+    {
+      "name": "shikoku-kochi-seinan-kotsu-GTFS-Seinantraffic_Akamego",
+      "title": "まちなかぐるっと循環周遊バス",
+      "operator": "高知西南交通株式会社",
+      "license": "CC BY 4.0",
+      "reason": "カレンダーが queryDate 2026-12-18 を包含しない（20261001-20270331, activeServices=1, activeTrips=0）"
+    },
+    {
+      "name": "shikoku-kochi-seinan-kotsu-GTFS-Seinantraffic_Riverbus",
+      "title": "四万十川バス",
+      "operator": "高知西南交通株式会社",
+      "license": "CC BY 4.0",
+      "reason": "カレンダーが queryDate 2026-12-18 を包含しない（20260404-20270331, activeServices=1, activeTrips=0）"
+    },
+    {
+      "name": "shikoku-kochi-seinan-kotsu-GTFS-Seinantraffic_Shimaashi",
+      "title": "しまんと・あしずり号",
+      "operator": "高知西南交通株式会社",
+      "license": "CC BY 4.0",
+      "reason": "カレンダーが queryDate 2026-12-18 を包含しない（20260404-20270331, activeServices=1, activeTrips=0）"
+    },
+    {
+      "name": "shikoku-yasudatown-GTFS-Yasudatown_Bus",
+      "title": "安田町コミュニティバス「やすら号」",
+      "operator": "安田町",
+      "license": "CC BY 4.0",
+      "reason": "カレンダーが queryDate 2026-12-18 を包含しない（20261201-20271002, activeServices=0, activeTrips=0）"
+    }
+  ]
+}

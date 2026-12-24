@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T16:17:58.454Z",
+  "generatedAt": "2026-12-24T16:10:22.659Z",
   "region": "chubu",
-  "stops": 18058,
-  "railStops": 734,
-  "mergedClusters": 9763,
-  "feedCount": 136,
+  "stops": 18627,
+  "railStops": 1343,
+  "mergedClusters": 9821,
+  "feedCount": 144,
   "feeds": [
     "nagoya_subway",
     "meitetsu",
@@ -25,6 +25,14 @@
     "toyota_chiikibus",
     "okazaki_bus",
     "toyotetsu_bus",
+    "jr_central_conventional",
+    "chubu_tokai_kanto_rail",
+    "shizutetsu",
+    "entetsu",
+    "tarumi",
+    "gakunan",
+    "yoro",
+    "nagaragawa",
     "chubu-hashimacity-HashimaCityCommunityBus",
     "chubu-gerocity-gerobus",
     "chubu-kanicity-satsukibus",
@@ -143,12 +151,12 @@
     "chubu-kisotown-kisotown",
     "chubu-kisovillage-kisovill"
   ],
-  "routes": 1490,
-  "trips": 74262,
-  "stopTimes": 1436123,
-  "calendarServices": 627,
-  "calendarDates": 21801,
-  "zipBytes": 10521727,
+  "routes": 1518,
+  "trips": 81979,
+  "stopTimes": 1540459,
+  "calendarServices": 641,
+  "calendarDates": 21833,
+  "zipBytes": 11319273,
   "feedSummaries": [
     {
       "name": "nagoya_subway",
@@ -282,6 +290,62 @@
       "routes": 216,
       "trips": 3062,
       "stopTimes": 67891
+    },
+    {
+      "name": "jr_central_conventional",
+      "stops": 417,
+      "routes": 13,
+      "trips": 3385,
+      "stopTimes": 48567
+    },
+    {
+      "name": "chubu_tokai_kanto_rail",
+      "stops": 133,
+      "routes": 9,
+      "trips": 3178,
+      "stopTimes": 39295
+    },
+    {
+      "name": "shizutetsu",
+      "stops": 15,
+      "routes": 1,
+      "trips": 507,
+      "stopTimes": 7404
+    },
+    {
+      "name": "entetsu",
+      "stops": 18,
+      "routes": 1,
+      "trips": 166,
+      "stopTimes": 2988
+    },
+    {
+      "name": "tarumi",
+      "stops": 19,
+      "routes": 1,
+      "trips": 108,
+      "stopTimes": 1204
+    },
+    {
+      "name": "gakunan",
+      "stops": 10,
+      "routes": 1,
+      "trips": 132,
+      "stopTimes": 1320
+    },
+    {
+      "name": "yoro",
+      "stops": 27,
+      "routes": 1,
+      "trips": 155,
+      "stopTimes": 1838
+    },
+    {
+      "name": "nagaragawa",
+      "stops": 38,
+      "routes": 1,
+      "trips": 86,
+      "stopTimes": 1720
     },
     {
       "name": "chubu-hashimacity-HashimaCityCommunityBus",

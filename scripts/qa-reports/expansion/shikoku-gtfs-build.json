@@ -1,0 +1,530 @@
+{
+  "generatedAt": "2026-12-24T05:23:14.675Z",
+  "region": "shikoku",
+  "stops": 6540,
+  "railStops": 76,
+  "mergedClusters": 4583,
+  "feedCount": 64,
+  "feeds": [
+    "shikoku-akicity-GTFS-Akicity_Bus",
+    "shikoku-asatetu-asakaigantetsudo",
+    "shikoku-geiseivillage-GTFS-Geiseivill_Bus",
+    "shikoku-higashimiyoshitown-higashimiyoshitownbus",
+    "shikoku-inotown-GTFS-Inotown_HongawaArea",
+    "shikoku-inotown-GTFS-Inotown_Loopbus",
+    "shikoku-jr-shikoku-bus-kochi-GTFS-JRbus_Otochi",
+    "shikoku-kaiyotown-kaiyotownbus",
+    "shikoku-kamicity-GTFS-Kamicity_Bus",
+    "shikoku-kamicity-GTFS-Kamicity_Demandbus",
+    "shikoku-kanonjicity-kanonjishi-noriaibus",
+    "shikoku-khkhokubu-kotsu-GTFS-Hokubutraffic_Localbus",
+    "shikoku-kitagawavillage-GTFS-Kitagawavill_Bus",
+    "shikoku-kitajimatown-kitajimatownfukushibus",
+    "shikoku-kochi-ekimae-kanko-GTFS-Ekimae_Expressbus",
+    "shikoku-kochi-kanko-convention-GTFS-KVCA_MY-YUbus",
+    "shikoku-kochi-konancity-GTFS-Konancity_Bus",
+    "shikoku-kochi-koryo-kotsu-GTFS-Koryotraffic_Localbus",
+    "shikoku-kochi-seinan-kotsu-GTFS-Seinan_Expressbus",
+    "shikoku-kochi-seinan-kotsu-GTFS-Seinantraffic_Localbus",
+    "shikoku-kochi-suzakicity-GTFS-Susakicity_Bus",
+    "shikoku-kochi-suzakicity-GTFS-Susakicity_Ferry",
+    "shikoku-kochi-tobu-kotsu-GTFS-Tobutraffic_Localbus",
+    "shikoku-kochi-tsunotown-GTFS-Tsunotown_Bus",
+    "shikoku-kochiap-GTFS-KochIAP_AirportShare",
+    "shikoku-kotosan-marugame-community",
+    "shikoku-kotosan-sakaide-local",
+    "shikoku-kuroiwa-kanko-GTFS-Kuroiwakanko_Localbus",
+    "shikoku-matsushigetown-matsushigetownbus",
+    "shikoku-miharavillage-GTFS-Miharavill_Bus",
+    "shikoku-mitoyocity-mitoyocommunitybus",
+    "shikoku-motoyamatown-GTFS-Motoyamatown_Bus",
+    "shikoku-murotocity-GTFS-Murotocity_Bus",
+    "shikoku-nakatosatown-GTFS-Nakatosatown_Bus",
+    "shikoku-nakatown-nakatownbus",
+    "shikoku-nangokucity-GTFS-Nankokucity_AirportShare",
+    "shikoku-nangokucity-GTFS-Nankokucity_Bus",
+    "shikoku-naoshimatown-naoshima",
+    "shikoku-narutocity-narutocitychiikibus",
+    "shikoku-narutocity-narutocitytosen",
+    "shikoku-otsukitown-GTFS-Otsukitown_Bus",
+    "shikoku-reihoku-kanko-GTFS-Reihokukanko_Localbus",
+    "shikoku-sakawatown-GTFS-Sakawatown_Bus",
+    "shikoku-seisan-kanko-seisankanko_limousine",
+    "shikoku-shimanto-kotsu-GTFS-Shimantotraffic_Feederbus",
+    "shikoku-shimanto-kotsu-GTFS-Shimantotraffic_Localbus",
+    "shikoku-shimantocity-GTFS-Shimantocity_Bus",
+    "shikoku-shimantotown-GTFS-Shimantotown_Bus",
+    "shikoku-sukumocity-GTFS-Sukumocity_Ferry",
+    "shikoku-sukumocity-GTFS-Sukumocity_Hanabus",
+    "shikoku-sukumocity-GTFS-Sukumocity_Yururinbus",
+    "shikoku-tanotown-GTFS-Tanotown_Bus",
+    "shikoku-tokubus-nanbu-tokushimabusnanbu",
+    "shikoku-tokubus-tokushimabus",
+    "shikoku-tokushima-miyoshicity-miyoshicitybus",
+    "shikoku-tokushima-shiei-tokushimacitybus",
+    "shikoku-tokushimacity-kamihachimanbus",
+    "shikoku-tosacity-GTFS-Tosacity_Bus",
+    "shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Airportbus",
+    "shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Regularbus",
+    "shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Streetcar",
+    "shikoku-tosashimizucity-GTFS-Tosashimizucity_Bus",
+    "shikoku-tsurugitown-tsurugitownbus",
+    "shikoku-yoshinogawacity-yoshinogawacitybus"
+  ],
+  "routes": 462,
+  "trips": 7960,
+  "stopTimes": 274139,
+  "calendarServices": 226,
+  "calendarDates": 5374,
+  "zipBytes": 2527168,
+  "feedSummaries": [
+    {
+      "name": "shikoku-akicity-GTFS-Akicity_Bus",
+      "stops": 100,
+      "routes": 8,
+      "trips": 44,
+      "stopTimes": 843
+    },
+    {
+      "name": "shikoku-asatetu-asakaigantetsudo",
+      "stops": 16,
+      "routes": 2,
+      "trips": 40,
+      "stopTimes": 286
+    },
+    {
+      "name": "shikoku-geiseivillage-GTFS-Geiseivill_Bus",
+      "stops": 43,
+      "routes": 3,
+      "trips": 21,
+      "stopTimes": 274
+    },
+    {
+      "name": "shikoku-higashimiyoshitown-higashimiyoshitownbus",
+      "stops": 63,
+      "routes": 2,
+      "trips": 15,
+      "stopTimes": 478
+    },
+    {
+      "name": "shikoku-inotown-GTFS-Inotown_HongawaArea",
+      "stops": 19,
+      "routes": 2,
+      "trips": 22,
+      "stopTimes": 188
+    },
+    {
+      "name": "shikoku-inotown-GTFS-Inotown_Loopbus",
+      "stops": 67,
+      "routes": 1,
+      "trips": 11,
+      "stopTimes": 494
+    },
+    {
+      "name": "shikoku-jr-shikoku-bus-kochi-GTFS-JRbus_Otochi",
+      "stops": 58,
+      "routes": 1,
+      "trips": 22,
+      "stopTimes": 641
+    },
+    {
+      "name": "shikoku-kaiyotown-kaiyotownbus",
+      "stops": 68,
+      "routes": 3,
+      "trips": 21,
+      "stopTimes": 547
+    },
+    {
+      "name": "shikoku-kamicity-GTFS-Kamicity_Bus",
+      "stops": 313,
+      "routes": 11,
+      "trips": 91,
+      "stopTimes": 2138
+    },
+    {
+      "name": "shikoku-kamicity-GTFS-Kamicity_Demandbus",
+      "stops": 49,
+      "routes": 2,
+      "trips": 9,
+      "stopTimes": 180
+    },
+    {
+      "name": "shikoku-kanonjicity-kanonjishi-noriaibus",
+      "stops": 77,
+      "routes": 6,
+      "trips": 31,
+      "stopTimes": 942
+    },
+    {
+      "name": "shikoku-khkhokubu-kotsu-GTFS-Hokubutraffic_Localbus",
+      "stops": 437,
+      "routes": 2,
+      "trips": 101,
+      "stopTimes": 10436
+    },
+    {
+      "name": "shikoku-kitagawavillage-GTFS-Kitagawavill_Bus",
+      "stops": 42,
+      "routes": 7,
+      "trips": 31,
+      "stopTimes": 326
+    },
+    {
+      "name": "shikoku-kitajimatown-kitajimatownfukushibus",
+      "stops": 80,
+      "routes": 8,
+      "trips": 20,
+      "stopTimes": 280
+    },
+    {
+      "name": "shikoku-kochi-ekimae-kanko-GTFS-Ekimae_Expressbus",
+      "stops": 16,
+      "routes": 4,
+      "trips": 4,
+      "stopTimes": 20
+    },
+    {
+      "name": "shikoku-kochi-kanko-convention-GTFS-KVCA_MY-YUbus",
+      "stops": 16,
+      "routes": 1,
+      "trips": 96,
+      "stopTimes": 912
+    },
+    {
+      "name": "shikoku-kochi-konancity-GTFS-Konancity_Bus",
+      "stops": 202,
+      "routes": 12,
+      "trips": 117,
+      "stopTimes": 2857
+    },
+    {
+      "name": "shikoku-kochi-koryo-kotsu-GTFS-Koryotraffic_Localbus",
+      "stops": 583,
+      "routes": 8,
+      "trips": 255,
+      "stopTimes": 14986
+    },
+    {
+      "name": "shikoku-kochi-seinan-kotsu-GTFS-Seinan_Expressbus",
+      "stops": 20,
+      "routes": 1,
+      "trips": 2,
+      "stopTimes": 28
+    },
+    {
+      "name": "shikoku-kochi-seinan-kotsu-GTFS-Seinantraffic_Localbus",
+      "stops": 1009,
+      "routes": 23,
+      "trips": 314,
+      "stopTimes": 16215
+    },
+    {
+      "name": "shikoku-kochi-suzakicity-GTFS-Susakicity_Bus",
+      "stops": 47,
+      "routes": 1,
+      "trips": 14,
+      "stopTimes": 406
+    },
+    {
+      "name": "shikoku-kochi-suzakicity-GTFS-Susakicity_Ferry",
+      "stops": 9,
+      "routes": 1,
+      "trips": 54,
+      "stopTimes": 146
+    },
+    {
+      "name": "shikoku-kochi-tobu-kotsu-GTFS-Tobutraffic_Localbus",
+      "stops": 603,
+      "routes": 5,
+      "trips": 150,
+      "stopTimes": 14388
+    },
+    {
+      "name": "shikoku-kochi-tsunotown-GTFS-Tsunotown_Bus",
+      "stops": 283,
+      "routes": 17,
+      "trips": 81,
+      "stopTimes": 3236
+    },
+    {
+      "name": "shikoku-kochiap-GTFS-KochIAP_AirportShare",
+      "stops": 3,
+      "routes": 1,
+      "trips": 38,
+      "stopTimes": 76
+    },
+    {
+      "name": "shikoku-kotosan-marugame-community",
+      "stops": 311,
+      "routes": 12,
+      "trips": 212,
+      "stopTimes": 9951
+    },
+    {
+      "name": "shikoku-kotosan-sakaide-local",
+      "stops": 295,
+      "routes": 19,
+      "trips": 250,
+      "stopTimes": 7627
+    },
+    {
+      "name": "shikoku-kuroiwa-kanko-GTFS-Kuroiwakanko_Localbus",
+      "stops": 181,
+      "routes": 4,
+      "trips": 55,
+      "stopTimes": 1660
+    },
+    {
+      "name": "shikoku-matsushigetown-matsushigetownbus",
+      "stops": 59,
+      "routes": 4,
+      "trips": 56,
+      "stopTimes": 729
+    },
+    {
+      "name": "shikoku-miharavillage-GTFS-Miharavill_Bus",
+      "stops": 44,
+      "routes": 9,
+      "trips": 45,
+      "stopTimes": 402
+    },
+    {
+      "name": "shikoku-mitoyocity-mitoyocommunitybus",
+      "stops": 372,
+      "routes": 12,
+      "trips": 185,
+      "stopTimes": 5678
+    },
+    {
+      "name": "shikoku-motoyamatown-GTFS-Motoyamatown_Bus",
+      "stops": 93,
+      "routes": 4,
+      "trips": 28,
+      "stopTimes": 1062
+    },
+    {
+      "name": "shikoku-murotocity-GTFS-Murotocity_Bus",
+      "stops": 193,
+      "routes": 8,
+      "trips": 50,
+      "stopTimes": 1938
+    },
+    {
+      "name": "shikoku-nakatosatown-GTFS-Nakatosatown_Bus",
+      "stops": 125,
+      "routes": 7,
+      "trips": 44,
+      "stopTimes": 1107
+    },
+    {
+      "name": "shikoku-nakatown-nakatownbus",
+      "stops": 99,
+      "routes": 7,
+      "trips": 34,
+      "stopTimes": 790
+    },
+    {
+      "name": "shikoku-nangokucity-GTFS-Nankokucity_AirportShare",
+      "stops": 6,
+      "routes": 1,
+      "trips": 32,
+      "stopTimes": 128
+    },
+    {
+      "name": "shikoku-nangokucity-GTFS-Nankokucity_Bus",
+      "stops": 241,
+      "routes": 4,
+      "trips": 52,
+      "stopTimes": 1880
+    },
+    {
+      "name": "shikoku-naoshimatown-naoshima",
+      "stops": 39,
+      "routes": 2,
+      "trips": 89,
+      "stopTimes": 1024
+    },
+    {
+      "name": "shikoku-narutocity-narutocitychiikibus",
+      "stops": 69,
+      "routes": 3,
+      "trips": 39,
+      "stopTimes": 671
+    },
+    {
+      "name": "shikoku-narutocity-narutocitytosen",
+      "stops": 6,
+      "routes": 3,
+      "trips": 118,
+      "stopTimes": 236
+    },
+    {
+      "name": "shikoku-otsukitown-GTFS-Otsukitown_Bus",
+      "stops": 22,
+      "routes": 1,
+      "trips": 6,
+      "stopTimes": 198
+    },
+    {
+      "name": "shikoku-reihoku-kanko-GTFS-Reihokukanko_Localbus",
+      "stops": 468,
+      "routes": 7,
+      "trips": 101,
+      "stopTimes": 3294
+    },
+    {
+      "name": "shikoku-sakawatown-GTFS-Sakawatown_Bus",
+      "stops": 167,
+      "routes": 10,
+      "trips": 71,
+      "stopTimes": 2098
+    },
+    {
+      "name": "shikoku-seisan-kanko-seisankanko_limousine",
+      "stops": 12,
+      "routes": 2,
+      "trips": 14,
+      "stopTimes": 115
+    },
+    {
+      "name": "shikoku-shimanto-kotsu-GTFS-Shimantotraffic_Feederbus",
+      "stops": 40,
+      "routes": 1,
+      "trips": 6,
+      "stopTimes": 192
+    },
+    {
+      "name": "shikoku-shimanto-kotsu-GTFS-Shimantotraffic_Localbus",
+      "stops": 505,
+      "routes": 10,
+      "trips": 273,
+      "stopTimes": 10019
+    },
+    {
+      "name": "shikoku-shimantocity-GTFS-Shimantocity_Bus",
+      "stops": 149,
+      "routes": 4,
+      "trips": 18,
+      "stopTimes": 459
+    },
+    {
+      "name": "shikoku-shimantotown-GTFS-Shimantotown_Bus",
+      "stops": 487,
+      "routes": 25,
+      "trips": 184,
+      "stopTimes": 4339
+    },
+    {
+      "name": "shikoku-sukumocity-GTFS-Sukumocity_Ferry",
+      "stops": 4,
+      "routes": 1,
+      "trips": 3,
+      "stopTimes": 14
+    },
+    {
+      "name": "shikoku-sukumocity-GTFS-Sukumocity_Hanabus",
+      "stops": 57,
+      "routes": 5,
+      "trips": 40,
+      "stopTimes": 550
+    },
+    {
+      "name": "shikoku-sukumocity-GTFS-Sukumocity_Yururinbus",
+      "stops": 8,
+      "routes": 2,
+      "trips": 9,
+      "stopTimes": 45
+    },
+    {
+      "name": "shikoku-tanotown-GTFS-Tanotown_Bus",
+      "stops": 37,
+      "routes": 2,
+      "trips": 18,
+      "stopTimes": 380
+    },
+    {
+      "name": "shikoku-tokubus-nanbu-tokushimabusnanbu",
+      "stops": 376,
+      "routes": 13,
+      "trips": 77,
+      "stopTimes": 3613
+    },
+    {
+      "name": "shikoku-tokubus-tokushimabus",
+      "stops": 1626,
+      "routes": 85,
+      "trips": 1884,
+      "stopTimes": 64819
+    },
+    {
+      "name": "shikoku-tokushima-miyoshicity-miyoshicitybus",
+      "stops": 548,
+      "routes": 15,
+      "trips": 166,
+      "stopTimes": 4566
+    },
+    {
+      "name": "shikoku-tokushima-shiei-tokushimacitybus",
+      "stops": 106,
+      "routes": 5,
+      "trips": 241,
+      "stopTimes": 5313
+    },
+    {
+      "name": "shikoku-tokushimacity-kamihachimanbus",
+      "stops": 31,
+      "routes": 3,
+      "trips": 15,
+      "stopTimes": 260
+    },
+    {
+      "name": "shikoku-tosacity-GTFS-Tosacity_Bus",
+      "stops": 177,
+      "routes": 3,
+      "trips": 104,
+      "stopTimes": 6596
+    },
+    {
+      "name": "shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Airportbus",
+      "stops": 27,
+      "routes": 2,
+      "trips": 44,
+      "stopTimes": 474
+    },
+    {
+      "name": "shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Regularbus",
+      "stops": 820,
+      "routes": 25,
+      "trips": 718,
+      "stopTimes": 31924
+    },
+    {
+      "name": "shikoku-tosaden-kotsu-GTFS-Tosadentraffic_Streetcar",
+      "stops": 152,
+      "routes": 4,
+      "trips": 1024,
+      "stopTimes": 27485
+    },
+    {
+      "name": "shikoku-tosashimizucity-GTFS-Tosashimizucity_Bus",
+      "stops": 36,
+      "routes": 3,
+      "trips": 16,
+      "stopTimes": 168
+    },
+    {
+      "name": "shikoku-tsurugitown-tsurugitownbus",
+      "stops": 120,
+      "routes": 2,
+      "trips": 27,
+      "stopTimes": 809
+    },
+    {
+      "name": "shikoku-yoshinogawacity-yoshinogawacitybus",
+      "stops": 29,
+      "routes": 1,
+      "trips": 8,
+      "stopTimes": 203
+    }
+  ]
+}

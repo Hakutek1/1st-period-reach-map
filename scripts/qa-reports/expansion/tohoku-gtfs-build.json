@@ -1,0 +1,506 @@
+{
+  "generatedAt": "2026-12-24T05:20:32.603Z",
+  "region": "tohoku",
+  "stops": 7454,
+  "railStops": 44,
+  "mergedClusters": 5029,
+  "feedCount": 61,
+  "feeds": [
+    "tohoku-fukauratown-fukaura-town-communitybus",
+    "tohoku-goshogawaracity-goshogawara-communitybus",
+    "tohoku-hachinohe-hachinohe-citybus",
+    "tohoku-hachinohecity-hachinohe-nango",
+    "tohoku-hanamakicity-hanamaki",
+    "tohoku-hashikamitown-hashikamibus",
+    "tohoku-higashinecity-HigashineCity",
+    "tohoku-hirakawacity-hirakawa-sharedtaxi",
+    "tohoku-hiranaitown-hiranaitownbus",
+    "tohoku-hirosakicity-hokusei-noriai",
+    "tohoku-hirosakicity-kounan-tetsudou",
+    "tohoku-ichinosekicity-Ichinosekibus",
+    "tohoku-jr-east-morioka-JR-east_tsugaruline",
+    "tohoku-jr-east-morioka-JReast_wandotaxi",
+    "tohoku-kahokutown-KahokuTown",
+    "tohoku-kaminoyamacity-KaminoyamaCity",
+    "tohoku-kuroishicity-kuroishi",
+    "tohoku-misawacity-misawacity-mebus",
+    "tohoku-mogamigawakotsu-MOGAMIGAWAKOTSU",
+    "tohoku-motomiyacity-motomiyashibus",
+    "tohoku-murayamacity-MurayamaCity",
+    "tohoku-nagaicity-NagaiCity",
+    "tohoku-nakayamatown-NakayamaTown",
+    "tohoku-nanyocity-NanyoCity",
+    "tohoku-nishikawatown-NishikawaTown",
+    "tohoku-obanazawacity-ObanazawaCity",
+    "tohoku-oetown-Oetown",
+    "tohoku-oshucity-bus-oshucity-iwate-jp",
+    "tohoku-otamavillage-otamavillage-bus",
+    "tohoku-sagaecity-SagaeCity",
+    "tohoku-sakatacity-SakataCity",
+    "tohoku-sakegawavillage-SakegawaVillage",
+    "tohoku-sembokucity-bus-city-semboku",
+    "tohoku-shichigahamatown-Gururinko",
+    "tohoku-shichinohetown-shichinohe_community-bus",
+    "tohoku-shimoko-shimokitakotsu",
+    "tohoku-shingovillage-shingo-mizubashogo",
+    "tohoku-shinjobankotsu-SHINJOBANKOTSU",
+    "tohoku-shinjocity-ShinjoCity",
+    "tohoku-shiratakatown-ShiratakaTown",
+    "tohoku-shonaikotsu-SHONAIKOTSU",
+    "tohoku-shonaitown-ShonaiTown",
+    "tohoku-sotogahamatown-sotogahama-townbus",
+    "tohoku-takeyakoutu-takeyakotsu",
+    "tohoku-tendocity-TendoCity",
+    "tohoku-tohokutown-tohoku-town-bus",
+    "tohoku-towadacity-towadacity_communitybus",
+    "tohoku-towadakankodentetsu-toutetsu",
+    "tohoku-tozawavillage-tozawavillagebus",
+    "tohoku-tsugarucity-tsugarucity_localtransportation",
+    "tohoku-tsuruokacity-TsuruokaCity",
+    "tohoku-ugokotsu-ugokotsu_tazawako",
+    "tohoku-yamagata-asahitown-AsahiTown",
+    "tohoku-yamagata-kaneyamatown-KaneyamaTown",
+    "tohoku-yamagata-ogunitown-OguniTown",
+    "tohoku-yamagata-yamagatacity-YamagataCity",
+    "tohoku-yamagatatetsudo-flowerliner",
+    "tohoku-yamakobus-YAMAKOBUS",
+    "tohoku-yamanobetown-YamanobeTown",
+    "tohoku-yomogitavillage-yomogita-communitybus",
+    "tohoku-yonezawacity-Yonezawa"
+  ],
+  "routes": 621,
+  "trips": 7584,
+  "stopTimes": 223848,
+  "calendarServices": 383,
+  "calendarDates": 16686,
+  "zipBytes": 2058643,
+  "feedSummaries": [
+    {
+      "name": "tohoku-fukauratown-fukaura-town-communitybus",
+      "stops": 131,
+      "routes": 5,
+      "trips": 68,
+      "stopTimes": 1782
+    },
+    {
+      "name": "tohoku-goshogawaracity-goshogawara-communitybus",
+      "stops": 123,
+      "routes": 6,
+      "trips": 18,
+      "stopTimes": 384
+    },
+    {
+      "name": "tohoku-hachinohe-hachinohe-citybus",
+      "stops": 679,
+      "routes": 44,
+      "trips": 2118,
+      "stopTimes": 62683
+    },
+    {
+      "name": "tohoku-hachinohecity-hachinohe-nango",
+      "stops": 171,
+      "routes": 6,
+      "trips": 12,
+      "stopTimes": 312
+    },
+    {
+      "name": "tohoku-hanamakicity-hanamaki",
+      "stops": 201,
+      "routes": 5,
+      "trips": 82,
+      "stopTimes": 2528
+    },
+    {
+      "name": "tohoku-hashikamitown-hashikamibus",
+      "stops": 97,
+      "routes": 4,
+      "trips": 42,
+      "stopTimes": 1303
+    },
+    {
+      "name": "tohoku-higashinecity-HigashineCity",
+      "stops": 176,
+      "routes": 8,
+      "trips": 16,
+      "stopTimes": 475
+    },
+    {
+      "name": "tohoku-hirakawacity-hirakawa-sharedtaxi",
+      "stops": 18,
+      "routes": 1,
+      "trips": 4,
+      "stopTimes": 72
+    },
+    {
+      "name": "tohoku-hiranaitown-hiranaitownbus",
+      "stops": 177,
+      "routes": 7,
+      "trips": 51,
+      "stopTimes": 1606
+    },
+    {
+      "name": "tohoku-hirosakicity-hokusei-noriai",
+      "stops": 564,
+      "routes": 16,
+      "trips": 76,
+      "stopTimes": 1265
+    },
+    {
+      "name": "tohoku-hirosakicity-kounan-tetsudou",
+      "stops": 54,
+      "routes": 6,
+      "trips": 100,
+      "stopTimes": 1286
+    },
+    {
+      "name": "tohoku-ichinosekicity-Ichinosekibus",
+      "stops": 575,
+      "routes": 24,
+      "trips": 223,
+      "stopTimes": 6988
+    },
+    {
+      "name": "tohoku-jr-east-morioka-JR-east_tsugaruline",
+      "stops": 19,
+      "routes": 1,
+      "trips": 8,
+      "stopTimes": 152
+    },
+    {
+      "name": "tohoku-jr-east-morioka-JReast_wandotaxi",
+      "stops": 42,
+      "routes": 1,
+      "trips": 8,
+      "stopTimes": 330
+    },
+    {
+      "name": "tohoku-kahokutown-KahokuTown",
+      "stops": 83,
+      "routes": 8,
+      "trips": 35,
+      "stopTimes": 574
+    },
+    {
+      "name": "tohoku-kaminoyamacity-KaminoyamaCity",
+      "stops": 58,
+      "routes": 2,
+      "trips": 17,
+      "stopTimes": 574
+    },
+    {
+      "name": "tohoku-kuroishicity-kuroishi",
+      "stops": 72,
+      "routes": 4,
+      "trips": 28,
+      "stopTimes": 541
+    },
+    {
+      "name": "tohoku-misawacity-misawacity-mebus",
+      "stops": 237,
+      "routes": 6,
+      "trips": 43,
+      "stopTimes": 1391
+    },
+    {
+      "name": "tohoku-mogamigawakotsu-MOGAMIGAWAKOTSU",
+      "stops": 5,
+      "routes": 2,
+      "trips": 10,
+      "stopTimes": 35
+    },
+    {
+      "name": "tohoku-motomiyacity-motomiyashibus",
+      "stops": 108,
+      "routes": 5,
+      "trips": 43,
+      "stopTimes": 869
+    },
+    {
+      "name": "tohoku-murayamacity-MurayamaCity",
+      "stops": 159,
+      "routes": 4,
+      "trips": 19,
+      "stopTimes": 490
+    },
+    {
+      "name": "tohoku-nagaicity-NagaiCity",
+      "stops": 302,
+      "routes": 9,
+      "trips": 54,
+      "stopTimes": 1756
+    },
+    {
+      "name": "tohoku-nakayamatown-NakayamaTown",
+      "stops": 64,
+      "routes": 1,
+      "trips": 8,
+      "stopTimes": 272
+    },
+    {
+      "name": "tohoku-nanyocity-NanyoCity",
+      "stops": 114,
+      "routes": 4,
+      "trips": 39,
+      "stopTimes": 737
+    },
+    {
+      "name": "tohoku-nishikawatown-NishikawaTown",
+      "stops": 221,
+      "routes": 7,
+      "trips": 56,
+      "stopTimes": 1214
+    },
+    {
+      "name": "tohoku-obanazawacity-ObanazawaCity",
+      "stops": 258,
+      "routes": 5,
+      "trips": 54,
+      "stopTimes": 1943
+    },
+    {
+      "name": "tohoku-oetown-Oetown",
+      "stops": 68,
+      "routes": 1,
+      "trips": 13,
+      "stopTimes": 471
+    },
+    {
+      "name": "tohoku-oshucity-bus-oshucity-iwate-jp",
+      "stops": 367,
+      "routes": 12,
+      "trips": 90,
+      "stopTimes": 2611
+    },
+    {
+      "name": "tohoku-otamavillage-otamavillage-bus",
+      "stops": 21,
+      "routes": 4,
+      "trips": 4,
+      "stopTimes": 42
+    },
+    {
+      "name": "tohoku-sagaecity-SagaeCity",
+      "stops": 62,
+      "routes": 4,
+      "trips": 8,
+      "stopTimes": 232
+    },
+    {
+      "name": "tohoku-sakatacity-SakataCity",
+      "stops": 252,
+      "routes": 6,
+      "trips": 49,
+      "stopTimes": 1961
+    },
+    {
+      "name": "tohoku-sakegawavillage-SakegawaVillage",
+      "stops": 129,
+      "routes": 3,
+      "trips": 28,
+      "stopTimes": 687
+    },
+    {
+      "name": "tohoku-sembokucity-bus-city-semboku",
+      "stops": 108,
+      "routes": 4,
+      "trips": 25,
+      "stopTimes": 1061
+    },
+    {
+      "name": "tohoku-shichigahamatown-Gururinko",
+      "stops": 154,
+      "routes": 8,
+      "trips": 81,
+      "stopTimes": 2688
+    },
+    {
+      "name": "tohoku-shichinohetown-shichinohe_community-bus",
+      "stops": 155,
+      "routes": 8,
+      "trips": 29,
+      "stopTimes": 795
+    },
+    {
+      "name": "tohoku-shimoko-shimokitakotsu",
+      "stops": 697,
+      "routes": 14,
+      "trips": 81,
+      "stopTimes": 4568
+    },
+    {
+      "name": "tohoku-shingovillage-shingo-mizubashogo",
+      "stops": 88,
+      "routes": 3,
+      "trips": 80,
+      "stopTimes": 1265
+    },
+    {
+      "name": "tohoku-shinjobankotsu-SHINJOBANKOTSU",
+      "stops": 1416,
+      "routes": 65,
+      "trips": 1536,
+      "stopTimes": 48044
+    },
+    {
+      "name": "tohoku-shinjocity-ShinjoCity",
+      "stops": 132,
+      "routes": 4,
+      "trips": 39,
+      "stopTimes": 718
+    },
+    {
+      "name": "tohoku-shiratakatown-ShiratakaTown",
+      "stops": 69,
+      "routes": 2,
+      "trips": 10,
+      "stopTimes": 220
+    },
+    {
+      "name": "tohoku-shonaikotsu-SHONAIKOTSU",
+      "stops": 668,
+      "routes": 51,
+      "trips": 305,
+      "stopTimes": 9236
+    },
+    {
+      "name": "tohoku-shonaitown-ShonaiTown",
+      "stops": 130,
+      "routes": 8,
+      "trips": 38,
+      "stopTimes": 1236
+    },
+    {
+      "name": "tohoku-sotogahamatown-sotogahama-townbus",
+      "stops": 135,
+      "routes": 9,
+      "trips": 41,
+      "stopTimes": 707
+    },
+    {
+      "name": "tohoku-takeyakoutu-takeyakotsu",
+      "stops": 87,
+      "routes": 6,
+      "trips": 87,
+      "stopTimes": 1224
+    },
+    {
+      "name": "tohoku-tendocity-TendoCity",
+      "stops": 66,
+      "routes": 1,
+      "trips": 16,
+      "stopTimes": 520
+    },
+    {
+      "name": "tohoku-tohokutown-tohoku-town-bus",
+      "stops": 320,
+      "routes": 13,
+      "trips": 34,
+      "stopTimes": 909
+    },
+    {
+      "name": "tohoku-towadacity-towadacity_communitybus",
+      "stops": 134,
+      "routes": 4,
+      "trips": 30,
+      "stopTimes": 794
+    },
+    {
+      "name": "tohoku-towadakankodentetsu-toutetsu",
+      "stops": 935,
+      "routes": 19,
+      "trips": 183,
+      "stopTimes": 8035
+    },
+    {
+      "name": "tohoku-tozawavillage-tozawavillagebus",
+      "stops": 97,
+      "routes": 2,
+      "trips": 31,
+      "stopTimes": 616
+    },
+    {
+      "name": "tohoku-tsugarucity-tsugarucity_localtransportation",
+      "stops": 121,
+      "routes": 3,
+      "trips": 16,
+      "stopTimes": 310
+    },
+    {
+      "name": "tohoku-tsuruokacity-TsuruokaCity",
+      "stops": 303,
+      "routes": 7,
+      "trips": 32,
+      "stopTimes": 795
+    },
+    {
+      "name": "tohoku-ugokotsu-ugokotsu_tazawako",
+      "stops": 74,
+      "routes": 5,
+      "trips": 138,
+      "stopTimes": 4562
+    },
+    {
+      "name": "tohoku-yamagata-asahitown-AsahiTown",
+      "stops": 59,
+      "routes": 3,
+      "trips": 14,
+      "stopTimes": 351
+    },
+    {
+      "name": "tohoku-yamagata-kaneyamatown-KaneyamaTown",
+      "stops": 128,
+      "routes": 6,
+      "trips": 23,
+      "stopTimes": 627
+    },
+    {
+      "name": "tohoku-yamagata-ogunitown-OguniTown",
+      "stops": 133,
+      "routes": 5,
+      "trips": 46,
+      "stopTimes": 1354
+    },
+    {
+      "name": "tohoku-yamagata-yamagatacity-YamagataCity",
+      "stops": 225,
+      "routes": 11,
+      "trips": 89,
+      "stopTimes": 2006
+    },
+    {
+      "name": "tohoku-yamagatatetsudo-flowerliner",
+      "stops": 17,
+      "routes": 1,
+      "trips": 16,
+      "stopTimes": 272
+    },
+    {
+      "name": "tohoku-yamakobus-YAMAKOBUS",
+      "stops": 1434,
+      "routes": 130,
+      "trips": 1079,
+      "stopTimes": 31159
+    },
+    {
+      "name": "tohoku-yamanobetown-YamanobeTown",
+      "stops": 34,
+      "routes": 1,
+      "trips": 2,
+      "stopTimes": 39
+    },
+    {
+      "name": "tohoku-yomogitavillage-yomogita-communitybus",
+      "stops": 78,
+      "routes": 2,
+      "trips": 7,
+      "stopTimes": 272
+    },
+    {
+      "name": "tohoku-yonezawacity-Yonezawa",
+      "stops": 152,
+      "routes": 5,
+      "trips": 52,
+      "stopTimes": 1899
+    }
+  ]
+}
