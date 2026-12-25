@@ -1,0 +1,630 @@
+{
+  "generatedAt": "2026-12-25T04:36:18.117Z",
+  "source": "https://timetable.jr-odekake.net/line-timetable/",
+  "pages": {
+    "2234|holiday": {
+      "route": "JRW_TOKAIDO_KOBE",
+      "directionId": "0",
+      "kept": 403,
+      "dropped": 2,
+      "stopTimes": 10305
+    },
+    "2234|weekday": {
+      "route": "JRW_TOKAIDO_KOBE",
+      "directionId": "0",
+      "kept": 426,
+      "dropped": 2,
+      "stopTimes": 10994
+    },
+    "2235|holiday": {
+      "route": "JRW_TOKAIDO_KOBE",
+      "directionId": "1",
+      "kept": 404,
+      "dropped": 0,
+      "stopTimes": 10266
+    },
+    "2235|weekday": {
+      "route": "JRW_TOKAIDO_KOBE",
+      "directionId": "1",
+      "kept": 433,
+      "dropped": 0,
+      "stopTimes": 10953
+    },
+    "2274|holiday": {
+      "route": "JRW_GAKKENTOSHI",
+      "directionId": "0",
+      "kept": 328,
+      "dropped": 0,
+      "stopTimes": 5622
+    },
+    "2274|weekday": {
+      "route": "JRW_GAKKENTOSHI",
+      "directionId": "0",
+      "kept": 347,
+      "dropped": 0,
+      "stopTimes": 6026
+    },
+    "2275|holiday": {
+      "route": "JRW_GAKKENTOSHI",
+      "directionId": "1",
+      "kept": 305,
+      "dropped": 0,
+      "stopTimes": 5608
+    },
+    "2275|weekday": {
+      "route": "JRW_GAKKENTOSHI",
+      "directionId": "1",
+      "kept": 334,
+      "dropped": 0,
+      "stopTimes": 6074
+    },
+    "2280|holiday": {
+      "route": "JRW_HANWA",
+      "directionId": "0",
+      "kept": 300,
+      "dropped": 0,
+      "stopTimes": 5141
+    },
+    "2280|weekday": {
+      "route": "JRW_HANWA",
+      "directionId": "0",
+      "kept": 329,
+      "dropped": 0,
+      "stopTimes": 5342
+    },
+    "2283|holiday": {
+      "route": "JRW_HANWA",
+      "directionId": "1",
+      "kept": 306,
+      "dropped": 0,
+      "stopTimes": 5017
+    },
+    "2283|weekday": {
+      "route": "JRW_HANWA",
+      "directionId": "1",
+      "kept": 326,
+      "dropped": 0,
+      "stopTimes": 5276
+    },
+    "2298|holiday": {
+      "route": "JRW_YAMATOJI",
+      "directionId": "1",
+      "kept": 163,
+      "dropped": 2,
+      "stopTimes": 2172
+    },
+    "2298|weekday": {
+      "route": "JRW_YAMATOJI",
+      "directionId": "1",
+      "kept": 182,
+      "dropped": 1,
+      "stopTimes": 2416
+    },
+    "2299|holiday": {
+      "route": "JRW_YAMATOJI",
+      "directionId": "0",
+      "kept": 163,
+      "dropped": 3,
+      "stopTimes": 2107
+    },
+    "2299|weekday": {
+      "route": "JRW_YAMATOJI",
+      "directionId": "0",
+      "kept": 177,
+      "dropped": 1,
+      "stopTimes": 2291
+    },
+    "2300|holiday": {
+      "route": "JRW_NARA",
+      "directionId": "0",
+      "kept": 94,
+      "dropped": 0,
+      "stopTimes": 1459
+    },
+    "2300|weekday": {
+      "route": "JRW_NARA",
+      "directionId": "0",
+      "kept": 101,
+      "dropped": 0,
+      "stopTimes": 1561
+    },
+    "2301|holiday": {
+      "route": "JRW_NARA",
+      "directionId": "1",
+      "kept": 94,
+      "dropped": 0,
+      "stopTimes": 1457
+    },
+    "2301|weekday": {
+      "route": "JRW_NARA",
+      "directionId": "1",
+      "kept": 98,
+      "dropped": 0,
+      "stopTimes": 1531
+    },
+    "2310|holiday": {
+      "route": "JRW_OSAKA_HIGASHI",
+      "directionId": "0",
+      "kept": 72,
+      "dropped": 0,
+      "stopTimes": 1030
+    },
+    "2310|weekday": {
+      "route": "JRW_OSAKA_HIGASHI",
+      "directionId": "0",
+      "kept": 71,
+      "dropped": 0,
+      "stopTimes": 1041
+    },
+    "2311|holiday": {
+      "route": "JRW_OSAKA_HIGASHI",
+      "directionId": "1",
+      "kept": 74,
+      "dropped": 0,
+      "stopTimes": 1030
+    },
+    "2311|weekday": {
+      "route": "JRW_OSAKA_HIGASHI",
+      "directionId": "1",
+      "kept": 73,
+      "dropped": 0,
+      "stopTimes": 1041
+    },
+    "2393|holiday": {
+      "route": "JRW_SAGANO_SANIN",
+      "directionId": "0",
+      "kept": 164,
+      "dropped": 1,
+      "stopTimes": 1807
+    },
+    "2393|weekday": {
+      "route": "JRW_SAGANO_SANIN",
+      "directionId": "0",
+      "kept": 169,
+      "dropped": 1,
+      "stopTimes": 1869
+    },
+    "2396|holiday": {
+      "route": "JRW_SAGANO_SANIN",
+      "directionId": "1",
+      "kept": 167,
+      "dropped": 1,
+      "stopTimes": 1782
+    },
+    "2396|weekday": {
+      "route": "JRW_SAGANO_SANIN",
+      "directionId": "1",
+      "kept": 173,
+      "dropped": 0,
+      "stopTimes": 1844
+    },
+    "2861|holiday": {
+      "route": "JRW_OSAKA_LOOP",
+      "directionId": "0",
+      "kept": 506,
+      "dropped": 0,
+      "stopTimes": 5022
+    },
+    "2861|weekday": {
+      "route": "JRW_OSAKA_LOOP",
+      "directionId": "0",
+      "kept": 501,
+      "dropped": 0,
+      "stopTimes": 5233
+    },
+    "2863|holiday": {
+      "route": "JRW_OSAKA_LOOP",
+      "directionId": "1",
+      "kept": 518,
+      "dropped": 0,
+      "stopTimes": 5147
+    },
+    "2863|weekday": {
+      "route": "JRW_OSAKA_LOOP",
+      "directionId": "1",
+      "kept": 516,
+      "dropped": 0,
+      "stopTimes": 5353
+    }
+  },
+  "ambiguous": {
+    "木津|JRW_GAKKENTOSHI": [
+      {
+        "lat": 34.735888,
+        "lon": 135.824925,
+        "operator": ""
+      },
+      {
+        "lat": 34.744181,
+        "lon": 135.088351,
+        "operator": ""
+      }
+    ],
+    "木津|JRW_YAMATOJI": [
+      {
+        "lat": 34.735888,
+        "lon": 135.824925,
+        "operator": ""
+      },
+      {
+        "lat": 34.744181,
+        "lon": 135.088351,
+        "operator": ""
+      }
+    ],
+    "木津|JRW_NARA": [
+      {
+        "lat": 34.735888,
+        "lon": 135.824925,
+        "operator": ""
+      },
+      {
+        "lat": 34.744181,
+        "lon": 135.088351,
+        "operator": ""
+      }
+    ]
+  },
+  "totalTrips": 8317,
+  "totalStopTimes": 133817,
+  "serviceCounts": {
+    "JRW_HOLIDAY": 4061,
+    "JRW_WEEKDAY": 4256
+  },
+  "largeJumps": [
+    {
+      "trip": "JRW_T000040",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000040",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "大阪",
+      "to": "三ノ宮",
+      "km": 27.5
+    },
+    {
+      "trip": "JRW_T000040",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "明石",
+      "to": "姫路",
+      "km": 33.9
+    },
+    {
+      "trip": "JRW_T000045",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "大阪",
+      "to": "三ノ宮",
+      "km": 27.5
+    },
+    {
+      "trip": "JRW_T000045",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "明石",
+      "to": "姫路",
+      "km": 33.9
+    },
+    {
+      "trip": "JRW_T000058",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000069",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000081",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000084",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000084",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "大阪",
+      "to": "三ノ宮",
+      "km": 27.5
+    },
+    {
+      "trip": "JRW_T000084",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "明石",
+      "to": "姫路",
+      "km": 33.9
+    },
+    {
+      "trip": "JRW_T000099",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000110",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000119",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "大阪",
+      "to": "三ノ宮",
+      "km": 27.5
+    },
+    {
+      "trip": "JRW_T000119",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "明石",
+      "to": "姫路",
+      "km": 33.9
+    },
+    {
+      "trip": "JRW_T000123",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000134",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000146",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000153",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "大阪",
+      "to": "三ノ宮",
+      "km": 27.5
+    },
+    {
+      "trip": "JRW_T000153",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "明石",
+      "to": "姫路",
+      "km": 33.9
+    },
+    {
+      "trip": "JRW_T000158",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000166",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "大阪",
+      "to": "三ノ宮",
+      "km": 27.5
+    },
+    {
+      "trip": "JRW_T000166",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "明石",
+      "to": "姫路",
+      "km": 33.9
+    },
+    {
+      "trip": "JRW_T000170",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000181",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000192",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000203",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000211",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "大阪",
+      "to": "三ノ宮",
+      "km": 27.5
+    },
+    {
+      "trip": "JRW_T000211",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "明石",
+      "to": "姫路",
+      "km": 33.9
+    },
+    {
+      "trip": "JRW_T000215",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000226",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000237",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000248",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000259",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000260",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "大阪",
+      "to": "三ノ宮",
+      "km": 27.5
+    },
+    {
+      "trip": "JRW_T000260",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "明石",
+      "to": "姫路",
+      "km": 33.9
+    },
+    {
+      "trip": "JRW_T000271",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000282",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000283",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "大阪",
+      "to": "三ノ宮",
+      "km": 27.5
+    },
+    {
+      "trip": "JRW_T000289",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000295",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000307",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000308",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "大阪",
+      "to": "三ノ宮",
+      "km": 27.5
+    },
+    {
+      "trip": "JRW_T000320",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000328",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "米原",
+      "to": "草津",
+      "km": 44
+    },
+    {
+      "trip": "JRW_T000328",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000332",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000343",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    },
+    {
+      "trip": "JRW_T000344",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "大阪",
+      "to": "三ノ宮",
+      "km": 27.5
+    },
+    {
+      "trip": "JRW_T000355",
+      "route": "JRW_TOKAIDO_KOBE",
+      "from": "京都",
+      "to": "新大阪",
+      "km": 36.5
+    }
+  ],
+  "largeJumpCount": 631,
+  "stopCount": 286,
+  "totalStops": 286,
+  "routeCount": 8
+}

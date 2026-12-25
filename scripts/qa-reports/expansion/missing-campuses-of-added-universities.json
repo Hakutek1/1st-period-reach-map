@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-25T03:19:45.834Z",
-  "addedUniversities": 202,
-  "addedEntries": 324,
-  "railStopsLoaded": 5250,
-  "totalMissingCampuses": 63,
-  "within1500m": 19,
+  "generatedAt": "2026-12-25T04:52:51.695Z",
+  "addedUniversities": 224,
+  "addedEntries": 360,
+  "railStopsLoaded": 5555,
+  "totalMissingCampuses": 62,
+  "within1500m": 13,
   "byRegion": {
     "関東": {
-      "total": 45,
-      "within1500m": 17
+      "total": 42,
+      "within1500m": 12
     },
     "中部": {
-      "total": 5,
-      "within1500m": 2
+      "total": 4,
+      "within1500m": 1
     },
     "近畿": {
-      "total": 6,
+      "total": 8,
       "within1500m": 0
     },
     "九州・沖縄": {
@@ -23,24 +23,28 @@
       "within1500m": 0
     },
     "北海道・東北": {
-      "total": 4,
+      "total": 5,
       "within1500m": 0
     }
   },
   "byPrefecture": {
-    "東京都": 21,
+    "東京都": 18,
     "千葉県": 5,
-    "愛知県": 3,
-    "埼玉県": 10,
+    "愛知県": 2,
+    "埼玉県": 9,
     "神奈川県": 4,
     "三重県": 1,
+    "兵庫県": 1,
     "大阪府": 3,
+    "京都府": 1,
     "静岡県": 2,
     "奈良県": 1,
     "茨城県": 2,
     "滋賀県": 1,
+    "群馬県": 1,
     "栃木県": 3,
     "福岡県": 2,
+    "福島県": 1,
     "山形県": 1,
     "鹿児島県": 1,
     "北海道": 3
@@ -159,39 +163,6 @@
       "within1500m": true
     },
     {
-      "university": "一橋大学",
-      "campus": "千代田キャンパス",
-      "name_ja": "一橋大学千代田キャンパス",
-      "prefecture": "東京都",
-      "region": "関東",
-      "lat": 35.6926247,
-      "lng": 139.7580149,
-      "website": "",
-      "sourceUrl": "https://www.hit-u.ac.jp/guide/campus/index.html",
-      "existingCampuses": [
-        "国立キャンパス"
-      ],
-      "existingEntryIds": [
-        "hitotsubashi"
-      ],
-      "existingFirstPeriod": [
-        {
-          "campus": "国立キャンパス",
-          "firstPeriod": {
-            "start": "08:45",
-            "end": "10:30",
-            "sourceLabel": "開講科目・時間割 - 一橋大学経済学研究科（各時限の時間帯）",
-            "sourceUrl": "https://www.econ.hit-u.ac.jp/jpn/page/students/faculty/timetable/syllabus.html",
-            "fetchedAt": "2026-12-17"
-          }
-        }
-      ],
-      "distanceMeters": 244,
-      "nearestStation": "竹橋 Takebashi",
-      "nearestRegion": "kanto",
-      "within1500m": true
-    },
-    {
       "university": "近畿大学",
       "campus": "近畿大学東京センター",
       "name_ja": "近畿大学",
@@ -221,153 +192,6 @@
       ],
       "distanceMeters": 262,
       "nearestStation": "東京 Tōkyō",
-      "nearestRegion": "chubu",
-      "within1500m": true
-    },
-    {
-      "university": "日本栄養大学",
-      "campus": "駒込キャンパス",
-      "name_ja": "女子栄養大学 駒込キャンパス",
-      "prefecture": "東京都",
-      "region": "関東",
-      "lat": 35.7390405,
-      "lng": 139.7454045,
-      "website": "",
-      "sourceUrl": "",
-      "existingCampuses": [
-        "坂戸キャンパス"
-      ],
-      "existingEntryIds": [
-        "eiyo-sakado"
-      ],
-      "existingFirstPeriod": [
-        {
-          "campus": "坂戸キャンパス",
-          "firstPeriod": {
-            "start": "09:10",
-            "end": "10:50",
-            "sourceLabel": "「学科の概要」1年次の時間割モデル（1限目 9:10〜10:50）｜日本栄養大学",
-            "sourceUrl": "https://www.eiyo.ac.jp/faculty/healthandschoolnursing/overview/",
-            "fetchedAt": "2026-12-24"
-          }
-        }
-      ],
-      "distanceMeters": 331,
-      "nearestStation": "駒込 Komagome",
-      "nearestRegion": "kanto",
-      "within1500m": true
-    },
-    {
-      "university": "東京大学",
-      "campus": "駒場リサーチキャンパス",
-      "name_ja": "東京大学 駒場リサーチキャンパス",
-      "prefecture": "東京都",
-      "region": "関東",
-      "lat": 35.6618644,
-      "lng": 139.6773572,
-      "website": "",
-      "sourceUrl": "https://www.u-tokyo.ac.jp/ja/about/campus-guide/index.html",
-      "existingCampuses": [
-        "本郷キャンパス",
-        "浅野キャンパス",
-        "弥生キャンパス",
-        "駒場Iキャンパス"
-      ],
-      "existingEntryIds": [
-        "utokyo",
-        "utokyo-asano",
-        "utokyo-yayoi",
-        "utokyo-komaba1"
-      ],
-      "existingFirstPeriod": [
-        {
-          "campus": "本郷キャンパス",
-          "firstPeriod": {
-            "start": "08:30",
-            "end": "10:15",
-            "sourceLabel": "東京大学 理学部情報科学科 時間割",
-            "sourceUrl": "https://www.is.s.u-tokyo.ac.jp/student/schedule/",
-            "fetchedAt": "2026-12-17"
-          }
-        },
-        {
-          "campus": "浅野キャンパス",
-          "firstPeriod": {
-            "start": "08:30",
-            "end": "10:15",
-            "sourceLabel": "東京大学大学院工学系研究科 電気系工学専攻・電子情報学専攻「2025年度 時間割」（1限 8:30〜10:15）",
-            "sourceUrl": "https://www.ime.t.u-tokyo.ac.jp/content/files/curriculum2025/2025ELE.pdf",
-            "fetchedAt": "2026-12-24"
-          }
-        },
-        {
-          "campus": "弥生キャンパス",
-          "firstPeriod": {
-            "start": "08:30",
-            "end": "10:15",
-            "sourceLabel": "東京大学大学院農学生命科学研究科 応用生命化学専攻・応用生命工学専攻「時間割」（1限 8:30〜10:15・農学部原則105分）",
-            "sourceUrl": "https://www.bt.a.u-tokyo.ac.jp/senshu/timetable/",
-            "fetchedAt": "2026-12-24"
-          }
-        },
-        {
-          "campus": "駒場Iキャンパス",
-          "firstPeriod": {
-            "start": "08:30",
-            "end": "10:00",
-            "sourceLabel": "東京大学教養学部前期課程「2026年度 時間割表（Sセメスター）」（原則90分・1限 8:30〜10:00）",
-            "sourceUrl": "https://zenkyomu.c.u-tokyo.ac.jp/syllabus/PDF/2026S/jikanwarihyo.pdf",
-            "fetchedAt": "2026-12-24"
-          }
-        }
-      ],
-      "distanceMeters": 389,
-      "nearestStation": "池ノ上 Ikenoue",
-      "nearestRegion": "kanto",
-      "within1500m": true
-    },
-    {
-      "university": "愛知学院大学",
-      "campus": "末盛キャンパス",
-      "name_ja": "愛知学院大学 末盛キャンパス",
-      "prefecture": "愛知県",
-      "region": "中部",
-      "lat": 35.166898,
-      "lng": 136.9566503,
-      "website": "https://www.agu.ac.jp/",
-      "sourceUrl": "https://www.agu.ac.jp/access/",
-      "existingCampuses": [
-        "名城公園キャンパス",
-        "日進キャンパス"
-      ],
-      "existingEntryIds": [
-        "agu-meijo-koen",
-        "agu-nisshin"
-      ],
-      "existingFirstPeriod": [
-        {
-          "campus": "名城公園キャンパス",
-          "firstPeriod": {
-            "start": "09:00",
-            "end": "10:30",
-            "sourceLabel": "愛知学院大学 学生生活「授業について」授業時間帯（名城公園キャンパス）",
-            "sourceUrl": "https://www.agu.ac.jp/life/session/",
-            "fetchedAt": "2026-12-18"
-          }
-        },
-        {
-          "campus": "日進キャンパス",
-          "firstPeriod": {
-            "start": "09:30",
-            "end": "11:00",
-            "sourceLabel": "授業について｜学生生活｜愛知学院大学（授業時間帯（日進キャンパス））",
-            "sourceUrl": "https://www.agu.ac.jp/life/session/",
-            "fetchedAt": "2026-12-18"
-          }
-        }
-      ],
-      "distanceMeters": 409,
-      "nearestStation": "覚王山",
       "nearestRegion": "chubu",
       "within1500m": true
     },
@@ -416,11 +240,13 @@
       "sourceUrl": "https://www.agu.ac.jp/access/",
       "existingCampuses": [
         "名城公園キャンパス",
-        "日進キャンパス"
+        "日進キャンパス",
+        "末盛キャンパス"
       ],
       "existingEntryIds": [
         "agu-meijo-koen",
-        "agu-nisshin"
+        "agu-nisshin",
+        "agu-suemori"
       ],
       "existingFirstPeriod": [
         {
@@ -441,6 +267,16 @@
             "sourceLabel": "授業について｜学生生活｜愛知学院大学（授業時間帯（日進キャンパス））",
             "sourceUrl": "https://www.agu.ac.jp/life/session/",
             "fetchedAt": "2026-12-18"
+          }
+        },
+        {
+          "campus": "末盛キャンパス",
+          "firstPeriod": {
+            "start": "08:40",
+            "end": "10:10",
+            "sourceLabel": "愛知学院大学歯学部 CAMPUS GUIDE 2026「授業時間帯」（1時限 08:40〜10:10）｜愛知学院大学 歯学部",
+            "sourceUrl": "http://www.dent.agu.ac.jp/files/campusguide2026.pdf",
+            "fetchedAt": "2026-12-25"
           }
         }
       ],
@@ -493,10 +329,12 @@
       "website": "",
       "sourceUrl": "https://www.hit-u.ac.jp/guide/campus/index.html",
       "existingCampuses": [
-        "国立キャンパス"
+        "国立キャンパス",
+        "千代田キャンパス"
       ],
       "existingEntryIds": [
-        "hitotsubashi"
+        "hitotsubashi",
+        "hitotsubashi-chiyoda"
       ],
       "existingFirstPeriod": [
         {
@@ -507,6 +345,16 @@
             "sourceLabel": "開講科目・時間割 - 一橋大学経済学研究科（各時限の時間帯）",
             "sourceUrl": "https://www.econ.hit-u.ac.jp/jpn/page/students/faculty/timetable/syllabus.html",
             "fetchedAt": "2026-12-17"
+          }
+        },
+        {
+          "campus": "千代田キャンパス",
+          "firstPeriod": {
+            "start": "08:45",
+            "end": "10:30",
+            "sourceLabel": "一橋大学 経営管理研究科 令和08(2026)年度 授業時間割（第1時限 08:45〜10:30）｜一橋大学",
+            "sourceUrl": "https://www.ba.hub.hit-u.ac.jp/inc/files/programs/schedule/ba_jikanwari.pdf",
+            "fetchedAt": "2026-12-25"
           }
         }
       ],
@@ -688,13 +536,15 @@
         "本郷キャンパス",
         "浅野キャンパス",
         "弥生キャンパス",
-        "駒場Iキャンパス"
+        "駒場Iキャンパス",
+        "駒場リサーチキャンパス"
       ],
       "existingEntryIds": [
         "utokyo",
         "utokyo-asano",
         "utokyo-yayoi",
-        "utokyo-komaba1"
+        "utokyo-komaba1",
+        "utokyo-komaba2"
       ],
       "existingFirstPeriod": [
         {
@@ -736,43 +586,20 @@
             "sourceUrl": "https://zenkyomu.c.u-tokyo.ac.jp/syllabus/PDF/2026S/jikanwarihyo.pdf",
             "fetchedAt": "2026-12-24"
           }
+        },
+        {
+          "campus": "駒場リサーチキャンパス",
+          "firstPeriod": {
+            "start": "08:30",
+            "end": "10:15",
+            "sourceLabel": "東京大学大学院工学系研究科 2026年度授業関係日程表（1時限 08:30〜10:15）／先端学際工学専攻 2026年度時間割｜東京大学",
+            "sourceUrl": "https://www.ais.rcast.u-tokyo.ac.jp/content/000026411.pdf",
+            "fetchedAt": "2026-12-25"
+          }
         }
       ],
       "distanceMeters": 726,
       "nearestStation": "柏の葉キャンパス Kashiwanoha-campus",
-      "nearestRegion": "kanto",
-      "within1500m": true
-    },
-    {
-      "university": "日本赤十字看護大学",
-      "campus": "大宮キャンパス",
-      "name_ja": "日本赤十字看護大学",
-      "prefecture": "埼玉県",
-      "region": "関東",
-      "lat": 35.8991828,
-      "lng": 139.6223062,
-      "website": "",
-      "sourceUrl": "https://www.redcross.ac.jp/about/campus/",
-      "existingCampuses": [
-        "広尾キャンパス"
-      ],
-      "existingEntryIds": [
-        "redcross-hiroo"
-      ],
-      "existingFirstPeriod": [
-        {
-          "campus": "広尾キャンパス",
-          "firstPeriod": {
-            "start": "09:00",
-            "end": "10:30",
-            "sourceLabel": "令和8年度 看護学部 時間割【前期】（1限 9:00〜10:30）｜日本赤十字看護大学",
-            "sourceUrl": "https://www.redcross.ac.jp/wp/wp-content/uploads/2026/05/95ffcd6829f029ee53c3b731ddb5a88f.pdf",
-            "fetchedAt": "2026-12-24"
-          }
-        }
-      ],
-      "distanceMeters": 803,
-      "nearestStation": "大宮 Ōmiya",
       "nearestRegion": "kanto",
       "within1500m": true
     },
@@ -787,10 +614,12 @@
       "website": "https://www.shukutoku.ac.jp/university/campus.html",
       "sourceUrl": "https://www.shukutoku.ac.jp/university/campus.html",
       "existingCampuses": [
-        "千葉キャンパス"
+        "千葉キャンパス",
+        "東京キャンパス"
       ],
       "existingEntryIds": [
-        "shukutoku-chiba"
+        "shukutoku-chiba",
+        "shukutoku-tokyo"
       ],
       "existingFirstPeriod": [
         {
@@ -801,44 +630,21 @@
             "sourceLabel": "総合福祉学部「授業公開」科目の開講時間（1時限 9:00〜10:30）｜淑徳大学",
             "sourceUrl": "https://www.shukutoku.ac.jp/academics/sougou/disclosure.html",
             "fetchedAt": "2026-12-24"
+          }
+        },
+        {
+          "campus": "東京キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "淑徳大学 2026年度 学生便覧 第3章 履修の手引（学部共通）「大学での授業 2.授業の時間」（1時限 09:00〜10:30）｜淑徳大学",
+            "sourceUrl": "https://drive.google.com/file/d/1AWoiS-pcAmnAhwti4IJZWx2bJapAAtWl/view?usp=drive_link",
+            "fetchedAt": "2026-12-25"
           }
         }
       ],
       "distanceMeters": 902,
       "nearestStation": "大森台 Ōmoridai",
-      "nearestRegion": "kanto",
-      "within1500m": true
-    },
-    {
-      "university": "淑徳大学",
-      "campus": "東京キャンパス",
-      "name_ja": "東京キャンパス",
-      "prefecture": "東京都",
-      "region": "関東",
-      "lat": 35.766991,
-      "lng": 139.686584,
-      "website": "https://www.shukutoku.ac.jp/university/campus.html",
-      "sourceUrl": "https://www.shukutoku.ac.jp/university/campus.html",
-      "existingCampuses": [
-        "千葉キャンパス"
-      ],
-      "existingEntryIds": [
-        "shukutoku-chiba"
-      ],
-      "existingFirstPeriod": [
-        {
-          "campus": "千葉キャンパス",
-          "firstPeriod": {
-            "start": "09:00",
-            "end": "10:30",
-            "sourceLabel": "総合福祉学部「授業公開」科目の開講時間（1時限 9:00〜10:30）｜淑徳大学",
-            "sourceUrl": "https://www.shukutoku.ac.jp/academics/sougou/disclosure.html",
-            "fetchedAt": "2026-12-24"
-          }
-        }
-      ],
-      "distanceMeters": 916,
-      "nearestStation": "ときわ台 Tokiwadai",
       "nearestRegion": "kanto",
       "within1500m": true
     },
@@ -906,6 +712,75 @@
       "distanceMeters": 1554,
       "nearestStation": "玉垣",
       "nearestRegion": "chubu",
+      "within1500m": false
+    },
+    {
+      "university": "神戸大学",
+      "campus": "鶴甲第2キャンパス",
+      "name_ja": "神戸大学 鶴甲第2キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "lat": 34.7337032,
+      "lng": 135.234019,
+      "website": "",
+      "sourceUrl": "https://www.kobe-u.ac.jp/ja/site/access/",
+      "existingCampuses": [
+        "楠キャンパス",
+        "六甲台第1キャンパス",
+        "六甲台第2キャンパス",
+        "鶴甲第1キャンパス"
+      ],
+      "existingEntryIds": [
+        "kobe-u-kusunoki",
+        "kobe-u-rokko1",
+        "kobe-u-rokko2",
+        "kobe-u-tsurukabuto1"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "楠キャンパス",
+          "firstPeriod": {
+            "start": "08:50",
+            "end": "10:20",
+            "sourceLabel": "神戸大学「授業時間（全学共通・令和8年度）」（1時限 8:50〜10:20）",
+            "sourceUrl": "https://www.kobe-u.ac.jp/ja/campus-life/general/calendar/",
+            "fetchedAt": "2026-12-25"
+          }
+        },
+        {
+          "campus": "六甲台第1キャンパス",
+          "firstPeriod": {
+            "start": "08:50",
+            "end": "10:20",
+            "sourceLabel": "神戸大学「授業時間（全学共通・令和8年度）」（1時限 8:50〜10:20）",
+            "sourceUrl": "https://www.kobe-u.ac.jp/ja/campus-life/general/calendar/",
+            "fetchedAt": "2026-12-25"
+          }
+        },
+        {
+          "campus": "六甲台第2キャンパス",
+          "firstPeriod": {
+            "start": "08:50",
+            "end": "10:20",
+            "sourceLabel": "神戸大学「授業時間（全学共通・令和8年度）」（1時限 8:50〜10:20）",
+            "sourceUrl": "https://www.kobe-u.ac.jp/ja/campus-life/general/calendar/",
+            "fetchedAt": "2026-12-25"
+          }
+        },
+        {
+          "campus": "鶴甲第1キャンパス",
+          "firstPeriod": {
+            "start": "08:50",
+            "end": "10:20",
+            "sourceLabel": "神戸大学「授業時間（全学共通・令和8年度）」（1時限 8:50〜10:20）",
+            "sourceUrl": "https://www.kobe-u.ac.jp/ja/campus-life/general/calendar/",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 1558,
+      "nearestStation": "六甲",
+      "nearestRegion": "kansai",
       "within1500m": false
     },
     {
@@ -1132,13 +1007,15 @@
         "本郷キャンパス",
         "浅野キャンパス",
         "弥生キャンパス",
-        "駒場Iキャンパス"
+        "駒場Iキャンパス",
+        "駒場リサーチキャンパス"
       ],
       "existingEntryIds": [
         "utokyo",
         "utokyo-asano",
         "utokyo-yayoi",
-        "utokyo-komaba1"
+        "utokyo-komaba1",
+        "utokyo-komaba2"
       ],
       "existingFirstPeriod": [
         {
@@ -1179,6 +1056,16 @@
             "sourceLabel": "東京大学教養学部前期課程「2026年度 時間割表（Sセメスター）」（原則90分・1限 8:30〜10:00）",
             "sourceUrl": "https://zenkyomu.c.u-tokyo.ac.jp/syllabus/PDF/2026S/jikanwarihyo.pdf",
             "fetchedAt": "2026-12-24"
+          }
+        },
+        {
+          "campus": "駒場リサーチキャンパス",
+          "firstPeriod": {
+            "start": "08:30",
+            "end": "10:15",
+            "sourceLabel": "東京大学大学院工学系研究科 2026年度授業関係日程表（1時限 08:30〜10:15）／先端学際工学専攻 2026年度時間割｜東京大学",
+            "sourceUrl": "https://www.ais.rcast.u-tokyo.ac.jp/content/000026411.pdf",
+            "fetchedAt": "2026-12-25"
           }
         }
       ],
@@ -1287,6 +1174,39 @@
       "within1500m": false
     },
     {
+      "university": "東京家政学院大学",
+      "campus": "町田キャンパス",
+      "name_ja": "東京家政学院大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "lat": 35.6095272,
+      "lng": 139.3111196,
+      "website": "",
+      "sourceUrl": "https://www.kasei-gakuin.ac.jp/aboutus/campus/",
+      "existingCampuses": [
+        "千代田三番町キャンパス"
+      ],
+      "existingEntryIds": [
+        "kasei-gakuin-chiyoda"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "千代田三番町キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:40",
+            "sourceLabel": "学生便覧（授業時間 千代田三番町） 1限 9:00〜10:40｜東京家政学院大学",
+            "sourceUrl": "https://www.kasei-gakuin.ac.jp/tkgu_cms/wp-content/uploads/2026/12/2025gakuseibinran_1221.pdf",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 1871,
+      "nearestStation": "相原 Aihara",
+      "nearestRegion": "kanto",
+      "within1500m": false
+    },
+    {
       "university": "国士舘大学",
       "campus": "多摩南野キャンパス",
       "name_ja": "国士舘大学 多摩南野キャンパス",
@@ -1317,6 +1237,39 @@
       "distanceMeters": 1961,
       "nearestStation": "多摩センター Tama Center",
       "nearestRegion": "kanto",
+      "within1500m": false
+    },
+    {
+      "university": "佛教大学",
+      "campus": "紫野キャンパス",
+      "name_ja": "佛教大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "lat": 35.0430966,
+      "lng": 135.7372661,
+      "website": "",
+      "sourceUrl": "https://www.bukkyo-u.ac.jp/about/access/",
+      "existingCampuses": [
+        "二条キャンパス"
+      ],
+      "existingEntryIds": [
+        "bukkyo-nijo"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "二条キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "佛教大学「4年間の学びのシステム 授業時間」（1講時目 9:00スタート・1時限90分）",
+            "sourceUrl": "https://www.bukkyo-u.ac.jp/faculty/feature/system/",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 1961,
+      "nearestStation": "北大路",
+      "nearestRegion": "kansai",
       "within1500m": false
     },
     {
@@ -1396,10 +1349,12 @@
       "website": "",
       "sourceUrl": "https://www.shukutoku.ac.jp/university/campus.html",
       "existingCampuses": [
-        "千葉キャンパス"
+        "千葉キャンパス",
+        "東京キャンパス"
       ],
       "existingEntryIds": [
-        "shukutoku-chiba"
+        "shukutoku-chiba",
+        "shukutoku-tokyo"
       ],
       "existingFirstPeriod": [
         {
@@ -1410,6 +1365,16 @@
             "sourceLabel": "総合福祉学部「授業公開」科目の開講時間（1時限 9:00〜10:30）｜淑徳大学",
             "sourceUrl": "https://www.shukutoku.ac.jp/academics/sougou/disclosure.html",
             "fetchedAt": "2026-12-24"
+          }
+        },
+        {
+          "campus": "東京キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "淑徳大学 2026年度 学生便覧 第3章 履修の手引（学部共通）「大学での授業 2.授業の時間」（1時限 09:00〜10:30）｜淑徳大学",
+            "sourceUrl": "https://drive.google.com/file/d/1AWoiS-pcAmnAhwti4IJZWx2bJapAAtWl/view?usp=drive_link",
+            "fetchedAt": "2026-12-25"
           }
         }
       ],
@@ -1851,6 +1816,63 @@
       "within1500m": false
     },
     {
+      "university": "龍谷大学",
+      "campus": "瀬田キャンパス",
+      "name_ja": "龍谷大学 瀬田学舎",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "lat": 34.964761,
+      "lng": 135.9399145,
+      "website": "https://www.ryukoku.ac.jp/about/campus_traffic/seta.html",
+      "sourceUrl": "https://www.ryukoku.ac.jp/about/campus_traffic/seta.html",
+      "existingCampuses": [
+        "深草キャンパス",
+        "大宮キャンパス",
+        "深草町家キャンパス"
+      ],
+      "existingEntryIds": [
+        "ryukoku",
+        "ryukoku-omiya",
+        "ryukoku-fukakusa-machiya"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "深草キャンパス",
+          "firstPeriod": {
+            "start": "09:15",
+            "end": "10:45",
+            "sourceLabel": "龍谷大学 在学生のみなさんへ 授業時間",
+            "sourceUrl": "https://www.ryukoku.ac.jp/campus_career/support/classinfo/hour.html",
+            "fetchedAt": "2026-12-24"
+          }
+        },
+        {
+          "campus": "大宮キャンパス",
+          "firstPeriod": {
+            "start": "09:15",
+            "end": "10:45",
+            "sourceLabel": "龍谷大学 在学生のみなさんへ 授業時間",
+            "sourceUrl": "https://www.ryukoku.ac.jp/campus_career/support/classinfo/hour.html",
+            "fetchedAt": "2026-12-24"
+          }
+        },
+        {
+          "campus": "深草町家キャンパス",
+          "firstPeriod": {
+            "start": "09:15",
+            "end": "10:45",
+            "sourceLabel": "龍谷大学 在学生のみなさんへ 授業時間",
+            "sourceUrl": "https://www.ryukoku.ac.jp/campus_career/support/classinfo/hour.html",
+            "fetchedAt": "2026-12-24"
+          }
+        }
+      ],
+      "distanceMeters": 2798,
+      "nearestStation": "瀬田",
+      "nearestRegion": "kansai",
+      "within1500m": false
+    },
+    {
       "university": "近畿大学",
       "campus": "おおさかメディカルキャンパス",
       "name_ja": "おおさかメディカルキャンパス",
@@ -1929,6 +1951,39 @@
       "within1500m": false
     },
     {
+      "university": "東京福祉大学",
+      "campus": "伊勢崎キャンパス",
+      "name_ja": "東京福祉大学伊勢崎キャンパス",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "lat": 36.2862597,
+      "lng": 139.1937566,
+      "website": "",
+      "sourceUrl": "https://www.tokyo-fukushi.ac.jp/campus/",
+      "existingCampuses": [
+        "王子キャンパス"
+      ],
+      "existingEntryIds": [
+        "tokyo-fukushi-oj"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "王子キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "キャンパスライフ（王子キャンパス時間割例） 1限 9:00〜10:30｜東京福祉大学 心理学部",
+            "sourceUrl": "https://www.tokyo-fukushi.ac.jp/campus/campuslife.html",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 2886,
+      "nearestStation": "剛志 Goshi",
+      "nearestRegion": "kanto",
+      "within1500m": false
+    },
+    {
       "university": "工学院大学",
       "campus": "八王子キャンパス",
       "name_ja": "工学院大学 八王子キャンパス",
@@ -1959,63 +2014,6 @@
       "distanceMeters": 3268,
       "nearestStation": "西八王子 Nishi-Hachiōji",
       "nearestRegion": "chubu",
-      "within1500m": false
-    },
-    {
-      "university": "龍谷大学",
-      "campus": "瀬田キャンパス",
-      "name_ja": "龍谷大学 瀬田学舎",
-      "prefecture": "滋賀県",
-      "region": "近畿",
-      "lat": 34.964761,
-      "lng": 135.9399145,
-      "website": "https://www.ryukoku.ac.jp/about/campus_traffic/seta.html",
-      "sourceUrl": "https://www.ryukoku.ac.jp/about/campus_traffic/seta.html",
-      "existingCampuses": [
-        "深草キャンパス",
-        "大宮キャンパス",
-        "深草町家キャンパス"
-      ],
-      "existingEntryIds": [
-        "ryukoku",
-        "ryukoku-omiya",
-        "ryukoku-fukakusa-machiya"
-      ],
-      "existingFirstPeriod": [
-        {
-          "campus": "深草キャンパス",
-          "firstPeriod": {
-            "start": "09:15",
-            "end": "10:45",
-            "sourceLabel": "龍谷大学 在学生のみなさんへ 授業時間",
-            "sourceUrl": "https://www.ryukoku.ac.jp/campus_career/support/classinfo/hour.html",
-            "fetchedAt": "2026-12-24"
-          }
-        },
-        {
-          "campus": "大宮キャンパス",
-          "firstPeriod": {
-            "start": "09:15",
-            "end": "10:45",
-            "sourceLabel": "龍谷大学 在学生のみなさんへ 授業時間",
-            "sourceUrl": "https://www.ryukoku.ac.jp/campus_career/support/classinfo/hour.html",
-            "fetchedAt": "2026-12-24"
-          }
-        },
-        {
-          "campus": "深草町家キャンパス",
-          "firstPeriod": {
-            "start": "09:15",
-            "end": "10:45",
-            "sourceLabel": "龍谷大学 在学生のみなさんへ 授業時間",
-            "sourceUrl": "https://www.ryukoku.ac.jp/campus_career/support/classinfo/hour.html",
-            "fetchedAt": "2026-12-24"
-          }
-        }
-      ],
-      "distanceMeters": 3343,
-      "nearestStation": "石山寺",
-      "nearestRegion": "kansai",
       "within1500m": false
     },
     {
@@ -2163,6 +2161,63 @@
       "distanceMeters": 4181,
       "nearestStation": "上熊谷 Kami-kumagaya",
       "nearestRegion": "kanto",
+      "within1500m": false
+    },
+    {
+      "university": "関西大学",
+      "campus": "高槻キャンパス",
+      "name_ja": "関西大学 高槻キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "lat": 34.8753528,
+      "lng": 135.5773656,
+      "website": "",
+      "sourceUrl": "https://www.kansai-u.ac.jp/ja/about/campus/",
+      "existingCampuses": [
+        "千里山キャンパス",
+        "高槻ミューズキャンパス",
+        "堺キャンパス"
+      ],
+      "existingEntryIds": [
+        "kansai-u-senriyama",
+        "kansai-u-takatsuki",
+        "kansai-u-sakai"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "千里山キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "関西大学 教務ガイド「各時限の授業時間帯」（第1時限 9:00〜10:30）",
+            "sourceUrl": "https://www.kansai-u.ac.jp/kancan/studentlife/calendar.html",
+            "fetchedAt": "2026-12-25"
+          }
+        },
+        {
+          "campus": "高槻ミューズキャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "関西大学 教務ガイド「各時限の授業時間帯」（第1時限 9:00〜10:30）",
+            "sourceUrl": "https://www.kansai-u.ac.jp/kancan/studentlife/calendar.html",
+            "fetchedAt": "2026-12-25"
+          }
+        },
+        {
+          "campus": "堺キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "関西大学 教務ガイド「各時限の授業時間帯」（第1時限 9:00〜10:30）",
+            "sourceUrl": "https://www.kansai-u.ac.jp/kancan/studentlife/calendar.html",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 4418,
+      "nearestStation": "摂津富田",
+      "nearestRegion": "kansai",
       "within1500m": false
     },
     {
@@ -2367,87 +2422,6 @@
       "within1500m": false
     },
     {
-      "university": "大阪公立大学",
-      "campus": "りんくうキャンパス",
-      "name_ja": "大阪公立大学 りんくうキャンパス",
-      "prefecture": "大阪府",
-      "region": "近畿",
-      "lat": 34.4133374,
-      "lng": 135.3021817,
-      "website": "https://www.omu.ac.jp/about/campus/rinku/",
-      "sourceUrl": "https://www.omu.ac.jp/about/campus/",
-      "existingCampuses": [
-        "阿倍野キャンパス",
-        "I-siteなんば",
-        "森之宮キャンパス",
-        "杉本キャンパス",
-        "中百舌鳥キャンパス"
-      ],
-      "existingEntryIds": [
-        "omu-abeno",
-        "omu-isite-namba",
-        "omu-morinomiya",
-        "omu-sugimoto",
-        "omu-nakamozu"
-      ],
-      "existingFirstPeriod": [
-        {
-          "campus": "阿倍野キャンパス",
-          "firstPeriod": {
-            "start": "09:00",
-            "end": "10:30",
-            "sourceLabel": "大阪公立大学 学事日程・授業関係 授業時間",
-            "sourceUrl": "https://www.omu.ac.jp/campus-life/academic-calendar",
-            "fetchedAt": "2026-12-24"
-          }
-        },
-        {
-          "campus": "I-siteなんば",
-          "firstPeriod": {
-            "start": "09:00",
-            "end": "10:30",
-            "sourceLabel": "大阪公立大学 学事日程・授業関係 授業時間",
-            "sourceUrl": "https://www.omu.ac.jp/campus-life/academic-calendar",
-            "fetchedAt": "2026-12-24"
-          }
-        },
-        {
-          "campus": "森之宮キャンパス",
-          "firstPeriod": {
-            "start": "09:00",
-            "end": "10:30",
-            "sourceLabel": "大阪公立大学 学事日程・授業関係 授業時間",
-            "sourceUrl": "https://www.omu.ac.jp/campus-life/academic-calendar",
-            "fetchedAt": "2026-12-24"
-          }
-        },
-        {
-          "campus": "杉本キャンパス",
-          "firstPeriod": {
-            "start": "09:00",
-            "end": "10:30",
-            "sourceLabel": "大阪公立大学 学事日程・授業関係 授業時間",
-            "sourceUrl": "https://www.omu.ac.jp/campus-life/academic-calendar",
-            "fetchedAt": "2026-12-24"
-          }
-        },
-        {
-          "campus": "中百舌鳥キャンパス",
-          "firstPeriod": {
-            "start": "09:00",
-            "end": "10:30",
-            "sourceLabel": "大阪公立大学 学事日程・授業関係 授業時間",
-            "sourceUrl": "https://www.omu.ac.jp/campus-life/academic-calendar",
-            "fetchedAt": "2026-12-24"
-          }
-        }
-      ],
-      "distanceMeters": 24504,
-      "nearestStation": "なかもず",
-      "nearestRegion": "kansai",
-      "within1500m": false
-    },
-    {
       "university": "帝京大学",
       "campus": "福岡キャンパス",
       "name_ja": "帝京大学",
@@ -2478,6 +2452,39 @@
       "distanceMeters": 34634,
       "nearestStation": "再春医療センター前",
       "nearestRegion": "kyushu",
+      "within1500m": false
+    },
+    {
+      "university": "医療創生大学",
+      "campus": "いわきキャンパス",
+      "name_ja": "医療創生大学",
+      "prefecture": "福島県",
+      "region": "北海道・東北",
+      "lat": 37.0192673,
+      "lng": 140.9180418,
+      "website": "https://www.isu.ac.jp",
+      "sourceUrl": "https://www.isu.ac.jp/",
+      "existingCampuses": [
+        "柏キャンパス"
+      ],
+      "existingEntryIds": [
+        "isu-kashiwa"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "柏キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "履修の手引 2026 1限 9:00〜10:30｜医療創生大学 国際看護学部（柏キャンパス）",
+            "sourceUrl": "https://kn.isu.ac.jp/document/curriculum/courseGuidelines2026.pdf",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 38148,
+      "nearestStation": "高萩 Takahagi",
+      "nearestRegion": "kanto",
       "within1500m": false
     },
     {

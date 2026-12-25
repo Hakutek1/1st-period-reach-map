@@ -71,7 +71,7 @@ function readFeed(dir) {
   };
 }
 
-const EXTRA_RAIL_FEEDS = ['osaka_metro', 'keihan', 'hankyu', 'hanshin', 'kyoto_subway', 'kobe_subway', 'nankai'];
+const EXTRA_RAIL_FEEDS = ['osaka_metro', 'keihan', 'hankyu', 'hanshin', 'jrwest_kansai', 'kyoto_subway', 'kobe_subway', 'nankai'];
 const FEED_NAMES = ['kintetsu', ...EXTRA_RAIL_FEEDS, ...FEEDS.map((feed) => feed.name)];
 const feeds = FEED_NAMES.map((name) => ({name, dir: path.join(GTFS, name)}))
   .filter((f) => fs.existsSync(path.join(f.dir, 'stops.txt')))

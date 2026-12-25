@@ -1,0 +1,547 @@
+{
+  "generatedAt": "2026-12-25T04:22:49.757Z",
+  "source": "https://www.hanshin.co.jp/station/ (official timetable PDF, revised 2025-02-22)",
+  "pdfCount": 202,
+  "routes": {
+    "HS_HONSEN|weekday|d": {
+      "trips": 195,
+      "dropped": 0,
+      "stopTimes": 4065,
+      "depTotal": 3872,
+      "matched": 3676,
+      "failed": 1,
+      "startedMid": 90,
+      "closedByDest": 195,
+      "syntheticOrigin": 0,
+      "gaps": [
+        2,
+        4,
+        2,
+        2,
+        4,
+        2,
+        1,
+        6,
+        2,
+        4,
+        2,
+        2,
+        2,
+        1,
+        1,
+        9,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        7,
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        2,
+        2,
+        10,
+        4,
+        2,
+        2
+      ]
+    },
+    "HS_HONSEN|weekday|u": {
+      "trips": 174,
+      "dropped": 1,
+      "stopTimes": 3774,
+      "depTotal": 3749,
+      "matched": 3565,
+      "failed": 9,
+      "startedMid": 118,
+      "closedByDest": 175,
+      "syntheticOrigin": 0,
+      "gaps": [
+        2,
+        3,
+        7,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        6,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        9,
+        2,
+        1,
+        2,
+        1,
+        2,
+        4,
+        2,
+        6,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "HS_HONSEN|holiday|d": {
+      "trips": 171,
+      "dropped": 1,
+      "stopTimes": 3920,
+      "depTotal": 3755,
+      "matched": 3583,
+      "failed": 0,
+      "startedMid": 66,
+      "closedByDest": 172,
+      "syntheticOrigin": 0,
+      "gaps": [
+        2,
+        4,
+        2,
+        2,
+        4,
+        2,
+        1,
+        6,
+        2,
+        4,
+        2,
+        2,
+        2,
+        1,
+        1,
+        9,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        7,
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        2,
+        1,
+        9,
+        5,
+        2,
+        2
+      ]
+    },
+    "HS_HONSEN|holiday|u": {
+      "trips": 160,
+      "dropped": 2,
+      "stopTimes": 3790,
+      "depTotal": 3731,
+      "matched": 3558,
+      "failed": 11,
+      "startedMid": 117,
+      "closedByDest": 162,
+      "syntheticOrigin": 0,
+      "gaps": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        6,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        9,
+        2,
+        1,
+        2,
+        1,
+        2,
+        4,
+        2,
+        6,
+        2,
+        1,
+        4,
+        2,
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    "HS_NAMBA|weekday|d": {
+      "trips": 69,
+      "dropped": 0,
+      "stopTimes": 759,
+      "depTotal": 690,
+      "matched": 621,
+      "failed": 0,
+      "startedMid": 0,
+      "closedByDest": 69,
+      "syntheticOrigin": 0,
+      "gaps": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ]
+    },
+    "HS_NAMBA|weekday|u": {
+      "trips": 77,
+      "dropped": 0,
+      "stopTimes": 847,
+      "depTotal": 693,
+      "matched": 616,
+      "failed": 0,
+      "startedMid": 77,
+      "closedByDest": 77,
+      "syntheticOrigin": 77,
+      "gaps": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "HS_NAMBA|holiday|d": {
+      "trips": 58,
+      "dropped": 0,
+      "stopTimes": 638,
+      "depTotal": 580,
+      "matched": 522,
+      "failed": 0,
+      "startedMid": 0,
+      "closedByDest": 58,
+      "syntheticOrigin": 0,
+      "gaps": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "HS_NAMBA|holiday|u": {
+      "trips": 53,
+      "dropped": 0,
+      "stopTimes": 583,
+      "depTotal": 477,
+      "matched": 424,
+      "failed": 0,
+      "startedMid": 53,
+      "closedByDest": 53,
+      "syntheticOrigin": 53,
+      "gaps": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "HS_MUKOGAWA|weekday|d": {
+      "trips": 74,
+      "dropped": 0,
+      "stopTimes": 296,
+      "depTotal": 222,
+      "matched": 148,
+      "failed": 0,
+      "startedMid": 0,
+      "closedByDest": 74,
+      "syntheticOrigin": 0,
+      "gaps": [
+        2,
+        2,
+        2
+      ]
+    },
+    "HS_MUKOGAWA|weekday|u": {
+      "trips": 74,
+      "dropped": 0,
+      "stopTimes": 296,
+      "depTotal": 222,
+      "matched": 148,
+      "failed": 0,
+      "startedMid": 0,
+      "closedByDest": 74,
+      "syntheticOrigin": 0,
+      "gaps": [
+        1,
+        2,
+        2
+      ]
+    },
+    "HS_MUKOGAWA|holiday|d": {
+      "trips": 69,
+      "dropped": 0,
+      "stopTimes": 276,
+      "depTotal": 207,
+      "matched": 138,
+      "failed": 0,
+      "startedMid": 0,
+      "closedByDest": 69,
+      "syntheticOrigin": 0,
+      "gaps": [
+        2,
+        1,
+        1
+      ]
+    },
+    "HS_MUKOGAWA|holiday|u": {
+      "trips": 69,
+      "dropped": 0,
+      "stopTimes": 276,
+      "depTotal": 207,
+      "matched": 138,
+      "failed": 0,
+      "startedMid": 0,
+      "closedByDest": 69,
+      "syntheticOrigin": 0,
+      "gaps": [
+        2,
+        1,
+        1
+      ]
+    }
+  },
+  "coverageMissing": {},
+  "fallbackDest": {
+    "honsen|山陽姫路|山陽姫路": 435,
+    "honsen|霞ヶ丘|霞ケ丘": 14,
+    "honsen|東二見|東二見": 40,
+    "honsen|須磨浦公園|須磨浦公園": 7,
+    "honsen|東須磨|東須磨": 50,
+    "honsen|飾磨|飾磨": 11,
+    "honsen|西宮北口|西宮北口": 7,
+    "namba|大和西大寺|大和西大寺": 200,
+    "namba|東花園|東花園": 790,
+    "namba|東生駒|東生駒": 110,
+    "namba|近鉄奈良|近鉄奈良": 170
+  },
+  "coordinatePicks": [
+    {
+      "routeId": "HS_HONSEN",
+      "name": "大阪梅田",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.70141,
+        "lon": 135.497147
+      },
+      "kmFromPrevious": 0.2
+    },
+    {
+      "routeId": "HS_HONSEN",
+      "name": "福島",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.697258,
+        "lon": 135.486844
+      },
+      "kmFromPrevious": 1
+    },
+    {
+      "routeId": "HS_HONSEN",
+      "name": "野田",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.694417,
+        "lon": 135.476184
+      },
+      "kmFromPrevious": 1
+    },
+    {
+      "routeId": "HS_HONSEN",
+      "name": "尼崎",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.718589,
+        "lon": 135.417325
+      },
+      "kmFromPrevious": 0.8
+    },
+    {
+      "routeId": "HS_HONSEN",
+      "name": "今津",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.730778,
+        "lon": 135.351796
+      },
+      "kmFromPrevious": 0.6
+    },
+    {
+      "routeId": "HS_HONSEN",
+      "name": "西宮",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.739022,
+        "lon": 135.348148
+      },
+      "kmFromPrevious": 1
+    },
+    {
+      "routeId": "HS_HONSEN",
+      "name": "芦屋",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.734239,
+        "lon": 135.307012
+      },
+      "kmFromPrevious": 0.8
+    },
+    {
+      "routeId": "HS_HONSEN",
+      "name": "魚崎",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.71262,
+        "lon": 135.269334
+      },
+      "kmFromPrevious": 1.2
+    },
+    {
+      "routeId": "HS_HONSEN",
+      "name": "住吉",
+      "candidates": 4,
+      "chosen": {
+        "lat": 34.712965,
+        "lon": 135.261542
+      },
+      "kmFromPrevious": 0.7
+    },
+    {
+      "routeId": "HS_HONSEN",
+      "name": "御影",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.714902,
+        "lon": 135.255586
+      },
+      "kmFromPrevious": 0.6
+    },
+    {
+      "routeId": "HS_HONSEN",
+      "name": "春日野道",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.699059,
+        "lon": 135.208347
+      },
+      "kmFromPrevious": 1.1
+    },
+    {
+      "routeId": "HS_HONSEN",
+      "name": "神戸三宮",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.693657,
+        "lon": 135.195429
+      },
+      "kmFromPrevious": 1.3
+    },
+    {
+      "routeId": "HS_HONSEN",
+      "name": "元町",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.689361,
+        "lon": 135.187414
+      },
+      "kmFromPrevious": 0.9
+    },
+    {
+      "routeId": "HS_NAMBA",
+      "name": "西九条",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.682725,
+        "lon": 135.465801
+      },
+      "kmFromPrevious": 0.8
+    },
+    {
+      "routeId": "HS_NAMBA",
+      "name": "九条",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.674152,
+        "lon": 135.473137
+      },
+      "kmFromPrevious": 1.2
+    },
+    {
+      "routeId": "HS_NAMBA",
+      "name": "桜川",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.668227,
+        "lon": 135.490294
+      },
+      "kmFromPrevious": 1.1
+    }
+  ],
+  "warnings": [],
+  "totalTrips": 1243,
+  "totalStopTimes": 19520,
+  "tripCount": 1243,
+  "stopTimes": 19520,
+  "stopCount": 53,
+  "totalStops": 53,
+  "routeCount": 3
+}

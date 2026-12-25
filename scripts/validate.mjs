@@ -839,7 +839,7 @@ if (fs.existsSync(abs('transit/gtfs/nagoya_all')) || fs.existsSync(abs('transit/
     const violations = [];
     const seen = new Set();
     const checked = [];
-    const FEED_COORD_MAX_KM = {kintetsu: 120, chubu_tokai_kanto_rail: 100};
+    const FEED_COORD_MAX_KM = {kintetsu: 120, chubu_tokai_kanto_rail: 100, jrwest_kansai: 80};
     for (const name of feeds) {
       const dir = path.join(gtfsRoot, name);
       const routes = parseCsv(fs.readFileSync(path.join(dir, 'routes.txt'), 'utf8'));

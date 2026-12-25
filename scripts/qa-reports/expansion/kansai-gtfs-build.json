@@ -1,15 +1,17 @@
 {
-  "generatedAt": "2026-12-25T03:00:23.872Z",
+  "generatedAt": "2026-12-25T04:37:24.368Z",
   "region": "kansai",
-  "stops": 5915,
-  "railStops": 615,
-  "mergedClusters": 2930,
-  "feedCount": 58,
+  "stops": 6219,
+  "railStops": 920,
+  "mergedClusters": 2957,
+  "feedCount": 60,
   "feeds": [
     "kintetsu",
     "osaka_metro",
     "keihan",
     "hankyu",
+    "hanshin",
+    "jrwest_kansai",
     "kyoto_subway",
     "kobe_subway",
     "ks-omihachimancity-akakonbus",
@@ -65,12 +67,12 @@
     "ks-rinkan-koyasan",
     "ks-aridagawatown-aridagawatownbus"
   ],
-  "routes": 414,
-  "trips": 31697,
-  "stopTimes": 437371,
-  "calendarServices": 246,
+  "routes": 425,
+  "trips": 41257,
+  "stopTimes": 590708,
+  "calendarServices": 250,
   "calendarDates": 11342,
-  "zipBytes": 3251118,
+  "zipBytes": 4272669,
   "feedSummaries": [
     {
       "name": "kintetsu",
@@ -99,6 +101,20 @@
       "routes": 9,
       "trips": 6312,
       "stopTimes": 59714
+    },
+    {
+      "name": "hanshin",
+      "stops": 53,
+      "routes": 3,
+      "trips": 1243,
+      "stopTimes": 19520
+    },
+    {
+      "name": "jrwest_kansai",
+      "stops": 286,
+      "routes": 8,
+      "trips": 8317,
+      "stopTimes": 133817
     },
     {
       "name": "kyoto_subway",
