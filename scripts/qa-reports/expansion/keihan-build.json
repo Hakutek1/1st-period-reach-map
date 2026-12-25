@@ -1,0 +1,1561 @@
+{
+  "generatedAt": "2026-12-25T02:57:23.519Z",
+  "source": {
+    "timetablePage": "https://www.keihan.co.jp/traffic/time-fare/time.html",
+    "retrievalDate": "2026-12-24",
+    "format": "official PDF timetable (full-train matrix PDFs for 京阪本線・鴨東線・中之島線/交野線/宇治線; per-station vector PDFs for 京津線/石山坂本線)",
+    "revisionDates": {
+      "weekday": [
+        "2026-08-24"
+      ],
+      "holiday": [
+        "2026-08-22"
+      ]
+    },
+    "cachedFiles": {
+      "landingPage": 1,
+      "fullTrainPdfs": 12,
+      "otsuStationPdfs": 102
+    }
+  },
+  "constraints": {
+    "sourceUrl": "https://www.keihan.co.jp/traffic/time-fare/time.html",
+    "retrievalDate": "2026-12-24",
+    "skippedLines": [
+      {
+        "line": "石清水八幡宮参道ケーブル",
+        "reason": "別路線・公式時刻表ページに独立掲載のため対象外"
+      }
+    ],
+    "excludedStations": [
+      {
+        "station": "御陵",
+        "line": "京津線",
+        "reason": "京都市交通局（地下鉄東西線）の駅で、京阪の駅時刻表に発車時刻がないため"
+      }
+    ],
+    "throughServiceHandling": "中之島線直通列車は天満橋で中之島線（中之島〜天満橋）と京阪本線（天満橋〜出町柳方面）の2 trip に分割。京津線は京阪山科で打ち切り。"
+  },
+  "attribution": [
+    "京阪電気鉄道 GTFS（非公式変換）",
+    "出典: 京阪電気鉄道 公式サイト「時刻表」 https://www.keihan.co.jp/traffic/time-fare/time.html",
+    "取得日: 2026-12-24 / 平日時刻表改定日: 2026-08-24 / 土休日時刻表改定日: 2026-08-22",
+    "対象路線: 京阪本線・鴨東線、中之島線、交野線、宇治線、京津線、石山坂本線",
+    "石清水八幡宮参道ケーブルは対象外です。",
+    "京津線は京阪山科より先（御陵・太秦天神川方面）を省略しています。",
+    "中之島線直通列車は天満橋で中之島線と京阪本線の2列車に分割しています。",
+    "時刻・路線情報の権利は京阪電気鉄道株式会社に帰属します。",
+    "本ファイルは公式GTFSではありません。"
+  ],
+  "lines": {
+    "KEIHAN_MAIN": {
+      "routeId": "KEIHAN_MAIN",
+      "name": "京阪本線・鴨東線",
+      "stations": 42,
+      "stationNames": [
+        "淀屋橋",
+        "北浜",
+        "天満橋",
+        "京橋",
+        "野江",
+        "関目",
+        "森小路",
+        "千林",
+        "滝井",
+        "土居",
+        "守口市",
+        "西三荘",
+        "門真市",
+        "古川橋",
+        "大和田",
+        "萱島",
+        "寝屋川市",
+        "香里園",
+        "光善寺",
+        "枚方公園",
+        "枚方市",
+        "御殿山",
+        "牧野",
+        "樟葉",
+        "橋本",
+        "石清水八幡宮",
+        "淀",
+        "中書島",
+        "伏見桃山",
+        "丹波橋",
+        "墨染",
+        "藤森",
+        "龍谷大前深草",
+        "伏見稲荷",
+        "鳥羽街道",
+        "東福寺",
+        "七条",
+        "清水五条",
+        "祇園四条",
+        "三条",
+        "神宮丸太町",
+        "出町柳"
+      ],
+      "trips": {
+        "weekday": 765,
+        "holiday": 614
+      },
+      "byDirection": {
+        "weekday_0": 373,
+        "weekday_1": 392,
+        "holiday_0": 306,
+        "holiday_1": 308
+      },
+      "stopTimes": 24626,
+      "sources": {
+        "time01-1": 373,
+        "time01-2": 392,
+        "time01-3": 306,
+        "time01-4": 308
+      }
+    },
+    "KEIHAN_NAKANOSHIMA": {
+      "routeId": "KEIHAN_NAKANOSHIMA",
+      "name": "中之島線",
+      "stations": 5,
+      "stationNames": [
+        "中之島",
+        "渡辺橋",
+        "大江橋",
+        "なにわ橋",
+        "天満橋"
+      ],
+      "trips": {
+        "weekday": 213,
+        "holiday": 183
+      },
+      "byDirection": {
+        "weekday_0": 105,
+        "weekday_1": 108,
+        "holiday_0": 92,
+        "holiday_1": 91
+      },
+      "stopTimes": 1980,
+      "sources": {
+        "time01-1": 105,
+        "time01-2": 108,
+        "time01-3": 92,
+        "time01-4": 91
+      }
+    },
+    "KEIHAN_KATANO": {
+      "routeId": "KEIHAN_KATANO",
+      "name": "交野線",
+      "stations": 8,
+      "stationNames": [
+        "枚方市",
+        "宮之阪",
+        "星ケ丘",
+        "村野",
+        "郡津",
+        "交野市",
+        "河内森",
+        "私市"
+      ],
+      "trips": {
+        "weekday": 200,
+        "holiday": 182
+      },
+      "byDirection": {
+        "weekday_0": 100,
+        "weekday_1": 100,
+        "holiday_0": 91,
+        "holiday_1": 91
+      },
+      "stopTimes": 3056,
+      "sources": {
+        "time02-1": 100,
+        "time02-2": 100,
+        "time02-3": 91,
+        "time02-4": 91
+      }
+    },
+    "KEIHAN_UJI": {
+      "routeId": "KEIHAN_UJI",
+      "name": "宇治線",
+      "stations": 8,
+      "stationNames": [
+        "中書島",
+        "観月橋",
+        "桃山南口",
+        "六地蔵",
+        "木幡",
+        "黄檗",
+        "三室戸",
+        "宇治"
+      ],
+      "trips": {
+        "weekday": 192,
+        "holiday": 178
+      },
+      "byDirection": {
+        "weekday_0": 96,
+        "weekday_1": 96,
+        "holiday_0": 89,
+        "holiday_1": 89
+      },
+      "stopTimes": 2960,
+      "sources": {
+        "time03-1": 96,
+        "time03-2": 96,
+        "time03-3": 89,
+        "time03-4": 89
+      }
+    },
+    "KEIHAN_KEISHIN": {
+      "routeId": "KEIHAN_KEISHIN",
+      "name": "京津線",
+      "stations": 6,
+      "stationNames": [
+        "京阪山科",
+        "四宮",
+        "追分",
+        "大谷",
+        "上栄町",
+        "びわ湖浜大津"
+      ],
+      "trips": {
+        "weekday": 123,
+        "holiday": 123
+      },
+      "byDirection": {
+        "weekday_0": 60,
+        "weekday_1": 63,
+        "holiday_0": 60,
+        "holiday_1": 63
+      },
+      "stopTimes": 1452,
+      "sources": {
+        "keishin-down": 120,
+        "keishin-up": 126
+      }
+    },
+    "KEIHAN_ISHIYAMA": {
+      "routeId": "KEIHAN_ISHIYAMA",
+      "name": "石山坂本線",
+      "stations": 21,
+      "stationNames": [
+        "坂本比叡山口",
+        "松ノ馬場",
+        "穴太",
+        "滋賀里",
+        "南滋賀",
+        "近江神宮前",
+        "京阪大津京",
+        "大津市役所前",
+        "三井寺",
+        "びわ湖浜大津",
+        "島ノ関",
+        "石場",
+        "京阪膳所",
+        "錦",
+        "膳所本町",
+        "中ノ庄",
+        "瓦ヶ浜",
+        "粟津",
+        "京阪石山",
+        "唐橋前",
+        "石山寺"
+      ],
+      "trips": {
+        "weekday": 353,
+        "holiday": 316
+      },
+      "byDirection": {
+        "weekday_0": 177,
+        "weekday_1": 176,
+        "holiday_0": 160,
+        "holiday_1": 156
+      },
+      "stopTimes": 8589,
+      "sources": {
+        "ishiyama-0": 337,
+        "ishiyama-1": 332
+      }
+    }
+  },
+  "stationUsage": {
+    "KEIHAN_MAIN": {
+      "stations": 42,
+      "usedStations": 42,
+      "unusedStations": [],
+      "trips": {
+        "weekday": 765,
+        "holiday": 614
+      },
+      "directions": {
+        "weekday_0": 373,
+        "weekday_1": 392,
+        "holiday_0": 306,
+        "holiday_1": 308
+      },
+      "stopTimes": 24626
+    },
+    "KEIHAN_NAKANOSHIMA": {
+      "stations": 5,
+      "usedStations": 5,
+      "unusedStations": [],
+      "trips": {
+        "weekday": 213,
+        "holiday": 183
+      },
+      "directions": {
+        "weekday_0": 105,
+        "weekday_1": 108,
+        "holiday_0": 92,
+        "holiday_1": 91
+      },
+      "stopTimes": 1980
+    },
+    "KEIHAN_KATANO": {
+      "stations": 8,
+      "usedStations": 8,
+      "unusedStations": [],
+      "trips": {
+        "weekday": 200,
+        "holiday": 182
+      },
+      "directions": {
+        "weekday_0": 100,
+        "weekday_1": 100,
+        "holiday_0": 91,
+        "holiday_1": 91
+      },
+      "stopTimes": 3056
+    },
+    "KEIHAN_UJI": {
+      "stations": 8,
+      "usedStations": 8,
+      "unusedStations": [],
+      "trips": {
+        "weekday": 192,
+        "holiday": 178
+      },
+      "directions": {
+        "weekday_0": 96,
+        "weekday_1": 96,
+        "holiday_0": 89,
+        "holiday_1": 89
+      },
+      "stopTimes": 2960
+    },
+    "KEIHAN_KEISHIN": {
+      "stations": 6,
+      "usedStations": 6,
+      "unusedStations": [],
+      "trips": {
+        "weekday": 123,
+        "holiday": 123
+      },
+      "directions": {
+        "weekday_0": 60,
+        "weekday_1": 63,
+        "holiday_0": 60,
+        "holiday_1": 63
+      },
+      "stopTimes": 1452
+    },
+    "KEIHAN_ISHIYAMA": {
+      "stations": 21,
+      "usedStations": 21,
+      "unusedStations": [],
+      "trips": {
+        "weekday": 353,
+        "holiday": 316
+      },
+      "directions": {
+        "weekday_0": 177,
+        "weekday_1": 176,
+        "holiday_0": 160,
+        "holiday_1": 156
+      },
+      "stopTimes": 8589
+    }
+  },
+  "summary": {
+    "routes": 6,
+    "stations": 86,
+    "officialLineStationCounts": {
+      "KEIHAN_MAIN": 42,
+      "KEIHAN_NAKANOSHIMA": 5,
+      "KEIHAN_KATANO": 8,
+      "KEIHAN_UJI": 8,
+      "KEIHAN_KEISHIN": 6,
+      "KEIHAN_ISHIYAMA": 21
+    },
+    "totalTrips": 3442,
+    "tripsByService": {
+      "weekday": 1846,
+      "holiday": 1596
+    },
+    "totalStopTimes": 42663,
+    "stops": 86,
+    "tripsByRoute": {
+      "KEIHAN_MAIN": {
+        "weekday": 765,
+        "holiday": 614
+      },
+      "KEIHAN_NAKANOSHIMA": {
+        "weekday": 213,
+        "holiday": 183
+      },
+      "KEIHAN_KATANO": {
+        "weekday": 200,
+        "holiday": 182
+      },
+      "KEIHAN_UJI": {
+        "weekday": 192,
+        "holiday": 178
+      },
+      "KEIHAN_KEISHIN": {
+        "weekday": 123,
+        "holiday": 123
+      },
+      "KEIHAN_ISHIYAMA": {
+        "weekday": 353,
+        "holiday": 316
+      }
+    }
+  },
+  "validation": {
+    "trips": 3442,
+    "minStopsBad": 0,
+    "nonMonotone": 0,
+    "duplicateConsecutiveStop": 0,
+    "unknownStop": 0,
+    "wrongDirectionOrder": 0,
+    "maxConsecutiveStopKm": 38.82,
+    "maxConsecutiveStop": {
+      "tripId": "KEIHAN_MAIN_weekday_0_0101",
+      "from": "京橋",
+      "to": "七条",
+      "km": 38.82
+    },
+    "longSkips": [
+      {
+        "tripId": "KEIHAN_MAIN_weekday_0_0101",
+        "from": "京橋",
+        "to": "七条",
+        "km": 38.82
+      },
+      {
+        "tripId": "KEIHAN_MAIN_weekday_1_0294",
+        "from": "七条",
+        "to": "京橋",
+        "km": 38.82
+      },
+      {
+        "tripId": "KEIHAN_MAIN_holiday_0_0046",
+        "from": "京橋",
+        "to": "七条",
+        "km": 38.82
+      },
+      {
+        "tripId": "KEIHAN_MAIN_holiday_0_0064",
+        "from": "京橋",
+        "to": "七条",
+        "km": 38.82
+      },
+      {
+        "tripId": "KEIHAN_MAIN_holiday_0_0082",
+        "from": "京橋",
+        "to": "七条",
+        "km": 38.82
+      },
+      {
+        "tripId": "KEIHAN_MAIN_holiday_0_0098",
+        "from": "京橋",
+        "to": "七条",
+        "km": 38.82
+      },
+      {
+        "tripId": "KEIHAN_MAIN_holiday_1_0196",
+        "from": "七条",
+        "to": "京橋",
+        "km": 38.82
+      },
+      {
+        "tripId": "KEIHAN_MAIN_holiday_1_0206",
+        "from": "七条",
+        "to": "京橋",
+        "km": 38.82
+      },
+      {
+        "tripId": "KEIHAN_MAIN_holiday_1_0220",
+        "from": "七条",
+        "to": "京橋",
+        "km": 38.82
+      },
+      {
+        "tripId": "KEIHAN_MAIN_holiday_1_0230",
+        "from": "七条",
+        "to": "京橋",
+        "km": 38.82
+      }
+    ],
+    "badTrips": [],
+    "routeDirMonotoneBad": [],
+    "longSkipNote": ">25km consecutive stops are 快速特急 (洛楽) services skipping intermediate stations between 京橋 and 七条; not a parsing error.",
+    "stationCountsOk": true,
+    "expectedStops": 86
+  },
+  "coordinatePicks": [
+    {
+      "routeId": "KEIHAN_MAIN",
+      "name": "京橋",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.696989,
+        "lon": 135.532166
+      },
+      "kmFromPrevious": 1.6
+    },
+    {
+      "routeId": "KEIHAN_MAIN",
+      "name": "橋本",
+      "candidates": 3,
+      "chosen": {
+        "lat": 34.881751,
+        "lon": 135.68404
+      },
+      "kmFromPrevious": 2.3
+    },
+    {
+      "routeId": "KEIHAN_MAIN",
+      "name": "三条",
+      "candidates": 2,
+      "chosen": {
+        "lat": 35.00902,
+        "lon": 135.772333
+      },
+      "kmFromPrevious": 0.6
+    }
+  ],
+  "stationCoordinates": [
+    {
+      "stopId": "KEIHAN_KH01",
+      "name": "淀屋橋",
+      "lat": 34.692501,
+      "lon": 135.501293
+    },
+    {
+      "stopId": "KEIHAN_KH02",
+      "name": "北浜",
+      "lat": 34.691505,
+      "lon": 135.507584
+    },
+    {
+      "stopId": "KEIHAN_KH03",
+      "name": "天満橋",
+      "lat": 34.69033,
+      "lon": 135.516422
+    },
+    {
+      "stopId": "KEIHAN_KH04",
+      "name": "京橋",
+      "lat": 34.696989,
+      "lon": 135.532166
+    },
+    {
+      "stopId": "KEIHAN_KH05",
+      "name": "野江",
+      "lat": 34.707121,
+      "lon": 135.543261
+    },
+    {
+      "stopId": "KEIHAN_KH06",
+      "name": "関目",
+      "lat": 34.712502,
+      "lon": 135.546932
+    },
+    {
+      "stopId": "KEIHAN_KH07",
+      "name": "森小路",
+      "lat": 34.719379,
+      "lon": 135.551634
+    },
+    {
+      "stopId": "KEIHAN_KH08",
+      "name": "千林",
+      "lat": 34.724309,
+      "lon": 135.555012
+    },
+    {
+      "stopId": "KEIHAN_KH09",
+      "name": "滝井",
+      "lat": 34.727606,
+      "lon": 135.557271
+    },
+    {
+      "stopId": "KEIHAN_KH10",
+      "name": "土居",
+      "lat": 34.730714,
+      "lon": 135.559922
+    },
+    {
+      "stopId": "KEIHAN_KH11",
+      "name": "守口市",
+      "lat": 34.735304,
+      "lon": 135.565198
+    },
+    {
+      "stopId": "KEIHAN_KH12",
+      "name": "西三荘",
+      "lat": 34.737338,
+      "lon": 135.575658
+    },
+    {
+      "stopId": "KEIHAN_KH13",
+      "name": "門真市",
+      "lat": 34.738056,
+      "lon": 135.582909
+    },
+    {
+      "stopId": "KEIHAN_KH14",
+      "name": "古川橋",
+      "lat": 34.740073,
+      "lon": 135.591662
+    },
+    {
+      "stopId": "KEIHAN_KH15",
+      "name": "大和田",
+      "lat": 34.743006,
+      "lon": 135.602864
+    },
+    {
+      "stopId": "KEIHAN_KH16",
+      "name": "萱島",
+      "lat": 34.74735,
+      "lon": 135.610831
+    },
+    {
+      "stopId": "KEIHAN_KH17",
+      "name": "寝屋川市",
+      "lat": 34.764067,
+      "lon": 135.62084
+    },
+    {
+      "stopId": "KEIHAN_KH18",
+      "name": "香里園",
+      "lat": 34.784758,
+      "lon": 135.630986
+    },
+    {
+      "stopId": "KEIHAN_KH19",
+      "name": "光善寺",
+      "lat": 34.797873,
+      "lon": 135.630203
+    },
+    {
+      "stopId": "KEIHAN_KH20",
+      "name": "枚方公園",
+      "lat": 34.811397,
+      "lon": 135.639387
+    },
+    {
+      "stopId": "KEIHAN_KH21",
+      "name": "枚方市",
+      "lat": 34.816139,
+      "lon": 135.648721
+    },
+    {
+      "stopId": "KEIHAN_KH22",
+      "name": "御殿山",
+      "lat": 34.829165,
+      "lon": 135.653952
+    },
+    {
+      "stopId": "KEIHAN_KH23",
+      "name": "牧野",
+      "lat": 34.843855,
+      "lon": 135.665588
+    },
+    {
+      "stopId": "KEIHAN_KH24",
+      "name": "樟葉",
+      "lat": 34.86195,
+      "lon": 135.675364
+    },
+    {
+      "stopId": "KEIHAN_KH25",
+      "name": "橋本",
+      "lat": 34.881751,
+      "lon": 135.68404
+    },
+    {
+      "stopId": "KEIHAN_KH26",
+      "name": "石清水八幡宮",
+      "lat": 34.884629,
+      "lon": 135.700066
+    },
+    {
+      "stopId": "KEIHAN_KH27",
+      "name": "淀",
+      "lat": 34.906515,
+      "lon": 135.721175
+    },
+    {
+      "stopId": "KEIHAN_KH28",
+      "name": "中書島",
+      "lat": 34.926723,
+      "lon": 135.760166
+    },
+    {
+      "stopId": "KEIHAN_KH29",
+      "name": "伏見桃山",
+      "lat": 34.932806,
+      "lon": 135.764369
+    },
+    {
+      "stopId": "KEIHAN_KH30",
+      "name": "丹波橋",
+      "lat": 34.938908,
+      "lon": 135.7654
+    },
+    {
+      "stopId": "KEIHAN_KH31",
+      "name": "墨染",
+      "lat": 34.948033,
+      "lon": 135.769023
+    },
+    {
+      "stopId": "KEIHAN_KH32",
+      "name": "藤森",
+      "lat": 34.956812,
+      "lon": 135.770208
+    },
+    {
+      "stopId": "KEIHAN_KH33",
+      "name": "龍谷大前深草",
+      "lat": 34.964358,
+      "lon": 135.770101
+    },
+    {
+      "stopId": "KEIHAN_KH34",
+      "name": "伏見稲荷",
+      "lat": 34.968892,
+      "lon": 135.769257
+    },
+    {
+      "stopId": "KEIHAN_KH35",
+      "name": "鳥羽街道",
+      "lat": 34.973492,
+      "lon": 135.770038
+    },
+    {
+      "stopId": "KEIHAN_KH36",
+      "name": "東福寺",
+      "lat": 34.981262,
+      "lon": 135.770021
+    },
+    {
+      "stopId": "KEIHAN_KH37",
+      "name": "七条",
+      "lat": 34.989069,
+      "lon": 135.767914
+    },
+    {
+      "stopId": "KEIHAN_KH38",
+      "name": "清水五条",
+      "lat": 34.995614,
+      "lon": 135.768446
+    },
+    {
+      "stopId": "KEIHAN_KH39",
+      "name": "祇園四条",
+      "lat": 35.003233,
+      "lon": 135.771931
+    },
+    {
+      "stopId": "KEIHAN_KH40",
+      "name": "三条",
+      "lat": 35.00902,
+      "lon": 135.772333
+    },
+    {
+      "stopId": "KEIHAN_KH41",
+      "name": "神宮丸太町",
+      "lat": 35.018668,
+      "lon": 135.772244
+    },
+    {
+      "stopId": "KEIHAN_KH42",
+      "name": "出町柳",
+      "lat": 35.030272,
+      "lon": 135.772679
+    },
+    {
+      "stopId": "KEIHAN_KH54",
+      "name": "中之島",
+      "lat": 34.690895,
+      "lon": 135.486781
+    },
+    {
+      "stopId": "KEIHAN_KH53",
+      "name": "渡辺橋",
+      "lat": 34.693805,
+      "lon": 135.494438
+    },
+    {
+      "stopId": "KEIHAN_KH52",
+      "name": "大江橋",
+      "lat": 34.694327,
+      "lon": 135.49976
+    },
+    {
+      "stopId": "KEIHAN_KH51",
+      "name": "なにわ橋",
+      "lat": 34.692937,
+      "lon": 135.506024
+    },
+    {
+      "stopId": "KEIHAN_KH61",
+      "name": "宮之阪",
+      "lat": 34.813644,
+      "lon": 135.656711
+    },
+    {
+      "stopId": "KEIHAN_KH62",
+      "name": "星ケ丘",
+      "lat": 34.807422,
+      "lon": 135.659881
+    },
+    {
+      "stopId": "KEIHAN_KH63",
+      "name": "村野",
+      "lat": 34.801763,
+      "lon": 135.66421
+    },
+    {
+      "stopId": "KEIHAN_KH64",
+      "name": "郡津",
+      "lat": 34.794537,
+      "lon": 135.669728
+    },
+    {
+      "stopId": "KEIHAN_KH65",
+      "name": "交野市",
+      "lat": 34.786997,
+      "lon": 135.675501
+    },
+    {
+      "stopId": "KEIHAN_KH66",
+      "name": "河内森",
+      "lat": 34.773929,
+      "lon": 135.68549
+    },
+    {
+      "stopId": "KEIHAN_KH67",
+      "name": "私市",
+      "lat": 34.767719,
+      "lon": 135.686601
+    },
+    {
+      "stopId": "KEIHAN_KH71",
+      "name": "観月橋",
+      "lat": 34.928062,
+      "lon": 135.768588
+    },
+    {
+      "stopId": "KEIHAN_KH72",
+      "name": "桃山南口",
+      "lat": 34.931049,
+      "lon": 135.783724
+    },
+    {
+      "stopId": "KEIHAN_KH73",
+      "name": "六地蔵",
+      "lat": 34.931953,
+      "lon": 135.793342
+    },
+    {
+      "stopId": "KEIHAN_KH74",
+      "name": "木幡",
+      "lat": 34.926007,
+      "lon": 135.796069
+    },
+    {
+      "stopId": "KEIHAN_KH75",
+      "name": "黄檗",
+      "lat": 34.914187,
+      "lon": 135.802859
+    },
+    {
+      "stopId": "KEIHAN_KH76",
+      "name": "三室戸",
+      "lat": 34.898862,
+      "lon": 135.806342
+    },
+    {
+      "stopId": "KEIHAN_KH77",
+      "name": "宇治",
+      "lat": 34.894584,
+      "lon": 135.806334
+    },
+    {
+      "stopId": "KEIHAN_OT31",
+      "name": "京阪山科",
+      "lat": 34.992061,
+      "lon": 135.816627
+    },
+    {
+      "stopId": "KEIHAN_OT32",
+      "name": "四宮",
+      "lat": 34.991871,
+      "lon": 135.82391
+    },
+    {
+      "stopId": "KEIHAN_OT33",
+      "name": "追分",
+      "lat": 34.991586,
+      "lon": 135.837168
+    },
+    {
+      "stopId": "KEIHAN_OT34",
+      "name": "大谷",
+      "lat": 34.994189,
+      "lon": 135.853555
+    },
+    {
+      "stopId": "KEIHAN_OT35",
+      "name": "上栄町",
+      "lat": 35.005611,
+      "lon": 135.860392
+    },
+    {
+      "stopId": "KEIHAN_OT12",
+      "name": "びわ湖浜大津",
+      "lat": 35.011122,
+      "lon": 135.864416
+    },
+    {
+      "stopId": "KEIHAN_OT21",
+      "name": "坂本比叡山口",
+      "lat": 35.070468,
+      "lon": 135.871335
+    },
+    {
+      "stopId": "KEIHAN_OT20",
+      "name": "松ノ馬場",
+      "lat": 35.06556,
+      "lon": 135.870378
+    },
+    {
+      "stopId": "KEIHAN_OT19",
+      "name": "穴太",
+      "lat": 35.05559,
+      "lon": 135.864726
+    },
+    {
+      "stopId": "KEIHAN_OT18",
+      "name": "滋賀里",
+      "lat": 35.043135,
+      "lon": 135.858926
+    },
+    {
+      "stopId": "KEIHAN_OT17",
+      "name": "南滋賀",
+      "lat": 35.036645,
+      "lon": 135.857527
+    },
+    {
+      "stopId": "KEIHAN_OT16",
+      "name": "近江神宮前",
+      "lat": 35.028172,
+      "lon": 135.855741
+    },
+    {
+      "stopId": "KEIHAN_OT15",
+      "name": "京阪大津京",
+      "lat": 35.023198,
+      "lon": 135.855565
+    },
+    {
+      "stopId": "KEIHAN_OT14",
+      "name": "大津市役所前",
+      "lat": 35.018371,
+      "lon": 135.855397
+    },
+    {
+      "stopId": "KEIHAN_OT13",
+      "name": "三井寺",
+      "lat": 35.013061,
+      "lon": 135.859564
+    },
+    {
+      "stopId": "KEIHAN_OT11",
+      "name": "島ノ関",
+      "lat": 35.007804,
+      "lon": 135.870734
+    },
+    {
+      "stopId": "KEIHAN_OT10",
+      "name": "石場",
+      "lat": 35.004936,
+      "lon": 135.875375
+    },
+    {
+      "stopId": "KEIHAN_OT09",
+      "name": "京阪膳所",
+      "lat": 34.99975,
+      "lon": 135.880939
+    },
+    {
+      "stopId": "KEIHAN_OT08",
+      "name": "錦",
+      "lat": 34.99755,
+      "lon": 135.885885
+    },
+    {
+      "stopId": "KEIHAN_OT07",
+      "name": "膳所本町",
+      "lat": 34.995123,
+      "lon": 135.88926
+    },
+    {
+      "stopId": "KEIHAN_OT06",
+      "name": "中ノ庄",
+      "lat": 34.991326,
+      "lon": 135.891503
+    },
+    {
+      "stopId": "KEIHAN_OT05",
+      "name": "瓦ヶ浜",
+      "lat": 34.988537,
+      "lon": 135.89405
+    },
+    {
+      "stopId": "KEIHAN_OT04",
+      "name": "粟津",
+      "lat": 34.985025,
+      "lon": 135.895518
+    },
+    {
+      "stopId": "KEIHAN_OT03",
+      "name": "京阪石山",
+      "lat": 34.979652,
+      "lon": 135.89933
+    },
+    {
+      "stopId": "KEIHAN_OT02",
+      "name": "唐橋前",
+      "lat": 34.973629,
+      "lon": 135.903071
+    },
+    {
+      "stopId": "KEIHAN_OT01",
+      "name": "石山寺",
+      "lat": 34.967288,
+      "lon": 135.903394
+    }
+  ],
+  "coordinateSummary": {
+    "maxRouteStationGapKm": 4.2,
+    "routeMaxStationGapKm": {
+      "KEIHAN_MAIN": 4.2,
+      "KEIHAN_NAKANOSHIMA": 0.99,
+      "KEIHAN_KATANO": 1.71,
+      "KEIHAN_UJI": 1.72,
+      "KEIHAN_KEISHIN": 1.52,
+      "KEIHAN_ISHIYAMA": 1.48
+    },
+    "anchors": {
+      "KEIHAN_MAIN": [
+        34.6926,
+        135.5013
+      ],
+      "KEIHAN_NAKANOSHIMA": [
+        34.6921,
+        135.4916
+      ],
+      "KEIHAN_KATANO": [
+        34.8163,
+        135.6504
+      ],
+      "KEIHAN_UJI": [
+        34.9262,
+        135.7603
+      ],
+      "KEIHAN_KEISHIN": [
+        34.9921,
+        135.8166
+      ],
+      "KEIHAN_ISHIYAMA": [
+        35.0705,
+        135.8713
+      ]
+    },
+    "extraCoords": {}
+  },
+  "matrixStats": {
+    "time01-1": {
+      "revision": "2026-08-24",
+      "columns": 373,
+      "anomalies": 0
+    },
+    "time01-2": {
+      "revision": "2026-08-24",
+      "columns": 392,
+      "anomalies": 0
+    },
+    "time01-3": {
+      "revision": "2026-08-22",
+      "columns": 306,
+      "anomalies": 0
+    },
+    "time01-4": {
+      "revision": "2026-08-22",
+      "columns": 308,
+      "anomalies": 0
+    },
+    "time02-1": {
+      "revision": "2026-08-24",
+      "columns": 100,
+      "anomalies": 0
+    },
+    "time02-2": {
+      "revision": "2026-08-24",
+      "columns": 100,
+      "anomalies": 0
+    },
+    "time02-3": {
+      "revision": "2026-08-22",
+      "columns": 91,
+      "anomalies": 0
+    },
+    "time02-4": {
+      "revision": "2026-08-22",
+      "columns": 91,
+      "anomalies": 0
+    },
+    "time03-1": {
+      "revision": "2026-08-24",
+      "columns": 96,
+      "anomalies": 0
+    },
+    "time03-2": {
+      "revision": "2026-08-24",
+      "columns": 96,
+      "anomalies": 0
+    },
+    "time03-3": {
+      "revision": "2026-08-22",
+      "columns": 89,
+      "anomalies": 0
+    },
+    "time03-4": {
+      "revision": "2026-08-22",
+      "columns": 89,
+      "anomalies": 0
+    }
+  },
+  "splitStats": {
+    "nakanoshimaBranchColumns": 396,
+    "splitColumns": 396,
+    "splitSegments": 792,
+    "droppedSegments": 0,
+    "skippedColumns": 0,
+    "mainDirectionMismatch": 0
+  },
+  "badMatrixColumns": [],
+  "otsuStats": {
+    "filesParsed": 102,
+    "departures": 9248,
+    "modes": {
+      "text": 52,
+      "glyph": 50
+    },
+    "maxDigitDist": 0.031,
+    "warnings": []
+  },
+  "keishinStats": {
+    "down_weekday": {
+      "newAt": {
+        "0": 58,
+        "1": 2
+      },
+      "unmatchedActive": 0
+    },
+    "up_weekday": {
+      "newAt": {
+        "1": 2,
+        "5": 61
+      },
+      "unmatchedActive": 2,
+      "closedAtPos": {
+        "1": 2
+      },
+      "beyondBoundaryTableCount": 61,
+      "terminalSegmentMedian": 1
+    },
+    "down_holiday": {
+      "newAt": {
+        "0": 58,
+        "1": 2
+      },
+      "unmatchedActive": 0
+    },
+    "up_holiday": {
+      "newAt": {
+        "1": 2,
+        "5": 61
+      },
+      "unmatchedActive": 2,
+      "closedAtPos": {
+        "1": 2
+      },
+      "beyondBoundaryTableCount": 61,
+      "terminalSegmentMedian": 1
+    }
+  },
+  "ishiyamaStats": {
+    "fwd_weekday": {
+      "newAt": {
+        "0": 94,
+        "5": 23,
+        "9": 60
+      },
+      "unmatchedActive": 0
+    },
+    "bwd_weekday": {
+      "newAt": {
+        "5": 5,
+        "9": 58,
+        "20": 113
+      },
+      "unmatchedActive": 0
+    },
+    "fwd_holiday": {
+      "newAt": {
+        "0": 74,
+        "5": 26,
+        "9": 60
+      },
+      "unmatchedActive": 0
+    },
+    "bwd_holiday": {
+      "newAt": {
+        "5": 4,
+        "9": 57,
+        "20": 95
+      },
+      "unmatchedActive": 0
+    }
+  },
+  "limitations": [
+    "石清水八幡宮参道ケーブルは別路線のため対象外（skipped）。",
+    "京津線は京阪山科以東（御陵・太秦天神川方面）の京都市営地下鉄直通区間を省略し、京阪山科を終点として扱った。御陵駅は京都市交通局のため station として含めていない。",
+    "中之島線直通列車（淀屋橋・中之島経由）は天満橋を境界に中之島線と京阪本線の2つの trip に分割した（同じ列車・同じ天満橋時刻を持つ）。",
+    "石山坂本線・京津線の駅時刻表は発車時刻のみのため、終点駅の到着時刻は同区間の中央値（median segment run time）で推定した。",
+    "京津線の上り列車は四宮始発2本・四宮終点2本を含む（四宮の 太秦天神川方面 時刻表と 京阪山科 方面の関係から導出）。",
+    "石山坂本線の記号「近◇」のように近江神宮前行きと接続記号が併記された1件は「近」（近江神宮前ゆき）を優先した。",
+    "学休期ダイヤ・大晦日・正月の特別時刻表は対象外（通常の平日・土休日のみ）。"
+  ],
+  "samples": [
+    {
+      "tripId": "KEIHAN_MAIN_weekday_0_0016",
+      "routeId": "KEIHAN_MAIN",
+      "serviceId": "keihan_weekday",
+      "directionId": "0",
+      "headsign": "出町柳",
+      "source": "time01-1:16",
+      "stops": [
+        "淀屋橋@05:50",
+        "北浜@05:52",
+        "天満橋@05:54",
+        "京橋@05:57",
+        "野江@05:59",
+        "関目@06:01",
+        "森小路@06:03",
+        "千林@06:04",
+        "滝井@06:06",
+        "土居@06:07",
+        "守口市@06:12",
+        "西三荘@06:14",
+        "門真市@06:15",
+        "古川橋@06:17",
+        "大和田@06:19",
+        "萱島@06:22",
+        "寝屋川市@06:25",
+        "香里園@06:29",
+        "光善寺@06:31",
+        "枚方公園@06:33",
+        "枚方市@06:40",
+        "御殿山@06:43",
+        "牧野@06:45",
+        "樟葉@06:48",
+        "橋本@06:51",
+        "石清水八幡宮@06:54",
+        "淀@06:58",
+        "中書島@07:02",
+        "伏見桃山@07:04",
+        "丹波橋@07:09",
+        "墨染@07:11",
+        "藤森@07:13",
+        "龍谷大前深草@07:17",
+        "伏見稲荷@07:18",
+        "鳥羽街道@07:19",
+        "東福寺@07:21",
+        "七条@07:23",
+        "清水五条@07:24",
+        "祇園四条@07:26",
+        "三条@07:33",
+        "神宮丸太町@07:34",
+        "出町柳@07:37"
+      ]
+    },
+    {
+      "tripId": "KEIHAN_MAIN_weekday_1_0074",
+      "routeId": "KEIHAN_MAIN",
+      "serviceId": "keihan_weekday",
+      "directionId": "1",
+      "headsign": "淀屋橋",
+      "source": "time01-2:74",
+      "stops": [
+        "出町柳@06:59",
+        "神宮丸太町@07:01",
+        "三条@07:07",
+        "祇園四条@07:08",
+        "清水五条@07:10",
+        "七条@07:12",
+        "東福寺@07:13",
+        "鳥羽街道@07:15",
+        "伏見稲荷@07:17",
+        "龍谷大前深草@07:19",
+        "藤森@07:20",
+        "墨染@07:22",
+        "丹波橋@07:29",
+        "伏見桃山@07:31",
+        "中書島@07:33",
+        "淀@07:40",
+        "石清水八幡宮@07:44",
+        "橋本@07:47",
+        "樟葉@07:51",
+        "牧野@07:53",
+        "御殿山@07:56",
+        "枚方市@08:03",
+        "枚方公園@08:05",
+        "光善寺@08:08",
+        "香里園@08:11",
+        "寝屋川市@08:14",
+        "萱島@08:20",
+        "大和田@08:22",
+        "古川橋@08:24",
+        "門真市@08:26",
+        "西三荘@08:27",
+        "守口市@08:30",
+        "土居@08:32",
+        "滝井@08:33",
+        "千林@08:34",
+        "森小路@08:36",
+        "関目@08:38",
+        "野江@08:40",
+        "京橋@08:44",
+        "天満橋@08:48",
+        "北浜@08:50",
+        "淀屋橋@08:52"
+      ]
+    },
+    {
+      "tripId": "KEIHAN_NAKANOSHIMA_weekday_0_0001",
+      "routeId": "KEIHAN_NAKANOSHIMA",
+      "serviceId": "keihan_weekday",
+      "directionId": "0",
+      "headsign": "天満橋",
+      "source": "time01-1:1",
+      "stops": [
+        "中之島@05:00",
+        "渡辺橋@05:02",
+        "大江橋@05:03",
+        "なにわ橋@05:05",
+        "天満橋@05:07"
+      ]
+    },
+    {
+      "tripId": "KEIHAN_NAKANOSHIMA_weekday_1_0001",
+      "routeId": "KEIHAN_NAKANOSHIMA",
+      "serviceId": "keihan_weekday",
+      "directionId": "1",
+      "headsign": "中之島",
+      "source": "time01-2:2",
+      "stops": [
+        "天満橋@05:25",
+        "なにわ橋@05:26",
+        "大江橋@05:28",
+        "渡辺橋@05:30",
+        "中之島@05:32"
+      ]
+    },
+    {
+      "tripId": "KEIHAN_KATANO_weekday_0_0001",
+      "routeId": "KEIHAN_KATANO",
+      "serviceId": "keihan_weekday",
+      "directionId": "0",
+      "headsign": "私市",
+      "source": "time02-2:1",
+      "stops": [
+        "枚方市@05:00",
+        "宮之阪@05:01",
+        "星ケ丘@05:03",
+        "村野@05:04",
+        "郡津@05:06",
+        "交野市@05:08",
+        "河内森@05:10",
+        "私市@05:12"
+      ]
+    },
+    {
+      "tripId": "KEIHAN_KATANO_weekday_1_0001",
+      "routeId": "KEIHAN_KATANO",
+      "serviceId": "keihan_weekday",
+      "directionId": "1",
+      "headsign": "枚方市",
+      "source": "time02-1:1",
+      "stops": [
+        "私市@05:15",
+        "河内森@05:16",
+        "交野市@05:19",
+        "郡津@05:21",
+        "村野@05:23",
+        "星ケ丘@05:24",
+        "宮之阪@05:26",
+        "枚方市@05:28"
+      ]
+    },
+    {
+      "tripId": "KEIHAN_UJI_weekday_0_0001",
+      "routeId": "KEIHAN_UJI",
+      "serviceId": "keihan_weekday",
+      "directionId": "0",
+      "headsign": "宇治",
+      "source": "time03-2:1",
+      "stops": [
+        "中書島@05:00",
+        "観月橋@05:02",
+        "桃山南口@05:04",
+        "六地蔵@05:06",
+        "木幡@05:07",
+        "黄檗@05:10",
+        "三室戸@05:12",
+        "宇治@05:14"
+      ]
+    },
+    {
+      "tripId": "KEIHAN_UJI_weekday_1_0001",
+      "routeId": "KEIHAN_UJI",
+      "serviceId": "keihan_weekday",
+      "directionId": "1",
+      "headsign": "中書島",
+      "source": "time03-1:1",
+      "stops": [
+        "宇治@05:17",
+        "三室戸@05:18",
+        "黄檗@05:20",
+        "木幡@05:22",
+        "六地蔵@05:24",
+        "桃山南口@05:26",
+        "観月橋@05:28",
+        "中書島@05:31"
+      ]
+    },
+    {
+      "tripId": "KEIHAN_KEISHIN_weekday_0_0001",
+      "routeId": "KEIHAN_KEISHIN",
+      "serviceId": "keihan_weekday",
+      "directionId": "0",
+      "headsign": "びわ湖浜大津",
+      "source": "keishin-down:京阪山科:5:51",
+      "stops": [
+        "京阪山科@05:51",
+        "四宮@05:53",
+        "追分@05:55",
+        "大谷@05:58",
+        "上栄町@06:01",
+        "びわ湖浜大津@06:03"
+      ]
+    },
+    {
+      "tripId": "KEIHAN_KEISHIN_weekday_1_0003",
+      "routeId": "KEIHAN_KEISHIN",
+      "serviceId": "keihan_weekday",
+      "directionId": "1",
+      "headsign": "京阪山科",
+      "source": "keishin-up:びわ湖浜大津:5:10",
+      "stops": [
+        "びわ湖浜大津@05:10",
+        "上栄町@05:13",
+        "大谷@05:17",
+        "追分@05:19",
+        "四宮@05:22",
+        "京阪山科@05:23"
+      ]
+    },
+    {
+      "tripId": "KEIHAN_ISHIYAMA_weekday_0_0065",
+      "routeId": "KEIHAN_ISHIYAMA",
+      "serviceId": "keihan_weekday",
+      "directionId": "0",
+      "headsign": "石山寺",
+      "source": "ishiyama-0:坂本比叡山口:6:56",
+      "stops": [
+        "坂本比叡山口@06:56",
+        "松ノ馬場@06:58",
+        "穴太@07:00",
+        "滋賀里@07:02",
+        "南滋賀@07:03",
+        "近江神宮前@07:05",
+        "京阪大津京@07:06",
+        "大津市役所前@07:08",
+        "三井寺@07:09",
+        "びわ湖浜大津@07:13",
+        "島ノ関@07:14",
+        "石場@07:15",
+        "京阪膳所@07:17",
+        "錦@07:18",
+        "膳所本町@07:19",
+        "中ノ庄@07:21",
+        "瓦ヶ浜@07:22",
+        "粟津@07:23",
+        "京阪石山@07:25",
+        "唐橋前@07:27",
+        "石山寺@07:29"
+      ]
+    },
+    {
+      "tripId": "KEIHAN_ISHIYAMA_weekday_1_0083",
+      "routeId": "KEIHAN_ISHIYAMA",
+      "serviceId": "keihan_weekday",
+      "directionId": "1",
+      "headsign": "坂本比叡山口",
+      "source": "ishiyama-1:石山寺:6:20",
+      "stops": [
+        "石山寺@06:20",
+        "唐橋前@06:22",
+        "京阪石山@06:24",
+        "粟津@06:26",
+        "瓦ヶ浜@06:27",
+        "中ノ庄@06:28",
+        "膳所本町@06:30",
+        "錦@06:31",
+        "京阪膳所@06:32",
+        "石場@06:34",
+        "島ノ関@06:35",
+        "びわ湖浜大津@06:38",
+        "三井寺@06:39",
+        "大津市役所前@06:41",
+        "京阪大津京@06:42",
+        "近江神宮前@06:44",
+        "南滋賀@06:46",
+        "滋賀里@06:47",
+        "穴太@06:49",
+        "松ノ馬場@06:51",
+        "坂本比叡山口@06:53"
+      ]
+    }
+  ]
+}

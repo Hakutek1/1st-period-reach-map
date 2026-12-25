@@ -1,0 +1,2689 @@
+{
+  "generatedAt": "2026-12-25T02:52:13.441Z",
+  "retrievalDate": "2026-12-24",
+  "feedVersion": "hankyu-2026-12-24",
+  "source": {
+    "baseUrl": "https://www.hankyu.co.jp",
+    "robotsTxt": "allowed: /station/{slug}.html, /station/html/, /station/timetable.php; disallowed /station/include/ etc. was not requested",
+    "cacheDir": "transit/kansai/raw/hankyu",
+    "linePages": 3,
+    "stationPages": 88,
+    "timetablePages": 384,
+    "saTimetablePagesSkipped": 2,
+    "txDetailPages": 6793,
+    "txFetch": {
+      "fetched": 0,
+      "cached": 6793,
+      "failures": 0
+    },
+    "fetchStats": {
+      "fetchedPages": 0,
+      "cachedPages": 91
+    }
+  },
+  "output": {
+    "dir": "transit/gtfs/hankyu",
+    "zip": "transit/gtfs/hankyu.zip",
+    "feedVersion": "hankyu-2026-12-24",
+    "startDate": "20260101",
+    "endDate": "20271231",
+    "agencyId": "hankyu",
+    "agencyName": "阪急電鉄",
+    "routeType": 2,
+    "attribution": [
+      "阪急電鉄GTFS（非公式変換）",
+      "出典: 阪急電鉄 公式サイト「路線・駅」駅時刻表 https://www.hankyu.co.jp/station/umeda.html ほか各駅ページ https://www.hankyu.co.jp/station/{slug}.html",
+      "出典: 阪急電鉄 公式サイト 駅別時刻表 https://www.hankyu.co.jp/station/html/ （例: https://www.hankyu.co.jp/station/html/HK-01_ta_2_w.html）",
+      "出典: 阪急電鉄 公式サイト 列車別時刻表 https://www.hankyu.co.jp/station/timetable.php",
+      "取得日: 2026-12-24（web 取得・キャッシュ）",
+      "時刻・路線・駅情報の権利は阪急電鉄株式会社に帰属します。",
+      "本ファイルは公式GTFSではありません。阪急電鉄および他社が提供する公式GTFSでもありません。",
+      "京都本線・千里線の直通列車は公式の停車駅順をそのまま収録しています。",
+      "大阪メトロ堺筋線（天下茶屋方面）・神戸高速線（高速神戸・新開地以遠）・山陽電鉄・能勢電鉄へ直通する区間は、阪急線内の駅で打ち切っています。",
+      "神戸高速線の花隈は、阪急の駅として神戸本線ルートに含めています。",
+      "今津線は土曜専用時刻表（休日と一部異なる）を省略し、休日時刻表を hankyu_holiday に使用しています。"
+    ]
+  },
+  "summary": {
+    "routes": 9,
+    "stations": 88,
+    "trips": 6312,
+    "stopTimes": 59714,
+    "services": [
+      "hankyu_weekday",
+      "hankyu_holiday"
+    ],
+    "tripsByService": {
+      "hankyu_weekday": 3375,
+      "hankyu_holiday": 2937
+    },
+    "tripsByRouteService": {
+      "HANKYU_神戸本線": {
+        "hankyu_weekday": 546,
+        "hankyu_holiday": 478
+      },
+      "HANKYU_宝塚本線": {
+        "hankyu_weekday": 497,
+        "hankyu_holiday": 412
+      },
+      "HANKYU_京都本線": {
+        "hankyu_weekday": 650,
+        "hankyu_holiday": 591
+      },
+      "HANKYU_千里線": {
+        "hankyu_weekday": 302,
+        "hankyu_holiday": 277
+      },
+      "HANKYU_嵐山線": {
+        "hankyu_weekday": 172,
+        "hankyu_holiday": 146
+      },
+      "HANKYU_今津線": {
+        "hankyu_weekday": 519,
+        "hankyu_holiday": 417
+      },
+      "HANKYU_甲陽線": {
+        "hankyu_weekday": 217,
+        "hankyu_holiday": 199
+      },
+      "HANKYU_伊丹線": {
+        "hankyu_weekday": 250,
+        "hankyu_holiday": 209
+      },
+      "HANKYU_箕面線": {
+        "hankyu_weekday": 222,
+        "hankyu_holiday": 208
+      }
+    },
+    "tripsByDirection": {
+      "HANKYU_神戸本線|hankyu_weekday|0": 271,
+      "HANKYU_神戸本線|hankyu_weekday|1": 275,
+      "HANKYU_神戸本線|hankyu_holiday|0": 237,
+      "HANKYU_神戸本線|hankyu_holiday|1": 241,
+      "HANKYU_宝塚本線|hankyu_weekday|0": 251,
+      "HANKYU_宝塚本線|hankyu_weekday|1": 246,
+      "HANKYU_宝塚本線|hankyu_holiday|0": 205,
+      "HANKYU_宝塚本線|hankyu_holiday|1": 207,
+      "HANKYU_京都本線|hankyu_weekday|0": 331,
+      "HANKYU_京都本線|hankyu_weekday|1": 319,
+      "HANKYU_京都本線|hankyu_holiday|0": 312,
+      "HANKYU_京都本線|hankyu_holiday|1": 279,
+      "HANKYU_千里線|hankyu_weekday|0": 142,
+      "HANKYU_千里線|hankyu_weekday|1": 160,
+      "HANKYU_千里線|hankyu_holiday|0": 121,
+      "HANKYU_千里線|hankyu_holiday|1": 156,
+      "HANKYU_嵐山線|hankyu_weekday|0": 86,
+      "HANKYU_嵐山線|hankyu_weekday|1": 86,
+      "HANKYU_嵐山線|hankyu_holiday|0": 73,
+      "HANKYU_嵐山線|hankyu_holiday|1": 73,
+      "HANKYU_今津線|hankyu_weekday|0": 263,
+      "HANKYU_今津線|hankyu_weekday|1": 256,
+      "HANKYU_今津線|hankyu_holiday|0": 208,
+      "HANKYU_今津線|hankyu_holiday|1": 209,
+      "HANKYU_甲陽線|hankyu_weekday|0": 109,
+      "HANKYU_甲陽線|hankyu_weekday|1": 108,
+      "HANKYU_甲陽線|hankyu_holiday|0": 100,
+      "HANKYU_甲陽線|hankyu_holiday|1": 99,
+      "HANKYU_伊丹線|hankyu_weekday|0": 125,
+      "HANKYU_伊丹線|hankyu_weekday|1": 125,
+      "HANKYU_伊丹線|hankyu_holiday|0": 104,
+      "HANKYU_伊丹線|hankyu_holiday|1": 105,
+      "HANKYU_箕面線|hankyu_weekday|0": 111,
+      "HANKYU_箕面線|hankyu_weekday|1": 111,
+      "HANKYU_箕面線|hankyu_holiday|0": 104,
+      "HANKYU_箕面線|hankyu_holiday|1": 104
+    },
+    "unusedStops": [],
+    "uniqueStationCodes": 88
+  },
+  "routes": {
+    "HANKYU_神戸本線": {
+      "line": "神戸本線",
+      "stations": 17,
+      "stationOrderSegments": [
+        [
+          "大阪梅田",
+          "中津",
+          "十三",
+          "神崎川",
+          "園田",
+          "塚口",
+          "武庫之荘",
+          "西宮北口",
+          "夙川",
+          "芦屋川",
+          "岡本",
+          "御影",
+          "六甲",
+          "王子公園",
+          "春日野道",
+          "神戸三宮",
+          "花隈"
+        ]
+      ],
+      "directions": {
+        "0": {
+          "label": "大阪梅田方面",
+          "weekday": 271,
+          "holiday": 237
+        },
+        "1": {
+          "label": "神戸三宮・花隈方面",
+          "weekday": 275,
+          "holiday": 241
+        }
+      },
+      "trips": 1024,
+      "weekday": 546,
+      "holiday": 478,
+      "throughTrips": 0,
+      "truncatedTrips": 522
+    },
+    "HANKYU_宝塚本線": {
+      "line": "宝塚本線",
+      "stations": 19,
+      "stationOrderSegments": [
+        [
+          "大阪梅田",
+          "中津",
+          "十三",
+          "三国",
+          "庄内",
+          "服部天神",
+          "曽根",
+          "岡町",
+          "豊中",
+          "蛍池",
+          "石橋阪大前",
+          "池田",
+          "川西能勢口",
+          "雲雀丘花屋敷",
+          "山本",
+          "中山観音",
+          "売布神社",
+          "清荒神",
+          "宝塚"
+        ]
+      ],
+      "directions": {
+        "0": {
+          "label": "大阪梅田方面",
+          "weekday": 251,
+          "holiday": 205
+        },
+        "1": {
+          "label": "宝塚方面",
+          "weekday": 246,
+          "holiday": 207
+        }
+      },
+      "trips": 909,
+      "weekday": 497,
+      "holiday": 412,
+      "throughTrips": 0,
+      "truncatedTrips": 14
+    },
+    "HANKYU_京都本線": {
+      "line": "京都本線",
+      "stations": 28,
+      "stationOrderSegments": [
+        [
+          "大阪梅田",
+          "十三",
+          "南方",
+          "崇禅寺",
+          "淡路",
+          "上新庄",
+          "相川",
+          "正雀",
+          "摂津市",
+          "南茨木",
+          "茨木市",
+          "総持寺",
+          "富田",
+          "高槻市",
+          "上牧",
+          "水無瀬",
+          "大山崎",
+          "西山天王山",
+          "長岡天神",
+          "西向日",
+          "東向日",
+          "洛西口",
+          "桂",
+          "西京極",
+          "西院",
+          "大宮",
+          "烏丸",
+          "京都河原町"
+        ]
+      ],
+      "directions": {
+        "0": {
+          "label": "大阪梅田方面",
+          "weekday": 331,
+          "holiday": 312
+        },
+        "1": {
+          "label": "京都河原町方面",
+          "weekday": 319,
+          "holiday": 279
+        }
+      },
+      "trips": 1241,
+      "weekday": 650,
+      "holiday": 591,
+      "throughTrips": 235,
+      "truncatedTrips": 143
+    },
+    "HANKYU_千里線": {
+      "line": "千里線",
+      "stations": 11,
+      "stationOrderSegments": [
+        [
+          "天神橋筋六丁目",
+          "柴島",
+          "淡路",
+          "下新庄",
+          "吹田",
+          "豊津",
+          "関大前",
+          "千里山",
+          "南千里",
+          "山田",
+          "北千里"
+        ]
+      ],
+      "directions": {
+        "0": {
+          "label": "天神橋筋六丁目方面",
+          "weekday": 142,
+          "holiday": 121
+        },
+        "1": {
+          "label": "北千里方面",
+          "weekday": 160,
+          "holiday": 156
+        }
+      },
+      "trips": 579,
+      "weekday": 302,
+      "holiday": 277,
+      "throughTrips": 239,
+      "truncatedTrips": 475
+    },
+    "HANKYU_嵐山線": {
+      "line": "嵐山線",
+      "stations": 4,
+      "stationOrderSegments": [
+        [
+          "桂",
+          "上桂",
+          "松尾大社",
+          "嵐山"
+        ]
+      ],
+      "directions": {
+        "0": {
+          "label": "桂方面",
+          "weekday": 86,
+          "holiday": 73
+        },
+        "1": {
+          "label": "嵐山方面",
+          "weekday": 86,
+          "holiday": 73
+        }
+      },
+      "trips": 318,
+      "weekday": 172,
+      "holiday": 146,
+      "throughTrips": 0,
+      "truncatedTrips": 0
+    },
+    "HANKYU_今津線": {
+      "line": "今津線",
+      "stations": 10,
+      "stationOrderSegments": [
+        [
+          "西宮北口",
+          "門戸厄神",
+          "甲東園",
+          "仁川",
+          "小林",
+          "逆瀬川",
+          "宝塚南口",
+          "宝塚"
+        ],
+        [
+          "西宮北口",
+          "阪神国道",
+          "今津"
+        ]
+      ],
+      "directions": {
+        "0": {
+          "label": "西宮北口方面",
+          "weekday": 263,
+          "holiday": 208
+        },
+        "1": {
+          "label": "今津・宝塚方面",
+          "weekday": 256,
+          "holiday": 209
+        }
+      },
+      "trips": 936,
+      "weekday": 519,
+      "holiday": 417,
+      "throughTrips": 7,
+      "truncatedTrips": 0
+    },
+    "HANKYU_甲陽線": {
+      "line": "甲陽線",
+      "stations": 3,
+      "stationOrderSegments": [
+        [
+          "夙川",
+          "苦楽園口",
+          "甲陽園"
+        ]
+      ],
+      "directions": {
+        "0": {
+          "label": "夙川方面",
+          "weekday": 109,
+          "holiday": 100
+        },
+        "1": {
+          "label": "甲陽園方面",
+          "weekday": 108,
+          "holiday": 99
+        }
+      },
+      "trips": 416,
+      "weekday": 217,
+      "holiday": 199,
+      "throughTrips": 0,
+      "truncatedTrips": 0
+    },
+    "HANKYU_伊丹線": {
+      "line": "伊丹線",
+      "stations": 4,
+      "stationOrderSegments": [
+        [
+          "塚口",
+          "稲野",
+          "新伊丹",
+          "伊丹"
+        ]
+      ],
+      "directions": {
+        "0": {
+          "label": "塚口方面",
+          "weekday": 125,
+          "holiday": 104
+        },
+        "1": {
+          "label": "伊丹方面",
+          "weekday": 125,
+          "holiday": 105
+        }
+      },
+      "trips": 459,
+      "weekday": 250,
+      "holiday": 209,
+      "throughTrips": 0,
+      "truncatedTrips": 0
+    },
+    "HANKYU_箕面線": {
+      "line": "箕面線",
+      "stations": 4,
+      "stationOrderSegments": [
+        [
+          "石橋阪大前",
+          "桜井",
+          "牧落",
+          "箕面"
+        ]
+      ],
+      "directions": {
+        "0": {
+          "label": "石橋阪大前方面",
+          "weekday": 111,
+          "holiday": 104
+        },
+        "1": {
+          "label": "箕面方面",
+          "weekday": 111,
+          "holiday": 104
+        }
+      },
+      "trips": 430,
+      "weekday": 222,
+      "holiday": 208,
+      "throughTrips": 0,
+      "truncatedTrips": 0
+    }
+  },
+  "lineStationOrder": {
+    "HANKYU_神戸本線": {
+      "line": "神戸本線",
+      "officialOrder": [
+        "大阪梅田",
+        "中津",
+        "十三",
+        "神崎川",
+        "園田",
+        "塚口",
+        "武庫之荘",
+        "西宮北口",
+        "夙川",
+        "芦屋川",
+        "岡本",
+        "御影",
+        "六甲",
+        "王子公園",
+        "春日野道",
+        "神戸三宮",
+        "花隈"
+      ],
+      "derivedSegments": [
+        [
+          "大阪梅田",
+          "中津",
+          "十三",
+          "神崎川",
+          "園田",
+          "塚口",
+          "武庫之荘",
+          "西宮北口",
+          "夙川",
+          "芦屋川",
+          "岡本",
+          "御影",
+          "六甲",
+          "王子公園",
+          "春日野道",
+          "神戸三宮",
+          "花隈"
+        ]
+      ],
+      "matchesOfficialOrder": true,
+      "coveredAllStations": true
+    },
+    "HANKYU_宝塚本線": {
+      "line": "宝塚本線",
+      "officialOrder": [
+        "大阪梅田",
+        "中津",
+        "十三",
+        "三国",
+        "庄内",
+        "服部天神",
+        "曽根",
+        "岡町",
+        "豊中",
+        "蛍池",
+        "石橋阪大前",
+        "池田",
+        "川西能勢口",
+        "雲雀丘花屋敷",
+        "山本",
+        "中山観音",
+        "売布神社",
+        "清荒神",
+        "宝塚"
+      ],
+      "derivedSegments": [
+        [
+          "大阪梅田",
+          "中津",
+          "十三",
+          "三国",
+          "庄内",
+          "服部天神",
+          "曽根",
+          "岡町",
+          "豊中",
+          "蛍池",
+          "石橋阪大前",
+          "池田",
+          "川西能勢口",
+          "雲雀丘花屋敷",
+          "山本",
+          "中山観音",
+          "売布神社",
+          "清荒神",
+          "宝塚"
+        ]
+      ],
+      "matchesOfficialOrder": true,
+      "coveredAllStations": true
+    },
+    "HANKYU_京都本線": {
+      "line": "京都本線",
+      "officialOrder": [
+        "大阪梅田",
+        "十三",
+        "南方",
+        "崇禅寺",
+        "淡路",
+        "上新庄",
+        "相川",
+        "正雀",
+        "摂津市",
+        "南茨木",
+        "茨木市",
+        "総持寺",
+        "富田",
+        "高槻市",
+        "上牧",
+        "水無瀬",
+        "大山崎",
+        "西山天王山",
+        "長岡天神",
+        "西向日",
+        "東向日",
+        "洛西口",
+        "桂",
+        "西京極",
+        "西院",
+        "大宮",
+        "烏丸",
+        "京都河原町"
+      ],
+      "derivedSegments": [
+        [
+          "大阪梅田",
+          "十三",
+          "南方",
+          "崇禅寺",
+          "淡路",
+          "上新庄",
+          "相川",
+          "正雀",
+          "摂津市",
+          "南茨木",
+          "茨木市",
+          "総持寺",
+          "富田",
+          "高槻市",
+          "上牧",
+          "水無瀬",
+          "大山崎",
+          "西山天王山",
+          "長岡天神",
+          "西向日",
+          "東向日",
+          "洛西口",
+          "桂",
+          "西京極",
+          "西院",
+          "大宮",
+          "烏丸",
+          "京都河原町"
+        ]
+      ],
+      "matchesOfficialOrder": true,
+      "coveredAllStations": true
+    },
+    "HANKYU_千里線": {
+      "line": "千里線",
+      "officialOrder": [
+        "淡路",
+        "天神橋筋六丁目",
+        "柴島",
+        "下新庄",
+        "吹田",
+        "豊津",
+        "関大前",
+        "千里山",
+        "南千里",
+        "山田",
+        "北千里"
+      ],
+      "derivedSegments": [
+        [
+          "天神橋筋六丁目",
+          "柴島",
+          "淡路",
+          "下新庄",
+          "吹田",
+          "豊津",
+          "関大前",
+          "千里山",
+          "南千里",
+          "山田",
+          "北千里"
+        ]
+      ],
+      "matchesOfficialOrder": false,
+      "coveredAllStations": true
+    },
+    "HANKYU_嵐山線": {
+      "line": "嵐山線",
+      "officialOrder": [
+        "桂",
+        "上桂",
+        "松尾大社",
+        "嵐山"
+      ],
+      "derivedSegments": [
+        [
+          "桂",
+          "上桂",
+          "松尾大社",
+          "嵐山"
+        ]
+      ],
+      "matchesOfficialOrder": true,
+      "coveredAllStations": true
+    },
+    "HANKYU_今津線": {
+      "line": "今津線",
+      "officialOrder": [
+        "西宮北口",
+        "今津",
+        "阪神国道",
+        "門戸厄神",
+        "甲東園",
+        "仁川",
+        "小林",
+        "逆瀬川",
+        "宝塚南口",
+        "宝塚"
+      ],
+      "derivedSegments": [
+        [
+          "西宮北口",
+          "門戸厄神",
+          "甲東園",
+          "仁川",
+          "小林",
+          "逆瀬川",
+          "宝塚南口",
+          "宝塚"
+        ],
+        [
+          "西宮北口",
+          "阪神国道",
+          "今津"
+        ]
+      ],
+      "matchesOfficialOrder": false,
+      "coveredAllStations": true
+    },
+    "HANKYU_甲陽線": {
+      "line": "甲陽線",
+      "officialOrder": [
+        "夙川",
+        "苦楽園口",
+        "甲陽園"
+      ],
+      "derivedSegments": [
+        [
+          "夙川",
+          "苦楽園口",
+          "甲陽園"
+        ]
+      ],
+      "matchesOfficialOrder": true,
+      "coveredAllStations": true
+    },
+    "HANKYU_伊丹線": {
+      "line": "伊丹線",
+      "officialOrder": [
+        "塚口",
+        "稲野",
+        "新伊丹",
+        "伊丹"
+      ],
+      "derivedSegments": [
+        [
+          "塚口",
+          "稲野",
+          "新伊丹",
+          "伊丹"
+        ]
+      ],
+      "matchesOfficialOrder": true,
+      "coveredAllStations": true
+    },
+    "HANKYU_箕面線": {
+      "line": "箕面線",
+      "officialOrder": [
+        "石橋阪大前",
+        "桜井",
+        "牧落",
+        "箕面"
+      ],
+      "derivedSegments": [
+        [
+          "石橋阪大前",
+          "桜井",
+          "牧落",
+          "箕面"
+        ]
+      ],
+      "matchesOfficialOrder": true,
+      "coveredAllStations": true
+    }
+  },
+  "txGrouping": {
+    "timetableDepartureRows": 55676,
+    "feedDepartureRows": 53665,
+    "trainGroups": 7281,
+    "groupsWithCanonicalTrip": 7281,
+    "groupsWithoutCanonicalTrip": 0,
+    "canonicalFullTrips": 6312,
+    "truncatedTripsKept": 6312,
+    "matchedDeparturesExact": 53665,
+    "matchedDeparturesWithin1Min": 0,
+    "unmatchedDepartures": 0,
+    "monotoneGroups": 7281,
+    "monotoneGroupRate": 1,
+    "groupingSuccessRate": 1,
+    "fallbackModeUsed": false,
+    "fallbackCount": 0,
+    "mismatchSamples": [],
+    "unmatchedSamples": [],
+    "txParseFailures": [],
+    "skippedGroups": []
+  },
+  "truncation": {
+    "canonicalTrips": 6312,
+    "tripsWithDroppedStops": 1154,
+    "droppedPrefixStops": {
+      "高速神戸": 259,
+      "新開地": 239,
+      "日生中央": 7,
+      "山下": 7,
+      "畦野": 7,
+      "平野": 7,
+      "東二見": 34,
+      "山陽魚住": 33,
+      "西江井ケ島": 33,
+      "江井ケ島": 33,
+      "中八木": 33,
+      "藤江": 34,
+      "林崎松江海岸": 33,
+      "西新町": 33,
+      "山陽明石": 34,
+      "人丸前": 33,
+      "大蔵谷": 33,
+      "西舞子": 33,
+      "舞子公園": 33,
+      "霞ケ丘": 34,
+      "山陽垂水": 34,
+      "東垂水": 33,
+      "滝の茶屋": 34,
+      "山陽塩屋": 33,
+      "須磨浦公園": 33,
+      "山陽須磨": 34,
+      "須磨寺": 33,
+      "月見山": 34,
+      "東須磨": 33,
+      "板宿": 34,
+      "西代": 34,
+      "高速長田": 34,
+      "大開": 34,
+      "飾磨": 28,
+      "妻鹿": 28,
+      "白浜の宮": 28,
+      "八家": 28,
+      "的形": 28,
+      "大塩": 28,
+      "山陽曽根": 28,
+      "伊保": 28,
+      "荒井": 28,
+      "高砂": 28,
+      "尾上の松": 28,
+      "浜の宮": 28,
+      "別府": 28,
+      "播磨町": 28,
+      "西二見": 28,
+      "山陽姫路": 27,
+      "手柄": 27,
+      "亀山": 27,
+      "天下茶屋": 312,
+      "動物園前": 312,
+      "恵美須町": 312,
+      "日本橋": 312,
+      "長堀橋": 312,
+      "堺筋本町": 312,
+      "北浜": 312,
+      "南森町": 312,
+      "扇町": 312
+    },
+    "droppedSuffixStops": {
+      "高速神戸": 263,
+      "新開地": 239,
+      "平野": 7,
+      "畦野": 7,
+      "山下": 7,
+      "日生中央": 7,
+      "大開": 34,
+      "高速長田": 34,
+      "西代": 34,
+      "板宿": 34,
+      "東須磨": 34,
+      "月見山": 33,
+      "須磨寺": 31,
+      "山陽須磨": 33,
+      "須磨浦公園": 31,
+      "山陽塩屋": 31,
+      "滝の茶屋": 33,
+      "東垂水": 31,
+      "山陽垂水": 33,
+      "霞ケ丘": 33,
+      "舞子公園": 30,
+      "西舞子": 30,
+      "大蔵谷": 30,
+      "人丸前": 30,
+      "山陽明石": 32,
+      "西新町": 30,
+      "林崎松江海岸": 30,
+      "藤江": 32,
+      "中八木": 30,
+      "江井ケ島": 30,
+      "西江井ケ島": 30,
+      "山陽魚住": 30,
+      "東二見": 32,
+      "西二見": 30,
+      "播磨町": 30,
+      "別府": 30,
+      "浜の宮": 30,
+      "尾上の松": 30,
+      "高砂": 30,
+      "荒井": 30,
+      "伊保": 30,
+      "山陽曽根": 30,
+      "大塩": 30,
+      "的形": 30,
+      "八家": 30,
+      "白浜の宮": 30,
+      "妻鹿": 30,
+      "飾磨": 30,
+      "亀山": 28,
+      "手柄": 28,
+      "山陽姫路": 28,
+      "扇町": 306,
+      "南森町": 306,
+      "北浜": 306,
+      "堺筋本町": 306,
+      "長堀橋": 306,
+      "日本橋": 306,
+      "恵美須町": 306,
+      "動物園前": 306,
+      "天下茶屋": 306
+    },
+    "truncatedByDestination": {
+      "新開地": 205,
+      "高速神戸": 24,
+      "日生中央": 7,
+      "大阪梅田": 220,
+      "西宮北口": 12,
+      "山陽姫路": 28,
+      "霞ケ丘": 1,
+      "東須磨": 1,
+      "飾磨": 2,
+      "東二見": 2,
+      "神戸三宮": 34,
+      "高槻市": 75,
+      "京都河原町": 40,
+      "正雀": 21,
+      "茨木市": 12,
+      "天下茶屋": 306,
+      "北千里": 162,
+      "淡路": 2
+    },
+    "externalInMiddle": [],
+    "skippedTooShort": [],
+    "skippedNonMonotonicSource": [],
+    "throughTripsByRoute": {
+      "HANKYU_京都本線": 235,
+      "HANKYU_今津線": 7,
+      "HANKYU_千里線": 239
+    }
+  },
+  "coordinatePicks": [
+    {
+      "name": "大阪梅田",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.705419,
+        "lon": 135.498372
+      },
+      "kmFromPrevious": 0,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "中津",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.70991,
+        "lon": 135.492371
+      },
+      "kmFromPrevious": 0.7,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "十三",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.720541,
+        "lon": 135.482178
+      },
+      "kmFromPrevious": 1.5,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "神崎川",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.732341,
+        "lon": 135.472879
+      },
+      "kmFromPrevious": 1.6,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "園田",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.751993,
+        "lon": 135.448093
+      },
+      "kmFromPrevious": 3.1,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "塚口",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.752934,
+        "lon": 135.416267
+      },
+      "kmFromPrevious": 2.9,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "武庫之荘",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.751555,
+        "lon": 135.393366
+      },
+      "kmFromPrevious": 2.1,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "西宮北口",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.745961,
+        "lon": 135.356804
+      },
+      "kmFromPrevious": 3.4,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "夙川",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.74227,
+        "lon": 135.328158
+      },
+      "kmFromPrevious": 2.7,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "芦屋川",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.736379,
+        "lon": 135.300697
+      },
+      "kmFromPrevious": 2.6,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "岡本",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.729177,
+        "lon": 135.275903
+      },
+      "kmFromPrevious": 2.4,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "御影",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.724684,
+        "lon": 135.25259
+      },
+      "kmFromPrevious": 2.2,
+      "line": "神戸本線",
+      "candidateCount": 2
+    },
+    {
+      "name": "六甲",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.719613,
+        "lon": 135.234151
+      },
+      "kmFromPrevious": 1.8,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "王子公園",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.710184,
+        "lon": 135.218468
+      },
+      "kmFromPrevious": 1.8,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "春日野道",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.703022,
+        "lon": 135.205364
+      },
+      "kmFromPrevious": 1.4,
+      "line": "神戸本線",
+      "candidateCount": 2
+    },
+    {
+      "name": "神戸三宮",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.69316,
+        "lon": 135.192865
+      },
+      "kmFromPrevious": 1.6,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "花隈",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.686102,
+        "lon": 135.181132
+      },
+      "kmFromPrevious": 1.3,
+      "line": "神戸本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "三国",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.737565,
+        "lon": 135.48298
+      },
+      "kmFromPrevious": 1.9,
+      "line": "宝塚本線",
+      "candidateCount": 2
+    },
+    {
+      "name": "庄内",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.750259,
+        "lon": 135.475041
+      },
+      "kmFromPrevious": 1.6,
+      "line": "宝塚本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "服部天神",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.762991,
+        "lon": 135.475098
+      },
+      "kmFromPrevious": 1.4,
+      "line": "宝塚本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "曽根",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.771496,
+        "lon": 135.467594
+      },
+      "kmFromPrevious": 1.2,
+      "line": "宝塚本線",
+      "candidateCount": 2
+    },
+    {
+      "name": "岡町",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.77916,
+        "lon": 135.465006
+      },
+      "kmFromPrevious": 0.9,
+      "line": "宝塚本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "豊中",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.78764,
+        "lon": 135.461154
+      },
+      "kmFromPrevious": 1,
+      "line": "宝塚本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "蛍池",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.794017,
+        "lon": 135.449432
+      },
+      "kmFromPrevious": 1.3,
+      "line": "宝塚本線",
+      "candidateCount": 2
+    },
+    {
+      "name": "石橋阪大前",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.808003,
+        "lon": 135.445762
+      },
+      "kmFromPrevious": 1.6,
+      "line": "宝塚本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "池田",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.82156,
+        "lon": 135.425791
+      },
+      "kmFromPrevious": 2.4,
+      "line": "宝塚本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "川西能勢口",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.827561,
+        "lon": 135.414268
+      },
+      "kmFromPrevious": 1.2,
+      "line": "宝塚本線",
+      "candidateCount": 2
+    },
+    {
+      "name": "雲雀丘花屋敷",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.827209,
+        "lon": 135.402733
+      },
+      "kmFromPrevious": 1.1,
+      "line": "宝塚本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "山本",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.822043,
+        "lon": 135.388622
+      },
+      "kmFromPrevious": 1.4,
+      "line": "宝塚本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "中山観音",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.819626,
+        "lon": 135.369289
+      },
+      "kmFromPrevious": 1.8,
+      "line": "宝塚本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "売布神社",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.815793,
+        "lon": 135.36133
+      },
+      "kmFromPrevious": 0.8,
+      "line": "宝塚本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "清荒神",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.811261,
+        "lon": 135.353308
+      },
+      "kmFromPrevious": 0.9,
+      "line": "宝塚本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "宝塚",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.811624,
+        "lon": 135.340246
+      },
+      "kmFromPrevious": 1.2,
+      "line": "宝塚本線",
+      "candidateCount": 2
+    },
+    {
+      "name": "南方",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.725665,
+        "lon": 135.499707
+      },
+      "kmFromPrevious": 1.7,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "崇禅寺",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.730981,
+        "lon": 135.510161
+      },
+      "kmFromPrevious": 1.1,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "淡路",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.739255,
+        "lon": 135.516892
+      },
+      "kmFromPrevious": 1.1,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "上新庄",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.750273,
+        "lon": 135.533055
+      },
+      "kmFromPrevious": 1.9,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "相川",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.757645,
+        "lon": 135.533608
+      },
+      "kmFromPrevious": 0.8,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "正雀",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.775606,
+        "lon": 135.545762
+      },
+      "kmFromPrevious": 2.3,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "摂津市",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.786754,
+        "lon": 135.553937
+      },
+      "kmFromPrevious": 1.4,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "南茨木",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.802357,
+        "lon": 135.565179
+      },
+      "kmFromPrevious": 2,
+      "line": "京都本線",
+      "candidateCount": 2
+    },
+    {
+      "name": "茨木市",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.816666,
+        "lon": 135.57584
+      },
+      "kmFromPrevious": 1.9,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "総持寺",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.826982,
+        "lon": 135.584623
+      },
+      "kmFromPrevious": 1.4,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "富田",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.835116,
+        "lon": 135.592599
+      },
+      "kmFromPrevious": 1.2,
+      "line": "京都本線",
+      "candidateCount": 2
+    },
+    {
+      "name": "高槻市",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.849863,
+        "lon": 135.623248
+      },
+      "kmFromPrevious": 3.2,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "上牧",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.87208,
+        "lon": 135.661763
+      },
+      "kmFromPrevious": 4.3,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "水無瀬",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.877572,
+        "lon": 135.667577
+      },
+      "kmFromPrevious": 0.8,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "大山崎",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.891441,
+        "lon": 135.681624
+      },
+      "kmFromPrevious": 2,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "西山天王山",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.91319,
+        "lon": 135.688584
+      },
+      "kmFromPrevious": 2.5,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "長岡天神",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.925358,
+        "lon": 135.692709
+      },
+      "kmFromPrevious": 1.4,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "西向日",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.94052,
+        "lon": 135.703216
+      },
+      "kmFromPrevious": 1.9,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "東向日",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.953587,
+        "lon": 135.704734
+      },
+      "kmFromPrevious": 1.5,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "洛西口",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.963803,
+        "lon": 135.703195
+      },
+      "kmFromPrevious": 1.1,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "桂",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.979432,
+        "lon": 135.703261
+      },
+      "kmFromPrevious": 1.7,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "西京極",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.992478,
+        "lon": 135.718365
+      },
+      "kmFromPrevious": 2,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "西院",
+      "candidates": 1,
+      "chosen": {
+        "lat": 35.003566,
+        "lon": 135.731766
+      },
+      "kmFromPrevious": 1.7,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "大宮",
+      "candidates": 1,
+      "chosen": {
+        "lat": 35.003644,
+        "lon": 135.748588
+      },
+      "kmFromPrevious": 1.5,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "烏丸",
+      "candidates": 1,
+      "chosen": {
+        "lat": 35.003686,
+        "lon": 135.760452
+      },
+      "kmFromPrevious": 1.1,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "京都河原町",
+      "candidates": 1,
+      "chosen": {
+        "lat": 35.003763,
+        "lon": 135.769608
+      },
+      "kmFromPrevious": 0.8,
+      "line": "京都本線",
+      "candidateCount": 1
+    },
+    {
+      "name": "天神橋筋六丁目",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.709807,
+        "lon": 135.510782
+      },
+      "kmFromPrevious": 0,
+      "line": "千里線",
+      "candidateCount": 1
+    },
+    {
+      "name": "柴島",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.728474,
+        "lon": 135.511534
+      },
+      "kmFromPrevious": 2.1,
+      "line": "千里線",
+      "candidateCount": 1
+    },
+    {
+      "name": "下新庄",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.746167,
+        "lon": 135.52003
+      },
+      "kmFromPrevious": 0.8,
+      "line": "千里線",
+      "candidateCount": 1
+    },
+    {
+      "name": "吹田",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.759678,
+        "lon": 135.517369
+      },
+      "kmFromPrevious": 1.5,
+      "line": "千里線",
+      "candidateCount": 1
+    },
+    {
+      "name": "豊津",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.764349,
+        "lon": 135.509255
+      },
+      "kmFromPrevious": 0.9,
+      "line": "千里線",
+      "candidateCount": 1
+    },
+    {
+      "name": "関大前",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.77109,
+        "lon": 135.506038
+      },
+      "kmFromPrevious": 0.8,
+      "line": "千里線",
+      "candidateCount": 1
+    },
+    {
+      "name": "千里山",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.77921,
+        "lon": 135.505411
+      },
+      "kmFromPrevious": 0.9,
+      "line": "千里線",
+      "candidateCount": 1
+    },
+    {
+      "name": "南千里",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.792524,
+        "lon": 135.508731
+      },
+      "kmFromPrevious": 1.5,
+      "line": "千里線",
+      "candidateCount": 1
+    },
+    {
+      "name": "山田",
+      "candidates": 3,
+      "chosen": {
+        "lat": 34.804238,
+        "lon": 135.515686
+      },
+      "kmFromPrevious": 1.4,
+      "line": "千里線",
+      "candidateCount": 3
+    },
+    {
+      "name": "北千里",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.820029,
+        "lon": 135.511056
+      },
+      "kmFromPrevious": 1.8,
+      "line": "千里線",
+      "candidateCount": 1
+    },
+    {
+      "name": "上桂",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.990296,
+        "lon": 135.695931
+      },
+      "kmFromPrevious": 1.4,
+      "line": "嵐山線",
+      "candidateCount": 1
+    },
+    {
+      "name": "松尾大社",
+      "candidates": 1,
+      "chosen": {
+        "lat": 35.000319,
+        "lon": 135.688243
+      },
+      "kmFromPrevious": 1.3,
+      "line": "嵐山線",
+      "candidateCount": 1
+    },
+    {
+      "name": "嵐山",
+      "candidates": 1,
+      "chosen": {
+        "lat": 35.010035,
+        "lon": 135.681915
+      },
+      "kmFromPrevious": 1.2,
+      "line": "嵐山線",
+      "candidateCount": 1
+    },
+    {
+      "name": "阪神国道",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.737373,
+        "lon": 135.354829
+      },
+      "kmFromPrevious": 1,
+      "line": "今津線",
+      "candidateCount": 1
+    },
+    {
+      "name": "今津",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.732023,
+        "lon": 135.351627
+      },
+      "kmFromPrevious": 0.7,
+      "line": "今津線",
+      "candidateCount": 1
+    },
+    {
+      "name": "門戸厄神",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.757582,
+        "lon": 135.358287
+      },
+      "kmFromPrevious": 1.3,
+      "line": "今津線",
+      "candidateCount": 1
+    },
+    {
+      "name": "甲東園",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.766878,
+        "lon": 135.359769
+      },
+      "kmFromPrevious": 1,
+      "line": "今津線",
+      "candidateCount": 1
+    },
+    {
+      "name": "仁川",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.774794,
+        "lon": 135.35698
+      },
+      "kmFromPrevious": 0.9,
+      "line": "今津線",
+      "candidateCount": 1
+    },
+    {
+      "name": "小林",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.789164,
+        "lon": 135.352428
+      },
+      "kmFromPrevious": 1.6,
+      "line": "今津線",
+      "candidateCount": 1
+    },
+    {
+      "name": "逆瀬川",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.79769,
+        "lon": 135.350421
+      },
+      "kmFromPrevious": 1,
+      "line": "今津線",
+      "candidateCount": 1
+    },
+    {
+      "name": "宝塚南口",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.804169,
+        "lon": 135.345839
+      },
+      "kmFromPrevious": 0.8,
+      "line": "今津線",
+      "candidateCount": 1
+    },
+    {
+      "name": "苦楽園口",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.75024,
+        "lon": 135.328896
+      },
+      "kmFromPrevious": 0.9,
+      "line": "甲陽線",
+      "candidateCount": 1
+    },
+    {
+      "name": "甲陽園",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.760878,
+        "lon": 135.330134
+      },
+      "kmFromPrevious": 1.2,
+      "line": "甲陽線",
+      "candidateCount": 1
+    },
+    {
+      "name": "稲野",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.764867,
+        "lon": 135.415653
+      },
+      "kmFromPrevious": 1.3,
+      "line": "伊丹線",
+      "candidateCount": 1
+    },
+    {
+      "name": "新伊丹",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.772636,
+        "lon": 135.415593
+      },
+      "kmFromPrevious": 0.9,
+      "line": "伊丹線",
+      "candidateCount": 1
+    },
+    {
+      "name": "伊丹",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.779893,
+        "lon": 135.413833
+      },
+      "kmFromPrevious": 0.8,
+      "line": "伊丹線",
+      "candidateCount": 1
+    },
+    {
+      "name": "桜井",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.816606,
+        "lon": 135.460476
+      },
+      "kmFromPrevious": 1.6,
+      "line": "箕面線",
+      "candidateCount": 1
+    },
+    {
+      "name": "牧落",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.823377,
+        "lon": 135.465874
+      },
+      "kmFromPrevious": 0.9,
+      "line": "箕面線",
+      "candidateCount": 1
+    },
+    {
+      "name": "箕面",
+      "candidates": 1,
+      "chosen": {
+        "lat": 34.834781,
+        "lon": 135.468244
+      },
+      "kmFromPrevious": 1.3,
+      "line": "箕面線",
+      "candidateCount": 1
+    }
+  ],
+  "coordinateErrors": [],
+  "coordinateOutliers": [],
+  "coordinateOutOfBounds": [],
+  "validation": {
+    "tripsWithTooFewStops": 0,
+    "nonMonotonicTrips": 0,
+    "badStopSequence": 0,
+    "missingStopIds": 0,
+    "duplicateStopsInTrip": 0,
+    "edgeViolations": 0,
+    "edgeViolationSamplesInMemory": [],
+    "coordinateOutOfBounds": 0,
+    "sampleErrors": [],
+    "corridors": [
+      {
+        "name": "神戸本線#1",
+        "stations": 17
+      },
+      {
+        "name": "宝塚本線#1",
+        "stations": 19
+      },
+      {
+        "name": "京都本線#1",
+        "stations": 28
+      },
+      {
+        "name": "千里線#1",
+        "stations": 11
+      },
+      {
+        "name": "嵐山線#1",
+        "stations": 4
+      },
+      {
+        "name": "今津線#1",
+        "stations": 8
+      },
+      {
+        "name": "今津線#2",
+        "stations": 3
+      },
+      {
+        "name": "甲陽線#1",
+        "stations": 3
+      },
+      {
+        "name": "伊丹線#1",
+        "stations": 4
+      },
+      {
+        "name": "箕面線#1",
+        "stations": 4
+      },
+      {
+        "name": "京都本線→千里線 北千里方面",
+        "stations": 13
+      },
+      {
+        "name": "京都本線→千里線 天下茶屋方面",
+        "stations": 26
+      },
+      {
+        "name": "千里線→京都本線 京都河原町方面",
+        "stations": 26
+      },
+      {
+        "name": "今津線（宝塚方面）→神戸本線 大阪梅田方面",
+        "stations": 15
+      }
+    ],
+    "corridorUsage": {
+      "神戸本線#1": 1024,
+      "京都本線#1": 1006,
+      "京都本線→千里線 北千里方面": 183,
+      "宝塚本線#1": 909,
+      "今津線（宝塚方面）→神戸本線 大阪梅田方面": 7,
+      "伊丹線#1": 459,
+      "今津線#2": 442,
+      "今津線#1": 487,
+      "甲陽線#1": 416,
+      "箕面線#1": 430,
+      "京都本線→千里線 天下茶屋方面": 291,
+      "千里線#1": 340,
+      "嵐山線#1": 318
+    },
+    "allTripsTwoPlusStops": true,
+    "allTimesStrictlyIncreasing": true,
+    "allConsecutiveStopsMatchLineOrder": true,
+    "coordinatesWithinKansaiBounds": true
+  },
+  "skipped": {
+    "osakaMetroSakajaniPages": {
+      "files": 2,
+      "note": "大阪メトロ堺筋線の時刻表（天神橋筋六丁目）は対象外。乗換は stop_id K-11 で可能。"
+    },
+    "imazuSaturdayTimetables": {
+      "files": 18,
+      "departureRows": 2011,
+      "uniqueTrainCodes": 433,
+      "note": "今津線のみ土曜専用時刻表がある。hankyu_holiday には休日時刻表を使用し、土曜の朝の追加列車は含めていない。"
+    },
+    "routeAssignFailures": []
+  },
+  "limitations": [
+    "公式GTFSではなく、阪急電鉄公式の駅時刻表・列車別時刻表からの非公式変換。",
+    "大阪メトロ堺筋線へ直通する列車は天神橋筋六丁目で打ち切り、神戸高速線の高速神戸・新開地以遠と山陽電鉄・能勢電鉄への直通区間も阪急線内の駅（花隈・川西能勢口）で打ち切っている。",
+    "神戸高速線の阪急駅は花隈のみのため、独立路線ではなく神戸本線の終端駅として収録。",
+    "千里線は公式ページの駅一覧順（淡路・天神橋筋六丁目・柴島…）が実際の運行順と異なるため、列車の停車順から復元した「天神橋筋六丁目・柴島・淡路・下新庄…」を採用。",
+    "今津線は西宮北口から今津方面（阪神国道・今津）と宝塚方面（門戸厄神…宝塚）の2枝に分かれ、どちらの列車も2駅以上あり、停車順は公式列車別時刻表どおり。",
+    "今津線の土曜専用時刻表（休日ダイヤとの差は早朝の宝塚方面中心）は省略。",
+    "列車種別はGTFSの標準項目にないため trip_headsign は終着駅名、種別はレポートと検証にのみ保持。",
+    "駅時刻表の時0時台は日付跨ぎの24時台として扱い、GTFSの24:xx表記に変換している。",
+    "終着駅の到着時刻は列車別時刻表の到着時刻を使用（欠損なし）。"
+  ],
+  "notes": [
+    "TX grouping: 各駅時刻表のリンクから TX 列車ID（末尾の列車コード）で列車を同定し、代表リンクの列車別時刻表（/station/timetable.php）から停車駅・発着時刻を取得した。",
+    "TX IDs are station-prefixed; the suffix after the last hyphen is the stable train code within a line/service. Same physical through train can have different suffixes across lines, so canonical trips were deduplicated by full stop/time signature.",
+    "Every timetable departure row was verified against the canonical TX trip stop time (groupingSuccessRate).",
+    "Route assignment: through trips are assigned to the line of their origin stop (longest leading station prefix); their full actual Hankyu stop sequence is preserved."
+  ],
+  "sampleTrips": [
+    {
+      "description": "神戸本線 平日・新開地方面（花隈で打ち切り）",
+      "routeId": "HANKYU_神戸本線",
+      "serviceId": "hankyu_weekday",
+      "tripId": "HANKYU_kobe_w_00272",
+      "directionId": 1,
+      "headsign": "花隈",
+      "trainType": "普通",
+      "sourceTitle": "[普通] 西宮北口発 高速神戸行き｜一列車時刻表｜阪急電鉄",
+      "stops": [
+        {
+          "stopId": "HK-08",
+          "name": "西宮北口",
+          "departureMin": 276
+        },
+        {
+          "stopId": "HK-09",
+          "name": "夙川",
+          "departureMin": 279
+        },
+        {
+          "stopId": "HK-10",
+          "name": "芦屋川",
+          "departureMin": 282
+        },
+        {
+          "stopId": "HK-11",
+          "name": "岡本",
+          "departureMin": 284
+        },
+        {
+          "stopId": "HK-12",
+          "name": "御影",
+          "departureMin": 287
+        },
+        {
+          "stopId": "HK-13",
+          "name": "六甲",
+          "departureMin": 290
+        },
+        {
+          "stopId": "HK-14",
+          "name": "王子公園",
+          "departureMin": 292
+        },
+        {
+          "stopId": "HK-15",
+          "name": "春日野道",
+          "departureMin": 294
+        },
+        {
+          "stopId": "HK-16",
+          "name": "神戸三宮",
+          "departureMin": 297
+        },
+        {
+          "stopId": "HK-17",
+          "name": "花隈",
+          "arrivalMin": 299
+        }
+      ],
+      "droppedPrefixStops": [],
+      "droppedSuffixStops": [
+        "高速神戸"
+      ]
+    },
+    {
+      "description": "京都本線 平日・北千里直通（千里線内も実停車順）",
+      "routeId": "HANKYU_京都本線",
+      "serviceId": "hankyu_weekday",
+      "tripId": "HANKYU_kyoto_w_00347",
+      "directionId": 1,
+      "headsign": "北千里",
+      "trainType": "普通",
+      "sourceTitle": "[普通] 大阪梅田(阪急)発 北千里行き｜一列車時刻表｜阪急電鉄",
+      "stops": [
+        {
+          "stopId": "HK-01",
+          "name": "大阪梅田",
+          "departureMin": 385
+        },
+        {
+          "stopId": "HK-03",
+          "name": "十三",
+          "departureMin": 388
+        },
+        {
+          "stopId": "HK-61",
+          "name": "南方",
+          "departureMin": 391
+        },
+        {
+          "stopId": "HK-62",
+          "name": "崇禅寺",
+          "departureMin": 393
+        },
+        {
+          "stopId": "HK-63",
+          "name": "淡路",
+          "departureMin": 395
+        },
+        {
+          "stopId": "HK-88",
+          "name": "下新庄",
+          "departureMin": 397
+        },
+        {
+          "stopId": "HK-89",
+          "name": "吹田",
+          "departureMin": 400
+        },
+        {
+          "stopId": "HK-90",
+          "name": "豊津",
+          "departureMin": 401
+        },
+        {
+          "stopId": "HK-91",
+          "name": "関大前",
+          "departureMin": 404
+        },
+        {
+          "stopId": "HK-92",
+          "name": "千里山",
+          "departureMin": 405
+        },
+        {
+          "stopId": "HK-93",
+          "name": "南千里",
+          "departureMin": 408
+        },
+        {
+          "stopId": "HK-94",
+          "name": "山田",
+          "departureMin": 410
+        },
+        {
+          "stopId": "HK-95",
+          "name": "北千里",
+          "arrivalMin": 412
+        }
+      ],
+      "droppedPrefixStops": [],
+      "droppedSuffixStops": []
+    },
+    {
+      "description": "京都本線 平日・天下茶屋方面（天神橋筋六丁目で打ち切り）",
+      "routeId": "HANKYU_京都本線",
+      "serviceId": "hankyu_weekday",
+      "tripId": "HANKYU_kyoto_w_00007",
+      "directionId": 0,
+      "headsign": "天神橋筋六丁目",
+      "trainType": "普通",
+      "sourceTitle": "[普通] 相川発 天下茶屋行き｜一列車時刻表｜阪急電鉄",
+      "stops": [
+        {
+          "stopId": "HK-65",
+          "name": "相川",
+          "departureMin": 319
+        },
+        {
+          "stopId": "HK-64",
+          "name": "上新庄",
+          "departureMin": 321
+        },
+        {
+          "stopId": "HK-63",
+          "name": "淡路",
+          "departureMin": 324
+        },
+        {
+          "stopId": "HK-87",
+          "name": "柴島",
+          "departureMin": 326
+        },
+        {
+          "stopId": "K-11",
+          "name": "天神橋筋六丁目",
+          "arrivalMin": 329
+        }
+      ],
+      "droppedPrefixStops": [],
+      "droppedSuffixStops": [
+        "扇町",
+        "南森町",
+        "北浜",
+        "堺筋本町",
+        "長堀橋",
+        "日本橋",
+        "恵美須町",
+        "動物園前",
+        "天下茶屋"
+      ]
+    },
+    {
+      "description": "千里線 平日・京都河原町直通",
+      "routeId": "HANKYU_千里線",
+      "serviceId": "hankyu_weekday",
+      "tripId": "HANKYU_senri_w_00173",
+      "directionId": 1,
+      "headsign": "京都河原町",
+      "trainType": "普通",
+      "sourceTitle": "[普通] 天下茶屋発 京都河原町行き｜一列車時刻表｜阪急電鉄",
+      "stops": [
+        {
+          "stopId": "K-11",
+          "name": "天神橋筋六丁目",
+          "departureMin": 509
+        },
+        {
+          "stopId": "HK-87",
+          "name": "柴島",
+          "departureMin": 512
+        },
+        {
+          "stopId": "HK-63",
+          "name": "淡路",
+          "departureMin": 517
+        },
+        {
+          "stopId": "HK-64",
+          "name": "上新庄",
+          "departureMin": 520
+        },
+        {
+          "stopId": "HK-65",
+          "name": "相川",
+          "departureMin": 524
+        },
+        {
+          "stopId": "HK-66",
+          "name": "正雀",
+          "departureMin": 527
+        },
+        {
+          "stopId": "HK-67",
+          "name": "摂津市",
+          "departureMin": 529
+        },
+        {
+          "stopId": "HK-68",
+          "name": "南茨木",
+          "departureMin": 532
+        },
+        {
+          "stopId": "HK-69",
+          "name": "茨木市",
+          "departureMin": 534
+        },
+        {
+          "stopId": "HK-70",
+          "name": "総持寺",
+          "departureMin": 536
+        },
+        {
+          "stopId": "HK-71",
+          "name": "富田",
+          "departureMin": 538
+        },
+        {
+          "stopId": "HK-72",
+          "name": "高槻市",
+          "departureMin": 544
+        },
+        {
+          "stopId": "HK-73",
+          "name": "上牧",
+          "departureMin": 548
+        },
+        {
+          "stopId": "HK-74",
+          "name": "水無瀬",
+          "departureMin": 550
+        },
+        {
+          "stopId": "HK-75",
+          "name": "大山崎",
+          "departureMin": 552
+        },
+        {
+          "stopId": "HK-76",
+          "name": "西山天王山",
+          "departureMin": 555
+        },
+        {
+          "stopId": "HK-77",
+          "name": "長岡天神",
+          "departureMin": 557
+        },
+        {
+          "stopId": "HK-78",
+          "name": "西向日",
+          "departureMin": 559
+        },
+        {
+          "stopId": "HK-79",
+          "name": "東向日",
+          "departureMin": 561
+        },
+        {
+          "stopId": "HK-80",
+          "name": "洛西口",
+          "departureMin": 563
+        },
+        {
+          "stopId": "HK-81",
+          "name": "桂",
+          "departureMin": 568
+        },
+        {
+          "stopId": "HK-82",
+          "name": "西京極",
+          "departureMin": 571
+        },
+        {
+          "stopId": "HK-83",
+          "name": "西院",
+          "departureMin": 573
+        },
+        {
+          "stopId": "HK-84",
+          "name": "大宮",
+          "departureMin": 575
+        },
+        {
+          "stopId": "HK-85",
+          "name": "烏丸",
+          "departureMin": 577
+        },
+        {
+          "stopId": "HK-86",
+          "name": "京都河原町",
+          "arrivalMin": 580
+        }
+      ],
+      "droppedPrefixStops": [
+        "天下茶屋",
+        "動物園前",
+        "恵美須町",
+        "日本橋",
+        "長堀橋",
+        "堺筋本町",
+        "北浜",
+        "南森町",
+        "扇町"
+      ],
+      "droppedSuffixStops": []
+    },
+    {
+      "description": "今津線 平日・宝塚方面",
+      "routeId": "HANKYU_今津線",
+      "serviceId": "hankyu_weekday",
+      "tripId": "HANKYU_imazu_w_00264",
+      "directionId": 1,
+      "headsign": "宝塚",
+      "trainType": "普通",
+      "sourceTitle": "[普通] 西宮北口発 宝塚行き｜一列車時刻表｜阪急電鉄",
+      "stops": [
+        {
+          "stopId": "HK-08",
+          "name": "西宮北口",
+          "departureMin": 285
+        },
+        {
+          "stopId": "HK-23",
+          "name": "門戸厄神",
+          "departureMin": 287
+        },
+        {
+          "stopId": "HK-24",
+          "name": "甲東園",
+          "departureMin": 289
+        },
+        {
+          "stopId": "HK-25",
+          "name": "仁川",
+          "departureMin": 291
+        },
+        {
+          "stopId": "HK-26",
+          "name": "小林",
+          "departureMin": 293
+        },
+        {
+          "stopId": "HK-27",
+          "name": "逆瀬川",
+          "departureMin": 295
+        },
+        {
+          "stopId": "HK-28",
+          "name": "宝塚南口",
+          "departureMin": 296
+        },
+        {
+          "stopId": "HK-56",
+          "name": "宝塚",
+          "arrivalMin": 299
+        }
+      ],
+      "droppedPrefixStops": [],
+      "droppedSuffixStops": []
+    },
+    {
+      "description": "今津線 平日・今津方面",
+      "routeId": "HANKYU_今津線",
+      "serviceId": "hankyu_weekday",
+      "tripId": "HANKYU_imazu_w_00266",
+      "directionId": 1,
+      "headsign": "今津",
+      "trainType": "普通",
+      "sourceTitle": "[普通] 西宮北口発 今津(阪急)行き｜一列車時刻表｜阪急電鉄",
+      "stops": [
+        {
+          "stopId": "HK-08",
+          "name": "西宮北口",
+          "departureMin": 306
+        },
+        {
+          "stopId": "HK-22",
+          "name": "阪神国道",
+          "departureMin": 307
+        },
+        {
+          "stopId": "HK-21",
+          "name": "今津",
+          "arrivalMin": 309
+        }
+      ],
+      "droppedPrefixStops": [],
+      "droppedSuffixStops": []
+    },
+    {
+      "description": "嵐山線 平日",
+      "routeId": "HANKYU_嵐山線",
+      "serviceId": "hankyu_weekday",
+      "tripId": "HANKYU_arashiyama_w_00001",
+      "directionId": 0,
+      "headsign": "桂",
+      "trainType": "普通",
+      "sourceTitle": "[普通] 嵐山発 桂行き｜一列車時刻表｜阪急電鉄",
+      "stops": [
+        {
+          "stopId": "HK-98",
+          "name": "嵐山",
+          "departureMin": 309
+        },
+        {
+          "stopId": "HK-97",
+          "name": "松尾大社",
+          "departureMin": 312
+        },
+        {
+          "stopId": "HK-96",
+          "name": "上桂",
+          "departureMin": 314
+        },
+        {
+          "stopId": "HK-81",
+          "name": "桂",
+          "arrivalMin": 317
+        }
+      ],
+      "droppedPrefixStops": [],
+      "droppedSuffixStops": []
+    },
+    {
+      "description": "宝塚本線 平日",
+      "routeId": "HANKYU_宝塚本線",
+      "serviceId": "hankyu_weekday",
+      "tripId": "HANKYU_takarazuka_w_00001",
+      "directionId": 0,
+      "headsign": "大阪梅田",
+      "trainType": "普通",
+      "sourceTitle": "[普通] 雲雀丘花屋敷発 大阪梅田(阪急)行き｜一列車時刻表｜阪急電鉄",
+      "stops": [
+        {
+          "stopId": "HK-51",
+          "name": "雲雀丘花屋敷",
+          "departureMin": 266
+        },
+        {
+          "stopId": "HK-50",
+          "name": "川西能勢口",
+          "departureMin": 268
+        },
+        {
+          "stopId": "HK-49",
+          "name": "池田",
+          "departureMin": 270
+        },
+        {
+          "stopId": "HK-48",
+          "name": "石橋阪大前",
+          "departureMin": 273
+        },
+        {
+          "stopId": "HK-47",
+          "name": "蛍池",
+          "departureMin": 275
+        },
+        {
+          "stopId": "HK-46",
+          "name": "豊中",
+          "departureMin": 278
+        },
+        {
+          "stopId": "HK-45",
+          "name": "岡町",
+          "departureMin": 280
+        },
+        {
+          "stopId": "HK-44",
+          "name": "曽根",
+          "departureMin": 281
+        },
+        {
+          "stopId": "HK-43",
+          "name": "服部天神",
+          "departureMin": 283
+        },
+        {
+          "stopId": "HK-42",
+          "name": "庄内",
+          "departureMin": 286
+        },
+        {
+          "stopId": "HK-41",
+          "name": "三国",
+          "departureMin": 288
+        },
+        {
+          "stopId": "HK-03",
+          "name": "十三",
+          "departureMin": 291
+        },
+        {
+          "stopId": "HK-02",
+          "name": "中津",
+          "departureMin": 293
+        },
+        {
+          "stopId": "HK-01",
+          "name": "大阪梅田",
+          "arrivalMin": 295
+        }
+      ],
+      "droppedPrefixStops": [],
+      "droppedSuffixStops": []
+    },
+    {
+      "description": "箕面線 平日",
+      "routeId": "HANKYU_箕面線",
+      "serviceId": "hankyu_weekday",
+      "tripId": "HANKYU_minoo_w_00001",
+      "directionId": 0,
+      "headsign": "石橋阪大前",
+      "trainType": "普通",
+      "sourceTitle": "[普通] 箕面発 石橋阪大前行き｜一列車時刻表｜阪急電鉄",
+      "stops": [
+        {
+          "stopId": "HK-59",
+          "name": "箕面",
+          "departureMin": 313
+        },
+        {
+          "stopId": "HK-58",
+          "name": "牧落",
+          "departureMin": 315
+        },
+        {
+          "stopId": "HK-57",
+          "name": "桜井",
+          "departureMin": 317
+        },
+        {
+          "stopId": "HK-48",
+          "name": "石橋阪大前",
+          "arrivalMin": 320
+        }
+      ],
+      "droppedPrefixStops": [],
+      "droppedSuffixStops": []
+    },
+    {
+      "description": "伊丹線 平日",
+      "routeId": "HANKYU_伊丹線",
+      "serviceId": "hankyu_weekday",
+      "tripId": "HANKYU_itami_w_00001",
+      "directionId": 0,
+      "headsign": "塚口",
+      "trainType": "普通",
+      "sourceTitle": "[普通] 伊丹発 塚口行き｜一列車時刻表｜阪急電鉄",
+      "stops": [
+        {
+          "stopId": "HK-20",
+          "name": "伊丹",
+          "departureMin": 303
+        },
+        {
+          "stopId": "HK-19",
+          "name": "新伊丹",
+          "departureMin": 305
+        },
+        {
+          "stopId": "HK-18",
+          "name": "稲野",
+          "departureMin": 307
+        },
+        {
+          "stopId": "HK-06",
+          "name": "塚口",
+          "arrivalMin": 309
+        }
+      ],
+      "droppedPrefixStops": [],
+      "droppedSuffixStops": []
+    },
+    {
+      "description": "甲陽線 平日",
+      "routeId": "HANKYU_甲陽線",
+      "serviceId": "hankyu_weekday",
+      "tripId": "HANKYU_koyo_w_00001",
+      "directionId": 0,
+      "headsign": "夙川",
+      "trainType": "普通",
+      "sourceTitle": "[普通] 甲陽園発 夙川行き｜一列車時刻表｜阪急電鉄",
+      "stops": [
+        {
+          "stopId": "HK-30",
+          "name": "甲陽園",
+          "departureMin": 313
+        },
+        {
+          "stopId": "HK-29",
+          "name": "苦楽園口",
+          "departureMin": 316
+        },
+        {
+          "stopId": "HK-09",
+          "name": "夙川",
+          "arrivalMin": 317
+        }
+      ],
+      "droppedPrefixStops": [],
+      "droppedSuffixStops": []
+    }
+  ]
+}

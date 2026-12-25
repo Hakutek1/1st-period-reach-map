@@ -1,0 +1,315 @@
+{
+  "generatedAt": "2026-12-25T02:38:02.060Z",
+  "lines": {
+    "西神・山手線・北神線": {
+      "stationCount": 17,
+      "stations": [
+        "S01:谷上",
+        "S02:新神戸",
+        "S03:三宮",
+        "S04:県庁前",
+        "S05:大倉山",
+        "S06:湊川公園",
+        "S07:上沢",
+        "S08:長田",
+        "S09:新長田",
+        "S10:板宿",
+        "S11:妙法寺",
+        "S12:名谷",
+        "S13:総合運動公園",
+        "S14:学園都市",
+        "S15:伊川谷",
+        "S16:西神南",
+        "S17:西神中央"
+      ],
+      "tripDirections": {
+        "weekday_asc": {
+          "ordering": "asc",
+          "departures": 2731,
+          "created": 187,
+          "trips": 187,
+          "segTimes": {
+            "1": 8,
+            "2": 3,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2,
+            "8": 3,
+            "9": 2,
+            "10": 4,
+            "11": 3,
+            "12": 2,
+            "13": 3,
+            "14": 2,
+            "15": 3,
+            "16": 2
+          },
+          "unmatchedCloses": 0,
+          "unmatchedByStation": {}
+        },
+        "weekday_desc": {
+          "ordering": "desc",
+          "departures": 2731,
+          "created": 181,
+          "trips": 181,
+          "segTimes": {
+            "1": 3,
+            "2": 2,
+            "3": 3,
+            "4": 2,
+            "5": 3,
+            "6": 2,
+            "7": 4,
+            "8": 2,
+            "9": 3,
+            "10": 2,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "14": 2,
+            "15": 3,
+            "16": 2
+          },
+          "unmatchedCloses": 0,
+          "unmatchedByStation": {}
+        },
+        "holiday_asc": {
+          "ordering": "asc",
+          "departures": 2369,
+          "created": 160,
+          "trips": 160,
+          "segTimes": {
+            "1": 8,
+            "2": 3,
+            "3": 1,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 1,
+            "8": 3,
+            "9": 2,
+            "10": 4,
+            "11": 3,
+            "12": 2,
+            "13": 3,
+            "14": 2,
+            "15": 3,
+            "16": 2
+          },
+          "unmatchedCloses": 0,
+          "unmatchedByStation": {}
+        },
+        "holiday_desc": {
+          "ordering": "desc",
+          "departures": 2369,
+          "created": 157,
+          "trips": 157,
+          "segTimes": {
+            "1": 3,
+            "2": 2,
+            "3": 3,
+            "4": 2,
+            "5": 3,
+            "6": 2,
+            "7": 4,
+            "8": 2,
+            "9": 3,
+            "10": 1,
+            "11": 2,
+            "12": 2,
+            "13": 2,
+            "14": 2,
+            "15": 3,
+            "16": 2
+          },
+          "unmatchedCloses": 0,
+          "unmatchedByStation": {}
+        }
+      }
+    },
+    "海岸線": {
+      "stationCount": 10,
+      "stations": [
+        "K01:三宮・花時計前",
+        "K02:旧居留地・大丸前",
+        "K03:みなと元町",
+        "K04:ハーバーランド",
+        "K05:中央市場前",
+        "K06:和田岬",
+        "K07:御崎公園",
+        "K08:苅藻",
+        "K09:駒ヶ林",
+        "K10:新長田"
+      ],
+      "tripDirections": {
+        "weekday_asc": {
+          "ordering": "asc",
+          "departures": 894,
+          "created": 104,
+          "trips": 104,
+          "segTimes": {
+            "1": 1,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 2
+          },
+          "unmatchedCloses": 0,
+          "unmatchedByStation": {}
+        },
+        "weekday_desc": {
+          "ordering": "desc",
+          "departures": 894,
+          "created": 102,
+          "trips": 102,
+          "segTimes": {
+            "1": 1,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 2
+          },
+          "unmatchedCloses": 0,
+          "unmatchedByStation": {}
+        },
+        "holiday_asc": {
+          "ordering": "asc",
+          "departures": 651,
+          "created": 73,
+          "trips": 73,
+          "segTimes": {
+            "1": 1,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 2
+          },
+          "unmatchedCloses": 0,
+          "unmatchedByStation": {}
+        },
+        "holiday_desc": {
+          "ordering": "desc",
+          "departures": 651,
+          "created": 73,
+          "trips": 73,
+          "segTimes": {
+            "1": 1,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 2
+          },
+          "unmatchedCloses": 0,
+          "unmatchedByStation": {}
+        }
+      }
+    }
+  },
+  "coordinatePicks": [
+    {
+      "name": "谷上",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.76185,
+        "lon": 135.171388
+      },
+      "kmFromPrevious": 0.5,
+      "line": "西神・山手線・北神線"
+    },
+    {
+      "name": "新神戸",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.706488,
+        "lon": 135.195616
+      },
+      "kmFromPrevious": 6.5,
+      "line": "西神・山手線・北神線"
+    },
+    {
+      "name": "長田",
+      "candidates": 3,
+      "chosen": {
+        "lat": 34.668414,
+        "lon": 135.151337
+      },
+      "kmFromPrevious": 0.9,
+      "line": "西神・山手線・北神線"
+    },
+    {
+      "name": "新長田",
+      "candidates": 3,
+      "chosen": {
+        "lat": 34.658416,
+        "lon": 135.146064
+      },
+      "kmFromPrevious": 1.2,
+      "line": "西神・山手線・北神線"
+    },
+    {
+      "name": "板宿",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.660101,
+        "lon": 135.134356
+      },
+      "kmFromPrevious": 1.1,
+      "line": "西神・山手線・北神線"
+    },
+    {
+      "name": "妙法寺",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.675049,
+        "lon": 135.110144
+      },
+      "kmFromPrevious": 2.8,
+      "line": "西神・山手線・北神線"
+    },
+    {
+      "name": "和田岬",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.658725,
+        "lon": 135.176813
+      },
+      "kmFromPrevious": 0.8,
+      "line": "海岸線"
+    },
+    {
+      "name": "新長田",
+      "candidates": 3,
+      "chosen": {
+        "lat": 34.656287,
+        "lon": 135.145477
+      },
+      "kmFromPrevious": 0.7,
+      "line": "海岸線"
+    }
+  ],
+  "warnings": [],
+  "unknownSymbols": {},
+  "totalTrips": 1037,
+  "totalStopTimes": 14327,
+  "stops": 27,
+  "badCount": 0,
+  "badTrips": []
+}

@@ -1,12 +1,17 @@
 {
-  "generatedAt": "2026-12-23T15:52:13.699Z",
+  "generatedAt": "2026-12-25T03:00:23.872Z",
   "region": "kansai",
-  "stops": 5582,
-  "railStops": 281,
-  "mergedClusters": 2894,
-  "feedCount": 53,
+  "stops": 5915,
+  "railStops": 615,
+  "mergedClusters": 2930,
+  "feedCount": 58,
   "feeds": [
     "kintetsu",
+    "osaka_metro",
+    "keihan",
+    "hankyu",
+    "kyoto_subway",
+    "kobe_subway",
     "ks-omihachimancity-akakonbus",
     "ks-rittocity-rittoukurichanbus",
     "ks-shiga-konancity-konansimegurukun",
@@ -60,12 +65,12 @@
     "ks-rinkan-koyasan",
     "ks-aridagawatown-aridagawatownbus"
   ],
-  "routes": 386,
-  "trips": 12490,
-  "stopTimes": 196568,
-  "calendarServices": 236,
+  "routes": 414,
+  "trips": 31697,
+  "stopTimes": 437371,
+  "calendarServices": 246,
   "calendarDates": 11342,
-  "zipBytes": 1673251,
+  "zipBytes": 3251118,
   "feedSummaries": [
     {
       "name": "kintetsu",
@@ -73,6 +78,41 @@
       "routes": 20,
       "trips": 8816,
       "stopTimes": 102936
+    },
+    {
+      "name": "osaka_metro",
+      "stops": 139,
+      "routes": 9,
+      "trips": 7058,
+      "stopTimes": 104007
+    },
+    {
+      "name": "keihan",
+      "stops": 86,
+      "routes": 6,
+      "trips": 3442,
+      "stopTimes": 42663
+    },
+    {
+      "name": "hankyu",
+      "stops": 88,
+      "routes": 9,
+      "trips": 6312,
+      "stopTimes": 59714
+    },
+    {
+      "name": "kyoto_subway",
+      "stops": 32,
+      "routes": 2,
+      "trips": 1358,
+      "stopTimes": 20092
+    },
+    {
+      "name": "kobe_subway",
+      "stops": 27,
+      "routes": 2,
+      "trips": 1037,
+      "stopTimes": 14327
     },
     {
       "name": "ks-omihachimancity-akakonbus",

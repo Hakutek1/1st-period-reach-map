@@ -75,20 +75,21 @@
 <p>本アプリは非公式の可視化ツールであり、大学・交通事業者・自治体とは提携・承認関係がありません。掲載内容は公開情報を基に作成していますが、正確性・最新性は保証しません。進学・通学の判断では必ず各公式情報を確認してください。</p>
 <h2>1. 対象範囲</h2>
 <ul>
-<li>大学・キャンパス: 1,016大学 / 1,477キャンパスのカタログ（<code>data/universities.json</code>）のうち、1限時刻を公式情報で確認でき、かつ対象GTFSの停留所から1.5km以内にある300エントリ（202大学）<ul>
-<li>関東圏: 181エントリ（111大学）</li>
-<li>名古屋圏: 59エントリ（41大学）</li>
-<li>関西圏: 18エントリ（15大学）</li>
+<li>大学・キャンパス: 1,016大学 / 1,477キャンパスのカタログ（<code>data/universities.json</code>）のうち、1限時刻を公式情報で確認でき、かつ対象GTFSの停留所から1.5km以内にある324エントリ（202大学）<ul>
+<li>関東圏: 193エントリ（111大学）</li>
+<li>名古屋圏: 60エントリ（41大学）</li>
+<li>関西圏: 29エントリ（15大学）</li>
 <li>中部・東海圏: 24エントリ（24大学）</li>
 <li>九州・沖縄圏: 6エントリ（5大学）</li>
 <li>東北圏: 7エントリ（5大学）</li>
 <li>四国圏: 5エントリ（2大学）</li>
+<li>追加済み大学の未実装キャンパス24件を追加（既存大学のまま）。詳細は 3.19 と <code>scripts/qa-reports/research/missing-campuses/README.md</code></li>
 </ul>
 </li>
 <li>経路検索対象の鉄道GTFS:<ul>
 <li>関東圏: TokyoGTFS の鉄道GTFS（<code>tokyo_rail.zip</code>）</li>
 <li>名古屋圏: 名古屋市営地下鉄・名鉄・近鉄（鉄道線）・名古屋市営バス・愛知県内の市町村/事業者バス（10フィード）・愛知県内鉄道（愛知環状鉄道・あおなみ線・リニモ・豊橋鉄道・城北線）を統合したGTFS（<code>nagoya_all.zip</code>）</li>
-<li>関西圏: 近鉄（鉄道線20路線）・GTFSデータリポジトリの関西圏オープンGTFS 52フィード（バス・地域交通）を統合したGTFS（<code>kansai_all.zip</code>、5,582停留所・281鉄道駅）</li>
+<li>関西圏: 近鉄（鉄道線20路線）・大阪メトロ（北大阪急行・ニュートラム含む9路線）・京阪（6路線）・阪急（9路線）・京都市営地下鉄（2路線）・神戸市営地下鉄（2路線）・GTFSデータリポジトリの関西圏オープンGTFS 52フィード（バス・地域交通）を統合したGTFS（<code>kansai_all.zip</code>、5,915停留所・615鉄道駅・31,697便）</li>
 <li>中部・東海圏: 名古屋圏19フィード・中部・東海圏オープンGTFS 117フィード・追加鉄道8フィード（JR東海在来線13路線の普通列車、静岡鉄道・遠州鉄道・樽見鉄道・岳南電車・養老鉄道・長良川鉄道、TokyoGTFS一部）を統合したGTFS（<code>chubu_all.zip</code>、18,630停留所・1,346鉄道駅）</li>
 <li>九州・沖縄圏: 九州・沖縄圏オープンGTFS 57フィード（熊本市電・熊本電鉄・地域バス等）を統合したGTFS（<code>kyushu_all.zip</code>、8,230停留所・52鉄道駅）</li>
 <li>東北圏: 東北圏オープンGTFS 61フィード（弘南鉄道・山形鉄道・地域バス等）を統合したGTFS（<code>tohoku_all.zip</code>、7,454停留所・44鉄道駅）</li>
@@ -98,7 +99,7 @@
 <li>未収録:<ul>
 <li>JR東海の快速・新快速・区間快速・特別快速・特急・ホームライナー等と東海道新幹線（在来線の普通・ワンマン列車は公式静止PDFから3.17で収録済み。公式サイトの robots.txt が時刻表検索URLを拒否しているため検索APIは未使用。詳細: <code>docs/jr-central-source-assessment.md</code>）</li>
 <li>名古屋ガイドウェイバス ゆとりーとライン（案内軌条式バス。GTFS未公開・PDF時刻表は系統別で複雑なため今回対象外）</li>
-<li>関西圏の近鉄以外の鉄道（大阪メトロ・JR西日本・阪急・阪神・南海・京阪・神戸市営地下鉄・京都市営地下鉄等の公開GTFS未確認。2026-12-23時点の調査と全国拡張計画は [national-expansion-plan.md](national-expansion-plan.md) を参照）</li>
+<li>関西圏の未収録鉄道: JR西日本（公式区間時刻表はrobots許可の静的HTMLだが未実装）・阪神・南海（<code>kensaku.nankai.co.jp</code> のrobots.txtがClaudeBotを拒否するため公式T5ページを自動取得しない）・山陽・神戸電鉄・能勢電鉄・阪堺・泉北高速・近鉄の一部特急/ケーブルなど（近鉄20路線は収録済み。大阪メトロ・京阪・阪急・京都市営地下鉄・神戸市営地下鉄は3.18で収録済み）</li>
 <li>中部・東海圏のJR東海在来線の快速・新快速・区間快速・特別快速・特急・ホームライナー等、東海道新幹線、天竜浜名湖鉄道、大井川鐵道、長野/山梨の未収録鉄道網など</li>
 <li>九州・沖縄圏の福岡市営地下鉄・JR九州・西日本鉄道・鹿児島市電など（公開GTFS未確認。熊本市電・熊本電鉄を除く）</li>
 <li>東北圏のJR東日本・青い森鉄道・IGRいわて銀河鉄道・仙台市地下鉄など（公開GTFS未確認。弘南鉄道・山形鉄道を除く）</li>
@@ -286,12 +287,17 @@
 <li>地域別フィード定義テンプレート・統合GTFS要件: <code>scripts/expansion/README.md</code></li>
 <li>詳細なフェーズ計画・ライセンス方針・チェックリスト: [national-expansion-plan.md](national-expansion-plan.md)</li>
 </ul>
-<h3>3.10 関西圏 統合GTFS（近鉄・オープンGTFS）</h3>
+<h3>3.10 関西圏 統合GTFS（近鉄・近畿追加鉄道・オープンGTFS）</h3>
 <ul>
 <li>生成物: <code>transit/gtfs/kansai_all.zip</code>（展開元 <code>transit/gtfs/kansai_all/</code>）と <code>transit/gtfs/kansai_all.rail-stops.json</code></li>
-<li>規模: 53フィード（近鉄＋GTFSデータリポジトリ52フィード）・5,582停留所・鉄道駅281・386路線・12,490便・196,568 stop_times・calendar_dates 11,342</li>
+<li>規模: 58フィード（近鉄＋大阪メトロ・京阪・阪急・京都市営地下鉄・神戸市営地下鉄＋オープンGTFS 52フィード）・5,915停留所・鉄道駅615・414路線・31,697便・437,371 stop_times・calendar_dates 11,342</li>
 <li>内訳:<ul>
-<li>近鉄GTFS（鉄道線20路線。既存の <code>transit/gtfs/kintetsu</code> を再利用）</li>
+<li>近鉄GTFS（鉄道線20路線。既存の <code>transit/gtfs/kintetsu</code> を再利用）: 281停留所・20路線・8,816便・102,936 stop_times</li>
+<li>大阪メトロGTFS（北大阪急行・ニュートラム含む9路線・公式HTML）: 139停留所・9路線・7,058便・104,007 stop_times（詳細 3.18）</li>
+<li>京阪GTFS（6路線・公式PDF）: 86停留所・6路線・3,442便・42,663 stop_times（詳細 3.18）</li>
+<li>阪急GTFS（9路線・公式HTML）: 88停留所・9路線・6,312便・59,714 stop_times（詳細 3.18）</li>
+<li>京都市営地下鉄GTFS（2路線・公式HTML）: 32停留所・2路線・1,358便・20,092 stop_times（詳細 3.18）</li>
+<li>神戸市営地下鉄GTFS（2路線・公式HTML）: 27停留所・2路線・1,037便・14,327 stop_times（詳細 3.18）</li>
 <li>関西圏オープンGTFS 52フィード（滋賀・京都・大阪・兵庫・奈良・和歌山のバス・地域交通。CC BY 4.0 / CC BY 2.1 JP / CC0 1.0）</li>
 <li>候補56フィードのうち4フィードを除外: 夢つばめ（カレンダーなし）、神河町コミュニティバス（stop_timesが時刻単調性違反）、西脇市ループバス/おりひめバス（<code>QUERY_DATE</code> をカバーしない）、淡路ジェノバライン（停留所2件で対象外）</li>
 </ul>
@@ -300,11 +306,12 @@
 <li>フィード定義: <code>scripts/expansion/feeds.kansai.mjs</code></li>
 <li>取得・検証: <code>scripts/fetch-kansai-gtfs.mjs</code>（<code>scripts/qa-reports/expansion/kansai-fetch-report.json</code>）</li>
 <li>統合: <code>scripts/build-kansai-combined-gtfs.mjs</code>（<code>scripts/qa-reports/expansion/kansai-gtfs-build.json</code>）</li>
+<li>近畿追加鉄道: <code>scripts/kansai-rail/</code> 配下（詳細 3.18）</li>
 <li>座標補正: 淡路市あわ神あわ姫バスの2停留所で入れ替わっていた緯度経度を補正</li>
 </ul>
 </li>
-<li>出典・ライセンス: 各フィードの <code>transit/gtfs/&lt;feed&gt;/SOURCE.json</code>・<code>ATTRIBUTION.txt</code>、統合先の <code>transit/gtfs/kansai_all/ATTRIBUTION.txt</code> に記録</li>
-<li>制約: 大阪メトロ・JR西日本・阪急・阪神・南海等は未収録。関西15エントリの到達駅数は「近鉄＋オープンGTFSネットワーク内の281鉄道駅」に対する値</li>
+<li>出典・ライセンス: 各フィードの <code>transit/gtfs/&lt;feed&gt;/SOURCE.json</code>・<code>ATTRIBUTION.txt</code>、統合先の <code>transit/gtfs/kansai_all/ATTRIBUTION.txt</code> に記録。近畿追加鉄道は各社公式時刻表の非公式変換（権利は各社に帰属）</li>
+<li>制約: JR西日本・阪神・南海・山陽・神戸電鉄・能勢電鉄・阪堺・泉北高速などは未収録。関西29エントリの到達駅数は518〜591（収録ネットワーク内の615鉄道駅に対する値、2026-12-25時点）</li>
 </ul>
 <h3>3.11 中部・東海圏 統合GTFS（名古屋圏・明知鉄道・オープンGTFS）</h3>
 <ul>
@@ -382,7 +389,7 @@
 <li>2026-12-25実施（第2バッチ）: 関東圏39キャンパスを追加（公式1限確認済み14＋新規25大学25キャンパス）<ul>
 <li>確認済み14キャンパス: 杉野服飾大学 目黒・日野、流通経済大学 新松戸・龍ケ崎、白鴎大学 大行寺・本、筑波大学 東京・春日エリア、お茶の水女子大学、二松学舎大学、大正大学、立正大学 品川、共立女子大学、跡見学園女子大学 文京</li>
 <li>新規確認25大学25キャンパス: 玉川大学、国士舘大学 世田谷、順天堂大学 本郷・お茶の水、国際基督教大学 三鷹、十文字学園女子大学、高千穂大学、日本獣医生命科学大学、日本医科大学、神田外語大学、千葉商科大学、獨協大学、駒沢女子大学、駒沢女子短期大学、東京家政大学、東京女子医科大学 河田町、明治学院大学 白金、目白大学 新宿、目白大学短期大学部、武蔵大学、文化学園大学、東京工芸大学 中野、東京成徳大学 十条台、東京成徳短期大学、相模女子大学、相模女子大学短期大学部</li>
-<li>新規追加39キャンパスの到達駅数は1,576〜1,871/2,033。関東圏は181エントリ（111大学）、全体で300エントリ（202大学）</li>
+<li>新規追加39キャンパスの到達駅数は1,576〜1,871/2,033。この時点で関東圏は181エントリ（111大学）、全体で300エントリ（202大学）。その後Phase 10（3.19）で関東12キャンパスを追加し、関東193エントリ・全体324エントリ（202大学）</li>
 <li>調査記録: <code>scripts/qa-reports/research/kanto-batch2/wave1-a.json</code>〜<code>wave3.json</code></li>
 </ul>
 </li>
@@ -447,6 +454,82 @@
 <li>記録: <code>scripts/qa-reports/expansion/jr-conventional-build.json</code>。出典・ライセンスは <code>transit/gtfs/jr_central_conventional/ATTRIBUTION.txt</code> に保存（非公式・非提携、権利は東海旅客鉄道株式会社）</li>
 <li>座標修正（2026-12-24）: 同名駅の座標誤解決（東海道線「原」→名古屋市営地下鉄原、身延線「柚木」→静岡鉄道柚木、紀勢線「六軒」→名鉄各務原線六軒、関西線「富田」→高槻の富田）と、遠州鉄道3駅（遠州小林・遠州芝本・遠州岩水寺）の短縮名による誤解決を修正。統合GTFSの誤クラスタ（原・柚木・六軒の偽乗換）を解消し、OTPグラフ再構築後に中部24エントリを再計算した。<code>build-jr-conventional.mjs</code> は公式駅順の逐次最近傍解決＋JR事業者優先、<code>tokai-rail/lib.mjs</code> は曖昧・遠距離候補を例外化、<code>validate.mjs</code> に鉄道フィード座標外れ検査（50km、近鉄120km・TokyoGTFS一部100km）を追加</li>
 <li>到達駅数: 中部24エントリ全体 55〜864（候補駅数1,163〜1,343）。既存8 521〜796（候補駅数1,334〜1,343）、新規16 55〜864（候補駅数1,163〜1,343）（山梨3は76〜82（候補駅数1,163〜1,190））（収録ネットワーク内の1,346鉄道駅に対する値、2026-12-25時点）</li>
+</ul>
+<h3>3.18 近畿圏 追加鉄道GTFS（大阪メトロ・京阪・阪急・京都市営地下鉄・神戸市営地下鉄）</h3>
+<ul>
+<li>生成物: <code>transit/gtfs/{osaka_metro,keihan,hankyu,kyoto_subway,kobe_subway}.zip</code>（展開元ディレクトリ＋<code>ATTRIBUTION.txt</code>）</li>
+<li>合計: 5フィード・28路線・372停留所（路線別延べ）・19,207便・240,803 stop_times。関西統合GTFS（3.10）は58フィード・5,915停留所・615鉄道駅・414路線・31,697便・437,371 stop_times</li>
+<li>共通方針:<ul>
+<li>各社公式サイトの公開時刻表を非公式にGTFS化。時刻・路線情報の権利は各社に帰属し、公式GTFSではない旨を <code>ATTRIBUTION.txt</code> に明記</li>
+<li>取得ページは <code>transit/kansai/raw/&lt;operator&gt;/</code> にキャッシュ。<code>robots.txt</code> を確認し、拒否されたパスは取得しない</li>
+<li>駅座標は <code>transit/nagoya/osm-stations.json</code> から <code>scripts/tokai-rail/coord-utils.mjs</code> の逐次最近傍＋事業者優先で解決し、選定理由を各レポートの <code>coordinatePicks</code> に保存</li>
+</ul>
+</li>
+<li><strong>大阪メトロ</strong>（<code>scripts/kansai-rail/build-osaka-metro-gtfs.mjs</code> / <code>scripts/qa-reports/expansion/osaka-metro-build.json</code>）<ul>
+<li>出典: Osaka Metro 公式「時刻表検索」 <a href="https://kensaku.osakametro.co.jp/timetable/subway/dia/rail" target="_blank" rel="noopener noreferrer">https://kensaku.osakametro.co.jp/timetable/subway/dia/rail</a>（<code>robots.txt</code> は404で制限なし、取得日 2026-12-24、時刻表改定日 2025年10月14日現在）</li>
+<li>収録: 9路線（御堂筋線・北大阪急行線、谷町線、四つ橋線、中央線、千日前線、堺筋線、長堀鶴見緑地線、ニュートラム、今里筋線）・139停留所（路線別延べ）・7,058便・104,007 stop_times</li>
+<li>方式: 路線ページ→駅ページ→時刻表ページのサーバー生成HTMLを解析。駅コード（M06〜M30等）から駅順を構築し、平日/土休日の表・凡例略号（無印/天/あ等）から発車時刻と行先を取得。方面・行先・時刻を順序保存で対応付けて列車を再構成（終着駅到着は区間中央値で推定）</li>
+<li>直通運転: 北大阪急行は御堂筋線と一体の「御堂筋・北大阪急行線」として収録。中央線の近鉄けいはんな線直通（学研奈良登美ヶ丘・生駒方面）は長田で、堺筋線の阪急直通（北千里・高槻市・河原町等）は天神橋筋六丁目で区切る。境界駅以遠の直通区間は近鉄・阪急フィードと境界駅乗換で表現し、境界駅で範囲外となる発車はレポートの <code>skippedDeps</code> に記録</li>
+</ul>
+</li>
+<li><strong>京阪電車</strong>（<code>scripts/kansai-rail/parse_keihan_pdfs.py</code>・<code>build-keihan-gtfs.mjs</code> / <code>scripts/qa-reports/expansion/keihan-build.json</code>）<ul>
+<li>出典: 京阪公式「時刻表」 <a href="https://www.keihan.co.jp/traffic/time-fare/time.html" target="_blank" rel="noopener noreferrer">https://www.keihan.co.jp/traffic/time-fare/time.html</a> の全列車PDF（本線・鴨東線・中之島線・交野線・宇治線）と駅別PDF（京津線・石山坂本線）。<code>robots.txt</code> は実質空（取得日 2026-12-24、標準時刻表改正 2026-08-24/22）</li>
+<li>収録: 6路線（京阪本線・鴨東線、中之島線、交野線、宇治線、京津線、石山坂本線）・86停留所・3,442便（平日1,846/土休日1,596）・42,663 stop_times</li>
+<li>方式: 本線系は全列車PDF（列＝列車、行＝駅の着/発/レ）をPyMuPDFで座標解析。大津線は駅別PDFを解析し、休日PDFのベクター数字・記号は学習済みビットマップテンプレートで復号（OCR不使用）。大津線は駅別発車時刻を行先クラス別に順序保存で対応付けて列車を再構成</li>
+<li>制約: 石清水八幡宮参道ケーブルは除外。京津線は御陵が京都市営地下鉄駅で京阪時刻表がないため京阪山科まで収録（御陵方面は京都市営地下鉄東西線と乗換）。中之島線の直通列車は天満橋で分割（天満橋の時刻一致を396/396確認）。快速特急の京橋〜七条（38.82km）等の大停車駅間スキップは公式パターンとして保持</li>
+</ul>
+</li>
+<li><strong>阪急電鉄</strong>（<code>scripts/kansai-rail/build-hankyu-gtfs.mjs</code> / <code>scripts/qa-reports/expansion/hankyu-build.json</code>）<ul>
+<li>出典: 阪急公式 駅・時刻表 <a href="https://www.hankyu.co.jp/station/" target="_blank" rel="noopener noreferrer">https://www.hankyu.co.jp/station/</a>（<code>/station/html/*.html</code>、TX列車詳細 <code>/station/timetable.php</code>）。<code>robots.txt</code> は <code>/station/include/</code>・<code>/station/search/</code> のみDisallowで、時刻表ページは取得可（取得日 2026-12-24）</li>
+<li>収録: 9路線（神戸本線、宝塚本線、京都本線、千里線、嵐山線、今津線、甲陽線、伊丹線、箕面線）・88停留所・6,312便（平日3,375/土休日2,937）・59,714 stop_times</li>
+<li>方式: 駅ページ→方面・平日/休日の時刻表HTMLを取得し、発車リンクの <code>TX</code> 列車IDで全駅の発車を集約。TX列車詳細ページから実際の停車駅・時刻を取得して列車を再構成（TX対応率100%、未対応0）。直通列車は実際の停車順で収録し、阪急境界（天神橋筋六丁目、花隈、川西能勢口）で範囲外を切り捨て</li>
+<li>制約: 今津線の土曜のみダイヤページ18件は休日ダイヤを代用。0時台は24時台に変換。花隈（神戸高速線内の阪急駅）は収録、能勢電鉄・山陽電鉄などは未収録</li>
+</ul>
+</li>
+<li><strong>京都市営地下鉄</strong>（<code>scripts/kansai-rail/build-kyoto-subway-gtfs.mjs</code> / <code>scripts/qa-reports/expansion/kyoto-subway-build.json</code>）<ul>
+<li>出典: 京都市交通局「京都市営地下鉄時刻表：ハイパー地下鉄ダイヤ」 <a href="https://www2.city.kyoto.lg.jp/kotsu/tikadia/tikatime.htm" target="_blank" rel="noopener noreferrer">https://www2.city.kyoto.lg.jp/kotsu/tikadia/tikatime.htm</a>（<code>robots.txt</code> は制限なし、取得日 2026-12-24、令和8年3月14日改正以降）</li>
+<li>収録: 2路線（烏丸線、東西線）・32停留所・1,358便・20,092 stop_times。近鉄直通（竹田以遠）・京阪京津線直通（御陵以遠）は境界駅で区切り、他フィードとの乗換で表現</li>
+<li>補足: ODPTの京都市営地下鉄GTFS（2026年度チャレンジ期間限定）は開発者登録・APIキーが必要なため使用せず、公式HTML時刻表を解析</li>
+</ul>
+</li>
+<li><strong>神戸市営地下鉄</strong>（<code>scripts/kansai-rail/build-kobe-subway-gtfs.mjs</code> / <code>scripts/qa-reports/expansion/kobe-subway-build.json</code>）<ul>
+<li>出典: 神戸市交通局「地下鉄 時刻表」 <a href="https://kotsu.city.kobe.lg.jp/subway/timetable/" target="_blank" rel="noopener noreferrer">https://kotsu.city.kobe.lg.jp/subway/timetable/</a>（<code>robots.txt</code> は制限なし、取得日 2026-12-24）</li>
+<li>収録: 2路線（西神・山手線・北神線、海岸線）・27停留所・1,037便・14,327 stop_times</li>
+<li>方式: 駅ページの方面別・平日/土休日HTML表と凡例（無印・●・▼・■等）から行先を解釈し、駅順に沿って列車を再構成。谷上〜新神戸の北神線を含む</li>
+</ul>
+</li>
+<li>未実装・保留:<ul>
+<li>南海電気鉄道: 公式駅ページが参照する <code>kensaku.nankai.co.jp</code> の <code>robots.txt</code> が <code>User-agent: ClaudeBot / Disallow: /</code> のため、T5時刻表ページを自動取得しない。<code>www.nankai.co.jp</code> の静的PDFのみで完全収録できる経路が確認できれば別途対応</li>
+<li>阪神電気鉄道: 公式駅ページに方面・平日/土休日のPDFリンクがあることは確認したが、今回は未実装</li>
+<li>JR西日本: <code>https://timetable.jr-odekake.net/line-timetable/</code> はrobots Allow・静的HTML（全駅×全列車マトリクス）で取得可能だが規模が大きいため次フェーズ候補</li>
+</ul>
+</li>
+<li>検証: 各フィードで時刻単調性・駅順・重複停車・未使用停留所・座標外れ値（最大でも北神線谷上〜新神戸6.5km、京阪快速特急の停車駅間38.8km等の実在パターン）を確認。新規5フィードを含む鉄道フィードの座標外れ検査は <code>validate.mjs</code> で通過</li>
+<li>到達圏: 拡充後の関西統合GTFS（615鉄道駅）で29エントリを再計算し、到達駅数は518〜591（大阪樟蔭女子大学588、同志社大学553、龍谷大学553、大阪公立大学 中百舌鳥532、京都教育大学522等）。駅座標の誤解決や偽接続がないことは、代表駅の経路・駅間距離・元の各社公式駅順から確認済み</li>
+</ul>
+<h3>3.19 追加済み大学の未実装キャンパス追加（24キャンパス）</h3>
+<ul>
+<li>目的: すでに登録済みの大学について、カタログ（<code>data/universities.json</code>）にある未登録キャンパスを全地域で抽出し、公式1限確認できるものを追加</li>
+<li>抽出: <code>node scripts/analyze-missing-campuses.mjs</code> → <code>scripts/qa-reports/expansion/missing-campuses-of-added-universities.json</code> / <code>.md</code>（追加済み202大学の未登録キャンパスを最寄り鉄道駅距離付きで出力、重複はエイリアスで除外）</li>
+<li>追加24件（すべて既存大学）:<ul>
+<li>早稲田大学 日本橋・喜久井町（08:50〜10:30、公式「大学暦・授業時間」2026年度）</li>
+<li>同志社大学 室町・今出川・新町・烏丸（09:00〜10:30、公式「在学生 授業時間等」）、同志社女子大学 今出川（09:00〜10:30、公式「在学生の方へ 授業時間」）</li>
+<li>大阪公立大学 I-siteなんば・森之宮・杉本・中百舌鳥（09:00〜10:30、公式「学事日程・授業関係 授業時間」）、龍谷大学 大宮・深草町家（09:15〜10:45、公式「在学生のみなさんへ 授業時間」）</li>
+<li>日本福祉大学 半田（09:30〜11:00、公式規程別表1、最寄りJR武豊線 亀崎1,075mのため中部圏GTFSで計算）、上智大学 目白聖母（09:00〜10:40、公式100分授業）、東京海洋大学 越中島（08:30〜10:15、公式2026年度注意事項）</li>
+<li>日本大学 三軒茶屋（09:00〜10:40）、津田沼（09:00〜10:40）、湘南（09:00〜10:30）、文理学部（09:00〜10:30）、板橋（09:00〜10:30）— 各学部公式資料</li>
+<li>東京大学 浅野（08:30〜10:15・工学系）、弥生（08:30〜10:15・農学部）、駒場I（原則90分 08:30〜10:00・教養学部前期課程）— 各部局公式資料</li>
+</ul>
+</li>
+<li>保留19キャンパス（1.5km圏内だが公式1限・単一時限を確定できない）: 国際医療福祉大学 成田、帝京大学 板橋・霞ヶ関、一橋大学 千代田・小平国際、日本栄養大学 駒込、新渡戸文化短期大学 中野臨検、東京大学 駒場リサーチ・柏II、愛知学院大学 末盛・楠元、日本工業大学 神田、近畿大学東京センター、亜細亜大学 日の出、東海大学 渋谷、東京国際大学 川越第2、日本赤十字看護大学 大宮、淑徳大学 千葉第二・東京</li>
+<li>重複除外: 学習院大学（目白キャンパス）、慶應義塾大学（日吉キャンパス）、奈良女子大学（奈良県表記）</li>
+<li>記録: <code>scripts/qa-reports/research/missing-campuses/README.md</code>。大学数は202大学のまま、エントリ数は300→324に増加</li>
+<li>到達圏再計算（2026-12-25）: 関西GTFS変更により関西既存18エントリを再計算し、新規24エントリも新規計算（計42エントリ。新規内訳は関東12、関西11、中部1。関西29エントリ＝既存18＋新規11）<ul>
+<li>関西29エントリ: 518〜591/615（既存18 522〜591、新規11 518〜586）</li>
+<li>関東193エントリ: 1,305〜1,874/2,033（Phase 10新規12は1,620〜1,807。早稲田日本橋1,770、喜久井町1,751、上智目白聖母1,807、東京海洋越中島1,733、日大三軒茶屋1,744、津田沼1,746、湘南1,620、文理1,750、板橋1,775、東大浅野1,728、弥生1,737、駒場I 1,715）</li>
+<li>中部・東海25エントリ: 全体55〜864（日本福祉大学 半田キャンパスは最寄りJR武豊線 亀崎（徒歩17分）で627/1,343、region は <code>chubu</code>）</li>
+<li><code>station-index.json</code> は3,539駅・388,877到達エントリ・324エントリ（202大学）</li>
+</ul>
+</li>
 </ul>
 <h2>4. 地図・道路・駅座標・大学データ</h2>
 <h3>4.1 OpenStreetMap / Geofabrik</h3>
@@ -708,6 +791,12 @@ python3 -m http.server 8765 --bind 127.0.0.1</code></pre>
 <h3>6.6 関西圏GTFSの再生成</h3>
 <pre><code class="language-bash">cd map-site
 node scripts/fetch-kansai-gtfs.mjs
+# 近畿追加鉄道（キャッシュがあれば再取得を最小化）
+node scripts/kansai-rail/build-osaka-metro-gtfs.mjs
+node scripts/kansai-rail/build-keihan-gtfs.mjs
+node scripts/kansai-rail/build-hankyu-gtfs.mjs
+node scripts/kansai-rail/build-kyoto-subway-gtfs.mjs
+node scripts/kansai-rail/build-kobe-subway-gtfs.mjs
 node scripts/build-kansai-combined-gtfs.mjs
 
 mkdir -p transit/kansai-otpdata
@@ -855,11 +944,47 @@ DRY_RUN=1 npm run compute:reachability
 OTP_CONCURRENCY=24 UNIVERSITY_CONCURRENCY=2 npm run compute:reachability
 npm run build:data
 npm run validate</code></pre>
+<h3>6.13 近畿圏 追加鉄道GTFSの再生成</h3>
+<pre><code class="language-bash">cd map-site
+# 各スクリプトは transit/kansai/raw/&lt;operator&gt;/ のキャッシュを再利用し、必要分のみ取得
+node scripts/kansai-rail/build-osaka-metro-gtfs.mjs
+node scripts/kansai-rail/build-keihan-gtfs.mjs   # PyMuPDFで公式PDFを解析（parse_keihan_pdfs.pyを呼び出し）
+node scripts/kansai-rail/build-hankyu-gtfs.mjs
+node scripts/kansai-rail/build-kyoto-subway-gtfs.mjs
+node scripts/kansai-rail/build-kobe-subway-gtfs.mjs
+node scripts/build-kansai-combined-gtfs.mjs
+node scripts/analyze-missing-campuses.mjs        # 未実装キャンパス候補の再抽出（任意）
+
+cp transit/gtfs/kansai_all.zip transit/kansai-otpdata/kansai_all.gtfs.zip
+transit/java/Contents/Home/bin/java -Xmx6g -jar transit/otp/otp-2.10.0-shaded.jar --build --save transit/kansai-otpdata
+
+DRY_RUN=1 npm run compute:reachability
+OTP_CONCURRENCY=16 UNIVERSITY_CONCURRENCY=2 npm run compute:reachability
+npm run build:data
+npm test
+npm run validate</code></pre>
+<ul>
+<li>大阪メトロ: 公式HTML（<code>kensaku.osakametro.co.jp</code>、robots 404）。路線ID 10/20/30/40/50/60/70/75/80/90 → 駅ページ → 時刻表ページ（<code>{sid}/{lineId}/{dir}</code>）を解析</li>
+<li>京阪: 公式PDF（本線系は全列車マトリクス、大津線は駅別PDF）。<code>parse_keihan_pdfs.py</code> はベクター数字のテンプレート復号に対応（<code>keihan-otsu-symbols.json</code>）</li>
+<li>阪急: 公式駅ページの時刻表HTMLとTX列車詳細ページ（<code>robots.txt</code> で許可された <code>/station/html/</code>・<code>/station/timetable.php</code> のみ使用）</li>
+<li>京都市営地下鉄: 公式ハイパー地下鉄ダイヤHTML（<code>www2.city.kyoto.lg.jp</code>、<code>2026年3月14日</code>改正以降）</li>
+<li>神戸市営地下鉄: 公式地下鉄時刻表HTML（<code>kotsu.city.kobe.lg.jp/subway/timetable/</code>）</li>
+</ul>
 <h2>7. 検証・QAレポート</h2>
 <ul>
 <li>大学カタログQA: <code>npm run qa:universities</code>（<code>scripts/qa-reports/</code>）。読み仮名は全1,016大学で欠落0・不正文字0を確認。2026-12-23に大学名の旧称・略称・誤記26件を公式名称へ修正し、旧称・重複レコード6件をキャンパス単位で統合（<code>data/university-name-overrides.json</code>）</li>
-<li>自動検証: <code>npm run validate</code>（<code>scripts/validate.mjs</code>）。必須ファイル、大学カタログ・読み仮名、全261エントリ・route/station・station-index、地域設定、docs同期、<code>index.html</code> 版数、統合/名鉄/関西/中部/九州/東北/四国GTFSの構造（<code>calendar_dates</code>・時刻単調性・参照整合）を検証</li>
+<li>自動検証: <code>npm run validate</code>（<code>scripts/validate.mjs</code>）。必須ファイル、大学カタログ・読み仮名、全324エントリ・route/station・station-index、地域設定、docs同期、<code>index.html</code> 版数、統合/名鉄/関西/中部/九州/東北/四国GTFSの構造（<code>calendar_dates</code>・時刻単調性・参照整合）を検証</li>
 <li>単体テスト: <code>npm test</code>（<code>scripts/reachability-cache.test.mjs</code>）。キャッシュ指紋の安定性・GTFS/入力変更時の失効・再利用判定・並列リミッタを検証</li>
+<li>近畿圏追加鉄道・未実装キャンパス追加のQA（2026-12-25）:<ul>
+<li>大阪メトロ: 9路線・139停留所・7,058便・104,007 stop_times、時刻単調性違反0、境界範囲外発車は <code>skippedDeps</code> に記録（<code>osaka-metro-build.json</code>）</li>
+<li>京阪: 6路線・86停留所・3,442便・42,663 stop_times、minStopsBad/非単調/重複/未使用0、中之島線天満橋一致396/396（<code>keihan-build.json</code>）</li>
+<li>阪急: 9路線・88停留所・6,312便・59,714 stop_times、TX対応率100%（53,665/53,665一致）、非単調・順序違反0（<code>hankyu-build.json</code>）</li>
+<li>京都市営地下鉄: 2路線・32停留所・1,358便・20,092 stop_times、時刻単調性・駅順検証済み（<code>kyoto-subway-build.json</code>）</li>
+<li>神戸市営地下鉄: 2路線・27停留所・1,037便・14,327 stop_times、凡例解釈・時刻単調性検証済み（<code>kobe-subway-build.json</code>）</li>
+<li>未実装キャンパス: <code>missing-campuses-of-added-universities.json</code>（2026-12-25時点で追加済み大学の未登録キャンパス63件、うち1.5km圏内19件を保留）と <code>scripts/qa-reports/research/missing-campuses/README.md</code></li>
+<li>関西統合GTFS・OTPグラフ再構築後に、関西既存18エントリを再計算し、新規24エントリを計算（計42エントリ。DRY_RUNで cache-miss 18 / new 24 を確認）。結果は関西518〜591/615、関東新規12 1,620〜1,807/2,033、中部半田627/1,343、<code>station-index.json</code> 3,539駅・388,877到達エントリ</li>
+</ul>
+</li>
 <li>全国拡張調査: <code>npm run survey:expansion</code>。GTFSデータリポジトリのフィード一覧と大学カタログを集計し、<code>scripts/qa-reports/expansion/</code> に保存（Phase 0の調査結果）</li>
 <li>CI/CD: <code>.github/workflows/ci-cd.yml</code>。Pull Request / main push で <code>npm test</code> → <code>npm run validate</code> → <code>npm run qa:universities</code> → <code>npm run build:site</code> を実行し、main push 時は検証成功後に <code>dist/</code> を GitHub Pages へデプロイ。初回はリポジトリの Settings → Pages → Build and deployment → Source を「GitHub Actions」に設定する</li>
 <li>時限調査: <code>scripts/qa-reports/research/</code> 配下の JSON（第1弾・第2弾・名古屋圏・愛知県全大学 <code>aichi-all/batch-1〜9.json</code>）。愛知県の集計と保留理由は <code>scripts/qa-reports/aichi-all/RESEARCH-SUMMARY.md</code></li>

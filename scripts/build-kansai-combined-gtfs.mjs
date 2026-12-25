@@ -71,7 +71,8 @@ function readFeed(dir) {
   };
 }
 
-const FEED_NAMES = ['kintetsu', ...FEEDS.map((feed) => feed.name)];
+const EXTRA_RAIL_FEEDS = ['osaka_metro', 'keihan', 'hankyu', 'hanshin', 'kyoto_subway', 'kobe_subway', 'nankai'];
+const FEED_NAMES = ['kintetsu', ...EXTRA_RAIL_FEEDS, ...FEEDS.map((feed) => feed.name)];
 const feeds = FEED_NAMES.map((name) => ({name, dir: path.join(GTFS, name)}))
   .filter((f) => fs.existsSync(path.join(f.dir, 'stops.txt')))
   .map((f) => ({...f, data: readFeed(f.dir)}));
@@ -169,7 +170,7 @@ const out = {
       'ja',
       '20260101',
       '20271231',
-      '関西圏 近鉄・オープンGTFS 統合',
+      '関西圏 近鉄・近畿鉄道・オープンGTFS 統合',
     ],
   ],
 };
@@ -312,8 +313,18 @@ function readAttribution(name) {
     return '';
   }
 }
+const FEED_LABELS = {
+  kintetsu: '近鉄（鉄道線20路線）',
+  osaka_metro: '大阪メトロ（御堂筋線・北大阪急行線、谷町線、四つ橋線、中央線、千日前線、堺筋線、長堀鶴見緑地線、今里筋線、ニュートラム）',
+  keihan: '京阪電車（京阪本線・鴨東線、中之島線、交野線、宇治線、京津線、石山坂本線）',
+  hankyu: '阪急電鉄',
+  hanshin: '阪神電車',
+  kyoto_subway: '京都市営地下鉄',
+  kobe_subway: '神戸市営地下鉄',
+  nankai: '南海電鉄',
+};
 function feedLabel(name) {
-  if (name === 'kintetsu') return '近鉄（鉄道線20路線）';
+  if (FEED_LABELS[name]) return FEED_LABELS[name];
   try {
     const source = JSON.parse(fs.readFileSync(path.join(GTFS, name, 'SOURCE.json'), 'utf8'));
     return source.feed?.title || name;
@@ -328,7 +339,7 @@ for (const f of feeds) {
 fs.writeFileSync(
   path.join(OUT_DIR, 'ATTRIBUTION.txt'),
   [
-    '関西圏 統合GTFS（近鉄・関西圏オープンGTFS）',
+    '関西圏 統合GTFS（近鉄・近畿鉄道・関西圏オープンGTFS）',
     '',
     ...attributionSections,
     '■ 統合・駅名正規化',
