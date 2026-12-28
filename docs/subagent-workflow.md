@@ -51,5 +51,5 @@
 
 ## 5. 検証・完了
 1. 変更後は `npm test` → `npm run validate` → `npm run qa:universities` → `npm run build:site` をまとめて実行する。
-2. ユーザーから明示指示がない限り commit / push はしない。依頼された場合は変更ファイルと検証結果を確認してからコミットする。
-3. 作業完了時は、実施内容・残課題・未コミット状態・消費が大きかった要因があれば簡潔に報告する。
+2. 変更と検証が完了したら、明示指示を待たずに commit / push までをセットで行う。コミット前に変更ファイル全体と検証結果（`npm test` / `npm run validate` / `npm run qa:universities` / `npm run build:site`）を確認する。
+3. 作業完了時は、実施内容・残課題・コミット/プッシュ結果・消費が大きかった要因があれば簡潔に報告する。

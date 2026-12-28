@@ -34,4 +34,4 @@
 ## 検証・仕上げ
 - 変更後は `npm test` → `npm run validate` → `npm run qa:universities` → `npm run build:site` をまとめて実行する。
 - ドキュメントは計算後に実値で埋める。プレースホルダを使う場合は残存を grep で確認する。
-- git commit / push は明示指示があったときだけ実行する。
+- 変更と検証が完了したら、明示指示を待たずに commit / push までをセットで行う（検証通過を必須とし、変更差分全体を対象にする）。
