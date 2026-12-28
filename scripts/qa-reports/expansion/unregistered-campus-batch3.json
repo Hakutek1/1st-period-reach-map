@@ -1,0 +1,743 @@
+{
+  "generatedAt": "2026-12-28T10:30:13.409Z",
+  "batch": "第3バッチ（関東10・関西10）",
+  "method": "第1バッチ・第2バッチの追加済み・needsReviewを除外した未登録大学キャンパス（最寄り鉄道駅1.5km以内、関東・関西）を対象。公式の大学サイトまたは公式PDFに1限開始・終了時刻の両方が記載されていれば追加（学部・学年・学科単位可）。調査は小型サブエージェント（最大2本・1本4対象・1対象3回/合計12回・15ターン/8分・web_search/web_fetch/write_file限定）。",
+  "candidateExtraction": {
+    "kanto": {
+      "campuses": 109,
+      "universities": 106
+    },
+    "kansai": {
+      "campuses": 89,
+      "universities": 75
+    }
+  },
+  "researchedTargets": 40,
+  "confirmedFromResearch": 23,
+  "extraConfirmed": [
+    {
+      "university": "和洋女子大学",
+      "campus": "市川キャンパス",
+      "start": "09:00",
+      "end": "10:30",
+      "sourceLabel": "和洋女子大学 教務課「大学の学びと授業について」公式PDF（授業時間と開講期）",
+      "sourceUrl": "https://www.wayo.ac.jp/application/files/1316/7964/4240/manabitojugyou1.pdf",
+      "note": "公式1限確認済みだが20件上限のため第3バッチでは未追加（次バッチ候補）",
+      "wave": "b3-wave4-kanto.json"
+    },
+    {
+      "university": "京都外国語大学",
+      "campus": "本学キャンパス（京都市右京区西院笠目町6）",
+      "start": "09:10",
+      "end": "10:50",
+      "sourceLabel": "京都外国語大学 公式サイト「2018年度から授業時間を100分に変更します」授業時間一覧",
+      "sourceUrl": "https://www.kufs.ac.jp/news/detail.html?id=TkwlhCgn",
+      "note": "公式1限確認済みだが20件上限のため第3バッチでは未追加（次バッチ候補）",
+      "wave": "b3-wave5b-kansai.json"
+    },
+    {
+      "university": "大阪工業大学",
+      "campus": "大宮キャンパス",
+      "start": "09:10",
+      "end": "10:50",
+      "sourceLabel": "大阪工業大学 公式サイト「履修、授業、試験について」授業時間（時限表）",
+      "sourceUrl": "https://www.oit.ac.jp/learning/credit.html",
+      "note": "公式1限確認済みだが20件上限のため第3バッチでは未追加（次バッチ候補）",
+      "wave": "b3-wave5b-kansai.json"
+    }
+  ],
+  "added": [
+    {
+      "id": "kokusai-budo",
+      "name": "国際武道大学",
+      "campus": "国際武道大学",
+      "lat": 35.1605854,
+      "lng": 140.3215255,
+      "region": "kanto",
+      "firstPeriod": {
+        "start": "09:10",
+        "end": "10:40",
+        "sourceLabel": "国際武道大学 履修の手引（2017カリキュラム）「Ⅱ 授業について」第1時限 9時10分～10時40分",
+        "sourceUrl": "https://www.budo-u.ac.jp/outline/syllabus/pdf/2017_004_jugyo.pdf",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#0f766e",
+      "appliesTo": "学部（武道学科・体育学科）通常授業 全学年",
+      "notes": "取得日 2026-12-28。公式PDFの記載：第１時限 ９時10分～10時40分、第２時限 10時50分～12時20分、第３時限 13時10分～14時40分、第４時限 14時50分～16時20分、第５時限 16時30分～18時00分。年度表記は2017カリキュラムの履修の手引（大学公式サイトの大学案内／履修の手引ページからリンク）。",
+      "wave": "b3-wave1-kanto.json",
+      "reachableStations": 1245,
+      "searchedStations": 2033,
+      "nearestStation": "勝浦",
+      "walkMinutes": 32,
+      "stationArrivalDeadline": "08:38"
+    },
+    {
+      "id": "saitama-kogyo",
+      "name": "埼玉工業大学",
+      "campus": "埼玉工業大学",
+      "lat": 36.1953746,
+      "lng": 139.2393525,
+      "region": "kanto",
+      "firstPeriod": {
+        "start": "09:10",
+        "end": "10:50",
+        "sourceLabel": "埼玉工業大学 2026年度 埼玉工業大学大学院 工学研究科 授業時間割表（1時限 9:10～10:50）",
+        "sourceUrl": "https://www.sit.ac.jp/media-s/gakuseiseikatsu/kyoumu/jikan/2026_kin_jikan.pdf",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#1d4ed8",
+      "appliesTo": "大学院工学研究科（授業時間割表に明記された時限時刻）",
+      "notes": "取得日 2026-12-28。公式の学生生活「講義時間割」ページ（https://www.sit.ac.jp/gakuseiseikatsu/result/kougi_time/ 学年2026年度版）からリンクされる公式PDFに、1時限 9:10～10:50／2時限 11:00～12:40／3時限 13:25～15:05／4時限 15:15～16:55／5時限 17:05～18:45 と明記。予算上限（3コール）に達したため学部生用時間割表PDFは個別に開いていないが、同一ページ・同一シリーズの時限時刻定義であり学部共通の時限と思われる（推定部分あり）。",
+      "wave": "b3-wave1-kanto.json",
+      "reachableStations": 1668,
+      "searchedStations": 2033,
+      "nearestStation": "岡部",
+      "walkMinutes": 18,
+      "stationArrivalDeadline": "08:52"
+    },
+    {
+      "id": "shonan-it",
+      "name": "湘南工科大学",
+      "campus": "湘南工科大学",
+      "lat": 35.325093,
+      "lng": 139.4518848,
+      "region": "kanto",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "湘南工科大学「湘南工科大学の学び」授業時間（1時限 開始と終了の時刻 9時00分～10時30分）",
+        "sourceUrl": "https://www.shonan-it.ac.jp/faculty/learn/",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#7e22ce",
+      "appliesTo": "全学部（情報学部・工学部）共通",
+      "notes": "取得日 2026-12-28。公式ページに時限表あり：1時限 9:00～10:30、2時限 10:40～12:10、3時限 13:00～14:30、4時限 14:40～16:10、5時限 16:20～17:50。1時限90分・実験実習は2時限連続との注記あり。",
+      "wave": "b3-wave1-kanto.json",
+      "reachableStations": 1615,
+      "searchedStations": 2033,
+      "nearestStation": "辻堂",
+      "walkMinutes": 27,
+      "stationArrivalDeadline": "08:33"
+    },
+    {
+      "id": "shonan-med-higashitotsuka",
+      "name": "湘南医療大学",
+      "campus": "東戸塚キャンパス",
+      "lat": 35.4377762,
+      "lng": 139.548924,
+      "region": "kanto",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "湘南医療大学「授業・履修について」授業時間（1時限 9:00～10:30）",
+        "sourceUrl": "https://sums.ac.jp/html/campus_life/curriculum/",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#be123c",
+      "appliesTo": "全学部共通（保健医療学部・薬学部）／キャンパス別の記載なし",
+      "notes": "取得日 2026-12-28。公式ページに時限表あり：1時限 9:00～10:30、2時限 10:40～12:10、3時限 13:00～14:30、4時限 14:40～16:10、5時限 16:20～17:50。ただし「実験・実習等では、時間帯が異なる場合がある」旨の注記あり。ページは大学全体の授業時間としての記載で、東戸塚キャンパス固有の時限表ではない（キャンパス共通と推定）。",
+      "wave": "b3-wave1-kanto.json",
+      "reachableStations": 1696,
+      "searchedStations": 2033,
+      "nearestStation": "東戸塚",
+      "walkMinutes": 18,
+      "stationArrivalDeadline": "08:42"
+    },
+    {
+      "id": "surugadai",
+      "name": "駿河台大学",
+      "campus": "駿河台大学",
+      "lat": 35.8320489,
+      "lng": 139.3347428,
+      "region": "kanto",
+      "firstPeriod": {
+        "start": "09:20",
+        "end": "10:50",
+        "sourceLabel": "駿河台大学 公式サイト「授業時間・各種利用時間」＞学期・授業時限（1限 9:20～10:50／平常授業・各時限90分）",
+        "sourceUrl": "https://www.surugadai.ac.jp/campuslife/information.html",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#0e7490",
+      "appliesTo": "全学部共通（大学院のみ6限 18:20～19:50）",
+      "notes": "取得日 2026-12-28。平常授業の時限表。定期試験期間中は1限 9:30～10:30（各時限60分）に変更されると明記。ページ内に「特別な事情により、上記の各時間帯を変更することがあります」との注記あり。",
+      "wave": "b3-wave2-kanto.json",
+      "reachableStations": 1711,
+      "searchedStations": 2033,
+      "nearestStation": "元加治",
+      "walkMinutes": 26,
+      "stationArrivalDeadline": "08:54"
+    },
+    {
+      "id": "seigakuin",
+      "name": "聖学院大学",
+      "campus": "聖学院大学",
+      "lat": 35.9382658,
+      "lng": 139.59659710000003,
+      "region": "kanto",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "聖学院大学 公式「学生要覧 2022」p.18-19「7．授業について／授業時間帯」PDF",
+        "sourceUrl": "http://seig16.seigakuin-univ.ac.jp/kyomu/yoran/122/pdf/01/p18-19.pdf",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#b45309",
+      "appliesTo": "全学部共通（月・土曜日／火～金曜日のいずれも1限 9:00～10:30）",
+      "notes": "取得日 2026-12-28。火～金曜日は全学礼拝が3限と4限の間にあるため、月・土曜日と授業時間帯が異なる（4限・5限のみ変更、1限は同一）。5限は月・土 16:20～17:50、火～金 17:00～18:30。",
+      "wave": "b3-wave2-kanto.json",
+      "reachableStations": 1782,
+      "searchedStations": 2033,
+      "nearestStation": "日進",
+      "walkMinutes": 20,
+      "stationArrivalDeadline": "08:40"
+    },
+    {
+      "id": "chuo-gakuin",
+      "name": "中央学院大学",
+      "campus": "中央学院大学",
+      "lat": 35.8828566,
+      "lng": 140.0180699,
+      "region": "kanto",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "中央学院大学 公式サイト「授業履修情報」＞授業時間（１時限目 9：00～10：30）",
+        "sourceUrl": "https://www.cgu.ac.jp/campuslife/course/course.html",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#6d28d9",
+      "appliesTo": "全学部・全学年共通（我孫子キャンパス）",
+      "notes": "取得日 2026-12-28。2限10:40～12:10／昼休み12:10～12:50／3限12:50～14:20／4限14:30～16:00／5限16:10～17:40。同ページに教務グループ受付時間（平日9:00～17:00）が別途記載されている点に留意。",
+      "wave": "b3-wave2-kanto.json",
+      "reachableStations": 1762,
+      "searchedStations": 2033,
+      "nearestStation": "我孫子",
+      "walkMinutes": 23,
+      "stationArrivalDeadline": "08:37"
+    },
+    {
+      "id": "chiba-kagaku",
+      "name": "千葉科学大学",
+      "campus": "千葉科学大学",
+      "lat": 35.7060444,
+      "lng": 140.8427525,
+      "region": "kanto",
+      "firstPeriod": {
+        "start": "09:05",
+        "end": "10:35",
+        "sourceLabel": "千葉科学大学 公式サイト「授業について」＞授業時間（第1時限 9:05〜10:35）",
+        "sourceUrl": "https://www.cis.ac.jp/student/academic/cource/",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#047857",
+      "appliesTo": "全学部共通（実習科目を除く／月～土曜日・5時限制、第6時限は補講等）",
+      "notes": "取得日 2026-12-28。第1時限9:05〜10:35、第2時限10:50〜12:20、第3時限13:10〜14:40、第4時限14:55〜16:25、第5時限16:40〜18:10、第6時限18:25〜19:55。1時限は90分。定期試験の実施時間帯は通常の授業時間帯と異なる場合があると明記。",
+      "wave": "b3-wave2-kanto.json",
+      "reachableStations": 1019,
+      "searchedStations": 2033,
+      "nearestStation": "外川",
+      "walkMinutes": 28,
+      "stationArrivalDeadline": "08:37"
+    },
+    {
+      "id": "nihon-eiga",
+      "name": "日本映画大学",
+      "campus": "日本映画大学",
+      "lat": 35.5914037,
+      "lng": 139.5126098,
+      "region": "kanto",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "日本映画大学履修規程 第3条・別表2「授業時間」",
+        "sourceUrl": "https://www.eiga.ac.jp/wp/wp-content/uploads/2026/04/rishukitei.pdf",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#c2410c",
+      "appliesTo": "映画学部 映画学科（新百合ヶ丘校舎 及び 白山校舎 の実習型科目／全学年）",
+      "notes": "取得日 2026-12-28。別表2に「新百合ヶ丘校舎及び白山校舎（実習型科目）：1時限目 9時00分～10時30分」と明記（2限10:40-12:10、3限13:00-14:30、4限14:40-16:10、5限16:20-17:50、6限18:00-19:30）。参考として白山校舎の講義型科目は1時限 9:00～9:50（同別表2）。第3条に「原則として90分間の授業時間をもって1時限」とあり。",
+      "wave": "b3-wave3-kanto.json",
+      "reachableStations": 1655,
+      "searchedStations": 2033,
+      "nearestStation": "柿生",
+      "walkMinutes": 24,
+      "stationArrivalDeadline": "08:36"
+    },
+    {
+      "id": "monotsukuri",
+      "name": "ものつくり大学",
+      "campus": "ものつくり大学",
+      "lat": 36.1148657,
+      "lng": 139.4568363,
+      "region": "kanto",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:40",
+        "sourceLabel": "スケジュール・時間割 | ものつくり大学（公式サイト内 時間割 時限表）",
+        "sourceUrl": "https://www.iot.ac.jp/campuslife/data/schedule/",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#4338ca",
+      "appliesTo": "技能工芸学部（情報メカトロニクス学科・建設学科）および大学院 全学年共通",
+      "notes": "取得日 2026-12-28。公式ページの時間割表に「1限目 9：00～10：40／2限目 10：50～12：30／昼休み 12：30～13：30／3限目 13：30～15：10／4限目 15：20～17：00／5限目 17：10～18：50」と記載（2026年度、2026.2.2更新）。1コマ100分制。行田キャンパス（埼玉県行田市前谷333）の時限表。",
+      "wave": "b3-wave4-kanto.json",
+      "reachableStations": 1758,
+      "searchedStations": 2033,
+      "nearestStation": "吹上",
+      "walkMinutes": 23,
+      "stationArrivalDeadline": "08:37"
+    },
+    {
+      "id": "aino",
+      "name": "藍野大学",
+      "campus": "藍野大学",
+      "lat": 34.8430347,
+      "lng": 135.5827158,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:40",
+        "sourceLabel": "藍野大学 公式サイト「【重要】2026年度からの授業時間割の変更について」（表2 変更後の時間割）",
+        "sourceUrl": "https://univ.aino.ac.jp/topics/2025/10/1489.php",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#0f766e",
+      "appliesTo": "学部・専攻科（2026年度から100分授業）。大学院は90分授業で1限目 9:00〜10:30",
+      "notes": "取得日 2026-12-28。公式ページの表2に「1限目 9:00〜10:40（学部・専攻科）／9:00〜10:30（大学院）」と明記。2026年度からの変更内容。",
+      "wave": "b3-wave1-kansai.json",
+      "reachableStations": 772,
+      "searchedStations": 920,
+      "nearestStation": "摂津富田",
+      "walkMinutes": 21,
+      "stationArrivalDeadline": "08:39"
+    },
+    {
+      "id": "osaka-aoyama-minoo",
+      "name": "大阪青山大学",
+      "campus": "箕面キャンパス",
+      "lat": 34.833889,
+      "lng": 135.4567358,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "大阪青山大学 公式サイト「授業について」（授業時間一覧）",
+        "sourceUrl": "https://www.osaka-aoyama.ac.jp/current/class/",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#1d4ed8",
+      "appliesTo": "全学部共通（本学の授業時間として明記。1時限〜6時限＋補講）",
+      "notes": "取得日 2026-12-28。sourceUrl候補の access ページ（https://www.osaka-aoyama.ac.jp/access/）には時限情報なし。同サイト内「授業について」に「1時限 9：00〜10：30」と明記。",
+      "wave": "b3-wave1-kansai.json",
+      "reachableStations": 779,
+      "searchedStations": 920,
+      "nearestStation": "箕面",
+      "walkMinutes": 20,
+      "stationArrivalDeadline": "08:40"
+    },
+    {
+      "id": "osaka-kyoiku-kashiwara",
+      "name": "大阪教育大学",
+      "campus": "柏原キャンパス",
+      "lat": 34.5514164,
+      "lng": 135.6516089,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "08:50",
+        "end": "10:20",
+        "sourceLabel": "大阪教育大学 公式サイト「授業について」（授業時間・通常授業）",
+        "sourceUrl": "https://osaka-kyoiku.ac.jp/faculty/class/classunit.html",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#7e22ce",
+      "appliesTo": "柏原キャンパス 学部共通（1〜6時限。6時限はターム科目の補講時間）",
+      "notes": "取得日 2026-12-28。sourceUrl候補の access_map.html には時限情報なし。公式「授業について」ページの表に柏原キャンパス1限 8:50〜10:20 と明記（天王寺キャンパスも同様）。",
+      "wave": "b3-wave1-kansai.json",
+      "reachableStations": 816,
+      "searchedStations": 920,
+      "nearestStation": "大阪教育大前",
+      "walkMinutes": 25,
+      "stationArrivalDeadline": "08:25"
+    },
+    {
+      "id": "osaka-sangyo",
+      "name": "大阪産業大学",
+      "campus": "大阪産業大学",
+      "lat": 34.7077175,
+      "lng": 135.6419227,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "大阪産業大学 公式サイト「学期と授業時間、試験時間」（教務課）",
+        "sourceUrl": "https://www.osaka-sandai.ac.jp/campuslife/ins/semester_time.html",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#be123c",
+      "appliesTo": "全学部・全学年共通（中百舌鳥キャンパス）",
+      "notes": "取得日 2026-12-28。公式ページの「授業時間」表で1時限=9:00～10:30（各時限90分授業、1時限～6時限、月～土曜日）。同じページの「試験時間」は1時限9:20～10:40と授業時間と異なるため、試験時間ではなく授業時間の値を採用。",
+      "wave": "b3-wave2-kansai.json",
+      "reachableStations": 795,
+      "searchedStations": 920,
+      "nearestStation": "野崎",
+      "walkMinutes": 24,
+      "stationArrivalDeadline": "08:36"
+    },
+    {
+      "id": "kwansei-gakuin-nishinomiya",
+      "name": "関西学院大学",
+      "campus": "西宮上ケ原キャンパス",
+      "lat": 34.7686351,
+      "lng": 135.3468775,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "関西学院大学 公式サイト「授業時間帯｜関西学院大学」",
+        "sourceUrl": "https://www.kwansei.ac.jp/campuslife/timetable.html",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#0e7490",
+      "appliesTo": "大学（学部）通常授業・定期試験・中間試験・補講・集中講義／西宮上ケ原・西宮聖和・神戸三田キャンパス共通／2026年度以降",
+      "notes": "取得日 2026-12-28。2026年度以降、西宮上ケ原・西宮聖和・神戸三田の3キャンパスで授業時間帯を統一（100分→90分）。第1時限は9:00～10:30。同じ表で第2時限11:00～12:30、チャペルアワー10:30～11:00。夏季・冬季・春季休業中の集中講義は第1時限9:00～10:30（同一）。大学院（研究科）は別表で、西宮上ケ原キャンパスの経営戦略研究科（会計・IMC）は第1時限8:50～10:30、それ以外の研究科は9:00～10:30。",
+      "wave": "b3-wave2-kansai.json",
+      "reachableStations": 793,
+      "searchedStations": 920,
+      "nearestStation": "仁川",
+      "walkMinutes": 19,
+      "stationArrivalDeadline": "08:41"
+    },
+    {
+      "id": "kyoto-sangyo",
+      "name": "京都産業大学",
+      "campus": "京都産業大学",
+      "lat": 35.0506582,
+      "lng": 135.7566894,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "京都産業大学 公式サイト「授業」（学生生活支援／授業・履修等について）",
+        "sourceUrl": "https://www.kyoto-su.ac.jp/support/lesson/jugyo/",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#b45309",
+      "appliesTo": "全学部・全学年共通（京都産業大学 神山キャンパス＝京都市北区）",
+      "notes": "取得日 2026-12-28。公式ページ「1. 授業時間」に、90分を1時限とする授業時間帯として第1時限9:00～10:30、第2時限10:45～12:15、第3時限13:15～14:45、第4時限15:00～16:30、第5時限16:45～18:15と記載。",
+      "wave": "b3-wave2-kansai.json",
+      "reachableStations": 789,
+      "searchedStations": 920,
+      "nearestStation": "北大路",
+      "walkMinutes": 11,
+      "stationArrivalDeadline": "08:49"
+    },
+    {
+      "id": "kyoto-joshi-higashiyama",
+      "name": "京都女子大学",
+      "campus": "東山キャンパス",
+      "lat": 34.9895176,
+      "lng": 135.7794018,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "08:50",
+        "end": "10:20",
+        "sourceLabel": "京都女子大学「令和5年度 開講期間及び授業時間・授業形態」(公式PDF)",
+        "sourceUrl": "https://www.kyoto-wu.ac.jp/gakubu/kamoku/rhnb300000003bs2-att/rhnb300000003bwj.pdf",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#6d28d9",
+      "appliesTo": "京都女子大学 全学部（東山キャンパス）1講時",
+      "notes": "取得日 2026-12-28。公式PDFの「授業時間について」の表に1講時 8:50〜10:20（対面授業）と明記。2講時10:35〜12:05、3講時13:00〜14:30、4講時14:45〜16:15、5講時16:30〜18:00。7・8講時はオンデマンド型授業限定で時間帯なし。令和5年度の資料だが、時限時刻の記載として公式PDFで両端時刻が確認できる。",
+      "wave": "b3-wave3-kansai.json",
+      "reachableStations": 787,
+      "searchedStations": 920,
+      "nearestStation": "七条",
+      "walkMinutes": 16,
+      "stationArrivalDeadline": "08:34"
+    },
+    {
+      "id": "ritsumeikan-osaka-ibaraki",
+      "name": "立命館大学",
+      "campus": "大阪いばらきキャンパス",
+      "lat": 34.8095917,
+      "lng": 135.561703,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:35",
+        "sourceLabel": "立命館大学 学び支援サイト「学年暦・授業開始時間」",
+        "sourceUrl": "https://www.ritsumei.ac.jp/pathways-future/course/calendar.html/",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#047857",
+      "appliesTo": "大阪いばらきキャンパス 文系時限（経営、政策、総心、GLA、映像）の第1時限",
+      "notes": "取得日 2026-12-28。キャンパス固有の時限表あり。大阪いばらきキャンパスは文系時限と理系時限で区分され、文系時限の第1時限は9:00〜10:35。同キャンパスの理系時限（情報理工）は1時限が9:00〜9:50、2時限が9:50〜10:35（50分×2分割）となるため、所属学部・研究科により扱いが異なる。経営管理研究科は別表（第1-2時限 9:00〜12:30）。",
+      "wave": "b3-wave3-kansai.json",
+      "reachableStations": 787,
+      "searchedStations": 920,
+      "nearestStation": "茨木",
+      "walkMinutes": 11,
+      "stationArrivalDeadline": "08:49"
+    },
+    {
+      "id": "kyoto-tachibana",
+      "name": "京都橘大学",
+      "campus": "京都橘大学",
+      "lat": 34.9684803,
+      "lng": 135.8265259,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:40",
+        "sourceLabel": "京都橘大学 履修の手引き 第4章 授業「2. 授業時間」",
+        "sourceUrl": "https://cai6.tachibana-u.ac.jp/kyomu/courses/class-04.html",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#c2410c",
+      "appliesTo": "全学部・全学年共通（大学公式「履修の手引き」の授業時間表）",
+      "notes": "取得日 2026-12-28。1講時＝9:00～10:40（100分授業）。2講時10:55～12:35、3講時13:20～15:00、4講時15:15～16:55、5講時17:10～18:50。月～金が原則、一部土曜実施。公式の学生向け履修案内（cai6.tachibana-u.ac.jp は大学公式の教務サイト）。",
+      "wave": "b3-wave5-kansai.json",
+      "reachableStations": 782,
+      "searchedStations": 920,
+      "nearestStation": "椥辻",
+      "walkMinutes": 20,
+      "stationArrivalDeadline": "08:40"
+    },
+    {
+      "id": "kansai-fukushi",
+      "name": "関西福祉科学大学",
+      "campus": "関西福祉科学大学",
+      "lat": 34.557385749999995,
+      "lng": 135.63676095,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "関西福祉科学大学「よくある質問｜キャンパスライフ」カリキュラム・授業について",
+        "sourceUrl": "https://www.fuksi-kagk-u.ac.jp/nyushi/campuslife/campusqa.html",
+        "fetchedAt": "2026-12-28"
+      },
+      "color": "#4338ca",
+      "appliesTo": "全学部共通（公式サイトの授業・時間割に関する説明）",
+      "notes": "取得日 2026-12-28。「本学は1コマ90分の授業で、主に1限（9:00～10:30）から6限（18:00～19:30）に授業が開講されています」と明記。同ページから時間割例PDF（d_jikanwari.pdf）にリンク。大学公式ドメイン（fuksi-kagk-u.ac.jp）のページ。",
+      "wave": "b3-wave5-kansai.json",
+      "reachableStations": 854,
+      "searchedStations": 920,
+      "nearestStation": "大阪教育大前",
+      "walkMinutes": 11,
+      "stationArrivalDeadline": "08:49"
+    }
+  ],
+  "needsReview": [
+    {
+      "university": "東京造形大学",
+      "campus": "八王子キャンパス（宇津貫町）",
+      "notes": "公式サイト内にシラバス・カリキュラムページはあるが、1限の開始・終了時刻を明記した公式ページ/PDFを3回の検索で確認できなかった。web検索結果に公式サイトの「授業時間」「時限」ページはヒットせず（ヒットしたのは非公式サイト・知恵袋等のみで不採用）。",
+      "sourceUrl": "https://www.zokei.ac.jp/academics/curriculum-menu/",
+      "wave": "b3-wave3-kanto.json"
+    },
+    {
+      "university": "東京医療学院大学",
+      "campus": "多摩キャンパス（多摩市落合）",
+      "notes": "公式PDF「履修に関する規程」第2条は「授業時間割は、年度又は学期の始めに明示する」とのみ記載で、時限の開始・終了時刻は含まれない。公式サイト内で1限時刻を明記した時間割PDF/ページを3回の検索で特定できず（検索結果の時間割PDFは東京医科大学の別法人の資料で不採用）。",
+      "sourceUrl": "https://www.u-ths.ac.jp/files/about/disclosure/Curriculum-Provision-u-ths.pdf",
+      "wave": "b3-wave3-kanto.json"
+    },
+    {
+      "university": "日本社会事業大学",
+      "campus": "清瀬キャンパス",
+      "notes": "公式「在学生の方」ページの履修・カリキュラム欄はシラバス検索(ポータル)とWebポータルへのリンクのみで、時限時刻の記載なし。学内ポータル(portal.jcsw.ac.jp)内は未認証で閲覧不可。3回の検索で時限時刻を明記した公式ページ/PDFは未確認（「学部科目履修規程」PDFは未取得、時間割情報は2026年度時間割を学内向けに掲載する形式）。",
+      "sourceUrl": "https://www.jcsw.ac.jp/for_students/",
+      "wave": "b3-wave3-kanto.json"
+    },
+    {
+      "university": "敬愛大学",
+      "campus": "稲毛キャンパス",
+      "notes": "公式「カリキュラムや履修に関すること」ページ（経済・国際・教育・情報マネジメント各学部のシラバス等へのリンク集）を取得したが、1限の開始時刻・終了時刻の記載は無し。公式ドメイン内を対象に「時限」「1時限目」「学生便覧」「時間割」等で検索を3回試行（うち1回は検索APIの502エラー）、時限時刻を記載した公式ページ/公式PDFを確認できず。試行上限（3回）到達のため needsReview。",
+      "sourceUrl": "https://www.u-keiai.ac.jp/curriculum/",
+      "wave": "b3-wave4-kanto.json"
+    },
+    {
+      "university": "開智国際大学",
+      "campus": "柏キャンパス",
+      "notes": "検索APIが2回連続で502エラーとなり、3回目の検索で公式「学事日程」ページおよび公式PDF「GUIDEBOOK 2024」（https://www.kaichi.ac.jp/contents/wp-content/uploads/2024/04/GUIDEBOOK2024fila_3-4.pdf）を候補として得たのみ。検索結果スニペットには1限の時刻記載が無く、試行上限（3回）到達のため本文取得未実施。1限の開始・終了時刻は未確認。",
+      "sourceUrl": "https://www.kaichi.ac.jp/life/schedule/",
+      "wave": "b3-wave4-kanto.json"
+    },
+    {
+      "university": "大阪観光大学",
+      "campus": "大阪観光大学",
+      "notes": "公式サイト(tourism.ac.jp)内で時限の開始・終了時刻を記載したページ/PDFを特定できず。検索3回で公式の授業時間表には到達せず（「学生の1日」ページの「授業 09:20-16:30」は1限開始時刻の記載ではなく不採用）。非公式サイト（大学空き教室検索等）のみヒット。",
+      "sourceUrl": "",
+      "wave": "b3-wave1-kansai.json"
+    },
+    {
+      "university": "関西外国語大学",
+      "campus": "ひらかた中宮キャンパス",
+      "notes": "公式サイト内検索および「履修要項」等の検索を3回実施するも、1限の開始・終了時刻を明記した公式ページ/PDFを特定できなかった。非公式のQ&A（Yahoo!知恵袋等）には9:00～10:30との記載があるがルール上不採用。大学院・短期大学部の履修規程PDFは存在を確認したが、時刻表記の有無は未確認（予算上限のため未取得）。",
+      "sourceUrl": "",
+      "wave": "b3-wave2-kansai.json"
+    },
+    {
+      "university": "畿央大学",
+      "campus": "畿央大学",
+      "notes": "公式サイト(kio.ac.jp)内を対象に3回の検索を実施したが、1限の開始時刻・終了時刻の両方を記載した公式ページ/公式PDFを確認できなかった。ヒットはキャンパスカレンダー、WEBシラバス、在学生向けページ等で、時限時刻の記載は確認できず。3回で確認できなかったためneedsReviewで終了。",
+      "sourceUrl": "",
+      "wave": "b3-wave3-kansai.json"
+    },
+    {
+      "university": "神戸市看護大学",
+      "campus": "神戸市看護大学",
+      "notes": "公式サイトの「看護学部1週間のスケジュール」を取得したが、1限〜6限の枠組みと科目名のみで時刻の記載なし。公式の年間授業予定表PDF(2025/2026年度)も検索上は存在するが、検索結果の説明範囲では時刻の記載が確認できず、1対象3回の予算を使い切ったため追加取得せずneedsReviewで終了。",
+      "sourceUrl": "",
+      "wave": "b3-wave3-kansai.json"
+    },
+    {
+      "university": "神戸常盤大学",
+      "campus": "神戸常盤大学",
+      "notes": "検索で公式ドメイン(kobe-tokiwa.jp)の2026年度学生便覧PDF（第4章「授業時間について」）を確認。『5時限制』との記載はスニペットで見えたが、1時限の開始・終了時刻はスニペット上では確認できず、PDF本体の取得は予算上限到達のため未実施。3回の調査で時刻両方の確認に至らずneedsReview。",
+      "sourceUrl": "https://kobe-tokiwa.jp/assets/files/guide/data/2026/2026_gakuseibinran_ch04.pdf",
+      "wave": "b3-wave4-kansai.json"
+    },
+    {
+      "university": "流通科学大学",
+      "campus": "流通科学大学",
+      "notes": "公式ドメイン(umds.ac.jp)の授業関係ページおよび履修規程ページを検索結果で確認したが、1時限の開始・終了時刻の記載はスニペット上で確認できず、時間割表PDFも検索結果に現れなかった。本文取得は予算上限到達のため未実施。3回の調査で時刻両方の確認に至らずneedsReview。",
+      "sourceUrl": "https://www.umds.ac.jp/campus-life/counter/counter-class/",
+      "wave": "b3-wave4-kansai.json"
+    },
+    {
+      "university": "千里金蘭大学",
+      "campus": "千里金蘭大学",
+      "notes": "公式ドメイン(kinran.ac.jp)配下の時間割PDFを検索結果で確認したが、時限時刻の記載はスニペット上で確認できず、本文取得は予算上限到達のため未実施。大学コンソーシアム大阪掲載の年間計画表PDF(system.conso-osaka.jp)も検索結果にあったが公式大学サイト外のため採用しなかった。3回の調査で時刻両方の確認に至らずneedsReview。",
+      "sourceUrl": "https://www.kinran.ac.jp/kinran_wp_root/wp-content/uploads/2022/05/course-2022-last.pdf",
+      "wave": "b3-wave4-kansai.json"
+    },
+    {
+      "university": "園田学園大学",
+      "campus": "園田学園大学",
+      "notes": "公式ドメイン(sonoda-u.ac.jp / www3.sonoda-u.ac.jp)の授業時間割PDFを検索結果で確認。時限時刻の記載はスニペット上で確認できず、本文取得は予算上限到達のため未実施。別途、全学(教職)向け授業時間割表PDF(jikanwari_jikyo2026.pdf)も存在。3回の調査で時刻両方の確認に至らずneedsReview。",
+      "sourceUrl": "https://www3.sonoda-u.ac.jp/campus_sonoda/pdf/jikanwari/2026/jikanwari_business2026.pdf",
+      "wave": "b3-wave4-kansai.json"
+    },
+    {
+      "university": "京都文教大学",
+      "campus": "京都文教大学",
+      "notes": "指定URL https://www.kbu.ac.jp/kbu/intro/acess.html はアクセス案内で時限情報なし。公式の履修要項は Google Sites（stu.kbu.ac.jp ドメイン）で配信されており、トップページは案内のみで時限表を確認できず、本文は個別ページ/PDF内にあると推定。3回の調査（検索2回・取得1回）で1限の開始・終了時刻を確認できず needsReview。",
+      "sourceUrl": "https://sites.google.com/a/stu.kbu.ac.jp/kbu-risyuyoko/",
+      "wave": "b3-wave5-kansai.json"
+    },
+    {
+      "university": "花園大学",
+      "campus": "花園大学キャンパス",
+      "notes": "検索2回で時限表を明記した公式ページを見つけられず、候補PDF（2024年度履修ガイド https://www.hanazono.ac.jp/wp/wp-content/uploads/2024/05/2024_guidebook.pdf）の取得が504タイムアウト。ルールによりリトライせず needsReview。",
+      "sourceUrl": "https://www.hanazono.ac.jp/for_student/class/attendance",
+      "wave": "b3-wave5-kansai.json"
+    },
+    {
+      "university": "兵庫大学",
+      "campus": "本学キャンパス（加古川市平岡町新在家）",
+      "notes": "公式サイト（hyogo-dai.ac.jp）内で「授業時間」「時限」「時間割」に関する1限の開始・終了時刻の記載を確認できず。site:検索でも該当ページがヒットせず、検索APIが1回502エラーで不成立。学生便覧・履修要領PDF等の時限表には到達できていない（検索予算上限のため打ち切り）。注意：名称が類似する『兵庫教育大学（hyogo-u.ac.jp）』は別法人・別大学であり不採用。要追加調査。",
+      "sourceUrl": "https://www.hyogo-dai.ac.jp/guide/shokai/kouhyou.html",
+      "wave": "b3-wave5b-kansai.json"
+    },
+    {
+      "university": "京都看護大学",
+      "campus": "本学キャンパス（京都市山科区）",
+      "notes": "指定された公式アクセスページ（https://www.kyotokango.ac.jp/access/ ）を取得したが、交通案内・地図のみで時限時刻の記載はなし。kyotokango.ac.jp 内の検索でも「カリキュラム」（/introduction/syllabus/）がヒットしたが、予算上限（1対象3回）に達したため内容未確認。学生便覧・履修要領・時間割PDF等は未到達で、時限時刻は確認できていない。要追加調査。",
+      "sourceUrl": "https://www.kyotokango.ac.jp/access/",
+      "wave": "b3-wave5b-kansai.json"
+    }
+  ],
+  "researchSummary": {
+    "researchedTargets": 40,
+    "confirmedFromResearch": 23,
+    "added": 20,
+    "extraConfirmed": 3,
+    "needsReview": 17
+  },
+  "resultsSummary": {
+    "entriesBefore": 400,
+    "entriesAfter": 420,
+    "universitiesBefore": 262,
+    "universitiesAfter": 282,
+    "regionRanges": {
+      "kanto": {
+        "entries": 245,
+        "min": 1019,
+        "max": 1874,
+        "searched": 2033,
+        "universities": 158
+      },
+      "nagoya": {
+        "entries": 60,
+        "min": 372,
+        "max": 514,
+        "searched": 714,
+        "universities": 41
+      },
+      "kansai": {
+        "entries": 72,
+        "min": 761,
+        "max": 858,
+        "searched": 920,
+        "universities": 48
+      },
+      "chubu": {
+        "entries": 25,
+        "min": 55,
+        "max": 864,
+        "searched": 1343,
+        "universities": 25
+      },
+      "kyushu": {
+        "entries": 6,
+        "min": 38,
+        "max": 46,
+        "searched": 52,
+        "universities": 5
+      },
+      "tohoku": {
+        "entries": 7,
+        "min": 21,
+        "max": 25,
+        "searched": 44,
+        "universities": 5
+      },
+      "shikoku": {
+        "entries": 5,
+        "min": 67,
+        "max": 75,
+        "searched": 76,
+        "universities": 2
+      }
+    },
+    "newEntries": {
+      "count": 20,
+      "minReachable": 772,
+      "maxReachable": 1782,
+      "totalReachableEntries": 23865,
+      "kanto": {
+        "min": 1019,
+        "max": 1782
+      },
+      "kansai": {
+        "min": 772,
+        "max": 854
+      }
+    },
+    "stationIndex": {
+      "stations": 3846,
+      "universityIds": 420,
+      "reachabilityEntries": 518787
+    },
+    "reachabilityReuse": {
+      "total": 420,
+      "reused": 400,
+      "recomputed": 20,
+      "reasons": {
+        "new": 20
+      }
+    }
+  }
+}
