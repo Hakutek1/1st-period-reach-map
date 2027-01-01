@@ -1,0 +1,405 @@
+{
+  "generatedAt": "2027-01-01T07:27:35.602Z",
+  "batch": "既存大学未実装キャンパス追加（第5バッチ・関西5キャンパス）",
+  "method": "node scripts/analyze-missing-campuses.mjs を再実行して302大学・440エントリ時点の未実装キャンパス93件（最寄り鉄道駅1.5km以内22件）を抽出。既存エントリの公式出典が同一時限表として共通適用できるものを中心に、必要に応じて小型サブエージェントで公式サイト/PDFを確認して追加。",
+  "candidateExtraction": {
+    "missingCampuses": 93,
+    "within1500m": 22
+  },
+  "added": [
+    {
+      "id": "osaka-kyoiku-tennoji",
+      "name": "大阪教育大学",
+      "campus": "天王寺キャンパス",
+      "lat": 34.6473695,
+      "lng": 135.5200598,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "08:50",
+        "end": "10:20",
+        "sourceLabel": "大阪教育大学 公式サイト「授業について」（授業時間・通常授業）",
+        "sourceUrl": "https://osaka-kyoiku.ac.jp/faculty/class/classunit.html",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#0f766e",
+      "reachableStations": 863,
+      "searchedStations": 920,
+      "nearestStation": "寺田町",
+      "walkMinutes": 7,
+      "stationArrivalDeadline": "08:43"
+    },
+    {
+      "id": "oit-umeda",
+      "name": "大阪工業大学",
+      "campus": "梅田キャンパス",
+      "lat": 34.7055538,
+      "lng": 135.5001887,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "09:10",
+        "end": "10:50",
+        "sourceLabel": "大阪工業大学 公式サイト「履修、授業、試験について」授業時間（時限表）",
+        "sourceUrl": "https://www.oit.ac.jp/learning/credit.html",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#1d4ed8",
+      "reachableStations": 862,
+      "searchedStations": 920,
+      "nearestStation": "大阪梅田",
+      "walkMinutes": 7,
+      "stationArrivalDeadline": "09:03"
+    },
+    {
+      "id": "kwansei-gakuin-seiwa",
+      "name": "関西学院大学",
+      "campus": "西宮聖和キャンパス",
+      "lat": 34.7622397,
+      "lng": 135.3514816,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "関西学院大学 公式サイト「授業時間帯｜関西学院大学」",
+        "sourceUrl": "https://www.kwansei.ac.jp/campuslife/timetable.html",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#7e22ce",
+      "reachableStations": 810,
+      "searchedStations": 920,
+      "nearestStation": "門戸厄神",
+      "walkMinutes": 17,
+      "stationArrivalDeadline": "08:43"
+    },
+    {
+      "id": "mukogawa-chuo",
+      "name": "武庫川女子大学",
+      "campus": "中央キャンパス",
+      "lat": 34.717453,
+      "lng": 135.374451,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "武庫川女子大学 教務部「授業」（授業時間）",
+        "sourceUrl": "https://www.mukogawa-u.ac.jp/~kyoumuka/class/index.html",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#be123c",
+      "reachableStations": 806,
+      "searchedStations": 920,
+      "nearestStation": "鳴尾・武庫川女子大前",
+      "walkMinutes": 7,
+      "stationArrivalDeadline": "08:53"
+    },
+    {
+      "id": "konan-okamoto",
+      "name": "甲南大学",
+      "campus": "岡本キャンパス",
+      "lat": 34.7292552,
+      "lng": 135.2679545,
+      "region": "kansai",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "甲南大学 学部 履修ガイドブック2021「1 学修について」",
+        "sourceUrl": "https://www.konan-u.ac.jp/kyohmu/aao/book/2021/pdf/2021konan-u_guidebook.pdf",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#0e7490",
+      "reachableStations": 799,
+      "searchedStations": 920,
+      "nearestStation": "いかり岡本店前",
+      "walkMinutes": 8,
+      "stationArrivalDeadline": "08:52"
+    }
+  ],
+  "needsReviewWithin1500m": [
+    {
+      "university": "日本工業大学",
+      "campus": "神田キャンパス",
+      "prefecture": "東京都",
+      "distanceMeters": 86,
+      "nearestStation": "神保町 Jimbocho",
+      "existingEntryIds": [
+        "nit-saitama"
+      ],
+      "notes": "専門職大学院MOTで曜日・コース別に1限が異なり単一確定不可のため保留"
+    },
+    {
+      "university": "国際医療福祉大学",
+      "campus": "成田キャンパス",
+      "prefecture": "千葉県",
+      "distanceMeters": 121,
+      "nearestStation": "公津の杜 Kōzunomori",
+      "existingEntryIds": [
+        "iuhw-odawara",
+        "iuhw-akasaka"
+      ],
+      "notes": "医学部1限08:40〜09:40と他学部1限09:00〜10:30が併存し単一確定不可のため保留"
+    },
+    {
+      "university": "大阪成蹊大学",
+      "campus": "駅前キャンパス",
+      "prefecture": "大阪府",
+      "distanceMeters": 159,
+      "nearestStation": "相川",
+      "existingEntryIds": [
+        "osaka-seikei-aikawa"
+      ],
+      "notes": "大学共通時限表(1限08:45〜10:25)はあるが、駅前キャンパスの通常授業・適用を示す公式記述を確認できず保留"
+    },
+    {
+      "university": "帝京大学",
+      "campus": "霞ヶ関キャンパス",
+      "prefecture": "東京都",
+      "distanceMeters": 211,
+      "nearestStation": "永田町 Nagatacho",
+      "existingEntryIds": [
+        "teikyo"
+      ],
+      "notes": "研究・管理拠点で通常授業の時限表なし"
+    },
+    {
+      "university": "大阪歯科大学",
+      "campus": "天満橋キャンパス",
+      "prefecture": "大阪府",
+      "distanceMeters": 260,
+      "nearestStation": "天満橋",
+      "existingEntryIds": [
+        "osaka-dent-kuzuha"
+      ],
+      "notes": "天満橋キャンパスの公式時限記載を確認できず保留"
+    },
+    {
+      "university": "近畿大学",
+      "campus": "近畿大学東京センター",
+      "prefecture": "東京都",
+      "distanceMeters": 262,
+      "nearestStation": "東京 Tōkyō",
+      "existingEntryIds": [
+        "kindai"
+      ],
+      "notes": "就職支援拠点で通常授業なし"
+    },
+    {
+      "university": "武庫川女子大学",
+      "campus": "西宮北口キャンパス",
+      "prefecture": "兵庫県",
+      "distanceMeters": 365,
+      "nearestStation": "西宮北口",
+      "existingEntryIds": [
+        "mukogawa-kamikoshien",
+        "mukogawa-chuo"
+      ],
+      "notes": "KiTa-E（キャリア・生涯学習拠点）で通常授業の時限なし"
+    },
+    {
+      "university": "新渡戸文化短期大学",
+      "campus": "中野臨検キャンパス",
+      "prefecture": "東京都",
+      "distanceMeters": 422,
+      "nearestStation": "中野",
+      "existingEntryIds": [
+        "nitobe-higashi-koenji"
+      ],
+      "notes": "臨床検査学科の公式時限記載を確認できず保留"
+    },
+    {
+      "university": "愛知学院大学",
+      "campus": "楠元キャンパス",
+      "prefecture": "愛知県",
+      "distanceMeters": 521,
+      "nearestStation": "本山",
+      "existingEntryIds": [
+        "agu-meijo-koen",
+        "agu-nisshin",
+        "agu-suemori"
+      ],
+      "notes": "公式授業時間帯は日進・名城公園の2キャンパスのみで楠元キャンパスの時限表なし"
+    },
+    {
+      "university": "大阪歯科大学",
+      "campus": "牧野キャンパス",
+      "prefecture": "大阪府",
+      "distanceMeters": 526,
+      "nearestStation": "牧野",
+      "existingEntryIds": [
+        "osaka-dent-kuzuha"
+      ],
+      "notes": "医療保健学部の公式時限記載を確認できず保留"
+    },
+    {
+      "university": "亜細亜大学",
+      "campus": "日の出キャンパス",
+      "prefecture": "東京都",
+      "distanceMeters": 579,
+      "nearestStation": "武蔵引田 Musashi-Hikida",
+      "existingEntryIds": [
+        "asia-u"
+      ],
+      "notes": "スポーツ施設で1限なし"
+    },
+    {
+      "university": "一橋大学",
+      "campus": "小平国際キャンパス",
+      "prefecture": "東京都",
+      "distanceMeters": 581,
+      "nearestStation": "一橋学園 Hitotsubashi-gakuen",
+      "existingEntryIds": [
+        "hitotsubashi",
+        "hitotsubashi-chiyoda"
+      ],
+      "notes": "大学院教育なしの施設キャンパス"
+    },
+    {
+      "university": "東海大学",
+      "campus": "渋谷キャンパス",
+      "prefecture": "東京都",
+      "distanceMeters": 603,
+      "nearestStation": "代々木八幡 Yoyogi-Hachiman",
+      "existingEntryIds": [
+        "tokai",
+        "tokai-shinagawa",
+        "tokai-kumamoto",
+        "tokai-aso",
+        "tokai-isehara"
+      ],
+      "notes": "試験場利用で通常授業なし"
+    },
+    {
+      "university": "東京国際大学",
+      "campus": "川越第2キャンパス",
+      "prefecture": "埼玉県",
+      "distanceMeters": 631,
+      "nearestStation": "霞ヶ関 Kasumigaseki",
+      "existingEntryIds": [
+        "tiu-ikebukuro",
+        "tiu-kawagoe1"
+      ],
+      "notes": "スポーツ施設中心で通常1限未確認"
+    },
+    {
+      "university": "帝京大学",
+      "campus": "板橋キャンパス",
+      "prefecture": "東京都",
+      "distanceMeters": 697,
+      "nearestStation": "十条 Jūjō",
+      "existingEntryIds": [
+        "teikyo"
+      ],
+      "notes": "医学部必修1限09:00〜10:00と共通教育1限09:00〜10:30が併存し単一確定不可"
+    },
+    {
+      "university": "東京大学",
+      "campus": "柏IIキャンパス",
+      "prefecture": "千葉県",
+      "distanceMeters": 726,
+      "nearestStation": "柏の葉キャンパス Kashiwanoha-campus",
+      "existingEntryIds": [
+        "utokyo",
+        "utokyo-asano",
+        "utokyo-yayoi",
+        "utokyo-komaba1",
+        "utokyo-komaba2"
+      ],
+      "notes": "研究センター・宿泊施設で学部なし"
+    },
+    {
+      "university": "淑徳大学",
+      "campus": "千葉第二キャンパス",
+      "prefecture": "千葉県",
+      "distanceMeters": 902,
+      "nearestStation": "大森台 Ōmoridai",
+      "existingEntryIds": [
+        "shukutoku-chiba",
+        "shukutoku-tokyo"
+      ],
+      "notes": "看護栄養学部固有の公式時限記載を確認できず保留"
+    }
+  ],
+  "resultsSummary": {
+    "entriesBefore": 440,
+    "entriesAfter": 445,
+    "universitiesBefore": 302,
+    "universitiesAfter": 302,
+    "regionRanges": {
+      "kanto": {
+        "entries": 254,
+        "min": 1019,
+        "max": 1874,
+        "searched": 2033,
+        "universities": 167
+      },
+      "nagoya": {
+        "entries": 60,
+        "min": 372,
+        "max": 514,
+        "searched": 714,
+        "universities": 41
+      },
+      "kansai": {
+        "entries": 88,
+        "min": 761,
+        "max": 863,
+        "searched": 920,
+        "universities": 59
+      },
+      "chubu": {
+        "entries": 25,
+        "min": 55,
+        "max": 864,
+        "searched": 1343,
+        "universities": 25
+      },
+      "kyushu": {
+        "entries": 6,
+        "min": 38,
+        "max": 46,
+        "searched": 52,
+        "universities": 5
+      },
+      "tohoku": {
+        "entries": 7,
+        "min": 21,
+        "max": 25,
+        "searched": 44,
+        "universities": 5
+      },
+      "shikoku": {
+        "entries": 5,
+        "min": 67,
+        "max": 75,
+        "searched": 76,
+        "universities": 2
+      }
+    },
+    "newEntries": {
+      "count": 5,
+      "minReachable": 799,
+      "maxReachable": 863,
+      "totalReachableEntries": 4140,
+      "kansai": {
+        "count": 5,
+        "min": 799,
+        "max": 863
+      }
+    },
+    "stationIndex": {
+      "stations": 3848,
+      "universityIds": 445,
+      "reachabilityEntries": 546780
+    },
+    "reachabilityReuse": {
+      "total": 445,
+      "reused": 440,
+      "recomputed": 5,
+      "reasons": {
+        "new": 5
+      }
+    },
+    "remainingMissingCampuses": {
+      "total": 88,
+      "within1500m": 17
+    }
+  }
+}

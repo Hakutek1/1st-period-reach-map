@@ -1,55 +1,57 @@
 {
-  "generatedAt": "2026-12-25T04:52:51.695Z",
-  "addedUniversities": 224,
-  "addedEntries": 360,
+  "generatedAt": "2027-01-01T07:24:26.965Z",
+  "addedUniversities": 302,
+  "addedEntries": 445,
   "railStopsLoaded": 5555,
-  "totalMissingCampuses": 62,
-  "within1500m": 13,
+  "totalMissingCampuses": 88,
+  "within1500m": 17,
   "byRegion": {
     "関東": {
-      "total": 42,
+      "total": 44,
       "within1500m": 12
+    },
+    "近畿": {
+      "total": 30,
+      "within1500m": 4
     },
     "中部": {
       "total": 4,
       "within1500m": 1
-    },
-    "近畿": {
-      "total": 8,
-      "within1500m": 0
     },
     "九州・沖縄": {
       "total": 3,
       "within1500m": 0
     },
     "北海道・東北": {
-      "total": 5,
+      "total": 7,
       "within1500m": 0
     }
   },
   "byPrefecture": {
     "東京都": 18,
     "千葉県": 5,
+    "大阪府": 8,
+    "兵庫県": 13,
     "愛知県": 2,
     "埼玉県": 9,
-    "神奈川県": 4,
+    "神奈川県": 6,
     "三重県": 1,
-    "兵庫県": 1,
-    "大阪府": 3,
-    "京都府": 1,
+    "京都府": 5,
     "静岡県": 2,
     "奈良県": 1,
     "茨城県": 2,
-    "滋賀県": 1,
+    "滋賀県": 2,
     "群馬県": 1,
     "栃木県": 3,
     "福岡県": 2,
     "福島県": 1,
+    "青森県": 1,
     "山形県": 1,
+    "宮城県": 1,
     "鹿児島県": 1,
     "北海道": 3
   },
-  "skippedDuplicateCampusRecords": 1,
+  "skippedDuplicateCampusRecords": 2,
   "candidates": [
     {
       "university": "日本工業大学",
@@ -130,6 +132,39 @@
       "within1500m": true
     },
     {
+      "university": "大阪成蹊大学",
+      "campus": "駅前キャンパス",
+      "name_ja": "大阪成蹊大学 駅前キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "lat": 34.7563889,
+      "lng": 135.5327525,
+      "website": "",
+      "sourceUrl": "https://univ.osaka-seikei.jp/introduction/campus/",
+      "existingCampuses": [
+        "相川キャンパス"
+      ],
+      "existingEntryIds": [
+        "osaka-seikei-aikawa"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "相川キャンパス",
+          "firstPeriod": {
+            "start": "08:45",
+            "end": "10:25",
+            "sourceLabel": "大阪成蹊大学「授業時間（2026年度～）［学部・大学院］」公式PDF",
+            "sourceUrl": "https://www.seikei.ac.jp/university/pdf/Ujyugyoujikann.pdf",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 159,
+      "nearestStation": "相川",
+      "nearestRegion": "kansai",
+      "within1500m": true
+    },
+    {
       "university": "帝京大学",
       "campus": "霞ヶ関キャンパス",
       "name_ja": "帝京大学 霞ヶ関キャンパス",
@@ -163,6 +198,39 @@
       "within1500m": true
     },
     {
+      "university": "大阪歯科大学",
+      "campus": "天満橋キャンパス",
+      "name_ja": "天満橋キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "lat": 34.690063,
+      "lng": 135.519241,
+      "website": "https://www.osaka-dent.ac.jp/access.html",
+      "sourceUrl": "https://www.osaka-dent.ac.jp/access.html",
+      "existingCampuses": [
+        "楠葉キャンパス"
+      ],
+      "existingEntryIds": [
+        "osaka-dent-kuzuha"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "楠葉キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:10",
+            "sourceLabel": "大阪歯科大学 2020年度 第1学年 学修の手引き（歯学部）",
+            "sourceUrl": "https://www.osaka-dent.ac.jp/faculty/dent/apache/syllabus_2020_1.pdf",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 260,
+      "nearestStation": "天満橋",
+      "nearestRegion": "kansai",
+      "within1500m": true
+    },
+    {
       "university": "近畿大学",
       "campus": "近畿大学東京センター",
       "name_ja": "近畿大学",
@@ -193,6 +261,51 @@
       "distanceMeters": 262,
       "nearestStation": "東京 Tōkyō",
       "nearestRegion": "chubu",
+      "within1500m": true
+    },
+    {
+      "university": "武庫川女子大学",
+      "campus": "西宮北口キャンパス",
+      "name_ja": "武庫川女子大学 西宮北口キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "lat": 34.7488485,
+      "lng": 135.3548687,
+      "website": "https://nishikt.mukogawa-u.ac.jp/",
+      "sourceUrl": "https://nishikt.mukogawa-u.ac.jp/",
+      "existingCampuses": [
+        "上甲子園キャンパス",
+        "中央キャンパス"
+      ],
+      "existingEntryIds": [
+        "mukogawa-kamikoshien",
+        "mukogawa-chuo"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "上甲子園キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "武庫川女子大学 教務部「授業」（授業時間）",
+            "sourceUrl": "https://www.mukogawa-u.ac.jp/~kyoumuka/class/index.html",
+            "fetchedAt": "2026-12-28"
+          }
+        },
+        {
+          "campus": "中央キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "武庫川女子大学 教務部「授業」（授業時間）",
+            "sourceUrl": "https://www.mukogawa-u.ac.jp/~kyoumuka/class/index.html",
+            "fetchedAt": "2027-01-01"
+          }
+        }
+      ],
+      "distanceMeters": 365,
+      "nearestStation": "西宮北口",
+      "nearestRegion": "kansai",
       "within1500m": true
     },
     {
@@ -283,6 +396,39 @@
       "distanceMeters": 521,
       "nearestStation": "本山",
       "nearestRegion": "chubu",
+      "within1500m": true
+    },
+    {
+      "university": "大阪歯科大学",
+      "campus": "牧野キャンパス",
+      "name_ja": "大阪歯科大学",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "lat": 34.8403872,
+      "lng": 135.6695242,
+      "website": "",
+      "sourceUrl": "https://www.osaka-dent.ac.jp/access.html",
+      "existingCampuses": [
+        "楠葉キャンパス"
+      ],
+      "existingEntryIds": [
+        "osaka-dent-kuzuha"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "楠葉キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:10",
+            "sourceLabel": "大阪歯科大学 2020年度 第1学年 学修の手引き（歯学部）",
+            "sourceUrl": "https://www.osaka-dent.ac.jp/faculty/dent/apache/syllabus_2020_1.pdf",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 526,
+      "nearestStation": "牧野",
+      "nearestRegion": "kansai",
       "within1500m": true
     },
     {
@@ -784,6 +930,51 @@
       "within1500m": false
     },
     {
+      "university": "兵庫県立大学",
+      "campus": "明石看護キャンパス",
+      "name_ja": "明石看護キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "lat": 34.65961,
+      "lng": 134.980429,
+      "website": "https://www.u-hyogo.ac.jp/about/access/",
+      "sourceUrl": "https://www.u-hyogo.ac.jp/about/access/",
+      "existingCampuses": [
+        "神戸商科キャンパス",
+        "神戸防災キャンパス"
+      ],
+      "existingEntryIds": [
+        "hyogo-pu-shoka",
+        "hyogo-pu-bosai"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "神戸商科キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        },
+        {
+          "campus": "神戸防災キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 1619,
+      "nearestStation": "明石",
+      "nearestRegion": "kansai",
+      "within1500m": false
+    },
+    {
       "university": "駒澤大学",
       "campus": "玉川キャンパス",
       "name_ja": "駒沢大学 玉川校舎",
@@ -1108,6 +1299,51 @@
       "within1500m": false
     },
     {
+      "university": "大阪工業大学",
+      "campus": "枚方キャンパス",
+      "name_ja": "枚方キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "lat": 34.8410808,
+      "lng": 135.7052217,
+      "website": "https://www.oit.ac.jp/oit/access/",
+      "sourceUrl": "https://www.oit.ac.jp/oit/access/",
+      "existingCampuses": [
+        "大宮キャンパス",
+        "梅田キャンパス"
+      ],
+      "existingEntryIds": [
+        "oit-omiya",
+        "oit-umeda"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "大宮キャンパス",
+          "firstPeriod": {
+            "start": "09:10",
+            "end": "10:50",
+            "sourceLabel": "大阪工業大学 公式サイト「履修、授業、試験について」授業時間（時限表）",
+            "sourceUrl": "https://www.oit.ac.jp/learning/credit.html",
+            "fetchedAt": "2026-12-28"
+          }
+        },
+        {
+          "campus": "梅田キャンパス",
+          "firstPeriod": {
+            "start": "09:10",
+            "end": "10:50",
+            "sourceLabel": "大阪工業大学 公式サイト「履修、授業、試験について」授業時間（時限表）",
+            "sourceUrl": "https://www.oit.ac.jp/learning/credit.html",
+            "fetchedAt": "2027-01-01"
+          }
+        }
+      ],
+      "distanceMeters": 1810,
+      "nearestStation": "長尾",
+      "nearestRegion": "kansai",
+      "within1500m": false
+    },
+    {
       "university": "跡見学園女子大学",
       "campus": "新座キャンパス",
       "name_ja": "跡見学園女子大学新座キャンパス",
@@ -1204,6 +1440,39 @@
       "distanceMeters": 1871,
       "nearestStation": "相原 Aihara",
       "nearestRegion": "kanto",
+      "within1500m": false
+    },
+    {
+      "university": "立命館大学",
+      "campus": "衣笠キャンパス",
+      "name_ja": "立命館大学 衣笠キャンパス",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "lat": 35.0352154,
+      "lng": 135.7244316,
+      "website": "https://www.ritsumei.ac.jp/",
+      "sourceUrl": "https://www.ritsumei.ac.jp/campusmap/",
+      "existingCampuses": [
+        "大阪いばらきキャンパス"
+      ],
+      "existingEntryIds": [
+        "ritsumeikan-osaka-ibaraki"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "大阪いばらきキャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:35",
+            "sourceLabel": "立命館大学 学び支援サイト「学年暦・授業開始時間」",
+            "sourceUrl": "https://www.ritsumei.ac.jp/pathways-future/course/calendar.html/",
+            "fetchedAt": "2026-12-28"
+          }
+        }
+      ],
+      "distanceMeters": 1937,
+      "nearestStation": "花園",
+      "nearestRegion": "kansai",
       "within1500m": false
     },
     {
@@ -1335,6 +1604,72 @@
       ],
       "distanceMeters": 2025,
       "nearestStation": "高坂 Takasaka",
+      "nearestRegion": "kanto",
+      "within1500m": false
+    },
+    {
+      "university": "文教大学",
+      "campus": "湘南キャンパス",
+      "name_ja": "文教大学 湘南キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "lat": 35.3701029,
+      "lng": 139.4159332,
+      "website": "https://open.shonan.bunkyo.ac.jp/",
+      "sourceUrl": "https://www.bunkyo.ac.jp/campuslife/campus/",
+      "existingCampuses": [
+        "東京あだちキャンパス"
+      ],
+      "existingEntryIds": [
+        "bunkyo-adachi"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "東京あだちキャンパス",
+          "firstPeriod": {
+            "start": "09:10",
+            "end": "10:40",
+            "sourceLabel": "文教大学 公式サイト「授業時間・事務取扱時間／キャンパスライフ」内「授業時間（全キャンパス共通）」",
+            "sourceUrl": "https://www.bunkyo.ac.jp/campuslife/schedule/",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 2087,
+      "nearestStation": "香川 Kagawa",
+      "nearestRegion": "kanto",
+      "within1500m": false
+    },
+    {
+      "university": "北里大学",
+      "campus": "相模原キャンパス",
+      "name_ja": "北里大学 相模原キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "lat": 35.5396689,
+      "lng": 139.3945576,
+      "website": "https://www.kitasato-u.ac.jp/",
+      "sourceUrl": "https://www.kitasato-u.ac.jp/jp/campus-guide/index.html",
+      "existingCampuses": [
+        "白金キャンパス"
+      ],
+      "existingEntryIds": [
+        "kitasato-shirokane"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "白金キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:20",
+            "sourceLabel": "北里大学「授業時間について」（医学部・白金キャンパス）1時限目 9:00〜10:20",
+            "sourceUrl": "https://www.kitasato-u.ac.jp/med/albums/abm.php?f=abm00024819.pdf&n=%E6%8E%88%E6%A5%AD%E6%99%82%E9%96%93%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+            "fetchedAt": "2026-12-24"
+          }
+        }
+      ],
+      "distanceMeters": 2130,
+      "nearestStation": "原当麻 Harataima",
       "nearestRegion": "kanto",
       "within1500m": false
     },
@@ -1507,6 +1842,51 @@
       "within1500m": false
     },
     {
+      "university": "兵庫県立大学",
+      "campus": "姫路環境人間キャンパス",
+      "name_ja": "兵庫県立大学姫路環境人間キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "lat": 34.8482817,
+      "lng": 134.6883773,
+      "website": "https://www.u-hyogo.ac.jp/",
+      "sourceUrl": "https://www.u-hyogo.ac.jp/about/access/",
+      "existingCampuses": [
+        "神戸商科キャンパス",
+        "神戸防災キャンパス"
+      ],
+      "existingEntryIds": [
+        "hyogo-pu-shoka",
+        "hyogo-pu-bosai"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "神戸商科キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        },
+        {
+          "campus": "神戸防災キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 2370,
+      "nearestStation": "姫路",
+      "nearestRegion": "kansai",
+      "within1500m": false
+    },
+    {
       "university": "早稲田大学",
       "campus": "本庄キャンパス",
       "name_ja": "本庄キャンパス",
@@ -1597,6 +1977,39 @@
       "distanceMeters": 2428,
       "nearestStation": "本庄 Honjō",
       "nearestRegion": "kanto",
+      "within1500m": false
+    },
+    {
+      "university": "京都府立大学",
+      "campus": "精華キャンパス",
+      "name_ja": "京都府立大学 精華キャンパス",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "lat": 34.7735766,
+      "lng": 135.7627924,
+      "website": "https://www.kpu.ac.jp/",
+      "sourceUrl": "https://www.kpu.ac.jp/access/",
+      "existingCampuses": [
+        "下鴨キャンパス"
+      ],
+      "existingEntryIds": [
+        "kpu-shimogamo"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "下鴨キャンパス",
+          "firstPeriod": {
+            "start": "08:50",
+            "end": "10:20",
+            "sourceLabel": "京都府立大学 2026年度 授業時間割表（文学部 日本・中国文化学科 1〜3回生）",
+            "sourceUrl": "https://www.kpu.ac.jp/media/2026-1-zenki.pdf",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 2471,
+      "nearestStation": "下狛",
+      "nearestRegion": "kansai",
       "within1500m": false
     },
     {
@@ -1693,6 +2106,39 @@
       "within1500m": false
     },
     {
+      "university": "京都産業大学",
+      "campus": "京都産業大学（京都府）",
+      "name_ja": "京都産業大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "lat": 35.0752753,
+      "lng": 135.7617355,
+      "website": "",
+      "sourceUrl": "https://www.kyoto-su.ac.jp/access/",
+      "existingCampuses": [
+        "京都産業大学"
+      ],
+      "existingEntryIds": [
+        "kyoto-sangyo"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "京都産業大学",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "京都産業大学 公式サイト「授業」（学生生活支援／授業・履修等について）",
+            "sourceUrl": "https://www.kyoto-su.ac.jp/support/lesson/jugyo/",
+            "fetchedAt": "2026-12-28"
+          }
+        }
+      ],
+      "distanceMeters": 2535,
+      "nearestStation": "国際会館",
+      "nearestRegion": "kansai",
+      "within1500m": false
+    },
+    {
       "university": "大東文化大学",
       "campus": "埼玉東松山キャンパス",
       "name_ja": "大東文化大学東松山キャンパス",
@@ -1723,6 +2169,39 @@
       "distanceMeters": 2544,
       "nearestStation": "高坂 Takasaka",
       "nearestRegion": "kanto",
+      "within1500m": false
+    },
+    {
+      "university": "兵庫医科大学",
+      "campus": "神戸キャンパス",
+      "name_ja": "兵庫医科大学 神戸キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "lat": 34.6666315,
+      "lng": 135.2041994,
+      "website": "https://www.hyo-med.ac.jp/",
+      "sourceUrl": "https://www.hyo-med.ac.jp/about/access/campus_map/",
+      "existingCampuses": [
+        "西宮キャンパス"
+      ],
+      "existingEntryIds": [
+        "hyo-med-nishinomiya"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "西宮キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:15",
+            "sourceLabel": "2026年度 年間スケジュール 第5学年次｜兵庫医科大学",
+            "sourceUrl": "https://www.hyo-med.ac.jp/files/20260331/3618b473a9342dad67110be3532bfb078e4d0014.pdf",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 2593,
+      "nearestStation": "中央市場前",
+      "nearestRegion": "kansai",
       "within1500m": false
     },
     {
@@ -1873,6 +2352,51 @@
       "within1500m": false
     },
     {
+      "university": "関西学院大学",
+      "campus": "神戸三田キャンパス",
+      "name_ja": "関西学院大学 神戸三田キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "lat": 34.9152465,
+      "lng": 135.1647774,
+      "website": "",
+      "sourceUrl": "https://www.kwansei.ac.jp/access/",
+      "existingCampuses": [
+        "西宮上ケ原キャンパス",
+        "西宮聖和キャンパス"
+      ],
+      "existingEntryIds": [
+        "kwansei-gakuin-nishinomiya",
+        "kwansei-gakuin-seiwa"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "西宮上ケ原キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "関西学院大学 公式サイト「授業時間帯｜関西学院大学」",
+            "sourceUrl": "https://www.kwansei.ac.jp/campuslife/timetable.html",
+            "fetchedAt": "2026-12-28"
+          }
+        },
+        {
+          "campus": "西宮聖和キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "関西学院大学 公式サイト「授業時間帯｜関西学院大学」",
+            "sourceUrl": "https://www.kwansei.ac.jp/campuslife/timetable.html",
+            "fetchedAt": "2027-01-01"
+          }
+        }
+      ],
+      "distanceMeters": 2834,
+      "nearestStation": "広野",
+      "nearestRegion": "kansai",
+      "within1500m": false
+    },
+    {
       "university": "近畿大学",
       "campus": "おおさかメディカルキャンパス",
       "name_ja": "おおさかメディカルキャンパス",
@@ -1903,6 +2427,39 @@
       "distanceMeters": 2836,
       "nearestStation": "汐ノ宮",
       "nearestRegion": "chubu",
+      "within1500m": false
+    },
+    {
+      "university": "立命館大学",
+      "campus": "びわこ・くさつキャンパス",
+      "name_ja": "立命館大学 びわこ・くさつキャンパス",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "lat": 34.9813092,
+      "lng": 135.9625208,
+      "website": "",
+      "sourceUrl": "https://www.ritsumei.ac.jp/campusmap/",
+      "existingCampuses": [
+        "大阪いばらきキャンパス"
+      ],
+      "existingEntryIds": [
+        "ritsumeikan-osaka-ibaraki"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "大阪いばらきキャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:35",
+            "sourceLabel": "立命館大学 学び支援サイト「学年暦・授業開始時間」",
+            "sourceUrl": "https://www.ritsumei.ac.jp/pathways-future/course/calendar.html/",
+            "fetchedAt": "2026-12-28"
+          }
+        }
+      ],
+      "distanceMeters": 2845,
+      "nearestStation": "南草津",
+      "nearestRegion": "kansai",
       "within1500m": false
     },
     {
@@ -2017,6 +2574,39 @@
       "within1500m": false
     },
     {
+      "university": "平安女学院大学",
+      "campus": "大阪高槻キャンパス",
+      "name_ja": "平安女学院大学 高槻キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "lat": 34.8680277,
+      "lng": 135.5857233,
+      "website": "",
+      "sourceUrl": "https://www.heian.ac.jp/access",
+      "existingCampuses": [
+        "京都キャンパス"
+      ],
+      "existingEntryIds": [
+        "heian-kyoto"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "京都キャンパス",
+          "firstPeriod": {
+            "start": "09:10",
+            "end": "10:40",
+            "sourceLabel": "平安女学院大学 2026年度学生便覧「4.授業のしくみ 2)授業時間」",
+            "sourceUrl": "https://drive.google.com/file/d/1uQ6ht-KgxZz2JmS5PRSCXuSxsOLEyxL-/view?usp=drive_link",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 3432,
+      "nearestStation": "摂津富田",
+      "nearestRegion": "kansai",
+      "within1500m": false
+    },
+    {
       "university": "慶應義塾大学",
       "campus": "湘南藤沢キャンパス",
       "name_ja": "慶應義塾大学 湘南藤沢キャンパス",
@@ -2095,6 +2685,174 @@
       "distanceMeters": 3544,
       "nearestStation": "湘南台 Shōnandai",
       "nearestRegion": "kanto",
+      "within1500m": false
+    },
+    {
+      "university": "京都先端科学大学",
+      "campus": "京都亀岡キャンパス",
+      "name_ja": "京都先端科学大学 京都亀岡キャンパス",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "lat": 34.9933727,
+      "lng": 135.552525,
+      "website": "",
+      "sourceUrl": "https://www.kuas.ac.jp/campus/access/",
+      "existingCampuses": [
+        "京都太秦キャンパス"
+      ],
+      "existingEntryIds": [
+        "kuas-uzumasa"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "京都太秦キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "2025年度 授業開始時間の変更について | 京都先端科学大学（KUAS）",
+            "sourceUrl": "https://www.kuas.ac.jp/news/4998/",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 3760,
+      "nearestStation": "亀岡",
+      "nearestRegion": "kansai",
+      "within1500m": false
+    },
+    {
+      "university": "兵庫県立大学",
+      "campus": "豊岡ジオ・コウノトリキャンパス",
+      "name_ja": "兵庫県立大学　豊岡ジオ・コウノトリキャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "lat": 35.5513347,
+      "lng": 134.8544567,
+      "website": "",
+      "sourceUrl": "https://www.u-hyogo.ac.jp/about/access/",
+      "existingCampuses": [
+        "神戸商科キャンパス",
+        "神戸防災キャンパス"
+      ],
+      "existingEntryIds": [
+        "hyogo-pu-shoka",
+        "hyogo-pu-bosai"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "神戸商科キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        },
+        {
+          "campus": "神戸防災キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 3796,
+      "nearestStation": "豊岡",
+      "nearestRegion": "kansai",
+      "within1500m": false
+    },
+    {
+      "university": "甲南大学",
+      "campus": "ポートアイランドキャンパス",
+      "name_ja": "ポートアイランドキャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "lat": 34.6521,
+      "lng": 135.220535,
+      "website": "https://www.konan-u.ac.jp/access/",
+      "sourceUrl": "https://www.konan-u.ac.jp/access/",
+      "existingCampuses": [
+        "西宮キャンパス",
+        "岡本キャンパス"
+      ],
+      "existingEntryIds": [
+        "konan-nishinomiya",
+        "konan-okamoto"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "西宮キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "甲南大学 大学院 履修ガイドブック2024「授業時間」",
+            "sourceUrl": "https://www.konan-u.ac.jp/kyohmu/aao/book/2024/2024konan-g_guidebook/pageindices/index8.html",
+            "fetchedAt": "2026-12-25"
+          }
+        },
+        {
+          "campus": "岡本キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "甲南大学 学部 履修ガイドブック2021「1 学修について」",
+            "sourceUrl": "https://www.konan-u.ac.jp/kyohmu/aao/book/2021/pdf/2021konan-u_guidebook.pdf",
+            "fetchedAt": "2027-01-01"
+          }
+        }
+      ],
+      "distanceMeters": 4070,
+      "nearestStation": "和田岬",
+      "nearestRegion": "kansai",
+      "within1500m": false
+    },
+    {
+      "university": "兵庫県立大学",
+      "campus": "神戸情報科学キャンパス",
+      "name_ja": "神戸情報科学キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "lat": 34.6521,
+      "lng": 135.220535,
+      "website": "https://www.u-hyogo.ac.jp/about/access/",
+      "sourceUrl": "https://www.u-hyogo.ac.jp/about/access/",
+      "existingCampuses": [
+        "神戸商科キャンパス",
+        "神戸防災キャンパス"
+      ],
+      "existingEntryIds": [
+        "hyogo-pu-shoka",
+        "hyogo-pu-bosai"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "神戸商科キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        },
+        {
+          "campus": "神戸防災キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 4070,
+      "nearestStation": "和田岬",
+      "nearestRegion": "kansai",
       "within1500m": false
     },
     {
@@ -2311,6 +3069,84 @@
       "within1500m": false
     },
     {
+      "university": "大阪青山大学",
+      "campus": "北摂キャンパス",
+      "name_ja": "大阪青山大学",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "lat": 34.8807581,
+      "lng": 135.4206382,
+      "website": "",
+      "sourceUrl": "https://www.osaka-aoyama.ac.jp/access/",
+      "existingCampuses": [
+        "箕面キャンパス"
+      ],
+      "existingEntryIds": [
+        "osaka-aoyama-minoo"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "箕面キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "大阪青山大学 公式サイト「授業について」（授業時間一覧）",
+            "sourceUrl": "https://www.osaka-aoyama.ac.jp/current/class/",
+            "fetchedAt": "2026-12-28"
+          }
+        }
+      ],
+      "distanceMeters": 5911,
+      "nearestStation": "川西能勢口",
+      "nearestRegion": "kansai",
+      "within1500m": false
+    },
+    {
+      "university": "兵庫県立大学",
+      "campus": "姫路工学キャンパス",
+      "name_ja": "兵庫県立大学姫路工学キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "lat": 34.8770277,
+      "lng": 134.6504075,
+      "website": "https://www.eng.u-hyogo.ac.jp/",
+      "sourceUrl": "https://www.u-hyogo.ac.jp/about/access/",
+      "existingCampuses": [
+        "神戸商科キャンパス",
+        "神戸防災キャンパス"
+      ],
+      "existingEntryIds": [
+        "hyogo-pu-shoka",
+        "hyogo-pu-bosai"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "神戸商科キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        },
+        {
+          "campus": "神戸防災キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 6630,
+      "nearestStation": "姫路",
+      "nearestRegion": "kansai",
+      "within1500m": false
+    },
+    {
       "university": "常葉大学",
       "campus": "浜松キャンパス",
       "name_ja": "常葉大学 浜松キャンパス",
@@ -2389,6 +3225,51 @@
       "within1500m": false
     },
     {
+      "university": "兵庫県立大学",
+      "campus": "淡路緑景観キャンパス",
+      "name_ja": "淡路緑景観キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "lat": 34.563244,
+      "lng": 134.96608,
+      "website": "https://www.u-hyogo.ac.jp/about/access/",
+      "sourceUrl": "https://www.u-hyogo.ac.jp/about/access/",
+      "existingCampuses": [
+        "神戸商科キャンパス",
+        "神戸防災キャンパス"
+      ],
+      "existingEntryIds": [
+        "hyogo-pu-shoka",
+        "hyogo-pu-bosai"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "神戸商科キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        },
+        {
+          "campus": "神戸防災キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 9803,
+      "nearestStation": "明石",
+      "nearestRegion": "kansai",
+      "within1500m": false
+    },
+    {
       "university": "国際基督教大学",
       "campus": "那須キャンパス",
       "name_ja": "国際基督教大学那須キャンパス",
@@ -2419,6 +3300,51 @@
       "distanceMeters": 15707,
       "nearestStation": "黒磯 Kuroiso",
       "nearestRegion": "kanto",
+      "within1500m": false
+    },
+    {
+      "university": "兵庫県立大学",
+      "campus": "播磨理学キャンパス",
+      "name_ja": "兵庫県立大学 播磨理学キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "lat": 34.9295575,
+      "lng": 134.4463399,
+      "website": "",
+      "sourceUrl": "https://www.u-hyogo.ac.jp/about/access/",
+      "existingCampuses": [
+        "神戸商科キャンパス",
+        "神戸防災キャンパス"
+      ],
+      "existingEntryIds": [
+        "hyogo-pu-shoka",
+        "hyogo-pu-bosai"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "神戸商科キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        },
+        {
+          "campus": "神戸防災キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:30",
+            "sourceLabel": "兵庫県立大学 学年暦「授業時間」（公式サイト）",
+            "sourceUrl": "https://www.u-hyogo.ac.jp/campuslife/event/",
+            "fetchedAt": "2026-12-25"
+          }
+        }
+      ],
+      "distanceMeters": 24999,
+      "nearestStation": "姫路",
+      "nearestRegion": "kansai",
       "within1500m": false
     },
     {
@@ -2485,6 +3411,39 @@
       "distanceMeters": 38148,
       "nearestStation": "高萩 Takahagi",
       "nearestRegion": "kanto",
+      "within1500m": false
+    },
+    {
+      "university": "北里大学",
+      "campus": "十和田キャンパス",
+      "name_ja": "北里大学 十和田キャンパス",
+      "prefecture": "青森県",
+      "region": "北海道・東北",
+      "lat": 40.6229161,
+      "lng": 141.2377464,
+      "website": "",
+      "sourceUrl": "https://www.kitasato-u.ac.jp/jp/campus-guide/index.html",
+      "existingCampuses": [
+        "白金キャンパス"
+      ],
+      "existingEntryIds": [
+        "kitasato-shirokane"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "白金キャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:20",
+            "sourceLabel": "北里大学「授業時間について」（医学部・白金キャンパス）1時限目 9:00〜10:20",
+            "sourceUrl": "https://www.kitasato-u.ac.jp/med/albums/abm.php?f=abm00024819.pdf&n=%E6%8E%88%E6%A5%AD%E6%99%82%E9%96%93%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+            "fetchedAt": "2026-12-24"
+          }
+        }
+      ],
+      "distanceMeters": 54637,
+      "nearestStation": "黒石",
+      "nearestRegion": "tohoku",
       "within1500m": false
     },
     {
@@ -2565,6 +3524,39 @@
       ],
       "distanceMeters": 63829,
       "nearestStation": "四季の郷",
+      "nearestRegion": "tohoku",
+      "within1500m": false
+    },
+    {
+      "university": "日本国際学園大学",
+      "campus": "仙台キャンパス",
+      "name_ja": "日本国際学園大学 仙台キャンパス",
+      "prefecture": "宮城県",
+      "region": "北海道・東北",
+      "lat": 38.2522323,
+      "lng": 140.8808055,
+      "website": "",
+      "sourceUrl": "",
+      "existingCampuses": [
+        "つくばキャンパス"
+      ],
+      "existingEntryIds": [
+        "japan-iu-tsukuba"
+      ],
+      "existingFirstPeriod": [
+        {
+          "campus": "つくばキャンパス",
+          "firstPeriod": {
+            "start": "09:00",
+            "end": "10:45",
+            "sourceLabel": "日本国際学園大学（公式サイト）「授業に関する情報」（在学生の方へ）",
+            "sourceUrl": "https://www.japan-iu.ac.jp/current/lecture-information/",
+            "fetchedAt": "2026-12-28"
+          }
+        }
+      ],
+      "distanceMeters": 67692,
+      "nearestStation": "南陽市役所",
       "nearestRegion": "tohoku",
       "within1500m": false
     },
