@@ -62,6 +62,7 @@ map-site/
 │  ├─ build-kansai-combined-gtfs.mjs 関西圏統合GTFS（近鉄＋大阪メトロ・京阪・阪急・京都市営地下鉄・神戸市営地下鉄＋オープンGTFS）生成
 │  ├─ kansai-rail/         近畿圏の公式時刻表GTFS化（大阪メトロ・京阪・阪急・京都市営地下鉄・神戸市営地下鉄）
 │  ├─ analyze-missing-campuses.mjs 追加済み大学の未実装キャンパス抽出
+│  ├─ research/crawl-official.mjs 公式サイト巡回・PDFリンク/時限候補・画像URL抽出（キャッシュ・並列対応）
 │  ├─ fetch-chubu-gtfs.mjs 中部・東海圏オープンGTFS取得
 │  ├─ build-chubu-combined-gtfs.mjs 中部・東海圏統合GTFS（名古屋圏＋中部オープンGTFS＋追加鉄道）生成
 │  ├─ tokai-rail/          静岡・岐阜・JR東海在来線のGTFS化（公式PDF座標パーサー、静鉄・遠鉄・樽見・岳南・養老・長良川、TokyoGTFS一部抽出）
