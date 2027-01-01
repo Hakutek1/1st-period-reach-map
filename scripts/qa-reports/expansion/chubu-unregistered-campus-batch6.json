@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-01T07:41:25.936Z",
-  "batch": "未登録大学キャンパス追加（第6バッチ・中部・東海圏3キャンパス）",
-  "method": "chubu地域（岐阜県・静岡県・三重県・長野県・山梨県）の未登録大学キャンパスを、chubu_all GTFSの鉄道停留所から1.5km以内で抽出（12大学12キャンパス）。小型サブエージェント3本（各4対象、web_search/web_fetch/write_file限定、1対象3回・合計12回・15ターン/8分）で全12対象を確認。",
+  "generatedAt": "2027-01-01T07:52:39.578Z",
+  "batch": "未登録大学キャンパス追加（第6バッチ・中部・東海圏7キャンパス）",
+  "method": "chubu地域（岐阜県・静岡県・三重県・長野県・山梨県）の未登録大学キャンパスを、chubu_all GTFSの鉄道停留所から1.5km以内で抽出（12大学12キャンパス）。初回3本の小型サブエージェントで全12対象を確認後、needsReview 9件はメインが直接再確認（サブエージェントなし・緩和基準: 画像時限表、終了時刻の一意な算出、PDF再取得1回、公式全学時限表等）。",
   "candidateExtraction": {
     "campuses": 12,
     "universities": 12,
     "note": "供給源調査時の5県カタログ母数は75大学/89キャンパスだが、chubu_all鉄道駅1,346駅から1.5km以内は12キャンパス"
   },
   "researchedTargets": 12,
-  "confirmedFromResearch": 3,
+  "confirmedFromResearch": 7,
   "added": [
     {
       "id": "shinshu-honan-jc",
@@ -78,37 +78,101 @@
       "searchedStations": 1310,
       "walkMinutes": 34,
       "stationArrivalDeadline": "08:26"
+    },
+    {
+      "id": "nagano-pu",
+      "name": "長野県立大学",
+      "campus": "長野県立大学",
+      "lat": 35.7459195,
+      "lng": 137.9333317,
+      "region": "chubu",
+      "firstPeriod": {
+        "start": "08:50",
+        "end": "10:30",
+        "sourceLabel": "長野県立大学「授業・試験について」（学生生活／授業時間）",
+        "sourceUrl": "https://www.u-nagano.ac.jp/campuslife/classwork/lecture/",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#0f766e",
+      "prefecture": "長野県",
+      "distanceMeters": 662,
+      "nearestStation": "大田切",
+      "reachableStations": 29,
+      "searchedStations": 1343,
+      "walkMinutes": 13,
+      "stationArrivalDeadline": "08:37"
+    },
+    {
+      "id": "mie-nursing",
+      "name": "三重県立看護大学",
+      "campus": "三重県立看護大学",
+      "lat": 34.7605514,
+      "lng": 136.4885783,
+      "region": "chubu",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "三重県立看護大学「授業時間」公式ページ（時限表画像）",
+        "sourceUrl": "https://www.mcn.ac.jp/%E6%8E%88%E6%A5%AD%E6%99%82%E9%96%93/",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#1d4ed8",
+      "prefecture": "三重県",
+      "distanceMeters": 1030,
+      "nearestStation": "一身田",
+      "reachableStations": 737,
+      "searchedStations": 1333,
+      "walkMinutes": 24,
+      "stationArrivalDeadline": "08:36"
+    },
+    {
+      "id": "ogaki-jc",
+      "name": "大垣女子短期大学",
+      "campus": "大垣女子短期大学",
+      "lat": 35.386702,
+      "lng": 136.6079233,
+      "region": "chubu",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "大垣女子短期大学 令和5年度 授業時間割表（デザイン美術学科）",
+        "sourceUrl": "https://www.ogaki-tandai.ac.jp/wp-content/uploads/2023/03/design_20230401-2.pdf",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#7e22ce",
+      "prefecture": "岐阜県",
+      "distanceMeters": 1046,
+      "nearestStation": "東赤坂",
+      "reachableStations": 562,
+      "searchedStations": 1343,
+      "walkMinutes": 3,
+      "stationArrivalDeadline": "08:57"
+    },
+    {
+      "id": "yamanashi-gakuin",
+      "name": "山梨学院大学",
+      "campus": "山梨学院大学",
+      "lat": 35.6561024,
+      "lng": 138.6002375,
+      "region": "chubu",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:15",
+        "sourceLabel": "山梨学院大学「2026 Spring Semester Timetable」（国際リベラルアーツ学部 時間割）",
+        "sourceUrl": "https://www.ygu.ac.jp/wp_ygu/wp-content/uploads/2026/04/Spring-2026-Semester-Timetable.pdf",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#be123c",
+      "prefecture": "山梨県",
+      "distanceMeters": 400,
+      "nearestStation": "酒折",
+      "reachableStations": 100,
+      "searchedStations": 1313,
+      "walkMinutes": 7,
+      "stationArrivalDeadline": "08:53"
     }
   ],
   "needsReview": [
-    {
-      "university": "山梨学院大学",
-      "campus": "山梨学院大学",
-      "prefecture": "山梨県",
-      "notes": "公式トップページ（https://www.ygu.ac.jp/）を取得し、在学生向け情報(https://www.ygu.ac.jp/for-students/)・共通教育センター等への導線は確認したが、1限の開始時刻・終了時刻の両方が明記された「授業時間／時限／時間割」ページまたはPDFに到達できなかった。site:ygu.ac.jp の検索では「2026年度 開講授業一覧」PDF（https://www.ygu.ac.jp/wp_ygu/wp-content/uploads/2026/04/88689eae4e3cd6fbbcf2c5acfbebc89e.pdf 等）のみヒットし、時限時刻の記載は検索結果上では確認できず。予算（対象あたり3回）を使い切ったため needsReview。次段では「在学生向け情報」配下の履修要綱／学生便覧PDF、または教学センターの時間割ページを直接確認する必要がある。",
-      "sourceUrl": "https://www.ygu.ac.jp/"
-    },
-    {
-      "university": "長野県立大学",
-      "campus": "長野県立大学",
-      "prefecture": "長野県",
-      "notes": "公式ドメインは www.u-nagano.ac.jp（長野市三輪8-49-7、長野電鉄「本郷」駅下車徒歩10分）。※ www.nagano.ac.jp は別法人の「長野大学」（上田市）であり本対象ではないため不採用。検索で公式サイト・キャンパス案内(https://www.u-nagano.ac.jp/about/campus/)・大学概要(https://www.u-nagano.ac.jp/about/outline/)の存在は確認したが、1限の開始・終了時刻が明記された授業時間／時限／時間割／学生便覧ページには到達できず。予算（対象あたり3回）を使い切ったため needsReview。次段では学生生活・教務系ページおよび学生便覧PDFを直接確認する必要がある。",
-      "sourceUrl": "https://www.u-nagano.ac.jp/"
-    },
-    {
-      "university": "三重県立看護大学",
-      "campus": "三重県立看護大学",
-      "prefecture": "三重県",
-      "notes": "公式サイトに「授業時間」ページ（https://www.mcn.ac.jp/授業時間/）が存在することを確認。しかし本文にはテキストでの時限時刻の記載がなく、時刻表は画像 https://www.mcn.ac.jp/wp/wp-content/uploads/2021/09/授業時間.jpg として埋め込まれているのみで、取得したHTMLからは1限の開始時刻・終了時刻を数値として確認できなかった。関連ページ「学年・学期・授業について」(https://www.mcn.ac.jp/life/class/) も検索結果上は時刻の記載を確認できず。予算（対象あたり3回）を使い切ったため needsReview。次段では上記画像のOCR確認、または学生便覧・履修要領PDFの直接確認が必要。",
-      "sourceUrl": "https://www.mcn.ac.jp/%E6%8E%88%E6%A5%AD%E6%99%82%E9%96%93/"
-    },
-    {
-      "university": "大垣女子短期大学",
-      "campus": "大垣女子短期大学",
-      "prefecture": "岐阜県",
-      "notes": "公式ドメインは www.ogaki-tandai.ac.jp。site:ogaki-tandai.ac.jp の検索で学科別の「授業時間／授業時間割表」公式PDF（例: 令和5年度 授業時間割表 デザイン美術学科 design_20230401-2.pdf、幼児教育学科 child_20230401.pdf、令和8年度 11/3授業見学会時間割表 b0ade1a949564847efbe3dde235da2b2.pdf）が存在することを確認したが、design_20230401-2.pdf の取得が 504 upstream error（タイムアウト）で失敗。PDF取得失敗のリトライは行わない規則のため、時限時刻を数値として確認できず needsReview。次段では上記PDF（特に令和8年度の新しい時間割表）を再取得しヘッダーの時限時刻を確認する必要がある。",
-      "sourceUrl": "https://www.ogaki-tandai.ac.jp/wp-content/uploads/2023/03/design_20230401-2.pdf"
-    },
     {
       "university": "情報科学芸術大学院大学",
       "campus": "情報科学芸術大学院大学",
@@ -147,9 +211,9 @@
   ],
   "resultsSummary": {
     "entriesBefore": 445,
-    "entriesAfter": 448,
+    "entriesAfter": 452,
     "universitiesBefore": 302,
-    "universitiesAfter": 305,
+    "universitiesAfter": 309,
     "regionRanges": {
       "kanto": {
         "entries": 254,
@@ -173,11 +237,11 @@
         "universities": 59
       },
       "chubu": {
-        "entries": 28,
-        "min": 36,
+        "entries": 32,
+        "min": 29,
         "max": 864,
         "searched": 1343,
-        "universities": 28
+        "universities": 32
       },
       "kyushu": {
         "entries": 6,
@@ -202,28 +266,105 @@
       }
     },
     "newEntries": {
-      "count": 3,
-      "minReachable": 36,
-      "maxReachable": 101,
-      "totalReachableEntries": 237,
+      "count": 7,
+      "minReachable": 29,
+      "maxReachable": 737,
+      "totalReachableEntries": 1665,
       "chubu": {
-        "count": 3,
-        "min": 36,
-        "max": 101
+        "count": 7,
+        "min": 29,
+        "max": 737
       }
     },
     "stationIndex": {
-      "stations": 3900,
-      "universityIds": 448,
-      "reachabilityEntries": 547017
+      "stations": 3908,
+      "universityIds": 452,
+      "reachabilityEntries": 548445
     },
     "reachabilityReuse": {
-      "total": 448,
+      "total": 452,
       "reused": 445,
-      "recomputed": 3,
+      "recomputed": 7,
       "reasons": {
-        "new": 3
-      }
+        "new": 7
+      },
+      "note": "初回3件new（既存445件reuse）、needsReview再確認で4件new（既存448件reuse）"
     }
-  }
+  },
+  "rechecked": [
+    {
+      "university": "山梨学院大学",
+      "campus": "山梨学院大学",
+      "status": "confirmed",
+      "start": "09:00",
+      "end": "10:15",
+      "sourceLabel": "山梨学院大学「2026 Spring Semester Timetable」（国際リベラルアーツ学部 時間割）",
+      "sourceUrl": "https://www.ygu.ac.jp/wp_ygu/wp-content/uploads/2026/04/Spring-2026-Semester-Timetable.pdf",
+      "appliesTo": "国際リベラルアーツ学部（2026年度前期・Period I）",
+      "notes": "公式PDFの時限欄に Period I 9:00-10:15 と明記。学部単位の資料。"
+    },
+    {
+      "university": "長野県立大学",
+      "campus": "長野県立大学",
+      "status": "confirmed",
+      "start": "08:50",
+      "end": "10:30",
+      "sourceLabel": "長野県立大学「授業・試験について」（学生生活／授業時間）",
+      "sourceUrl": "https://www.u-nagano.ac.jp/campuslife/classwork/lecture/",
+      "appliesTo": "全学（授業時間表）",
+      "notes": "公式ページの授業時間表に「1時限 8：50～10：30」と明記。"
+    },
+    {
+      "university": "三重県立看護大学",
+      "campus": "三重県立看護大学",
+      "status": "confirmed",
+      "start": "09:00",
+      "end": "10:30",
+      "sourceLabel": "三重県立看護大学「授業時間」公式ページ（時限表画像）",
+      "sourceUrl": "https://www.mcn.ac.jp/%E6%8E%88%E6%A5%AD%E6%99%82%E9%96%93/",
+      "appliesTo": "看護学部（公式ページの時限表）",
+      "notes": "公式ページ内の画像 https://www.mcn.ac.jp/wp/wp-content/uploads/2021/09/授業時間.jpg を取得して確認。画像に「1時限 9:00〜10:30」と明記。"
+    },
+    {
+      "university": "大垣女子短期大学",
+      "campus": "大垣女子短期大学",
+      "status": "confirmed",
+      "start": "09:00",
+      "end": "10:30",
+      "sourceLabel": "大垣女子短期大学 令和5年度 授業時間割表（デザイン美術学科）",
+      "sourceUrl": "https://www.ogaki-tandai.ac.jp/wp-content/uploads/2023/03/design_20230401-2.pdf",
+      "appliesTo": "デザイン美術学科（同内容は幼児教育学科 child_20230401.pdf にも記載）",
+      "notes": "タイムアウトした公式PDFを再取得（200）。本文に「1時限目 9:00～10:30」と明記。"
+    },
+    {
+      "university": "情報科学芸術大学院大学",
+      "campus": "情報科学芸術大学院大学",
+      "status": "needsReview",
+      "notes": "再確認でも公式サイト・検索に1限の開始・終了時刻を明記したページ/PDFを確認できず。"
+    },
+    {
+      "university": "LEC東京リーガルマインド大学院大学",
+      "campus": "LEC東京リーガルマインド大学院大学",
+      "status": "needsReview",
+      "notes": "新静岡187mの立地は資格予備校「LEC静岡本校」で大学院大学の校舎ではなく、公式大学サイトにも時限表なし。"
+    },
+    {
+      "university": "放送大学",
+      "campus": "静岡学習センター",
+      "status": "needsReview",
+      "notes": "2025/2026学習センター利用の手引き・面接授業一覧を確認したが、90分授業の記述のみで1限の時計時刻の記載なし。公式面接授業サイトは502のため時限表未取得。"
+    },
+    {
+      "university": "信州大学",
+      "campus": "南信州・飯田サテライトキャンパス",
+      "status": "needsReview",
+      "notes": "2026年度共通教育履修案内PDF（再取得200）に1限 9:00〜10:30の記載はあるが、南信州サテライトは教職大学院の遠隔授業・研修拠点で、共通教育時限表の適用根拠なし。"
+    },
+    {
+      "university": "総合研究大学院大学",
+      "campus": "総合研究大学院大学（静岡県）",
+      "status": "needsReview",
+      "notes": "三島の国立遺伝学研究所を拠点とする遺伝学コース（研究指導中心）で、公式に1限時限表の記載なし。"
+    }
+  ]
 }
