@@ -1,0 +1,495 @@
+{
+  "generatedAt": "2027-01-01T10:56:17.996Z",
+  "batch": "未登録大学キャンパス追加（第7バッチ・対象30件・6キャンパス）",
+  "method": "既存GTFS圏内（kanto/nagoya/kansai/chubu/kyushu/tohoku/shikoku）の未登録大学キャンパスを鉄道停留所から1.5km以内で抽出（全国250キャンパス・217大学）。そのうち未調査候補から30件を選定し、サブエージェントなしでメインが公式サイト/公式PDF/画像を直接確認。needsReview基準を緩和（画像時限表、明記されたコマ長等からの終了時刻確定、PDF再取得1回、古い年度の公式資料、全学時限表の適用根拠確認等）して判定。",
+  "candidateExtraction": {
+    "globalCampuses": 250,
+    "globalUniversities": 217,
+    "targetCampuses": 30,
+    "targetUniversities": 27
+  },
+  "researchedTargets": 30,
+  "confirmedFromResearch": 6,
+  "added": [
+    {
+      "id": "nagoya-ryujo-jc",
+      "name": "名古屋柳城短期大学",
+      "campus": "名古屋柳城短期大学",
+      "lat": 35.1465389,
+      "lng": 136.9325051,
+      "region": "nagoya",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "名古屋柳城短期大学「学生便覧」授業・単位（授業時間）",
+        "sourceUrl": "https://www.ryujo.ac.jp/tostudents/schoollife.html",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#0f766e",
+      "prefecture": "愛知県",
+      "distanceMeters": 350,
+      "nearestStation": "御器所",
+      "reachableStations": 508,
+      "searchedStations": 714,
+      "walkMinutes": 3,
+      "stationArrivalDeadline": "08:57",
+      "appliesTo": "全学科・全学年（平常授業時）",
+      "notes": "公式「学生便覧」に「1時限90分間の授業」「平常授業時 1時限 9:00～10:30」と明記。"
+    },
+    {
+      "id": "human-env-u",
+      "name": "人間環境大学",
+      "campus": "人間環境大学",
+      "lat": 34.8973116,
+      "lng": 137.2644024,
+      "region": "nagoya",
+      "firstPeriod": {
+        "start": "09:10",
+        "end": "10:40",
+        "sourceLabel": "人間環境大学「令和9年度からの授業時間・授業週数の変更について」（令和8年度時限表）",
+        "sourceUrl": "https://www.uhe.ac.jp/info/66a66c70f35a3bb3078d694f1177e3bed8135988.pdf",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#1d4ed8",
+      "prefecture": "愛知県",
+      "distanceMeters": 623,
+      "nearestStation": "本宿",
+      "reachableStations": 484,
+      "searchedStations": 714,
+      "walkMinutes": 16,
+      "stationArrivalDeadline": "08:54",
+      "appliesTo": "学部（令和8年度時限表）",
+      "notes": "公式PDFに令和8年度1時限 9:10～10:40、令和9年度（2027年度）から1時限 9:10～10:55（105分）と明記。現行の令和8年度値を採用。"
+    },
+    {
+      "id": "tokai-gakuen-miyoshi",
+      "name": "東海学園大学",
+      "campus": "三好キャンパス",
+      "lat": 35.1260448,
+      "lng": 137.1016933,
+      "region": "nagoya",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "東海学園大学「授業について」（キャンパスライフ／講義関連情報）",
+        "sourceUrl": "https://www.tokaigakuen-u.ac.jp/campus_life/study/",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#7e22ce",
+      "prefecture": "愛知県",
+      "distanceMeters": 863,
+      "nearestStation": "三好ケ丘",
+      "reachableStations": 467,
+      "searchedStations": 714,
+      "walkMinutes": 4,
+      "stationArrivalDeadline": "08:56",
+      "appliesTo": "全学部（三好・名古屋キャンパス共通）",
+      "notes": "公式ページの授業時間表に「1時限 9時～10時30分」と明記。キャンパス別の時限差の記載なし。"
+    },
+    {
+      "id": "tokai-gakuen-nagoya",
+      "name": "東海学園大学",
+      "campus": "名古屋キャンパス",
+      "lat": 35.1172796,
+      "lng": 136.9973548,
+      "region": "nagoya",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "東海学園大学「授業について」（キャンパスライフ／講義関連情報）",
+        "sourceUrl": "https://www.tokaigakuen-u.ac.jp/campus_life/study/",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#be123c",
+      "prefecture": "愛知県",
+      "distanceMeters": 963,
+      "nearestStation": "原",
+      "reachableStations": 493,
+      "searchedStations": 714,
+      "walkMinutes": 6,
+      "stationArrivalDeadline": "08:54",
+      "appliesTo": "全学部（三好・名古屋キャンパス共通）",
+      "notes": "公式ページの授業時間表に「1時限 9時～10時30分」と明記。キャンパス別の時限差の記載なし。"
+    },
+    {
+      "id": "doho-u",
+      "name": "同朋大学",
+      "campus": "同朋大学",
+      "lat": 35.1637133,
+      "lng": 136.8433107,
+      "region": "nagoya",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "同朋大学 2026年度 授業時間割表（公式PDF）",
+        "sourceUrl": "https://www.doho.ac.jp/media/20260318-1_timetable_web.pdf",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#0e7490",
+      "prefecture": "愛知県",
+      "distanceMeters": 1173,
+      "nearestStation": "中村公園",
+      "reachableStations": 511,
+      "searchedStations": 714,
+      "walkMinutes": 5,
+      "stationArrivalDeadline": "08:55",
+      "appliesTo": "全学部・大学院（2026年度時間割表）",
+      "notes": "公式PDFの時限表示に「Ⅰ時限（9:00～10:30）」と明記。"
+    },
+    {
+      "id": "kumamoto-u-ohe",
+      "name": "熊本大学",
+      "campus": "大江地区",
+      "lat": 32.7937633,
+      "lng": 130.7212094,
+      "region": "kyushu",
+      "firstPeriod": {
+        "start": "08:40",
+        "end": "10:10",
+        "sourceLabel": "熊本大学「令和8年度以降 黒髪キャンパスの授業時間変更について」（大江キャンパスは変更なし・令和7年度現行時限表）",
+        "sourceUrl": "https://www.kumamoto-u.ac.jp/kyouiku/torikumi/timetable/ChangeTimeTable.pdf",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#b45309",
+      "prefecture": "熊本県",
+      "distanceMeters": 305,
+      "nearestStation": "味噌天神前",
+      "reachableStations": 51,
+      "searchedStations": 52,
+      "walkMinutes": 4,
+      "stationArrivalDeadline": "08:36",
+      "appliesTo": "大江地区（大江キャンパス）",
+      "notes": "公式PDFに令和7年度現行時限「Ⅰ時限 8:40～10:10」と「本荘・九品寺・大江キャンパスの授業時間帯は変更ありません」の注記を確認。"
+    }
+  ],
+  "needsReview": [
+    {
+      "university": "名古屋文化短期大学",
+      "campus": "名古屋文化短期大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 203,
+      "nearestStation": "新栄町",
+      "notes": "公式サイト・在学生ページを巡回したが1限の時計時刻の記載を確認できず。"
+    },
+    {
+      "university": "名古屋産業大学",
+      "campus": "名古屋産業大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 528,
+      "nearestStation": "尾張旭",
+      "notes": "公式教務課ページ等に時限時刻の記載なし（休講基準の「1限目から実施」のみ）。"
+    },
+    {
+      "university": "名古屋短期大学",
+      "campus": "名古屋短期大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 577,
+      "nearestStation": "中京競馬場前",
+      "notes": "在学生・履修案内・時間割例ページおよびシラバスPDFを確認したが時限時刻の記載なし。"
+    },
+    {
+      "university": "名古屋芸術大学",
+      "campus": "東キャンパス",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 703,
+      "nearestStation": "徳重・名古屋芸大",
+      "notes": "公式在学生ページ・履修ガイドPDFを巡回したが時限時刻の記載なし。"
+    },
+    {
+      "university": "名古屋芸術大学",
+      "campus": "西キャンパス",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 1032,
+      "nearestStation": "徳重・名古屋芸大",
+      "notes": "公式在学生ページ・履修ガイドPDFを巡回したが時限時刻の記載なし。"
+    },
+    {
+      "university": "愛知みずほ短期大学",
+      "campus": "愛知みずほ短期大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 825,
+      "nearestStation": "神宮前",
+      "notes": "公式在学生ページ・トップページを巡回したが1限時限の記載なし。"
+    },
+    {
+      "university": "愛知県立芸術大学",
+      "campus": "愛知県立芸術大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 878,
+      "nearestStation": "芸大通",
+      "notes": "公式学事暦・シラバスページ等を巡回したが時限時刻の記載なし。"
+    },
+    {
+      "university": "愛知産業大学短期大学",
+      "campus": "愛知産業大学短期大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 925,
+      "nearestStation": "藤川",
+      "notes": "公式は通信教育部中心で、公開情報に1限時限の記載なし。"
+    },
+    {
+      "university": "愛知文教女子短期大学",
+      "campus": "愛知文教女子短期大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 1309,
+      "nearestStation": "国府宮",
+      "notes": "公式サイトを巡回したが時限時刻の記載なし。"
+    },
+    {
+      "university": "名古屋葵大学",
+      "campus": "名古屋葵大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 313,
+      "nearestStation": "瑞穂区役所",
+      "notes": "公式履修要項PDF等を確認したが1限時限表の記載なし。"
+    },
+    {
+      "university": "尚絅大学",
+      "campus": "尚絅大学",
+      "prefecture": "熊本県",
+      "region": "kyushu",
+      "distanceMeters": 167,
+      "nearestStation": "交通局前",
+      "notes": "公式サイト（尚絅学園）を巡回したが時限時刻の記載なし。"
+    },
+    {
+      "university": "尚絅大学短期大学部",
+      "campus": "尚絅大学短期大学部",
+      "prefecture": "熊本県",
+      "region": "kyushu",
+      "distanceMeters": 157,
+      "nearestStation": "交通局前",
+      "notes": "公式サイト（尚絅学園）を巡回したが時限時刻の記載なし。"
+    },
+    {
+      "university": "崇城大学",
+      "campus": "崇城大学",
+      "prefecture": "熊本県",
+      "region": "kyushu",
+      "distanceMeters": 1089,
+      "nearestStation": "池田",
+      "notes": "公式在学生ページ・PDFを確認したが時限時刻の記載なし。"
+    },
+    {
+      "university": "高知学園大学",
+      "campus": "高知学園大学",
+      "prefecture": "高知県",
+      "region": "shikoku",
+      "distanceMeters": 729,
+      "nearestStation": "旭駅前通",
+      "notes": "公式サイト・在学生ページを巡回したが時限時刻の記載なし。"
+    },
+    {
+      "university": "高知学園短期大学",
+      "campus": "高知学園短期大学",
+      "prefecture": "高知県",
+      "region": "shikoku",
+      "distanceMeters": 572,
+      "nearestStation": "旭町三丁目",
+      "notes": "公式サイト・在学生ページを巡回したが時限時刻の記載なし。"
+    },
+    {
+      "university": "柴田学園大学短期大学部",
+      "campus": "柴田学園大学短期大学部",
+      "prefecture": "青森県",
+      "region": "tohoku",
+      "distanceMeters": 368,
+      "nearestStation": "中央弘前",
+      "notes": "公式Q&Aに90分/135分授業の記載はあるが1限開始時刻の記載なし。カリキュラムPDFにも時刻なし。"
+    },
+    {
+      "university": "神戸松蔭大学",
+      "campus": "神戸松蔭大学",
+      "prefecture": "兵庫県",
+      "region": "kansai",
+      "distanceMeters": 1038,
+      "nearestStation": "六甲",
+      "notes": "公式2027ガイドPDF・学生ページを巡回したが時限時刻の記載なし。"
+    },
+    {
+      "university": "森ノ宮医療大学",
+      "campus": "森ノ宮医療大学",
+      "prefecture": "大阪府",
+      "region": "kansai",
+      "distanceMeters": 229,
+      "nearestStation": "コスモスクエア",
+      "notes": "公式学生生活・情報公表PDFを確認したが時限時刻の記載なし。"
+    },
+    {
+      "university": "京都薬科大学",
+      "campus": "京都薬科大学",
+      "prefecture": "京都府",
+      "region": "kansai",
+      "distanceMeters": 607,
+      "nearestStation": "京阪山科",
+      "notes": "公式年間スケジュールページ等を巡回したが時限時刻の記載なし。"
+    },
+    {
+      "university": "大阪音楽大学",
+      "campus": "大阪音楽大学",
+      "prefecture": "大阪府",
+      "region": "kansai",
+      "distanceMeters": 583,
+      "nearestStation": "庄内",
+      "notes": "公式サイトを巡回したが時限時刻の記載なし（取得不可ページあり）。"
+    },
+    {
+      "university": "大阪音楽大学短期大学部",
+      "campus": "大阪音楽大学短期大学部",
+      "prefecture": "大阪府",
+      "region": "kansai",
+      "distanceMeters": 653,
+      "nearestStation": "庄内",
+      "notes": "公式サイトを巡回したが時限時刻の記載なし（取得不可ページあり）。"
+    },
+    {
+      "university": "神戸医療未来大学",
+      "campus": "神戸三宮サテライトキャンパス",
+      "prefecture": "兵庫県",
+      "region": "kansai",
+      "distanceMeters": 185,
+      "nearestStation": "三ノ宮",
+      "notes": "公式サイトを巡回したが時限時刻の記載なし。"
+    },
+    {
+      "university": "神戸医療未来大学",
+      "campus": "大阪天王寺キャンパス",
+      "prefecture": "大阪府",
+      "region": "kansai",
+      "distanceMeters": 209,
+      "nearestStation": "桃谷",
+      "notes": "公式サイトを巡回したが時限時刻の記載なし。"
+    },
+    {
+      "university": "日本経済大学",
+      "campus": "神戸三宮キャンパス",
+      "prefecture": "兵庫県",
+      "region": "kansai",
+      "distanceMeters": 189,
+      "nearestStation": "三ノ宮",
+      "notes": "公式神戸キャンパスサイトを確認したが時限時刻の記載なし。"
+    }
+  ],
+  "needsReviewReasons": {
+    "名古屋文化短期大学|名古屋文化短期大学": "公式サイト・在学生ページを巡回したが1限の時計時刻の記載を確認できず。",
+    "名古屋産業大学|名古屋産業大学": "公式教務課ページ等に時限時刻の記載なし（休講基準の「1限目から実施」のみ）。",
+    "名古屋短期大学|名古屋短期大学": "在学生・履修案内・時間割例ページおよびシラバスPDFを確認したが時限時刻の記載なし。",
+    "名古屋芸術大学|東キャンパス": "公式在学生ページ・履修ガイドPDFを巡回したが時限時刻の記載なし。",
+    "名古屋芸術大学|西キャンパス": "公式在学生ページ・履修ガイドPDFを巡回したが時限時刻の記載なし。",
+    "愛知みずほ短期大学|愛知みずほ短期大学": "公式在学生ページ・トップページを巡回したが1限時限の記載なし。",
+    "愛知県立芸術大学|愛知県立芸術大学": "公式学事暦・シラバスページ等を巡回したが時限時刻の記載なし。",
+    "愛知産業大学短期大学|愛知産業大学短期大学": "公式は通信教育部中心で、公開情報に1限時限の記載なし。",
+    "愛知文教女子短期大学|愛知文教女子短期大学": "公式サイトを巡回したが時限時刻の記載なし。",
+    "名古屋葵大学|名古屋葵大学": "公式履修要項PDF等を確認したが1限時限表の記載なし。",
+    "尚絅大学|尚絅大学": "公式サイト（尚絅学園）を巡回したが時限時刻の記載なし。",
+    "尚絅大学短期大学部|尚絅大学短期大学部": "公式サイト（尚絅学園）を巡回したが時限時刻の記載なし。",
+    "崇城大学|崇城大学": "公式在学生ページ・PDFを確認したが時限時刻の記載なし。",
+    "高知学園大学|高知学園大学": "公式サイト・在学生ページを巡回したが時限時刻の記載なし。",
+    "高知学園短期大学|高知学園短期大学": "公式サイト・在学生ページを巡回したが時限時刻の記載なし。",
+    "柴田学園大学短期大学部|柴田学園大学短期大学部": "公式Q&Aに90分/135分授業の記載はあるが1限開始時刻の記載なし。カリキュラムPDFにも時刻なし。",
+    "神戸松蔭大学|神戸松蔭大学": "公式2027ガイドPDF・学生ページを巡回したが時限時刻の記載なし。",
+    "森ノ宮医療大学|森ノ宮医療大学": "公式学生生活・情報公表PDFを確認したが時限時刻の記載なし。",
+    "京都薬科大学|京都薬科大学": "公式年間スケジュールページ等を巡回したが時限時刻の記載なし。",
+    "大阪音楽大学|大阪音楽大学": "公式サイトを巡回したが時限時刻の記載なし（取得不可ページあり）。",
+    "大阪音楽大学短期大学部|大阪音楽大学短期大学部": "公式サイトを巡回したが時限時刻の記載なし（取得不可ページあり）。",
+    "神戸医療未来大学|神戸三宮サテライトキャンパス": "公式サイトを巡回したが時限時刻の記載なし。",
+    "神戸医療未来大学|大阪天王寺キャンパス": "公式サイトを巡回したが時限時刻の記載なし。",
+    "日本経済大学|神戸三宮キャンパス": "公式神戸キャンパスサイトを確認したが時限時刻の記載なし。"
+  },
+  "resultsSummary": {
+    "entriesBefore": 452,
+    "entriesAfter": 458,
+    "universitiesBefore": 309,
+    "universitiesAfter": 314,
+    "regionRanges": {
+      "kanto": {
+        "entries": 254,
+        "min": 1019,
+        "max": 1874,
+        "searched": 2033,
+        "universities": 167
+      },
+      "nagoya": {
+        "entries": 65,
+        "min": 372,
+        "max": 514,
+        "searched": 714,
+        "universities": 45
+      },
+      "kansai": {
+        "entries": 88,
+        "min": 761,
+        "max": 863,
+        "searched": 920,
+        "universities": 59
+      },
+      "chubu": {
+        "entries": 32,
+        "min": 29,
+        "max": 864,
+        "searched": 1343,
+        "universities": 32
+      },
+      "kyushu": {
+        "entries": 7,
+        "min": 38,
+        "max": 51,
+        "searched": 52,
+        "universities": 6
+      },
+      "tohoku": {
+        "entries": 7,
+        "min": 21,
+        "max": 25,
+        "searched": 44,
+        "universities": 5
+      },
+      "shikoku": {
+        "entries": 5,
+        "min": 67,
+        "max": 75,
+        "searched": 76,
+        "universities": 2
+      }
+    },
+    "newEntries": {
+      "count": 6,
+      "minReachable": 51,
+      "maxReachable": 511,
+      "totalReachableEntries": 2514,
+      "nagoya": {
+        "count": 5,
+        "min": 467,
+        "max": 511
+      },
+      "kyushu": {
+        "count": 1,
+        "min": 51,
+        "max": 51
+      }
+    },
+    "stationIndex": {
+      "stations": 3917,
+      "universityIds": 458,
+      "reachabilityEntries": 550959
+    },
+    "reachabilityReuse": {
+      "total": 458,
+      "reused": 452,
+      "recomputed": 6,
+      "reasons": {
+        "new": 6
+      }
+    }
+  }
+}
