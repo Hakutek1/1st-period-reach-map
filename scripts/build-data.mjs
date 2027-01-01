@@ -13,6 +13,18 @@ if (!fs.existsSync(routesPath)) {
   throw new Error(`Missing ${routesPath}; run npm run compute:reachability first.`);
 }
 const routes = JSON.parse(fs.readFileSync(routesPath, 'utf8'));
+const crossReachPath = path.join(__dirname, 'cross-reachability.json');
+const crossRoutesPath = path.join(__dirname, 'cross-routes.json');
+let crossReach = null;
+let crossRoutes = null;
+if (fs.existsSync(crossReachPath)) {
+  crossReach = JSON.parse(fs.readFileSync(crossReachPath, 'utf8'));
+}
+if (fs.existsSync(crossRoutesPath)) {
+  crossRoutes = JSON.parse(fs.readFileSync(crossRoutesPath, 'utf8'));
+}
+const crossReachById = new Map((crossReach?.universities ?? []).map((u) => [u.id, u]));
+const crossRoutesById = new Map((crossRoutes?.universities ?? []).map((u) => [u.id, u]));
 
 const ROUTE_SIZE_LIMIT = 1_000_000;
 const GEOM_DROP_MINUTES_THRESHOLD = 240;
@@ -21,6 +33,33 @@ const STATIONS_DIR = path.join(ROOT, 'data', 'stations');
 
 function stationKey(station) {
   return `${station.name}@${station.lat.toFixed(3)},${station.lng.toFixed(3)}`;
+}
+
+function mergeReachability(base, cross) {
+  if (!cross) return base;
+  const baseStations = base.stations ?? [];
+  const nearest = baseStations.find((s) => s.nearest) ?? baseStations[0] ?? null;
+  const merged = new Map();
+  for (const station of baseStations) merged.set(stationKey(station), station);
+  for (const station of cross.stations ?? []) {
+    const key = stationKey(station);
+    if (!merged.has(key)) merged.set(key, station);
+  }
+  const others = [...merged.values()]
+    .filter((station) => station !== nearest)
+    .sort((a, b) => a.minutes - b.minutes);
+  return {
+    ...base,
+    stations: nearest ? [nearest, ...others] : others,
+    searchedStationCount:
+      (base.searchedStationCount ?? 0) + (cross.searchedStationCount ?? 0),
+    unreachableCount: (base.unreachableCount ?? 0) + (cross.unreachableCount ?? 0),
+    crossRegion: {
+      region: 'japan',
+      searchedStationCount: cross.searchedStationCount ?? 0,
+      reachableStations: cross.stations?.length ?? 0,
+    },
+  };
 }
 
 function pruneUnusedGeometries(routeFile) {
@@ -85,10 +124,22 @@ const stationFileSummary = [];
 // Populated while iterating universities (index in this map = index into `universityIds`).
 const stationIndexMap = new Map();
 const universities = UNIVERSITIES.map((uni, uniIndex) => {
-  const computed = reachability.universities.find((u) => u.id === uni.id);
-  if (!computed) throw new Error(`No reachability data for ${uni.id}`);
-  const routesUni = (routes.universities ?? []).find((u) => u.id === uni.id);
-  if (!routesUni) throw new Error(`No route data for ${uni.id}`);
+  const baseComputed = reachability.universities.find((u) => u.id === uni.id);
+  if (!baseComputed) throw new Error(`No reachability data for ${uni.id}`);
+  const computed = mergeReachability(baseComputed, crossReachById.get(uni.id));
+  const baseRoutesUni = (routes.universities ?? []).find((u) => u.id === uni.id);
+  if (!baseRoutesUni) throw new Error(`No route data for ${uni.id}`);
+  const crossRoutesUni = crossRoutesById.get(uni.id) ?? null;
+  const combinedRoutesStations = {...(baseRoutesUni.stations ?? {})};
+  const combinedGeometries = {...(baseRoutesUni.geometries ?? {})};
+  if (crossRoutesUni) {
+    for (const [key, entry] of Object.entries(crossRoutesUni.stations ?? {})) {
+      if (!(key in combinedRoutesStations)) combinedRoutesStations[key] = entry;
+    }
+    for (const [key, encoded] of Object.entries(crossRoutesUni.geometries ?? {})) {
+      if (!(key in combinedGeometries)) combinedGeometries[key] = encoded;
+    }
+  }
 
   const lines = [];
   const lineIndex = new Map();
@@ -103,7 +154,7 @@ const universities = UNIVERSITIES.map((uni, uniIndex) => {
     }
     return i;
   };
-  for (const entry of Object.values(routesUni.stations ?? {})) {
+  for (const entry of Object.values(combinedRoutesStations)) {
     for (const leg of entry.legs ?? []) {
       if (!Array.isArray(leg)) continue;
       leg[2] = intern(lines, lineIndex, leg[2] ?? '');
@@ -117,8 +168,8 @@ const universities = UNIVERSITIES.map((uni, uniIndex) => {
     queryDate: routes.queryDate ?? QUERY_DATE,
     lines,
     agencies,
-    geometries: routesUni.geometries ?? {},
-    stations: routesUni.stations ?? {},
+    geometries: combinedGeometries,
+    stations: combinedRoutesStations,
   };
 
   const stationsByKey = new Map(computed.stations.map((s) => [stationKey(s), s]));
@@ -235,6 +286,17 @@ const payload = {
     otpVersion: reachability.otpVersion,
     gtfs: reachability.gtfs,
     methodDetail: reachability.method,
+    ...(crossReach
+      ? {
+          crossRegion: {
+            enabled: true,
+            region: 'japan',
+            method: crossReach.method,
+            gtfs: crossReach.gtfs,
+            generatedAt: crossReach.generatedAt,
+          },
+        }
+      : {}),
   },
   universities,
 };

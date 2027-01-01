@@ -4,7 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build:japan-gtfs": "node scripts/build-japan-combined-gtfs.mjs",
     "compute:reachability": "node scripts/compute-reachability.mjs",
+    "compute:cross-reachability": "node --max-old-space-size=4096 scripts/compute-cross-reachability.mjs",
     "merge:universities": "node scripts/merge-universities.mjs",
     "build:data": "node scripts/build-data.mjs",
     "build:docs": "node scripts/build-docs.mjs",

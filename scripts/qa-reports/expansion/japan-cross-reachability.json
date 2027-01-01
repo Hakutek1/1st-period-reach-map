@@ -1,0 +1,247 @@
+{
+  "generatedAt": "2027-01-01T13:16:39.828Z",
+  "phase": "全国横断の通学圏計算（他地域駅の反映）",
+  "queryDate": "2026-12-18",
+  "method": {
+    "description": "主地域の計算結果を再利用し、300km以内の他地域鉄道駅からの到達を全国統合GTFSの逆CSA（時刻表スキャン）で計算。前日深夜便（22時以降）を含み、徒歩乗換は停留所間直線距離800m以内を1.2倍補正・時速4.8km換算。OTP全国グラフの結果と1大学で一致検証済み。",
+    "method": "reverse-csa",
+    "searchWindow": "PT6H",
+    "campusWalkRadiusMeters": 1500,
+    "maxCandidateDistanceKm": 300,
+    "walkingTransferRadiusMeters": 800,
+    "walkingStreetFactor": 1.2,
+    "walkingMetersPerMinute": 80,
+    "prevDayStartSec": -7200,
+    "transferSlackSec": 120,
+    "serviceDates": {
+      "current": "2026-12-18",
+      "previous": "2026-12-17"
+    },
+    "maxDeadline": "09:29",
+    "queryMode": "light-first1-no-geometry"
+  },
+  "gtfsBuild": {
+    "dir": "transit/gtfs/japan_all",
+    "zip": "transit/gtfs/japan_all.zip",
+    "stops": 48808,
+    "routes": 4903,
+    "trips": 249168,
+    "stopTimes": 4608910,
+    "railStops": 4188
+  },
+  "otpValidation": {
+    "note": "OTP全国グラフ（japan-otpdata）で大阪大学豊中キャンパスを検証。OTP到達199駅はすべてCSA結果に含まれ、OTPの先頭徒歩経路制約で欠落する有効な深夜・乗換経路もCSAは到達として扱う。",
+    "otpReachable": 199,
+    "csaIncludesAllOtp": true,
+    "csaReachable": 540
+  },
+  "stats": {
+    "connections": 584474,
+    "walkingEdges": 149337,
+    "candidateOrigins": 585405,
+    "reachableOrigins": 126845,
+    "candidatesByPrimaryRegion": {
+      "kanto": 235116,
+      "nagoya": 189464,
+      "kansai": 89731,
+      "chubu": 65849,
+      "kyushu": 532,
+      "tohoku": 0,
+      "shikoku": 4713
+    },
+    "reachStationKeys": 3186
+  },
+  "validation": {
+    "duplicateStationKeys": 0,
+    "missingRoutes": 0,
+    "timeBackwards": 0,
+    "deadlineViolations": 0,
+    "departureMismatches": 0
+  },
+  "totals": {
+    "entries": 461,
+    "universities": 317,
+    "baseReachableEntries": 556490,
+    "crossReachableEntries": 126845,
+    "totalReachableEntries": 683335,
+    "crossCandidateOrigins": 585405,
+    "stationIndexStations": 3954,
+    "stationIndexReachEntries": 683335,
+    "stationIndexBefore": {
+      "stations": 3917,
+      "reachEntries": 556490
+    }
+  },
+  "rangesBeforePrimaryOnly": {
+    "kanto": {
+      "entries": 257,
+      "universities": 170,
+      "min": 1019,
+      "max": 1874,
+      "searchedMin": 2033,
+      "searchedMax": 2033
+    },
+    "nagoya": {
+      "entries": 65,
+      "universities": 45,
+      "min": 372,
+      "max": 514,
+      "searchedMin": 714,
+      "searchedMax": 714
+    },
+    "kansai": {
+      "entries": 88,
+      "universities": 59,
+      "min": 761,
+      "max": 863,
+      "searchedMin": 920,
+      "searchedMax": 920
+    },
+    "chubu": {
+      "entries": 32,
+      "universities": 32,
+      "min": 29,
+      "max": 864,
+      "searchedMin": 1163,
+      "searchedMax": 1343
+    },
+    "kyushu": {
+      "entries": 7,
+      "universities": 6,
+      "min": 38,
+      "max": 51,
+      "searchedMin": 52,
+      "searchedMax": 52
+    },
+    "tohoku": {
+      "entries": 7,
+      "universities": 5,
+      "min": 21,
+      "max": 25,
+      "searchedMin": 44,
+      "searchedMax": 44
+    },
+    "shikoku": {
+      "entries": 5,
+      "universities": 2,
+      "min": 67,
+      "max": 75,
+      "searchedMin": 76,
+      "searchedMax": 76
+    }
+  },
+  "rangesAfterNational": {
+    "kanto": {
+      "entries": 257,
+      "universities": 170,
+      "min": 1019,
+      "max": 1914,
+      "searchedMin": 2240,
+      "searchedMax": 3086,
+      "baseMin": 1019,
+      "baseMax": 1874
+    },
+    "nagoya": {
+      "entries": 65,
+      "universities": 45,
+      "min": 471,
+      "max": 1532,
+      "searchedMin": 3373,
+      "searchedMax": 3719,
+      "baseMin": 372,
+      "baseMax": 514
+    },
+    "kansai": {
+      "entries": 88,
+      "universities": 59,
+      "min": 788,
+      "max": 1419,
+      "searchedMin": 1846,
+      "searchedMax": 2015,
+      "baseMin": 761,
+      "baseMax": 863
+    },
+    "chubu": {
+      "entries": 32,
+      "universities": 32,
+      "min": 29,
+      "max": 1801,
+      "searchedMin": 2581,
+      "searchedMax": 3843,
+      "baseMin": 29,
+      "baseMax": 864
+    },
+    "kyushu": {
+      "entries": 7,
+      "universities": 6,
+      "min": 38,
+      "max": 51,
+      "searchedMin": 128,
+      "searchedMax": 128,
+      "baseMin": 38,
+      "baseMax": 51
+    },
+    "tohoku": {
+      "entries": 7,
+      "universities": 5,
+      "min": 21,
+      "max": 25,
+      "searchedMin": 44,
+      "searchedMax": 44,
+      "baseMin": 21,
+      "baseMax": 25
+    },
+    "shikoku": {
+      "entries": 5,
+      "universities": 2,
+      "min": 67,
+      "max": 736,
+      "searchedMin": 994,
+      "searchedMax": 1044,
+      "baseMin": 67,
+      "baseMax": 75
+    }
+  },
+  "osakaUniversityToyonaka": {
+    "baseReachable": 785,
+    "crossReachable": 540,
+    "chubuExamples": [
+      {
+        "name": "関ケ原",
+        "departure": "05:52",
+        "minutes": 178,
+        "transfers": 5
+      },
+      {
+        "name": "大垣",
+        "departure": "05:45",
+        "minutes": 185,
+        "transfers": 5
+      },
+      {
+        "name": "岐阜",
+        "departure": "05:33",
+        "minutes": 197,
+        "transfers": 5
+      },
+      {
+        "name": "名古屋",
+        "departure": "05:08",
+        "minutes": 222,
+        "transfers": 5
+      },
+      {
+        "name": "金山",
+        "departure": "05:01",
+        "minutes": 229,
+        "transfers": 5
+      },
+      {
+        "name": "豊橋",
+        "departure": "23:08",
+        "minutes": 582,
+        "transfers": 7
+      }
+    ]
+  }
+}

@@ -496,6 +496,28 @@
 - **保留（needsReview 1件・excluded 26件）**: **needsReview** は聖路加国際大学（fetchBlocked・公式403）のみ。**excluded** は noOfficialTimePublished 22件、closedAbolished 2件（LCA大学院大学・2011年廃止、日本教育大学院大学・2017年廃止）、mergedRenamed 2件（学習院女子大学・2026年統合、東京工業大学・東京科学大学へ改称）。noOfficialTimePublishedの内訳: グロービス経営大学院大学 東京校・大阪校、SBI大学院大学、事業構想大学院大学、デジタルハリウッド大学、情報セキュリティ大学院大学、上海大学、映画専門大学院大学、東京都立産業技術大学院大学、政策研究大学院大学、日本歯科大学 東京キャンパス、武蔵野音楽大学、麻布大学、国際連合大学、神戸情報大学院大学、京都大学 宇治・西部構内・吉田、京都情報大学院大学 京都駅前サテライト・百万遍、長浜バイオ大学 京都キャンパス、東京慈恵会医科大学 国領キャンパス。詳細はレポートJSON
 - **計算**: `DRY_RUN=1 npm run compute:reachability` で既存458件 reuse・新規3件 new（cache-miss 0）を確認。鉄道GTFS・OTPグラフは変更せず新規3件のみを計算。新規3件の到達駅数は1,801〜1,867/2,033。`station-index.json` は3,917駅・556,490到達エントリ・461エントリ（317大学）
 
+### 3.29 全国横断の通学圏計算（他地域駅の反映）
+
+- **2027-01-01実施**: 主地域の通学圏に加えて、**距離300km以内の他地域鉄道駅**から1限に間に合う駅を全461エントリに追加計算した（エントリ数461・大学数317は不変）。主地域の既存OTP結果（`reachability.json` / `routes.json`）はそのまま再利用し、クロス分のみ `cross-reachability.json` / `cross-routes.json` に保存して `build-data` で統合。
+- **全国統合GTFS**（`scripts/build-japan-combined-gtfs.mjs` → `transit/gtfs/japan_all.zip` / `.rail-stops.json` / `.stop-map.json`）:
+  - 入力は関東（TokyoGTFS `tokyo_rail.zip`）・関西（`kansai_all`）・中部・東海（`chubu_all`）・九州（`kyushu_all`）・東北（`tohoku_all`）・四国（`shikoku_all`）の6地域統合GTFS。`nagoya_all` は `chubu_all` に含まれるため除外。`chubu_all` の重複近鉄フィード（`kintetsu__` 系）は `kansai_all` 側と重複するため除外
+  - 全ID（agency/route/trip/service/stop）に地域プレフィックスを付与し、地域をまたぐ同名・500m以内の停留所を `JP_S...` に統合。結果: 48,808停留所・4,903路線・249,168便・4,608,910 stop_times・4,188鉄道駅（元49,968停留所、648クラスタ統合・うち地域横断306）。レポート: `scripts/qa-reports/expansion/japan-gtfs-build.json`
+- **全国OTPグラフ**（`transit/japan-otpdata`）:
+  - 6地域OSM全量では14gヒープでOOMしたため、徒歩道路・プラットフォームに絞った `transit/osm/japan-core-walk.osm.pbf`（関東・中部・関西の3地域、元35,871,042ノード参照→372MB）と `japan_all.gtfs.zip` でOTP 2.10.0グラフを構築（`graph.obj` 1.6GB）。九州・東北・四国は現行GTFSに本州と接続する鉄道網がないため、これら3地域のOSMは含めない
+  - 全国OTPグラフは**検証用途**（大阪大学 豊中キャンパスでOTP到達199駅がすべて逆CSA結果に含まれることを確認）。585,405候補駅をOTPで総当たりすると約20時間かかるため、本計算は次項の逆CSAで行った
+- **逆CSAクロス計算**（`scripts/compute-cross-reachability.mjs`、`npm run compute:cross-reachability`）:
+  - 全国統合GTFSの平日（`QUERY_DATE = 2026-12-18` 金曜）と前日（2026-12-17 木曜）の有効便から、当日朝（≤最大締切09:29）と前日22時以降の24時超え便を接続化（584,474接続）。便ごとにstop_sequence順へ並べ替えて接続を生成
+  - 候補は全国の鉄道駅クラスタのうち大学から300km以内かつ主地域の駅（正規ID一致または同名・500m以内）を除いたもの。総候補585,405駅（関東235,116・名古屋189,464・関西89,731・中部65,849・九州532・東北0・四国4,713）
+  - 逆CSAで「締切までに目的地最寄り駅へ到達できる最新出発時刻」を全停留所について計算。乗換は徒歩800m以内（直線距離×1.2倍、80m/分換算）を1回許容し、便間の最小乗換余裕120秒（同一便の継続は余裕なし）。前日深夜便を含むため、22〜23時台出発の有効な経路も表示対象になる
+  - 到着駅・経路は全国統合GTFSから復元。クロス区間の経路ポリラインは保持せず直線フォールバック（`geom: null`）
+  - **結果**: 追加候補585,405駅 → クロス到達126,845駅。統合後の到達エントリは 556,490（主地域）＋126,845（クロス）＝**683,335**。重複駅キー0・経路欠落0・時刻逆転0・締切超過0・出発時刻不一致0を検証
+  - **大阪大学 豊中キャンパス**の例: 主地域785駅＋クロス540駅。中部圏では名古屋（05:08・222分）、金山（05:01・229分）、大垣（05:45・185分）、岐阜（05:33・197分）、関ケ原（05:52・178分）、豊橋（23:08・582分）などが到達対象
+  - **大阪府の大学の例**: 大阪樟蔭女子大学では醒ケ井（06:30・150分）、近江長岡（06:25・155分）、大垣（06:07・173分）など近畿北部・中部方面の駅が追加
+  - `station-index.json` は3,954駅・683,335到達エントリ・461エントリ（317大学）。統合前は3,917駅・556,490到達エントリ
+  - **地域別到達駅数（全国横断後 / 候補駅数）**: 関東1,019〜1,914 / 2,240〜3,086、名古屋471〜1,532 / 3,373〜3,719、関西788〜1,419 / 1,846〜2,015、中部29〜1,801 / 2,581〜3,843、九州・沖縄38〜51 / 128、東北21〜25 / 44、四国67〜736 / 994〜1,044。**Phase 12〜19の各バッチ数値は主地域のみの計算時点の値**であり、本節の全国横断後の値とは異なる
+- **制約**: 新幹線・特急等は各GTFSに含まれる範囲のみ（東海道新幹線は未収録）。関西私鉄（南海・泉北高速・阪堺等）は未収録で次バッチ予定。全国クロスの徒歩乗換はOSM実経路ではなく直線距離近似のため、厳密な徒歩時間はOTP主地域計算と完全一致しない場合がある。クロス区間の地図上の経路線は直線フォールバック。前日深夜出発の経路も時刻整合の範囲で含まれる
+- **記録**: `scripts/qa-reports/expansion/japan-cross-reachability.json`、`docs/national-expansion-plan.md` Phase 20、`README.md`、`scripts/qa-reports/research/missing-campuses/README.md`
+
 ## 4. 地図・道路・駅座標・大学データ
 
 ### 4.1 OpenStreetMap / Geofabrik
@@ -974,7 +996,7 @@ npm run validate
 ## 7. 検証・QAレポート
 
 - 大学カタログQA: `npm run qa:universities`（`scripts/qa-reports/`）。読み仮名は全1,016大学で欠落0・不正文字0を確認。2026-12-23に大学名の旧称・略称・誤記26件を公式名称へ修正し、旧称・重複レコード6件をキャンパス単位で統合（`data/university-name-overrides.json`）
-- 自動検証: `npm run validate`（`scripts/validate.mjs`）。必須ファイル、大学カタログ・読み仮名、全461エントリ・route/station・station-index、地域設定、docs同期、`index.html` 版数、統合/名鉄/関西/中部/九州/東北/四国GTFSの構造（`calendar_dates`・時刻単調性・参照整合）を検証
+- 自動検証: `npm run validate`（`scripts/validate.mjs`）。必須ファイル、大学カタログ・読み仮名、全461エントリ・route/station・station-index、地域設定、docs同期、`index.html` 版数、統合/名鉄/関西/中部/九州/東北/四国GTFSの構造（`calendar_dates`・時刻単調性・参照整合）を検証。全国横断の中間ファイルがある場合は cross-reachability / cross-routes の461エントリ件数も検証
 - 単体テスト: `npm test`（`scripts/reachability-cache.test.mjs`）。キャッシュ指紋の安定性・GTFS/入力変更時の失効・再利用判定・並列リミッタを検証
 - 近畿圏追加鉄道・未実装キャンパス追加のQA（2026-12-25）:
   - 大阪メトロ: 9路線・139停留所・7,058便・104,007 stop_times、時刻単調性違反0、境界範囲外発車は `skippedDeps` に記録（`osaka-metro-build.json`）

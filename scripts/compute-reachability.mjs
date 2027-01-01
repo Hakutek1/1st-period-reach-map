@@ -11,12 +11,14 @@ import {
 } from './station-times.mjs';
 import {
   CACHE_VERSION,
+  CROSS_CACHE_VERSION,
   createLimiter,
+  createCrossCacheKey,
   createUniversityCacheKey,
   hashFileList,
   shouldReuseUniversity,
 } from './reachability-cache.mjs';
-import {REGIONS, DEFAULT_REGION} from './regions.mjs';
+import {REGIONS, DEFAULT_REGION, CROSS_REGION} from './regions.mjs';
 
 const execFileAsync = promisify(execFile);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -26,6 +28,8 @@ const JAVA = path.join(ROOT, 'transit/java/Contents/Home/bin/java');
 let OTP_URL = process.env.OTP_URL ?? 'http://localhost:8080/otp/gtfs/v1';
 const OUT = path.join(__dirname, 'reachability.json');
 const ROUTES_OUT = path.join(__dirname, 'routes.json');
+const CROSS_OUT = path.join(__dirname, 'cross-reachability.json');
+const CROSS_ROUTES_OUT = path.join(__dirname, 'cross-routes.json');
 const OTP_VERSION = '2.10.0';
 const SEARCH_WINDOW = 'PT6H';
 
@@ -62,6 +66,31 @@ query Plan($origin: PlanLabeledLocationInput!, $destination: PlanLabeledLocation
           route { longName shortName }
           agency { name }
           legGeometry { points }
+        }
+      }
+    }
+    routingErrors { code description }
+  }
+}`;
+
+const LIGHT_PLAN_QUERY = `
+query PlanLight($origin: PlanLabeledLocationInput!, $destination: PlanLabeledLocationInput!, $dateTime: PlanDateTimeInput!, $modes: PlanModesInput, $searchWindow: Duration) {
+  planConnection(origin: $origin, destination: $destination, dateTime: $dateTime, first: 1, modes: $modes, searchWindow: $searchWindow) {
+    edges {
+      node {
+        start
+        end
+        duration
+        numberOfTransfers
+        legs {
+          mode
+          transitLeg
+          start { scheduledTime }
+          end { scheduledTime }
+          from { name lat lon stop { name lat lon } }
+          to { name lat lon stop { name lat lon } }
+          route { longName shortName }
+          agency { name }
         }
       }
     }
@@ -199,7 +228,7 @@ async function waitForOtp(quick = false) {
 
 async function ensureOtp(regionName) {
   if (await waitForOtp(true)) return;
-  const cfg = REGIONS[regionName];
+  const cfg = regionName === 'japan' ? CROSS_REGION : REGIONS[regionName];
   if (!cfg) throw new Error(`Unknown region: ${regionName}`);
   if (!fs.existsSync(JAVA) || !fs.existsSync(OTP_JAR)) {
     throw new Error(`OTP is not running at ${OTP_URL} and Java/OTP jar was not found.`);
@@ -208,7 +237,16 @@ async function ensureOtp(regionName) {
   const log = fs.openSync(path.join(ROOT, `transit/otp-server-${regionName}.log`), 'a');
   const child = spawn(
     JAVA,
-    [`-Xmx${cfg.heap}`, '-jar', OTP_JAR, '--load', '--port', String(cfg.port), cfg.otpDir],
+    [
+      `-Xmx${cfg.heap}`,
+      '-jar',
+      OTP_JAR,
+      '--load',
+      ...(cfg.maxThreads ? ['--maxThreads', String(cfg.maxThreads)] : []),
+      '--port',
+      String(cfg.port),
+      cfg.otpDir,
+    ],
     {stdio: ['ignore', log, log]},
   );
   children.push(child);
@@ -390,7 +428,7 @@ const routeStats = {legs: 0, otpGeometry: 0, fallbackGeometry: 0};
 // [mode, transitLeg, line, agency, fromName, fromLat, fromLng, toName, toLat, toLng,
 //  departure, arrival, geometryKey]
 // fromLat/fromLng = fc, toLat/toLng = tc (fallback straight segment if geometryKey is null).
-function buildRouteLeg(leg, geometries, geometryIndex) {
+function buildRouteLeg(leg, geometries, geometryIndex, geometryPrefix = 'g', includeFallbackGeometry = true) {
   const fromStop = leg.from?.stop;
   const toStop = leg.to?.stop;
   const fromName = fromStop?.name ?? leg.from?.name ?? '';
@@ -413,7 +451,7 @@ function buildRouteLeg(leg, geometries, geometryIndex) {
       routeStats.otpGeometry++;
     }
   }
-  if (!points) {
+  if (!points && includeFallbackGeometry) {
     if (
       fromLat !== null &&
       fromLng !== null &&
@@ -442,7 +480,7 @@ function buildRouteLeg(leg, geometries, geometryIndex) {
     if (encoded) {
       geometryKey = geometryIndex.get(encoded) ?? null;
       if (!geometryKey) {
-        geometryKey = `g${geometryIndex.size}`;
+        geometryKey = `${geometryPrefix}${geometryIndex.size}`;
         geometryIndex.set(encoded, geometryKey);
         geometries[geometryKey] = encoded;
       }
@@ -500,8 +538,8 @@ function stopLocation(stopId) {
   return {location: {stopLocation: {stopLocationId: `1:${stopId}`}}};
 }
 
-async function planStation(uni, station, nearest, deadline) {
-  const data = await gql(PLAN_QUERY, {
+async function planStation(uni, station, nearest, deadline, light = false) {
+  const data = await gql(light ? LIGHT_PLAN_QUERY : PLAN_QUERY, {
     origin: stopLocation(station.stopId),
     destination: stopLocation(nearest.station.stopId),
     dateTime: {latestArrival: `${QUERY_DATE}T${deadline}:00+09:00`},
@@ -555,7 +593,291 @@ async function mapLimit(items, limit, fn) {
   return results;
 }
 
+function stationNameIndex(stations) {
+  const map = new Map();
+  for (const station of stations) {
+    const list = map.get(station.name) ?? [];
+    list.push(station);
+    map.set(station.name, list);
+  }
+  return map;
+}
+
+function isCoveredByPrimaryStation(station, primaryByName) {
+  const list = primaryByName.get(station.name);
+  if (!list) return false;
+  return list.some((primary) => distanceKm(station, primary) <= 0.5);
+}
+
+function findGlobalNearestStation(globalAllByName, baseNearest) {
+  if (!baseNearest) throw new Error('Base reachability is missing nearestStation');
+  const list = globalAllByName.get(baseNearest.name) ?? [];
+  let best = null;
+  for (const station of list) {
+    const km = distanceKm(station, baseNearest);
+    if (!best || km < best.km) best = {station, km};
+  }
+  if (!best || best.km > 1.5) {
+    throw new Error(`No global stop match for primary nearest station ${baseNearest.name}`);
+  }
+  return best.station;
+}
+
+async function mainCross({dryRun, force, forceRegion, recomputeIds, parameters}) {
+  if (!fs.existsSync(OUT)) {
+    throw new Error(`Missing base ${OUT}; run npm run compute:reachability first.`);
+  }
+  const onlyIds = new Set(
+    (process.env.CROSS_ONLY_IDS || '')
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean),
+  );
+  const runUniversities = onlyIds.size
+    ? UNIVERSITIES.filter((uni) => onlyIds.has(uni.id))
+    : UNIVERSITIES;
+  if (onlyIds.size && runUniversities.length === 0) {
+    throw new Error(`CROSS_ONLY_IDS matched no university: ${[...onlyIds].join(', ')}`);
+  }
+  const baseReach = JSON.parse(fs.readFileSync(OUT, 'utf8'));
+  const baseReachById = new Map((baseReach.universities ?? []).map((u) => [u.id, u]));
+  let existingCrossReach = [];
+  let existingCrossRoutes = [];
+  if (fs.existsSync(CROSS_OUT)) {
+    try { existingCrossReach = JSON.parse(fs.readFileSync(CROSS_OUT, 'utf8')).universities ?? []; } catch {}
+  }
+  if (fs.existsSync(CROSS_ROUTES_OUT)) {
+    try { existingCrossRoutes = JSON.parse(fs.readFileSync(CROSS_ROUTES_OUT, 'utf8')).universities ?? []; } catch {}
+  }
+  const existingCrossReachById = new Map(existingCrossReach.map((u) => [u.id, u]));
+  const existingCrossRoutesById = new Map(existingCrossRoutes.map((u) => [u.id, u]));
+
+  const japanInfo = await hashFileList(ROOT, [
+    ...CROSS_REGION.gtfsZips,
+    ...(CROSS_REGION.railStopsFile ? [CROSS_REGION.railStopsFile] : []),
+  ]);
+  if (!japanInfo.hash) {
+    throw new Error(
+      `Global GTFS files missing for japan: ${japanInfo.files.filter((f) => f.missing).map((f) => f.path).join(', ')}`,
+    );
+  }
+
+  const primaryRegionNames = [...new Set(runUniversities.map((u) => u.region || DEFAULT_REGION))];
+  const primaryInfoByRegion = new Map();
+  for (const regionName of primaryRegionNames) {
+    const cfg = REGIONS[regionName];
+    if (!cfg) throw new Error(`Unknown region: ${regionName}`);
+    const files = [...(cfg.gtfsZips ?? []), ...(cfg.railStopsFile ? [cfg.railStopsFile] : [])];
+    primaryInfoByRegion.set(regionName, await hashFileList(ROOT, files));
+  }
+
+  const expectedKeys = new Map();
+  const recomputeReasons = new Map();
+  const reused = [];
+  const needCompute = [];
+  for (const uni of runUniversities) {
+    const primaryRegion = uni.region || DEFAULT_REGION;
+    const pInfo = primaryInfoByRegion.get(primaryRegion);
+    const expectedKey = pInfo?.hash
+      ? createCrossCacheKey({
+          cacheVersion: CROSS_CACHE_VERSION,
+          otpVersion: OTP_VERSION,
+          parameters,
+          regionHash: japanInfo.hash,
+          primaryRegion,
+          primaryRegionHash: pInfo.hash,
+          university: uni,
+        })
+      : null;
+    expectedKeys.set(uni.id, expectedKey);
+    const prevReach = existingCrossReachById.get(uni.id);
+    const prevRoute = existingCrossRoutesById.get(uni.id);
+    const forceThis = force || forceRegion === primaryRegion || recomputeIds.has(uni.id);
+    const decision = shouldReuseUniversity({prevReach, prevRoute, expectedKey, force: forceThis});
+    if (decision.reuse) {
+      reused.push(uni.id);
+    } else {
+      recomputeReasons.set(uni.id, decision.reason);
+      needCompute.push(uni);
+    }
+  }
+
+  const primaryStationsByRegion = new Map();
+  for (const regionName of primaryRegionNames) {
+    const cfg = REGIONS[regionName];
+    const railStopIds =
+      cfg.railStopsFile && fs.existsSync(cfg.railStopsFile)
+        ? new Set(JSON.parse(fs.readFileSync(cfg.railStopsFile, 'utf8')).railStopIds || [])
+        : null;
+    const stations = await readStations(cfg.gtfsZips, railStopIds);
+    primaryStationsByRegion.set(regionName, {stations, byName: stationNameIndex(stations)});
+  }
+
+  const globalRailStopIds = new Set(
+    JSON.parse(fs.readFileSync(CROSS_REGION.railStopsFile, 'utf8')).railStopIds || [],
+  );
+  const globalRailStations = await readStations(CROSS_REGION.gtfsZips, globalRailStopIds);
+  const globalAllStations = await readStations(CROSS_REGION.gtfsZips);
+  const globalAllByName = stationNameIndex(globalAllStations);
+
+  const candidateCache = new Map();
+  const candidatesFor = (uni) => {
+    if (candidateCache.has(uni.id)) return candidateCache.get(uni.id);
+    const primaryRegion = uni.region || DEFAULT_REGION;
+    const primary = primaryStationsByRegion.get(primaryRegion);
+    const candidates = globalRailStations.filter(
+      (station) =>
+        distanceKm(uni, station) <= MAX_CANDIDATE_DISTANCE_KM &&
+        !isCoveredByPrimaryStation(station, primary.byName),
+    );
+    candidateCache.set(uni.id, candidates);
+    return candidates;
+  };
+
+  if (dryRun) {
+    const counts = {};
+    for (const reason of recomputeReasons.values()) counts[reason] = (counts[reason] ?? 0) + 1;
+    let totalCandidates = 0;
+    const candidatesByRegion = {};
+    let recomputeCandidates = 0;
+    for (const uni of runUniversities) {
+      const candidates = candidatesFor(uni).length;
+      totalCandidates += candidates;
+      const primaryRegion = uni.region || DEFAULT_REGION;
+      candidatesByRegion[primaryRegion] = (candidatesByRegion[primaryRegion] ?? 0) + candidates;
+      if (recomputeReasons.has(uni.id)) recomputeCandidates += candidates;
+    }
+    console.log(
+      `[dry-run cross] ${runUniversities.length} total: ${reused.length} reuse, ${recomputeReasons.size} recompute`,
+    );
+    console.log(`[dry-run cross] reasons: ${JSON.stringify(counts)}`);
+    console.log(
+      `[dry-run cross] additional candidate stations: all=${totalCandidates}, recompute=${recomputeCandidates}, by primary region=${JSON.stringify(candidatesByRegion)}`,
+    );
+    console.log(
+      `[dry-run cross] recompute IDs: ${[...recomputeReasons.keys()].join(', ') || 'none'}`,
+    );
+    return;
+  }
+
+  const resultReach = new Map();
+  const resultRoutes = new Map();
+  for (const id of reused) {
+    resultReach.set(id, existingCrossReachById.get(id));
+    resultRoutes.set(id, existingCrossRoutesById.get(id));
+  }
+
+  if (needCompute.length > 0) {
+    OTP_URL = process.env.OTP_URL ?? `http://localhost:${CROSS_REGION.port}/otp/gtfs/v1`;
+    await ensureOtp('japan');
+  }
+
+  const crossOutput = {
+    generatedAt: new Date().toISOString(),
+    queryDate: QUERY_DATE,
+    otpVersion: OTP_VERSION,
+    crossRegion: 'japan',
+    method: {
+      description:
+        '主地域の計算結果を再利用し、300km以内の他地域鉄道駅からの経路を全国統合GTFS/OTPグラフで追加計算',
+      queryMode: 'light-first1-no-geometry',
+      maxCandidateDistanceKm: MAX_CANDIDATE_DISTANCE_KM,
+      searchWindow: SEARCH_WINDOW,
+    },
+    gtfs: {
+      name: '全国統合GTFS（関東・関西・中部・九州・東北・四国）',
+      source: 'transit/gtfs/japan_all.zip',
+    },
+    cache: {
+      version: CROSS_CACHE_VERSION,
+      otpVersion: OTP_VERSION,
+      parameters,
+      regions: {japan: japanInfo},
+    },
+    universities: [],
+  };
+  const crossRoutesOutput = {
+    generatedAt: crossOutput.generatedAt,
+    queryDate: QUERY_DATE,
+    otpVersion: OTP_VERSION,
+    cacheVersion: CROSS_CACHE_VERSION,
+    universities: [],
+  };
+
+  await mapLimit(needCompute, UNIVERSITY_CONCURRENCY, async (uni) => {
+    const reason = recomputeReasons.get(uni.id) ?? 'cross-cache-miss';
+    const primaryRegion = uni.region || DEFAULT_REGION;
+    const base = baseReachById.get(uni.id);
+    if (!base) throw new Error(`Missing base reachability for ${uni.id}`);
+    const baseNearest = base.nearestStation;
+    if (!baseNearest) throw new Error(`Missing base nearestStation for ${uni.id}`);
+    const globalNearest = findGlobalNearestStation(globalAllByName, baseNearest);
+    const nearestForPlan = {
+      station: globalNearest,
+      walk: {minutes: baseNearest.walkMinutes},
+    };
+    const deadline = base.stationArrivalDeadline;
+    const candidates = candidatesFor(uni);
+    console.log(
+      `\n=== ${uni.name} (${uni.id}) === cross recompute (${reason}); primary=${primaryRegion}; candidates=${candidates.length}`,
+    );
+    const routes = {geometries: {}, stations: {}};
+    const geometryIndex = new Map();
+    let done = 0;
+    const planned = await mapLimit(candidates, OTP_CONCURRENCY, async (station) => {
+      done++;
+      if (done % 200 === 0) console.log(`  [${uni.id}] cross ${done}/${candidates.length}`);
+      try {
+        return await planStation(uni, station, nearestForPlan, deadline, true);
+      } catch (err) {
+        console.warn(`  [${uni.id}] cross failed ${station.name}: ${err.message}`);
+        return null;
+      }
+    });
+    const reachable = [];
+    for (let i = 0; i < planned.length; i++) {
+      const plan = planned[i];
+      if (!plan) continue;
+      const station = candidates[i];
+      const legs = plan.legs.map((leg) =>
+        buildRouteLeg(leg, routes.geometries, geometryIndex, 'cg', false),
+      );
+      if (legs.length > 0) routes.stations[stationKey(station)] = {legs};
+      reachable.push(plan.station);
+    }
+    reachable.sort((a, b) => a.minutes - b.minutes);
+    console.log(
+      `[${uni.id}] cross reachable: ${reachable.length}/${candidates.length}, route entries: ${Object.keys(routes.stations).length}`,
+    );
+    resultReach.set(uni.id, {
+      id: uni.id,
+      cacheKey: expectedKeys.get(uni.id),
+      primaryRegion,
+      searchedStationCount: candidates.length,
+      unreachableCount: candidates.length - reachable.length,
+      stations: reachable,
+    });
+    resultRoutes.set(uni.id, {
+      id: uni.id,
+      cacheKey: expectedKeys.get(uni.id),
+      geometries: routes.geometries,
+      stations: routes.stations,
+    });
+  });
+
+  crossOutput.universities = runUniversities.map((u) => resultReach.get(u.id)).filter(Boolean);
+  crossRoutesOutput.universities = runUniversities.map((u) => resultRoutes.get(u.id)).filter(Boolean);
+  fs.writeFileSync(CROSS_OUT, JSON.stringify(crossOutput, null, 2));
+  fs.writeFileSync(CROSS_ROUTES_OUT, JSON.stringify(crossRoutesOutput));
+  console.log(`\nWrote ${CROSS_OUT}`);
+  console.log(
+    `Cross universities: ${crossOutput.universities.length} total (${reused.length} reused)`,
+  );
+  console.log(`Wrote ${CROSS_ROUTES_OUT}`);
+}
+
 async function main() {
+  const crossMode = process.argv.includes('--cross');
   const dryRun = process.argv.includes('--dry-run') || process.env.DRY_RUN === '1';
   const force = process.env.FORCE_RECOMPUTE === '1';
   const forceRegion = (process.env.FORCE_RECOMPUTE_REGION || '').trim();
@@ -565,6 +887,16 @@ async function main() {
       .map((s) => s.trim())
       .filter(Boolean),
   );
+  const parameters = {
+    queryDate: QUERY_DATE,
+    searchWindow: SEARCH_WINDOW,
+    campusWalkRadiusMeters: CAMPUS_WALK_RADIUS_METERS,
+    maxCandidateDistanceKm: MAX_CANDIDATE_DISTANCE_KM,
+  };
+  if (crossMode) {
+    await mainCross({dryRun, force, forceRegion, recomputeIds, parameters});
+    return;
+  }
   if (forceRegion) console.log(`Forced recompute region: ${forceRegion}`);
   if (recomputeIds.size) console.log(`Forced recompute IDs: ${[...recomputeIds].join(', ')}`);
   let existingReach = [];
@@ -581,12 +913,6 @@ async function main() {
   const resultReach = new Map();
   const resultRoutes = new Map();
 
-  const parameters = {
-    queryDate: QUERY_DATE,
-    searchWindow: SEARCH_WINDOW,
-    campusWalkRadiusMeters: CAMPUS_WALK_RADIUS_METERS,
-    maxCandidateDistanceKm: MAX_CANDIDATE_DISTANCE_KM,
-  };
   const regionNames = [...new Set(UNIVERSITIES.map((u) => u.region || DEFAULT_REGION))];
   const regionCache = new Map();
   for (const regionName of regionNames) {

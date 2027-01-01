@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 export const CACHE_VERSION = 2;
+export const CROSS_CACHE_VERSION = 2;
 
 export function sha256Text(value) {
   return crypto.createHash('sha256').update(String(value)).digest('hex');
@@ -57,6 +58,41 @@ export function createUniversityCacheKey({
     },
     region: String(region ?? 'kanto'),
     regionHash: regionHash ?? null,
+    university: {
+      id: String(university?.id ?? ''),
+      name: String(university?.name ?? ''),
+      campus: String(university?.campus ?? ''),
+      lat: Number(university?.lat),
+      lng: Number(university?.lng),
+      firstPeriodStart: String(university?.firstPeriod?.start ?? ''),
+    },
+  };
+  return sha256Text(JSON.stringify(payload));
+}
+
+export function createCrossCacheKey({
+  cacheVersion = CROSS_CACHE_VERSION,
+  otpVersion,
+  parameters,
+  regionHash,
+  primaryRegion,
+  primaryRegionHash,
+  university,
+}) {
+  const payload = {
+    cacheVersion,
+    mode: 'cross-region',
+    otpVersion: String(otpVersion ?? ''),
+    parameters: {
+      queryDate: String(parameters?.queryDate ?? ''),
+      searchWindow: String(parameters?.searchWindow ?? ''),
+      campusWalkRadiusMeters: Number(parameters?.campusWalkRadiusMeters ?? 0),
+      maxCandidateDistanceKm: Number(parameters?.maxCandidateDistanceKm ?? 0),
+    },
+    region: 'japan',
+    regionHash: regionHash ?? null,
+    primaryRegion: String(primaryRegion ?? 'kanto'),
+    primaryRegionHash: primaryRegionHash ?? null,
     university: {
       id: String(university?.id ?? ''),
       name: String(university?.name ?? ''),

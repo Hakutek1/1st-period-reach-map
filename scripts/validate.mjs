@@ -379,6 +379,25 @@ check('reachability/routes intermediate JSON valid', () => {
   const routes = readJson('scripts/routes.json');
   assert.ok(Array.isArray(reach.universities) && reach.universities.length === appData.universities.length);
   assert.ok(Array.isArray(routes.universities) && routes.universities.length === appData.universities.length);
+  if (
+    fs.existsSync(abs('scripts/cross-reachability.json')) ||
+    fs.existsSync(abs('scripts/cross-routes.json'))
+  ) {
+    assert.ok(fs.existsSync(abs('scripts/cross-reachability.json')), 'cross-routes without cross-reachability');
+    assert.ok(fs.existsSync(abs('scripts/cross-routes.json')), 'cross-reachability without cross-routes');
+    const crossReach = readJson('scripts/cross-reachability.json');
+    const crossRoutes = readJson('scripts/cross-routes.json');
+    assert.ok(
+      Array.isArray(crossReach.universities) &&
+        crossReach.universities.length === appData.universities.length,
+      `cross reachability count mismatch: ${crossReach.universities?.length}`,
+    );
+    assert.ok(
+      Array.isArray(crossRoutes.universities) &&
+        crossRoutes.universities.length === appData.universities.length,
+      `cross routes count mismatch: ${crossRoutes.universities?.length}`,
+    );
+  }
   return '';
 });
 

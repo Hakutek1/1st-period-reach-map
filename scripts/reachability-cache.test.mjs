@@ -5,6 +5,8 @@ import path from 'node:path';
 import test from 'node:test';
 import {
   CACHE_VERSION,
+  CROSS_CACHE_VERSION,
+  createCrossCacheKey,
   createLimiter,
   createUniversityCacheKey,
   hashFileList,
@@ -37,6 +39,29 @@ function key(overrides = {}) {
     ...overrides,
   });
 }
+
+function crossKey(overrides = {}) {
+  return createCrossCacheKey({
+    cacheVersion: CROSS_CACHE_VERSION,
+    otpVersion: '2.10.0',
+    parameters: baseParameters,
+    regionHash: 'japan-gtfs-hash-a',
+    primaryRegion: 'kansai',
+    primaryRegionHash: 'kansai-gtfs-hash-a',
+    university: baseUniversity,
+    ...overrides,
+  });
+}
+
+test('cross cache key is stable and invalidates on national/primary GTFS changes', () => {
+  assert.equal(crossKey(), crossKey());
+  assert.notEqual(crossKey(), crossKey({regionHash: 'japan-gtfs-hash-b'}));
+  assert.notEqual(crossKey(), crossKey({primaryRegionHash: 'kansai-gtfs-hash-b'}));
+  assert.notEqual(crossKey(), crossKey({primaryRegion: 'kanto'}));
+  assert.notEqual(crossKey(), crossKey({parameters: {...baseParameters, maxCandidateDistanceKm: 200}}));
+  assert.notEqual(crossKey(), crossKey({university: {...baseUniversity, firstPeriod: {start: '09:00'}}}));
+  assert.notEqual(crossKey(), crossKey({cacheVersion: CROSS_CACHE_VERSION + 1}));
+});
 
 test('cache key is stable for identical inputs', () => {
   assert.equal(key(), key());

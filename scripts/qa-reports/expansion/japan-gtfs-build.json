@@ -1,0 +1,300 @@
+{
+  "generatedAt": "2027-01-01T12:53:33.445Z",
+  "output": {
+    "dir": "transit/gtfs/japan_all",
+    "zip": "transit/gtfs/japan_all.zip",
+    "stops": 48808,
+    "routes": 4903,
+    "trips": 249168,
+    "stopTimes": 4608910,
+    "railStops": 4188
+  },
+  "sources": [
+    {
+      "id": "kanto",
+      "label": "TokyoGTFS 鉄道GTFS（tokyo_rail.zip）",
+      "type": "zip",
+      "skippedFeedPrefixes": []
+    },
+    {
+      "id": "kansai",
+      "label": "関西圏統合GTFS（kansai_all）",
+      "type": "dir",
+      "skippedFeedPrefixes": []
+    },
+    {
+      "id": "chubu",
+      "label": "中部・東海圏統合GTFS（chubu_all）",
+      "type": "dir",
+      "skippedFeedPrefixes": [
+        "kintetsu__"
+      ]
+    },
+    {
+      "id": "kyushu",
+      "label": "九州・沖縄圏統合GTFS（kyushu_all）",
+      "type": "dir",
+      "skippedFeedPrefixes": []
+    },
+    {
+      "id": "tohoku",
+      "label": "東北圏統合GTFS（tohoku_all）",
+      "type": "dir",
+      "skippedFeedPrefixes": []
+    },
+    {
+      "id": "shikoku",
+      "label": "四国圏統合GTFS（shikoku_all）",
+      "type": "dir",
+      "skippedFeedPrefixes": []
+    }
+  ],
+  "stopClustering": {
+    "sourceStops": 49968,
+    "validSourceStops": 49968,
+    "invalidStops": 0,
+    "outputStops": 48808,
+    "mergedStopClusters": 648,
+    "crossRegionStopClusters": 306,
+    "missingRailStops": 0,
+    "railByRegion": {
+      "kanto": 2050,
+      "kansai": 920,
+      "chubu": 1046,
+      "kyushu": 52,
+      "tohoku": 44,
+      "shikoku": 76
+    }
+  },
+  "counts": {
+    "sourceStopsByRegion": {
+      "kanto": 2895,
+      "kansai": 6219,
+      "chubu": 18630,
+      "kyushu": 8230,
+      "tohoku": 7454,
+      "shikoku": 6540
+    },
+    "outputByTable": {
+      "agency": 440,
+      "routes": 4903,
+      "trips": 249168,
+      "calendar": 1863,
+      "calendar_dates": 60428,
+      "stop_times": 4608910
+    },
+    "missingStopReferences": 0,
+    "regions": {
+      "kanto": {
+        "tables": {
+          "agency": {
+            "source": 46,
+            "skipped": 0,
+            "written": 46
+          },
+          "routes": {
+            "source": 165,
+            "skipped": 0,
+            "written": 165
+          },
+          "trips": {
+            "source": 92004,
+            "skipped": 0,
+            "written": 92004
+          },
+          "calendar": {
+            "source": 4,
+            "skipped": 0,
+            "written": 4
+          },
+          "calendar_dates": {
+            "source": 48,
+            "skipped": 0,
+            "written": 48
+          },
+          "stop_times": {
+            "source": 1212133,
+            "skipped": 0,
+            "written": 1212133
+          }
+        },
+        "skipped": {}
+      },
+      "kansai": {
+        "tables": {
+          "agency": {
+            "source": 64,
+            "skipped": 0,
+            "written": 64
+          },
+          "routes": {
+            "source": 425,
+            "skipped": 0,
+            "written": 425
+          },
+          "trips": {
+            "source": 41257,
+            "skipped": 0,
+            "written": 41257
+          },
+          "calendar": {
+            "source": 250,
+            "skipped": 0,
+            "written": 250
+          },
+          "calendar_dates": {
+            "source": 11342,
+            "skipped": 0,
+            "written": 11342
+          },
+          "stop_times": {
+            "source": 590708,
+            "skipped": 0,
+            "written": 590708
+          }
+        },
+        "skipped": {}
+      },
+      "chubu": {
+        "tables": {
+          "agency": {
+            "source": 148,
+            "skipped": 1,
+            "written": 147
+          },
+          "routes": {
+            "source": 1522,
+            "skipped": 20,
+            "written": 1502
+          },
+          "trips": {
+            "source": 82191,
+            "skipped": 8816,
+            "written": 73375
+          },
+          "calendar": {
+            "source": 641,
+            "skipped": 2,
+            "written": 639
+          },
+          "calendar_dates": {
+            "source": 21833,
+            "skipped": 0,
+            "written": 21833
+          },
+          "stop_times": {
+            "source": 1543611,
+            "skipped": 102936,
+            "written": 1440675
+          }
+        },
+        "skipped": {}
+      },
+      "kyushu": {
+        "tables": {
+          "agency": {
+            "source": 57,
+            "skipped": 0,
+            "written": 57
+          },
+          "routes": {
+            "source": 1728,
+            "skipped": 0,
+            "written": 1728
+          },
+          "trips": {
+            "source": 26988,
+            "skipped": 0,
+            "written": 26988
+          },
+          "calendar": {
+            "source": 361,
+            "skipped": 0,
+            "written": 361
+          },
+          "calendar_dates": {
+            "source": 5145,
+            "skipped": 0,
+            "written": 5145
+          },
+          "stop_times": {
+            "source": 867407,
+            "skipped": 0,
+            "written": 867407
+          }
+        },
+        "skipped": {}
+      },
+      "tohoku": {
+        "tables": {
+          "agency": {
+            "source": 61,
+            "skipped": 0,
+            "written": 61
+          },
+          "routes": {
+            "source": 621,
+            "skipped": 0,
+            "written": 621
+          },
+          "trips": {
+            "source": 7584,
+            "skipped": 0,
+            "written": 7584
+          },
+          "calendar": {
+            "source": 383,
+            "skipped": 0,
+            "written": 383
+          },
+          "calendar_dates": {
+            "source": 16686,
+            "skipped": 0,
+            "written": 16686
+          },
+          "stop_times": {
+            "source": 223848,
+            "skipped": 0,
+            "written": 223848
+          }
+        },
+        "skipped": {}
+      },
+      "shikoku": {
+        "tables": {
+          "agency": {
+            "source": 65,
+            "skipped": 0,
+            "written": 65
+          },
+          "routes": {
+            "source": 462,
+            "skipped": 0,
+            "written": 462
+          },
+          "trips": {
+            "source": 7960,
+            "skipped": 0,
+            "written": 7960
+          },
+          "calendar": {
+            "source": 226,
+            "skipped": 0,
+            "written": 226
+          },
+          "calendar_dates": {
+            "source": 5374,
+            "skipped": 0,
+            "written": 5374
+          },
+          "stop_times": {
+            "source": 274139,
+            "skipped": 0,
+            "written": 274139
+          }
+        },
+        "skipped": {}
+      }
+    }
+  }
+}

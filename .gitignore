@@ -8,4 +8,6 @@ __pycache__/
 dist/
 scripts/reachability.json
 scripts/routes.json
+scripts/cross-reachability.json
+scripts/cross-routes.json
 .cache/
