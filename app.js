@@ -1,6 +1,34 @@
 (function () {
   'use strict';
 
+  function detectAssetVersion() {
+    var current = document.currentScript;
+    var candidates = [];
+    if (current && current.src) candidates.push(current.src);
+    var scripts = document.querySelectorAll('script[src]');
+    for (var i = 0; i < scripts.length; i++) candidates.push(scripts[i].src);
+    for (var j = 0; j < candidates.length; j++) {
+      try {
+        var url = new URL(candidates[j], window.location.href);
+        if (/(^|\/)app\.js(\?|$)/.test(url.pathname)) {
+          var version = url.searchParams.get('v');
+          if (version) return version;
+        }
+      } catch (error) {}
+    }
+    return '';
+  }
+
+  var ASSET_VERSION = detectAssetVersion();
+
+  function withAssetVersion(url) {
+    if (!url || !ASSET_VERSION) return url;
+    var parts = String(url).split('?');
+    var base = parts[0];
+    var query = parts.slice(1).join('?');
+    return base + (query ? '?' + query + '&' : '?') + 'v=' + encodeURIComponent(ASSET_VERSION);
+  }
+
   var data = window.APP_DATA;
   var catalog = window.UNIVERSITIES_DATA;
   var searchEl = document.getElementById('university-search');
@@ -635,7 +663,7 @@
     }
     var url = computed && computed.stationFile;
     if (!url) return Promise.reject(new Error('No stationFile for ' + id));
-    var request = fetch(url)
+    var request = fetch(withAssetVersion(url))
       .then(function (response) {
         if (!response.ok) throw new Error('HTTP ' + response.status);
         return response.json();
@@ -654,7 +682,7 @@
   function loadUniversityRoutes(university, computed) {
     var id = (computed && computed.id) || university.id;
     if (routeCache.has(id)) return routeCache.get(id);
-    var request = fetch(routeFilePath(university, computed))
+    var request = fetch(withAssetVersion(routeFilePath(university, computed)))
       .then(function (response) {
         if (!response.ok) throw new Error('HTTP ' + response.status);
         return response.json();
@@ -1362,7 +1390,7 @@
   function loadStationIndex() {
     if (stationIndex) return Promise.resolve(stationIndex);
     if (stationIndexRequest) return stationIndexRequest;
-    var request = fetch('data/station-index.json')
+    var request = fetch(withAssetVersion('data/station-index.json'))
       .then(function (response) {
         if (!response.ok) throw new Error('HTTP ' + response.status);
         return response.json();
