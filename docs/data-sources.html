@@ -71,7 +71,7 @@
 <main>
 <a class="back" href="../index.html">← 地図に戻る</a>
 <h1>データ出典・ライセンス・再生成手順</h1>
-<p>最終更新: 2027-01-01</p>
+<p>最終更新: 2027-01-02</p>
 <p>本アプリは非公式の可視化ツールであり、大学・交通事業者・自治体とは提携・承認関係がありません。掲載内容は公開情報を基に作成していますが、正確性・最新性は保証しません。進学・通学の判断では必ず各公式情報を確認してください。</p>
 <h2>1. 対象範囲</h2>
 <ul>
@@ -89,7 +89,7 @@
 <li>経路検索対象の鉄道GTFS:<ul>
 <li>関東圏: TokyoGTFS の鉄道GTFS（<code>tokyo_rail.zip</code>）</li>
 <li>名古屋圏: 名古屋市営地下鉄・名鉄・近鉄（鉄道線）・名古屋市営バス・愛知県内の市町村/事業者バス（10フィード）・愛知県内鉄道（愛知環状鉄道・あおなみ線・リニモ・豊橋鉄道・城北線）を統合したGTFS（<code>nagoya_all.zip</code>）</li>
-<li>関西圏: 近鉄（鉄道線20路線）・大阪メトロ（北大阪急行・ニュートラム含む9路線）・京阪（6路線）・阪急（9路線）・阪神（3路線）・JR西日本（近畿8路線グループ）・京都市営地下鉄（2路線）・神戸市営地下鉄（2路線）・GTFSデータリポジトリの関西圏オープンGTFS 52フィード（バス含む）、統合GTFSは60フィード・6,219停留所・920鉄道駅</li>
+<li>関西圏: 近鉄（鉄道線20路線）・大阪メトロ（北大阪急行・ニュートラム含む9路線）・京阪（6路線）・阪急（9路線）・阪神（3路線）・JR西日本（近畿8路線グループ）・京都市営地下鉄（2路線）・神戸市営地下鉄（2路線）・南海電気鉄道（8路線・普通/各停）・泉北高速鉄道（泉北線・各停）・GTFSデータリポジトリの関西圏オープンGTFS 52フィード（バス含む）、統合GTFSは62フィード・6,317停留所・1,018鉄道駅</li>
 <li>中部・東海圏: 名古屋圏19フィード・中部・東海圏オープンGTFS 117フィード・追加鉄道8フィード（JR東海在来線13路線の普通列車、静岡鉄道・遠州鉄道・樽見鉄道・岳南電車・養老鉄道・長良川鉄道、TokyoGTFS一部）を統合したGTFS（<code>chubu_all.zip</code>、18,630停留所・1,346鉄道駅）</li>
 <li>九州・沖縄圏: 九州・沖縄圏オープンGTFS 57フィード（熊本市電・熊本電鉄・地域バス等）を統合したGTFS（<code>kyushu_all.zip</code>、8,230停留所・52鉄道駅）</li>
 <li>東北圏: 東北圏オープンGTFS 61フィード（弘南鉄道・山形鉄道・地域バス等）を統合したGTFS（<code>tohoku_all.zip</code>、7,454停留所・44鉄道駅）</li>
@@ -99,7 +99,7 @@
 <li>未収録:<ul>
 <li>JR東海の快速・新快速・区間快速・特別快速・特急・ホームライナー等と東海道新幹線（在来線の普通・ワンマン列車は公式静止PDFから3.17で収録済み。公式サイトの robots.txt が時刻表検索URLを拒否しているため検索APIは未使用。詳細: <code>docs/jr-central-source-assessment.md</code>）</li>
 <li>名古屋ガイドウェイバス ゆとりーとライン（案内軌条式バス。GTFS未公開・PDF時刻表は系統別で複雑なため今回対象外）</li>
-<li>関西圏の未収録鉄道: 南海（<code>kensaku.nankai.co.jp</code> のrobots.txtがClaudeBotを拒否するため公式T5ページを自動取得しない。<code>www.nankai.co.jp</code> には静的時刻表PDFなし）・山陽・神戸電鉄・能勢電鉄・阪堺・泉北高速・近鉄の一部特急/ケーブルなど（近鉄20路線、大阪メトロ・京阪・阪急・阪神・JR西日本近畿8路線グループ・京都市営地下鉄・神戸市営地下鉄は3.18/3.20で収録済み）</li>
+<li>関西圏の未収録鉄道: 山陽・神戸電鉄・能勢電鉄・阪堺・近鉄の一部特急/ケーブルなど（近鉄20路線、大阪メトロ・京阪・阪急・阪神・JR西日本近畿8路線グループ・京都市営地下鉄・神戸市営地下鉄は3.18/3.20で、南海電気鉄道・泉北高速鉄道は3.30で収録済み。南海は <code>kensaku.nankai.co.jp</code> のrobots.txtがClaudeBotを拒否するため公式T5ページを自動取得せず、<code>www.nankai.co.jp</code> の駅別標準時刻表PDF（画像ベース）を利用）</li>
 <li>中部・東海圏のJR東海在来線の快速・新快速・区間快速・特別快速・特急・ホームライナー等、東海道新幹線、天竜浜名湖鉄道、大井川鐵道、長野/山梨の未収録鉄道網など</li>
 <li>九州・沖縄圏の福岡市営地下鉄・JR九州・西日本鉄道・鹿児島市電など（公開GTFS未確認。熊本市電・熊本電鉄を除く）</li>
 <li>東北圏のJR東日本・青い森鉄道・IGRいわて銀河鉄道・仙台市地下鉄など（公開GTFS未確認。弘南鉄道・山形鉄道を除く）</li>
@@ -290,7 +290,7 @@
 <h3>3.10 関西圏 統合GTFS（近鉄・近畿追加鉄道・オープンGTFS）</h3>
 <ul>
 <li>生成物: <code>transit/gtfs/kansai_all.zip</code>（展開元 <code>transit/gtfs/kansai_all/</code>）と <code>transit/gtfs/kansai_all.rail-stops.json</code></li>
-<li>規模: 60フィード（近鉄＋大阪メトロ・京阪・阪急・阪神・JR西日本近畿8路線グループ・京都市営地下鉄・神戸市営地下鉄＋オープンGTFS 52フィード）・6,219停留所・鉄道駅920・425路線・41,257便・590,708 stop_times・calendar_dates 11,342</li>
+<li>規模: 62フィード（近鉄＋大阪メトロ・京阪・阪急・阪神・JR西日本近畿8路線グループ・京都市営地下鉄・神戸市営地下鉄・南海電気鉄道・泉北高速鉄道＋オープンGTFS 52フィード）・6,317停留所・鉄道駅1,018・434路線・43,702便・618,929 stop_times・calendar_dates 11,342（2027-01-02時点）</li>
 <li>内訳:<ul>
 <li>近鉄GTFS（鉄道線20路線。既存の <code>transit/gtfs/kintetsu</code> を再利用）: 281停留所・20路線・8,816便・102,936 stop_times</li>
 <li>大阪メトロGTFS（北大阪急行・ニュートラム含む9路線・公式HTML）: 139停留所・9路線・7,058便・104,007 stop_times（詳細 3.18）</li>
@@ -298,6 +298,8 @@
 <li>阪急GTFS（9路線・公式HTML）: 88停留所・9路線・6,312便・59,714 stop_times（詳細 3.18）</li>
 <li>京都市営地下鉄GTFS（2路線・公式HTML）: 32停留所・2路線・1,358便・20,092 stop_times（詳細 3.18）</li>
 <li>神戸市営地下鉄GTFS（2路線・公式HTML）: 27停留所・2路線・1,037便・14,327 stop_times（詳細 3.18）</li>
+<li>南海GTFS（8路線・公式画像PDF）: 110停留所・8路線・2,244便・27,113 stop_times（詳細 3.30）</li>
+<li>泉北高速鉄道GTFS（泉北線・公式画像PDF）: 6停留所・1路線・201便・1,108 stop_times（詳細 3.30）</li>
 <li>関西圏オープンGTFS 52フィード（滋賀・京都・大阪・兵庫・奈良・和歌山のバス・地域交通。CC BY 4.0 / CC BY 2.1 JP / CC0 1.0）</li>
 <li>候補56フィードのうち4フィードを除外: 夢つばめ（カレンダーなし）、神河町コミュニティバス（stop_timesが時刻単調性違反）、西脇市ループバス/おりひめバス（<code>QUERY_DATE</code> をカバーしない）、淡路ジェノバライン（停留所2件で対象外）</li>
 </ul>
@@ -306,12 +308,12 @@
 <li>フィード定義: <code>scripts/expansion/feeds.kansai.mjs</code></li>
 <li>取得・検証: <code>scripts/fetch-kansai-gtfs.mjs</code>（<code>scripts/qa-reports/expansion/kansai-fetch-report.json</code>）</li>
 <li>統合: <code>scripts/build-kansai-combined-gtfs.mjs</code>（<code>scripts/qa-reports/expansion/kansai-gtfs-build.json</code>）</li>
-<li>近畿追加鉄道: <code>scripts/kansai-rail/</code> 配下（詳細 3.18）</li>
+<li>近畿追加鉄道: <code>scripts/kansai-rail/</code> 配下（詳細 3.18。南海・泉北高速は3.30）</li>
 <li>座標補正: 淡路市あわ神あわ姫バスの2停留所で入れ替わっていた緯度経度を補正</li>
 </ul>
 </li>
 <li>出典・ライセンス: 各フィードの <code>transit/gtfs/&lt;feed&gt;/SOURCE.json</code>・<code>ATTRIBUTION.txt</code>、統合先の <code>transit/gtfs/kansai_all/ATTRIBUTION.txt</code> に記録。近畿追加鉄道は各社公式時刻表の非公式変換（権利は各社に帰属）</li>
-<li>制約: 南海・山陽・神戸電鉄・能勢電鉄・阪堺・泉北高速などは未収録（JR西日本・阪神は3.20で追加）。関西42エントリの到達駅数は761〜858/920（収録ネットワーク内の920鉄道駅に対する値、2026-12-25時点）</li>
+<li>制約: 山陽・神戸電鉄・能勢電鉄・阪堺などは未収録（JR西日本・阪神は3.20で追加、南海・泉北高速は3.30で追加）。南海・泉北高速追加後（2027-01-02時点）の関西88エントリの到達駅数は全国横断・日跨ぎ除外・04:00以降で827〜1,337（候補駅数1,944〜2,113）／主地域（関西圏）のみで817〜928（収録ネットワーク内の1,018鉄道駅に対する値）</li>
 </ul>
 <h3>3.11 中部・東海圏 統合GTFS（名古屋圏・明知鉄道・オープンGTFS）</h3>
 <ul>
@@ -499,7 +501,7 @@
 </ul>
 </li>
 <li>未実装・保留:<ul>
-<li>南海電気鉄道: 引き続き未収録。<code>kensaku.nankai.co.jp</code> のrobots.txtが <code>User-agent: ClaudeBot / Disallow: /</code> のためT5時刻表ページを自動取得しない。<code>www.nankai.co.jp/robots.txt</code> は一般パスを許可するが、公式駅ページはkensakuへのリンクのみで静的PDFはなく、GTFSデータリポジトリ・ODPT等にも南海の公開GTFSは確認できない。代替の合法経路なし</li>
+<li>南海電気鉄道: 3.30で収録済み（公式駅別標準時刻表PDF217件・普通/各停、8路線・110停留所・2,244便・27,113 stop_times。<code>kensaku.nankai.co.jp</code> はClaudeBot拒否のため使用せず、<code>www.nankai.co.jp</code> の静的PDFを画像解析）</li>
 <li>阪神電気鉄道: 3.20で収録済み（公式駅別PDF202件・普通列車、3路線・53停留所・1,243便・19,520 stop_times）</li>
 <li>JR西日本: 3.20で近畿8路線グループを収録済み（公式区間時刻表HTML・全列車、8路線・286停留所・8,317便・133,817 stop_times）</li>
 </ul>
@@ -557,11 +559,11 @@
 </ul>
 </li>
 <li>方式: 公式HTMLの「全列車×全駅」マトリクス（列車番号・種別・列車名・着/発行）を解析。<strong>普通・快速・新快速・特急等の全列車</strong>の停車駅・着発時刻をそのままトリップ化（<code>レ</code>通過・<code>||</code>対象外分岐・<code>・</code>対象外列車・<code>＝</code>同一駅着発同時刻/異駅終着を解釈、<code>┐</code>は始発扱い）。列車番号はページ内で保持</li>
-<li>制約: ページに他路線区間の途中駅が省略される直通列車（例: 特急こうのとり 大阪→福知山）は、そのページに現れる停車駅のみで収録（保守的）。湖西線・JRゆめ咲線・加古川線など近畿の他路線、山陽・南海・神戸電鉄などは未収録。座標はOSM/JR優先で解決し、同名別駅（柏原: 大和路線/福知山線、豊岡: 山陰本線等）は路線別に補正。最大駅間は大阪→福知山74.1km（直通特急の省略区間）で、それ以外の誤解決なし</li>
+<li>制約: ページに他路線区間の途中駅が省略される直通列車（例: 特急こうのとり 大阪→福知山）は、そのページに現れる停車駅のみで収録（保守的）。湖西線・JRゆめ咲線・加古川線など近畿の他路線、山陽・神戸電鉄などは未収録（南海・泉北高速は3.30で追加）。座標はOSM/JR優先で解決し、同名別駅（柏原: 大和路線/福知山線、豊岡: 山陰本線等）は路線別に補正。最大駅間は大阪→福知山74.1km（直通特急の省略区間）で、それ以外の誤解決なし</li>
 </ul>
 </li>
-<li><strong>南海電気鉄道</strong>: 引き続き未収録。<code>kensaku.nankai.co.jp</code> のrobots.txtがClaudeBotを拒否するため公式T5ページは取得せず、<code>www.nankai.co.jp</code> には静的時刻表PDFがなく、オープンライセンスの代替GTFSも確認できない（2026-12-25再確認）</li>
-<li><strong>関西統合GTFS/OTP</strong>: 再生成後に60フィード・6,219停留所・920鉄道駅・425路線・41,257便・590,708 stop_times。OTPグラフを再構築し、関西42エントリ（既存29＋新規13）を再計算。到達駅数は761〜858/920</li>
+<li><strong>南海電気鉄道</strong>: 3.30で収録済み（公式駅別標準時刻表PDF217件・普通/各停、8路線・110停留所・2,244便・27,113 stop_times。<code>kensaku.nankai.co.jp</code> はClaudeBot拒否のため使用せず、<code>www.nankai.co.jp</code> の静的PDFを画像解析）</li>
+<li><strong>関西統合GTFS/OTP</strong>: 再生成後に60フィード・6,219停留所・920鉄道駅・425路線・41,257便・590,708 stop_times。OTPグラフを再構築し、関西42エントリ（既存29＋新規13）を再計算。到達駅数は761〜858/920（その後3.30で南海・泉北高速を追加し62フィード・6,317停留所・1,018鉄道駅・434路線・43,702便・618,929 stop_timesに更新）</li>
 <li><strong>追加キャンパス36件（Phase 11）</strong>: 関東17大学17キャンパス＋保留解消6キャンパス＋関西5大学13キャンパス。詳細は3.19末尾・<code>scripts/qa-reports/research/missing-campuses/README.md</code></li>
 </ul>
 <h3>3.21 未登録大学キャンパス追加（第1バッチ・関東10・関西10）</h3>
@@ -693,8 +695,49 @@
 <li><strong>地域別到達駅数（全国横断・日跨ぎ除外・04:00以降 / 候補駅数）</strong>: 関東415〜1,893 / 2,240〜3,086、名古屋409〜727 / 3,373〜3,719、関西767〜1,273 / 1,846〜2,015、中部29〜1,601 / 2,581〜3,843、九州・沖縄38〜51 / 128、東北21〜25 / 44、四国67〜75 / 994〜1,044。<strong>Phase 12〜19の各バッチ数値は主地域のみの計算時点の値</strong>であり、本節の全国横断後の値とは異なる</li>
 </ul>
 </li>
-<li><strong>制約</strong>: 新幹線・特急等は各GTFSに含まれる範囲のみ（東海道新幹線は未収録）。関西私鉄（南海・泉北高速・阪堺等）は未収録で次バッチ予定。全国クロスの徒歩乗換はOSM実経路ではなく直線距離近似のため、厳密な徒歩時間はOTP主地域計算と完全一致しない場合がある。クロス区間の地図上の経路線は直線フォールバック。<strong>出発日と最終到着日が異なる1日跨ぎの経路は範囲外</strong>（主地域・全国横断の両方で除外）。<strong>当日00〜03時台発は除外し、当日04:00以降（当日始発の代替基準）の便のみ表示</strong></li>
+<li><strong>制約</strong>: 新幹線・特急等は各GTFSに含まれる範囲のみ（東海道新幹線は未収録）。関西私鉄は南海・泉北高速を3.30で追加済み、阪堺・山陽・神戸電鉄等は未収録で次バッチ予定。全国クロスの徒歩乗換はOSM実経路ではなく直線距離近似のため、厳密な徒歩時間はOTP主地域計算と完全一致しない場合がある。クロス区間の地図上の経路線は直線フォールバック。<strong>出発日と最終到着日が異なる1日跨ぎの経路は範囲外</strong>（主地域・全国横断の両方で除外）。<strong>当日00〜03時台発は除外し、当日04:00以降（当日始発の代替基準）の便のみ表示</strong></li>
 <li><strong>記録</strong>: <code>scripts/qa-reports/expansion/japan-cross-reachability.json</code>、<code>docs/national-expansion-plan.md</code> Phase 20、<code>README.md</code>、<code>scripts/qa-reports/research/missing-campuses/README.md</code></li>
+</ul>
+<h3>3.30 南海電気鉄道・泉北高速鉄道の鉄道GTFS追加</h3>
+<ul>
+<li><strong>2027-01-02実施</strong>: 南海電気鉄道（南海本線・空港線・高野線・汐見橋線・加太線・多奈川線・高師浜線・和歌山港線）と泉北高速鉄道（泉北線）の公式駅別標準時刻表PDF（画像ベース）からGTFSを追加し、<code>transit/gtfs/nankai</code> / <code>transit/gtfs/semboku</code> を生成。<code>kansai_all</code>・<code>japan_all</code> を再構築して関西・全国横断の到達圏を再計算した</li>
+<li><strong>取得</strong>（<code>scripts/kansai-rail/fetch-nankai.mjs</code>）<ul>
+<li>出典: 南海電気鉄道 公式サイト「時刻表」 <a href="https://www.nankai.co.jp/traffic/jikoku.html" target="_blank" rel="noopener noreferrer">https://www.nankai.co.jp/traffic/jikoku.html</a> 配下の駅別標準時刻表PDF <code>https://www.nankai.co.jp/traffic/jikoku/pdf/{駅スラッグ}/{種別}_{連番}.pdf</code>（2027-01-02取得）。<code>www.nankai.co.jp/robots.txt</code> は一般パスを許可（<code>kensaku.nankai.co.jp</code> はClaudeBotを拒否するため使用しない）。逐次1.1秒間隔・低レートで取得</li>
+<li>50音別の駅一覧ページ10枚から105駅の駅名・スラッグ・路線・駅コードを抽出。種別は 南海本線・空港線・支線=n、高野線・汐見橋線=k、泉北線=s、空港線=a とし、連番01〜05を探索（候補555件、404は338件＝駅・方向によりPDFなし）。PDF 217件を <code>transit/kansai/raw/nankai/pdf/</code> にキャッシュ</li>
+<li>各PDFの方向は表題（「…方面」、OCRで「ヵ面」「ゆき」等と誤認した分は正規化）、平日/土・休日はページ内の上段（平日）・下段（土・休日）の2段組み</li>
+</ul>
+</li>
+<li><strong>解析</strong>（<code>scripts/kansai-rail/parse_nankai_pdfs.py</code>・<code>ocr_vision.swift</code>）<ul>
+<li>公式PDFはテキストレイヤーのない画像PDFのため、macOS Vision OCR（文字単位のバウンディングボックス）で表題・方面・時行のアンカーを取得。時刻グリッドは画素解析で、時列の灰色ボックス42個（平日21行＋土休日21行）を画素から検出して行位置を確定し、分の数字は連結成分として切り出して、同じページの時列数字グリフをテンプレートに16×24へ正規化したテンプレートマッチングで分類</li>
+<li>高野線南部（橋本以遠など）の「枠囲み数字」は枠の幅（37〜39px固定。通常数字は最大27px）で識別し、枠内の数字を抽出。色判定（黒字=普通/各停のみ採用）で特急ラピート・サザン・特急こうや・観光列車GRAN天空・快速急行・急行・区急・準急・特急泉北ライナー等は除外</li>
+<li>解析結果: <code>transit/kansai/raw/nankai/parsed.json</code>（217PDFの駅・方面・平日/土休日の分時刻）</li>
+</ul>
+</li>
+<li><strong>南海GTFS</strong>（<code>scripts/kansai-rail/build-nankai-gtfs.mjs</code> / <code>scripts/qa-reports/expansion/nankai-build.json</code>）<ul>
+<li>収録: 8路線（南海本線、空港線、高野線、汐見橋線、加太線、多奈川線、高師浜線、和歌山港線）・110停留所・2,244便（平日1,171/土休日1,073）・27,113 stop_times<ul>
+<li>路線別便数: 南海本線650、空港線16、高野線865、汐見橋線128、加太線201、多奈川線98、高師浜線254、和歌山港線32</li>
+</ul>
+</li>
+<li>方式: 駅順（南海の駅コード連番。和歌山大学前は線形どおり紀ノ川の手前）に沿い、隣駅の発車時刻を区間所要時間（中央値）で順序保存マッチングして列車を再構成。終着・途中止まりは次駅到着を区間中央値で推定。空港線は泉佐野発の本線直通便と区別して空港線へ延びる便のみ抽出、加太線（和歌山方面）は本線系便を除く</li>
+<li>境界・補完: 高野線はなんば〜極楽橋（極楽橋以遠の鋼索線は未収録）、汐見橋線は汐見橋〜岸里玉出、空港線は泉佐野〜関西空港、和歌山港線は和歌山市〜和歌山港</li>
+<li>座標: <code>transit/nagoya/osm-stations.json</code> から事業者（南海電気鉄道）優先＋路線アンカーで逐次最近傍解決。なんば（難波）・泉大津・新今宮・天下茶屋・橋本・八幡前・加太などの曖昧駅は南海/路線側を選択（選定は <code>coordinatePicks</code> に記録）。最大駅間は関西空港5.8km・孝子3.8km</li>
+</ul>
+</li>
+<li><strong>泉北高速鉄道GTFS</strong>（<code>scripts/kansai-rail/build-semboku-gtfs.mjs</code> / <code>scripts/qa-reports/expansion/semboku-build.json</code>）<ul>
+<li>収録: 泉北線1路線（中百舌鳥〜和泉中央）・6停留所・201便（平日112/土休日89）・1,108 stop_times。各停（黒字）のみ</li>
+<li>中百舌鳥の和泉中央方面PDFは公式に存在しないため中百舌鳥駅の高野線・泉北線PDF（<code>nakamozu_k_03</code>）を使用し、中百舌鳥方面は高野線・泉北線標準時刻表（なんば方面）を使用</li>
+</ul>
+</li>
+<li><strong>統合GTFS/OTP/到達圏</strong><ul>
+<li><code>kansai_all</code>: 62フィード・6,317停留所・鉄道駅1,018（+98）・434路線・43,702便（+2,445）・618,929 stop_times（+28,221）、近接クラスタ統合2,969（<code>scripts/qa-reports/expansion/kansai-gtfs-build.json</code>）</li>
+<li>関西OTPグラフ（<code>transit/kansai-otpdata</code>）再構築後、<code>DRY_RUN=1 npm run compute:reachability</code> で関西88エントリ（59大学）のみcache-miss・他地域373エントリ再利用を確認し、関西88エントリを再計算</li>
+<li>関西88エントリの到達駅数: 全国横断・日跨ぎ除外・04:00以降で827〜1,337（候補駅数1,944〜2,113）、主地域（関西圏）のみで817〜928（1,018鉄道駅中）。最小は神戸市外国語大学・流通科学大学827、最大は龍谷大学 深草町家1,337、大阪大学 吹田キャンパス834</li>
+<li><code>japan_all</code>（全国統合GTFS）: 48,906停留所・4,286鉄道駅・4,912路線・251,613便・4,637,131 stop_times（元50,066停留所、648クラスタ統合・うち地域横断306。<code>scripts/qa-reports/expansion/japan-gtfs-build.json</code>）。<code>npm run compute:cross-reachability</code> 再計算で候補594,580駅 → クロス到達38,015駅（前回37,448）。統合後の到達エントリは598,929（主地域（日跨ぎ・04:00未満除外後）560,914＋クロス38,015）、<code>station-index.json</code> は4,026駅・461エントリ（317大学）。主地域の日跨ぎ485駅・04:00未満出発946駅を <code>build-data</code> で除外</li>
+<li>地域別到達駅数（全国横断・日跨ぎ除外・04:00以降 / 候補駅数）: 関東415〜1,893 / 2,240〜3,086、名古屋409〜727 / 3,471〜3,817、関西827〜1,337 / 1,944〜2,113、中部29〜1,601 / 2,679〜3,928、九州・沖縄38〜51 / 128、東北21〜25 / 44、四国67〜75 / 1,092〜1,142</li>
+</ul>
+</li>
+<li><strong>制約</strong>: 収録は普通・各停（黒字）のみで、特急ラピート・サザン・特急こうや・観光列車GRAN天空・快速急行・急行・区急・準急・特急泉北ライナー等は未収録。高野線の鋼索線（極楽橋〜高野山）は未収録。公式PDFが画像ベースのため、OCR・画素解析に基づく再構成（誤認や端数はあり得る）で、終着駅到着時刻は推定補完を含む。非公式・非提携で、時刻表の権利は各社に帰属</li>
+<li><strong>記録</strong>: <code>scripts/qa-reports/expansion/nankai-build.json</code>、<code>semboku-build.json</code>、<code>scripts/qa-reports/expansion/kansai-gtfs-build.json</code>、<code>japan-gtfs-build.json</code>、<code>docs/national-expansion-plan.md</code> Phase 21、<code>README.md</code></li>
 </ul>
 <h2>4. 地図・道路・駅座標・大学データ</h2>
 <h3>4.1 OpenStreetMap / Geofabrik</h3>

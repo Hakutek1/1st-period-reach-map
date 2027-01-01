@@ -1,0 +1,86 @@
+{
+  "generatedAt": "2027-01-01T17:10:14.162Z",
+  "source": "https://www.nankai.co.jp/traffic/jikoku.html (official station timetable PDFs, image-based)",
+  "routes": {
+    "SB_SEMBOKU|weekday|in": {
+      "trips": 58,
+      "stopTimes": 306,
+      "depTotal": 348,
+      "matched": 249,
+      "startedMid": 49,
+      "closedByEstimate": 9,
+      "dropped": 41,
+      "gaps": [
+        3,
+        2,
+        3,
+        4,
+        7
+      ],
+      "syntheticOrigin": 0
+    },
+    "SB_SEMBOKU|weekday|out": {
+      "trips": 54,
+      "stopTimes": 314,
+      "depTotal": 259,
+      "matched": 205,
+      "startedMid": 1,
+      "closedByEstimate": 54,
+      "dropped": 0,
+      "gaps": [
+        3,
+        4,
+        3,
+        3,
+        3
+      ],
+      "syntheticOrigin": 1
+    },
+    "SB_SEMBOKU|holiday|in": {
+      "trips": 45,
+      "stopTimes": 243,
+      "depTotal": 283,
+      "matched": 191,
+      "startedMid": 54,
+      "closedByEstimate": 7,
+      "dropped": 47,
+      "gaps": [
+        3,
+        2,
+        3,
+        4,
+        7
+      ],
+      "syntheticOrigin": 0
+    },
+    "SB_SEMBOKU|holiday|out": {
+      "trips": 44,
+      "stopTimes": 245,
+      "depTotal": 200,
+      "matched": 156,
+      "startedMid": 3,
+      "closedByEstimate": 44,
+      "dropped": 0,
+      "gaps": [
+        3,
+        4,
+        3,
+        3,
+        3
+      ],
+      "syntheticOrigin": 1
+    }
+  },
+  "coverageMissing": {},
+  "coordinatePicks": [],
+  "warnings": [
+    {
+      "routeId": "SB_SEMBOKU",
+      "to": "泉ケ丘",
+      "km": 3.9
+    }
+  ],
+  "notes": [],
+  "totalTrips": 201,
+  "totalStopTimes": 1108
+}

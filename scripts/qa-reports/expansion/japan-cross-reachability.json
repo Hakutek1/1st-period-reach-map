@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T14:00:11.424Z",
-  "phase": "全国横断の通学圏計算（他地域駅の反映・日跨ぎ除外・当日04:00以降限定）",
+  "generatedAt": "2027-01-01T17:37:31.000Z",
+  "phase": "全国横断の通学圏計算（南海・泉北高速追加後・Phase 21・他地域駅の反映・日跨ぎ除外・当日04:00以降限定）",
   "queryDate": "2026-12-18",
   "method": {
     "description": "主地域の計算結果を再利用し、300km以内の他地域鉄道駅からの到達を全国統合GTFSの逆CSA（時刻表スキャン）で計算。当日サービス日の04:00以降（当日始発の代替基準）の便のみを対象とし、前日深夜便・00〜03時台発・出発日と最終到着日が異なる日跨ぎ経路は除外。徒歩乗換は停留所間直線距離800m以内を1.2倍補正・時速4.8km換算。OTP全国グラフの結果と1大学で一致検証済み。",
@@ -23,11 +23,11 @@
   "gtfsBuild": {
     "dir": "transit/gtfs/japan_all",
     "zip": "transit/gtfs/japan_all.zip",
-    "stops": 48808,
-    "routes": 4903,
-    "trips": 249168,
-    "stopTimes": 4608910,
-    "railStops": 4188
+    "stops": 48906,
+    "routes": 4912,
+    "trips": 251613,
+    "stopTimes": 4637131,
+    "railStops": 4286
   },
   "otpValidation": {
     "note": "日跨ぎ除外前の検証として、OTP全国グラフの大阪大学 豊中キャンパス到達199駅がすべて逆CSA結果に含まれることを確認。現在は日跨ぎ・当日00〜03時台発を除外し当日04:00以降の便のみを表示するため、OTP199駅全体との包含関係は旧検証値。",
@@ -36,22 +36,22 @@
     "csaReachableAfterRestrictions": 18
   },
   "stats": {
-    "connections": 488274,
-    "walkingEdges": 149337,
-    "candidateOrigins": 585405,
-    "reachableOrigins": 37448,
+    "connections": 491520,
+    "walkingEdges": 149377,
+    "candidateOrigins": 594580,
+    "reachableOrigins": 38015,
     "excludedDayCrossing": 0,
     "excludedBeforeDayStart": 0,
     "candidatesByPrimaryRegion": {
       "kanto": 235116,
-      "nagoya": 189464,
+      "nagoya": 195834,
       "kansai": 89731,
-      "chubu": 65849,
+      "chubu": 68164,
       "kyushu": 532,
       "tohoku": 0,
-      "shikoku": 4713
+      "shikoku": 5203
     },
-    "reachStationKeys": 2677
+    "reachStationKeys": 2736
   },
   "dayStartRule": {
     "policy": "最初の乗車と最後の降車が異なる暦日の経路は範囲外。加えて当日00〜03時台発の便は除外し、当日04:00以降（当日始発の代替基準）の便のみを表示する。",
@@ -75,15 +75,15 @@
   "totals": {
     "entries": 461,
     "universities": 317,
-    "baseReachableEntriesRaw": 556490,
+    "baseReachableEntriesRaw": 562345,
     "baseExcludedDayCrossing": 485,
     "baseExcludedBeforeDayStart": 946,
-    "baseReachableEntriesDisplayed": 555059,
-    "crossReachableEntries": 37448,
-    "totalReachableEntries": 592507,
-    "crossCandidateOrigins": 585405,
-    "stationIndexStations": 3945,
-    "stationIndexReachEntries": 592507,
+    "baseReachableEntriesDisplayed": 560914,
+    "crossReachableEntries": 38015,
+    "totalReachableEntries": 598929,
+    "crossCandidateOrigins": 594580,
+    "stationIndexStations": 4026,
+    "stationIndexReachEntries": 598929,
     "stationIndexBefore": {
       "stations": 3917,
       "reachEntries": 556490
@@ -161,24 +161,24 @@
       "universities": 45,
       "min": 409,
       "max": 727,
-      "searchedMin": 3373,
-      "searchedMax": 3719
+      "searchedMin": 3471,
+      "searchedMax": 3817
     },
     "kansai": {
       "entries": 88,
       "universities": 59,
-      "min": 767,
-      "max": 1273,
-      "searchedMin": 1846,
-      "searchedMax": 2015
+      "min": 827,
+      "max": 1337,
+      "searchedMin": 1944,
+      "searchedMax": 2113
     },
     "chubu": {
       "entries": 32,
       "universities": 32,
       "min": 29,
       "max": 1601,
-      "searchedMin": 2581,
-      "searchedMax": 3843
+      "searchedMin": 2679,
+      "searchedMax": 3928
     },
     "kyushu": {
       "entries": 7,
@@ -201,12 +201,12 @@
       "universities": 2,
       "min": 67,
       "max": 75,
-      "searchedMin": 994,
-      "searchedMax": 1044
+      "searchedMin": 1092,
+      "searchedMax": 1142
     }
   },
   "osakaUniversityToyonaka": {
-    "baseReachable": 785,
+    "baseReachable": 850,
     "crossReachable": 18,
     "chubuExamples": [
       {
@@ -271,5 +271,6 @@
         "minutes": 191
       }
     ]
-  }
+  },
+  "note": "2027-01-02に南海電気鉄道・泉北高速鉄道のGTFSを追加し、kansai_all・japan_allを再構築して主地域（関西88エントリ）と逆CSAクロスを再計算した。rangesBeforePrimaryOnly・otpValidationはPhase 20（旧ネットワーク）時点の記録。"
 }
