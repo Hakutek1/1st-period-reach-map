@@ -7081,6 +7081,51 @@ export const UNIVERSITIES = [
     },
     color: '#b45309',
   },
+  {
+    id: 'icabs',
+    name: '国際仏教学大学院大学',
+    campus: '国際仏教学大学院大学',
+    lat: 35.7115136,
+    lng: 139.7410265,
+    firstPeriod: {
+      start: '09:10',
+      end: '10:40',
+      sourceLabel: '国際仏教学大学院大学「開講科目・シラバス」時間割（公式PDF）',
+      sourceUrl: 'https://www.icabs.ac.jp/wp/wp-content/uploads/2026/04/36e3912e35dcc1509f089ee24c7218a0.pdf',
+      fetchedAt: '2027-01-01',
+    },
+    color: '#4f46e5',
+  },
+  {
+    id: 'bfgu',
+    name: '文化ファッション大学院大学',
+    campus: '文化ファッション大学院大学',
+    lat: 35.685541,
+    lng: 139.694994,
+    firstPeriod: {
+      start: '09:20',
+      end: '10:50',
+      sourceLabel: '文化ファッション大学院大学「キャンパスライフ」授業時間',
+      sourceUrl: 'https://bfgu-bunka.ac.jp/life/campuslife/',
+      fetchedAt: '2027-01-01',
+    },
+    color: '#0891b2',
+  },
+  {
+    id: 'ohara-grad-u',
+    name: '大原大学院大学',
+    campus: '大原大学院大学',
+    lat: 35.698694,
+    lng: 139.755608,
+    firstPeriod: {
+      start: '09:30',
+      end: '11:00',
+      sourceLabel: '大原大学院大学 会計研究科「カリキュラム」時限表',
+      sourceUrl: 'https://www.o-hara.ac.jp/grad/curriculum.html',
+      fetchedAt: '2027-01-01',
+    },
+    color: '#c2410c',
+  },
 ];
 
 export const QUERY_DATE = '2026-12-18';
