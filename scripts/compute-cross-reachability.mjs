@@ -14,6 +14,7 @@ import {
   createCrossCacheKey,
   hashFileList,
 } from './reachability-cache.mjs';
+import {journeySpansMultipleDays} from './calendar-day.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..');
@@ -450,6 +451,7 @@ async function main() {
   let totalCandidates = 0;
   const candidatesByRegion = {};
   let totalReachable = 0;
+  let excludedDayCrossing = 0;
   const unionReachStations = new Set();
 
   const labels = new Int32Array(stops.length);
@@ -638,6 +640,10 @@ async function main() {
         minutes: Math.max(0, Math.round((firstStartSec - depSec) / 60)),
         transfers: Math.max(0, legs.length - 1),
       };
+      if (journeySpansMultipleDays(station.departure, legs)) {
+        excludedDayCrossing++;
+        continue;
+      }
       reachableStations.push(station);
       unionReachStations.add(`${station.name}@${station.lat.toFixed(3)},${station.lng.toFixed(3)}`);
       if (legs.length > 0) {
@@ -690,7 +696,7 @@ async function main() {
     crossRegion: 'japan',
     method: {
       description:
-        '主地域の計算結果を再利用し、300km以内の他地域鉄道駅からの到達を全国統合GTFSの逆CSA（時刻表スキャン）で計算。前日深夜便（22時以降）を含み、徒歩乗換は停留所間直線距離800m以内を1.2倍補正・時速4.8km換算。OTP全国グラフの結果と1大学で一致検証済み。',
+        '主地域の計算結果を再利用し、300km以内の他地域鉄道駅からの到達を全国統合GTFSの逆CSA（時刻表スキャン）で計算。前日深夜便（22時以降）を含むが、出発日と最終到着日が異なる日跨ぎ経路は除外。徒歩乗換は停留所間直線距離800m以内を1.2倍補正・時速4.8km換算。OTP全国グラフの結果と1大学で一致検証済み。',
       method: 'reverse-csa',
       searchWindow: SEARCH_WINDOW,
       campusWalkRadiusMeters: CAMPUS_WALK_RADIUS_METERS,
@@ -719,6 +725,7 @@ async function main() {
       walkingEdges: walkEdges.length,
       candidateOrigins: totalCandidates,
       reachableOrigins: totalReachable,
+      excludedDayCrossing,
       candidatesByPrimaryRegion: candidatesByRegion,
       reachStationKeys: unionReachStations.size,
     },

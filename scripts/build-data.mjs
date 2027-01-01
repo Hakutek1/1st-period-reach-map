@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {UNIVERSITIES, QUERY_DATE} from './station-times.mjs';
+import {journeySpansMultipleDays} from './calendar-day.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..');
@@ -120,13 +121,14 @@ fs.mkdirSync(STATIONS_DIR, {recursive: true});
 
 const routeFileSummary = [];
 const stationFileSummary = [];
+let totalDayCrossingExcluded = 0;
 // Reverse-search index accumulator: stationKey -> {name, lat, lng, reach}.
 // Populated while iterating universities (index in this map = index into `universityIds`).
 const stationIndexMap = new Map();
 const universities = UNIVERSITIES.map((uni, uniIndex) => {
   const baseComputed = reachability.universities.find((u) => u.id === uni.id);
   if (!baseComputed) throw new Error(`No reachability data for ${uni.id}`);
-  const computed = mergeReachability(baseComputed, crossReachById.get(uni.id));
+  let computed = mergeReachability(baseComputed, crossReachById.get(uni.id));
   const baseRoutesUni = (routes.universities ?? []).find((u) => u.id === uni.id);
   if (!baseRoutesUni) throw new Error(`No route data for ${uni.id}`);
   const crossRoutesUni = crossRoutesById.get(uni.id) ?? null;
@@ -139,6 +141,36 @@ const universities = UNIVERSITIES.map((uni, uniIndex) => {
     for (const [key, encoded] of Object.entries(crossRoutesUni.geometries ?? {})) {
       if (!(key in combinedGeometries)) combinedGeometries[key] = encoded;
     }
+  }
+
+  let excludedDayCrossing = 0;
+  const filteredStations = [];
+  for (const station of computed.stations) {
+    if (station.nearest) {
+      filteredStations.push(station);
+      continue;
+    }
+    const key = stationKey(station);
+    const routeEntry = combinedRoutesStations[key];
+    if (
+      routeEntry &&
+      Array.isArray(routeEntry.legs) &&
+      routeEntry.legs.length > 0 &&
+      journeySpansMultipleDays(station.departure, routeEntry.legs)
+    ) {
+      excludedDayCrossing++;
+      delete combinedRoutesStations[key];
+      continue;
+    }
+    filteredStations.push(station);
+  }
+  if (excludedDayCrossing > 0) {
+    totalDayCrossingExcluded += excludedDayCrossing;
+    computed = {
+      ...computed,
+      stations: filteredStations,
+      unreachableCount: (computed.unreachableCount ?? 0) + excludedDayCrossing,
+    };
   }
 
   const lines = [];
@@ -286,6 +318,7 @@ const payload = {
     otpVersion: reachability.otpVersion,
     gtfs: reachability.gtfs,
     methodDetail: reachability.method,
+    excludedDayCrossingStations: totalDayCrossingExcluded,
     ...(crossReach
       ? {
           crossRegion: {
@@ -303,6 +336,7 @@ const payload = {
 
 const outFile = path.join(ROOT, 'data.js');
 fs.writeFileSync(outFile, `window.APP_DATA = ${JSON.stringify(payload)};\n`);
+console.log(`Excluded day-crossing stations: ${totalDayCrossingExcluded}`);
 console.log(
   `Wrote ${outFile} (${universities
     .map((u) => `${u.name}: ${u.stationCount} stations, nearest ${u.nearestStation.name}`)

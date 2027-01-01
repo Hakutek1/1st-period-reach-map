@@ -12,7 +12,7 @@
     "build:docs": "node scripts/build-docs.mjs",
     "build:site": "node scripts/build-site.mjs",
     "qa:universities": "node scripts/qa-universities.mjs",
-    "test": "node --test scripts/reachability-cache.test.mjs scripts/stop-coordinates.test.mjs",
+    "test": "node --test scripts/reachability-cache.test.mjs scripts/stop-coordinates.test.mjs scripts/calendar-day.test.mjs",
     "validate": "node scripts/validate.mjs",
     "survey:expansion": "node scripts/survey-expansion.mjs",
     "crawl:official": "node scripts/research/crawl-official.mjs",
