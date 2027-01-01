@@ -374,7 +374,7 @@
   - 大阪大学 豊中キャンパスの例: 主地域785駅＋クロス18駅、中部圏では名古屋（05:08・222分）・金山・大垣・岐阜・関ケ原などが到達対象（前日23:08発の豊橋や当日00時台発は除外）
   - 地域別到達駅数（全国横断・日跨ぎ除外・04:00以降 / 候補駅数）: 関東415〜1,893 / 2,240〜3,086、名古屋409〜727 / 3,373〜3,719、関西767〜1,273 / 1,846〜2,015、中部29〜1,601 / 2,581〜3,843、九州・沖縄38〜51 / 128、東北21〜25 / 44、四国67〜75 / 994〜1,044
   - 記録: `docs/data-sources.md` 3.29、`scripts/qa-reports/expansion/japan-cross-reachability.json`、`scripts/qa-reports/expansion/japan-gtfs-build.json`、README、missing-campuses README
-  - 検証: `npm test` 14件OK、`npm run validate` 36項目OK、`npm run qa:universities` OK、`npm run build:site` OK
+  - 検証: `npm test` 14件OK、`npm run validate` 37項目OK（表示駅の日跨ぎ・04:00未満出発チェック追加）、`npm run qa:universities` OK、`npm run build:site` OK
 - 残課題・次候補:
   - **関西私鉄（南海・泉北高速・阪堺）のGTFS追加を次バッチで実施**（その後 山陽・神戸電鉄・能勢等）
   - 全国クロスの徒歩乗換は直線距離近似・OTP主地域計算とは完全一致しない場合がある。東海道新幹線・JR四国・JR九州・JR東日本など未収録鉄道の追加でクロス範囲が拡大する

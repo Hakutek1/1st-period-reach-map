@@ -4,6 +4,7 @@ import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath, pathToFileURL} from 'node:url';
 import {findOutlierSteps} from './tokai-rail/coord-utils.mjs';
+import {departsBeforeDayStart, journeySpansMultipleDays} from './calendar-day.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..');
@@ -306,6 +307,8 @@ check('data.js entries match definitions', () => {
   for (const id of defById.keys()) assert.ok(appIds.has(id), `definition missing in data.js: ${id}`);
   return `${appData.universities.length} entries`;
 });
+const timePolicyViolations = [];
+let timePolicyChecked = 0;
 check('route/station files exist and match stationCount', () => {
   const routeFiles = new Set();
   const stationFiles = new Set();
@@ -329,6 +332,24 @@ check('route/station files exist and match stationCount', () => {
       assert.ok(s.name && Number.isFinite(Number(s.lat)) && Number.isFinite(Number(s.lng)), `bad station: ${entry.id}`);
       assert.ok(parseDateMinutes(s.departure) !== null, `bad departure: ${entry.id}/${s.name}`);
       assert.ok(Number.isFinite(Number(s.minutes)), `bad minutes: ${entry.id}/${s.name}`);
+      if (!s.nearest) {
+        timePolicyChecked++;
+        if (departsBeforeDayStart(s.departure)) {
+          timePolicyViolations.push(`before-04:00 ${entry.id}/${s.name} ${s.departure}`);
+        }
+        const key =
+          s.routeKey ||
+          `${s.name}@${Number(s.lat).toFixed(3)},${Number(s.lng).toFixed(3)}`;
+        const routeEntry = route.stations[key];
+        if (
+          routeEntry &&
+          Array.isArray(routeEntry.legs) &&
+          routeEntry.legs.length > 0 &&
+          journeySpansMultipleDays(s.departure, routeEntry.legs)
+        ) {
+          timePolicyViolations.push(`day-crossing ${entry.id}/${s.name} ${s.departure}`);
+        }
+      }
     }
   }
   const actualRoutes = new Set(listFiles('data/routes', '.json'));
@@ -338,6 +359,14 @@ check('route/station files exist and match stationCount', () => {
   assert.equal(orphanRoutes.length, 0, `orphan route files: ${orphanRoutes.slice(0, 5).join(', ')}`);
   assert.equal(orphanStations.length, 0, `orphan station files: ${orphanStations.slice(0, 5).join(', ')}`);
   return `${routeFiles.size} route files / ${stationFiles.size} station files`;
+});
+check('displayed stations exclude day-crossing and before-04:00 departures', () => {
+  assert.equal(
+    timePolicyViolations.length,
+    0,
+    `violations: ${timePolicyViolations.slice(0, 5).join('; ')}`,
+  );
+  return `${timePolicyChecked} stations checked`;
 });
 check('station-index.json consistent', () => {
   const index = readJson('data/station-index.json');

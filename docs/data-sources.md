@@ -996,7 +996,7 @@ npm run validate
 ## 7. 検証・QAレポート
 
 - 大学カタログQA: `npm run qa:universities`（`scripts/qa-reports/`）。読み仮名は全1,016大学で欠落0・不正文字0を確認。2026-12-23に大学名の旧称・略称・誤記26件を公式名称へ修正し、旧称・重複レコード6件をキャンパス単位で統合（`data/university-name-overrides.json`）
-- 自動検証: `npm run validate`（`scripts/validate.mjs`）。必須ファイル、大学カタログ・読み仮名、全461エントリ・route/station・station-index、地域設定、docs同期、`index.html` 版数、統合/名鉄/関西/中部/九州/東北/四国GTFSの構造（`calendar_dates`・時刻単調性・参照整合）を検証。全国横断の中間ファイルがある場合は cross-reachability / cross-routes の461エントリ件数も検証
+- 自動検証: `npm run validate`（`scripts/validate.mjs`）。必須ファイル、大学カタログ・読み仮名、全461エントリ・route/station・station-index、地域設定、docs同期、`index.html` 版数、統合/名鉄/関西/中部/九州/東北/四国GTFSの構造（`calendar_dates`・時刻単調性・参照整合）、**表示駅の日跨ぎ経路0件・04:00未満出発0件**を検証。全国横断の中間ファイルがある場合は cross-reachability / cross-routes の461エントリ件数も検証
 - 単体テスト: `npm test`（`scripts/reachability-cache.test.mjs`）。キャッシュ指紋の安定性・GTFS/入力変更時の失効・再利用判定・並列リミッタを検証
 - 近畿圏追加鉄道・未実装キャンパス追加のQA（2026-12-25）:
   - 大阪メトロ: 9路線・139停留所・7,058便・104,007 stop_times、時刻単調性違反0、境界範囲外発車は `skippedDeps` に記録（`osaka-metro-build.json`）
