@@ -89,277 +89,18 @@
   ],
   "needsReview": [
     {
-      "university": "グロービス経営大学院大学",
-      "campus": "東京校",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 81,
-      "nearestStation": "麴町 Kojimachi",
-      "notes": "公式サイト6ページ・PDF・画像を巡回したが1限時限の記載なし（通信制・オンライン中心の専門職大学院）。"
-    },
-    {
-      "university": "SBI大学院大学",
-      "campus": "東京キャンパス",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 93,
-      "nearestStation": "六本木一丁目 Roppongi-itchome",
-      "notes": "公式サイト6ページを巡回したが時限時刻の記載なし（通信教育の専門職大学院）。"
-    },
-    {
-      "university": "事業構想大学院大学",
-      "campus": "東京校",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 109,
-      "nearestStation": "表参道 Omote-sando",
-      "notes": "公式サイト6ページを巡回したが時限時刻の記載なし（ヒットは30周年イベント時刻のみ）。"
-    },
-    {
-      "university": "デジタルハリウッド大学",
-      "campus": "駿河台キャンパス",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 170,
-      "nearestStation": "御茶ノ水 Ochanomizu",
-      "notes": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。"
-    },
-    {
-      "university": "LCA大学院大学",
-      "campus": "LCA大学院大学",
-      "prefecture": "大阪府",
-      "region": "kansai",
-      "distanceMeters": 175,
-      "nearestStation": "西梅田",
-      "notes": "2011年に廃止された大学院大学で現存しない。"
-    },
-    {
-      "university": "情報セキュリティ大学院大学",
-      "campus": "情報セキュリティ大学院大学",
-      "prefecture": "神奈川県",
-      "region": "kanto",
-      "distanceMeters": 206,
-      "nearestStation": "横浜 Yokohama",
-      "notes": "公式サイト6ページ・PDF1件を確認したが時限時刻の記載なし。"
-    },
-    {
-      "university": "日本教育大学院大学",
-      "campus": "日本教育大学院大学",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 229,
-      "nearestStation": "麴町 Kojimachi",
-      "notes": "2017年に廃止（星槎大学大学院教育実践研究科へ再編）。"
-    },
-    {
-      "university": "上海大学",
-      "campus": "上海大学",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 263,
-      "nearestStation": "西武新宿 Seibu-Shinjuku",
-      "notes": "公式サイト6ページ・PDF2件を確認したが日本キャンパスの1限時限の記載なし。"
-    },
-    {
-      "university": "映画専門大学院大学",
-      "campus": "映画専門大学院大学",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 272,
-      "nearestStation": "西新宿五丁目 Nishi-shinjuku-gochome",
-      "notes": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。"
-    },
-    {
-      "university": "東京都立産業技術大学院大学",
-      "campus": "東京都立産業技術大学院大学",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 285,
-      "nearestStation": "品川シーサイド Shinagawa Seaside",
-      "notes": "公式サイト6ページ・PDF2件を確認したが1限時限の記載なし。"
-    },
-    {
       "university": "聖路加国際大学",
       "campus": "聖路加国際大学",
       "prefecture": "東京都",
       "region": "kanto",
       "distanceMeters": 293,
       "nearestStation": "築地 Tsukiji",
-      "notes": "公式サイト（university.luke.ac.jp）がHTTP 403で取得不可。"
-    },
-    {
-      "university": "学習院女子大学",
-      "campus": "学習院女子大学",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 298,
-      "nearestStation": "西早稲田 Nishi-waseda",
-      "notes": "2026年4月に学習院大学へ統合済み。公式サイトも取得不可。"
-    },
-    {
-      "university": "政策研究大学院大学",
-      "campus": "政策研究大学院大学",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 319,
-      "nearestStation": "乃木坂 Nogizaka",
-      "notes": "公式サイト6ページ・PDF2件（学修時間含む）を確認したが時限時刻の記載なし。"
-    },
-    {
-      "university": "日本歯科大学",
-      "campus": "東京キャンパス",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 326,
-      "nearestStation": "飯田橋 Iidabashi",
-      "notes": "公式サイト2ページを確認したが時限時刻の記載なし（学生便覧等は非公開）。"
-    },
-    {
-      "university": "武蔵野音楽大学",
-      "campus": "武蔵野音楽大学",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 362,
-      "nearestStation": "新桜台 Shin-Sakuradai",
-      "notes": "公式サイト6ページ・画像を確認したが時限時刻の記載なし。"
-    },
-    {
-      "university": "グロービス経営大学院大学",
-      "campus": "大阪校",
-      "prefecture": "大阪府",
-      "region": "kansai",
-      "distanceMeters": 392,
-      "nearestStation": "心斎橋",
-      "notes": "公式サイト6ページ・PDF・画像を巡回したが1限時限の記載なし。"
-    },
-    {
-      "university": "麻布大学",
-      "campus": "麻布大学",
-      "prefecture": "神奈川県",
-      "region": "kanto",
-      "distanceMeters": 415,
-      "nearestStation": "矢部 Yabe",
-      "notes": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。"
-    },
-    {
-      "university": "国際連合大学",
-      "campus": "国際連合大学",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 449,
-      "nearestStation": "表参道 Omote-sando",
-      "notes": "公式サイト1ページを確認したが時限時刻の記載なし（研究機関・大学院）。"
-    },
-    {
-      "university": "神戸情報大学院大学",
-      "campus": "神戸情報大学院大学",
-      "prefecture": "兵庫県",
-      "region": "kansai",
-      "distanceMeters": 460,
-      "nearestStation": "三ノ宮",
-      "notes": "公式サイト6ページ・PDF1件を確認したが時限時刻の記載なし。"
-    },
-    {
-      "university": "京都大学",
-      "campus": "宇治キャンパス",
-      "prefecture": "京都府",
-      "region": "kansai",
-      "distanceMeters": 546,
-      "nearestStation": "黄檗",
-      "notes": "公式サイト取得1ページ・PDF403のため1限時限を確認できず。"
-    },
-    {
-      "university": "京都情報大学院大学",
-      "campus": "京都駅前サテライト",
-      "prefecture": "京都府",
-      "region": "kansai",
-      "distanceMeters": 578,
-      "nearestStation": "東寺",
-      "notes": "公式サイト1ページを確認したが時限時刻の記載なし。"
-    },
-    {
-      "university": "京都大学",
-      "campus": "西部構内",
-      "prefecture": "京都府",
-      "region": "kansai",
-      "distanceMeters": 585,
-      "nearestStation": "出町柳",
-      "notes": "公式サイト6ページを巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "京都情報大学院大学",
-      "campus": "百万遍キャンパス",
-      "prefecture": "京都府",
-      "region": "kansai",
-      "distanceMeters": 607,
-      "nearestStation": "出町柳",
-      "notes": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。"
-    },
-    {
-      "university": "京都大学",
-      "campus": "吉田キャンパス",
-      "prefecture": "京都府",
-      "region": "kansai",
-      "distanceMeters": 650,
-      "nearestStation": "神宮丸太町",
-      "notes": "公式サイト6ページを巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "長浜バイオ大学",
-      "campus": "京都キャンパス河原町学者",
-      "prefecture": "京都府",
-      "region": "kansai",
-      "distanceMeters": 700,
-      "nearestStation": "出町柳",
-      "notes": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。"
-    },
-    {
-      "university": "東京工業大学",
-      "campus": "東京工業大学",
-      "prefecture": "神奈川県",
-      "region": "kanto",
-      "distanceMeters": 810,
-      "nearestStation": "青葉台 Aobadai",
-      "notes": "2024年に東京科学大学へ改称（カタログ旧称）。公式サイト6ページを巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "東京慈恵会医科大学",
-      "campus": "国領キャンパス",
-      "prefecture": "東京都",
-      "region": "kanto",
-      "distanceMeters": 859,
-      "nearestStation": "国領 Kokuryō",
-      "notes": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。"
+      "notes": "公式サイト（university.luke.ac.jp）がHTTP 403で取得不可。",
+      "reasonCode": "fetchBlocked"
     }
   ],
   "needsReviewReasons": {
-    "グロービス経営大学院大学|東京校": "公式サイト6ページ・PDF・画像を巡回したが1限時限の記載なし（通信制・オンライン中心の専門職大学院）。",
-    "SBI大学院大学|東京キャンパス": "公式サイト6ページを巡回したが時限時刻の記載なし（通信教育の専門職大学院）。",
-    "事業構想大学院大学|東京校": "公式サイト6ページを巡回したが時限時刻の記載なし（ヒットは30周年イベント時刻のみ）。",
-    "デジタルハリウッド大学|駿河台キャンパス": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。",
-    "LCA大学院大学|LCA大学院大学": "2011年に廃止された大学院大学で現存しない。",
-    "情報セキュリティ大学院大学|情報セキュリティ大学院大学": "公式サイト6ページ・PDF1件を確認したが時限時刻の記載なし。",
-    "日本教育大学院大学|日本教育大学院大学": "2017年に廃止（星槎大学大学院教育実践研究科へ再編）。",
-    "上海大学|上海大学": "公式サイト6ページ・PDF2件を確認したが日本キャンパスの1限時限の記載なし。",
-    "映画専門大学院大学|映画専門大学院大学": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。",
-    "東京都立産業技術大学院大学|東京都立産業技術大学院大学": "公式サイト6ページ・PDF2件を確認したが1限時限の記載なし。",
-    "聖路加国際大学|聖路加国際大学": "公式サイト（university.luke.ac.jp）がHTTP 403で取得不可。",
-    "学習院女子大学|学習院女子大学": "2026年4月に学習院大学へ統合済み。公式サイトも取得不可。",
-    "政策研究大学院大学|政策研究大学院大学": "公式サイト6ページ・PDF2件（学修時間含む）を確認したが時限時刻の記載なし。",
-    "日本歯科大学|東京キャンパス": "公式サイト2ページを確認したが時限時刻の記載なし（学生便覧等は非公開）。",
-    "武蔵野音楽大学|武蔵野音楽大学": "公式サイト6ページ・画像を確認したが時限時刻の記載なし。",
-    "グロービス経営大学院大学|大阪校": "公式サイト6ページ・PDF・画像を巡回したが1限時限の記載なし。",
-    "麻布大学|麻布大学": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。",
-    "国際連合大学|国際連合大学": "公式サイト1ページを確認したが時限時刻の記載なし（研究機関・大学院）。",
-    "神戸情報大学院大学|神戸情報大学院大学": "公式サイト6ページ・PDF1件を確認したが時限時刻の記載なし。",
-    "京都大学|宇治キャンパス": "公式サイト取得1ページ・PDF403のため1限時限を確認できず。",
-    "京都情報大学院大学|京都駅前サテライト": "公式サイト1ページを確認したが時限時刻の記載なし。",
-    "京都大学|西部構内": "公式サイト6ページを巡回したが時限時刻の記載なし。",
-    "京都情報大学院大学|百万遍キャンパス": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。",
-    "京都大学|吉田キャンパス": "公式サイト6ページを巡回したが時限時刻の記載なし。",
-    "長浜バイオ大学|京都キャンパス河原町学者": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。",
-    "東京工業大学|東京工業大学": "2024年に東京科学大学へ改称（カタログ旧称）。公式サイト6ページを巡回したが時限時刻の記載なし。",
-    "東京慈恵会医科大学|国領キャンパス": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。"
+    "聖路加国際大学|聖路加国際大学": "公式サイト（university.luke.ac.jp）がHTTP 403で取得不可。"
   },
   "resultsSummary": {
     "entriesBefore": 458,
@@ -441,5 +182,278 @@
         "new": 3
       }
     }
+  },
+  "excluded": [
+    {
+      "university": "グロービス経営大学院大学",
+      "campus": "東京校",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 81,
+      "nearestStation": "麴町 Kojimachi",
+      "notes": "公式サイト6ページ・PDF・画像を巡回したが1限時限の記載なし（通信制・オンライン中心の専門職大学院）。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "SBI大学院大学",
+      "campus": "東京キャンパス",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 93,
+      "nearestStation": "六本木一丁目 Roppongi-itchome",
+      "notes": "公式サイト6ページを巡回したが時限時刻の記載なし（通信教育の専門職大学院）。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "事業構想大学院大学",
+      "campus": "東京校",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 109,
+      "nearestStation": "表参道 Omote-sando",
+      "notes": "公式サイト6ページを巡回したが時限時刻の記載なし（ヒットは30周年イベント時刻のみ）。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "デジタルハリウッド大学",
+      "campus": "駿河台キャンパス",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 170,
+      "nearestStation": "御茶ノ水 Ochanomizu",
+      "notes": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "LCA大学院大学",
+      "campus": "LCA大学院大学",
+      "prefecture": "大阪府",
+      "region": "kansai",
+      "distanceMeters": 175,
+      "nearestStation": "西梅田",
+      "notes": "2011年に廃止された大学院大学で現存しない。",
+      "reasonCode": "closedAbolished"
+    },
+    {
+      "university": "情報セキュリティ大学院大学",
+      "campus": "情報セキュリティ大学院大学",
+      "prefecture": "神奈川県",
+      "region": "kanto",
+      "distanceMeters": 206,
+      "nearestStation": "横浜 Yokohama",
+      "notes": "公式サイト6ページ・PDF1件を確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "日本教育大学院大学",
+      "campus": "日本教育大学院大学",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 229,
+      "nearestStation": "麴町 Kojimachi",
+      "notes": "2017年に廃止（星槎大学大学院教育実践研究科へ再編）。",
+      "reasonCode": "closedAbolished"
+    },
+    {
+      "university": "上海大学",
+      "campus": "上海大学",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 263,
+      "nearestStation": "西武新宿 Seibu-Shinjuku",
+      "notes": "公式サイト6ページ・PDF2件を確認したが日本キャンパスの1限時限の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "映画専門大学院大学",
+      "campus": "映画専門大学院大学",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 272,
+      "nearestStation": "西新宿五丁目 Nishi-shinjuku-gochome",
+      "notes": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "東京都立産業技術大学院大学",
+      "campus": "東京都立産業技術大学院大学",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 285,
+      "nearestStation": "品川シーサイド Shinagawa Seaside",
+      "notes": "公式サイト6ページ・PDF2件を確認したが1限時限の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "学習院女子大学",
+      "campus": "学習院女子大学",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 298,
+      "nearestStation": "西早稲田 Nishi-waseda",
+      "notes": "2026年4月に学習院大学へ統合済み。公式サイトも取得不可。",
+      "reasonCode": "mergedRenamed"
+    },
+    {
+      "university": "政策研究大学院大学",
+      "campus": "政策研究大学院大学",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 319,
+      "nearestStation": "乃木坂 Nogizaka",
+      "notes": "公式サイト6ページ・PDF2件（学修時間含む）を確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "日本歯科大学",
+      "campus": "東京キャンパス",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 326,
+      "nearestStation": "飯田橋 Iidabashi",
+      "notes": "公式サイト2ページを確認したが時限時刻の記載なし（学生便覧等は非公開）。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "武蔵野音楽大学",
+      "campus": "武蔵野音楽大学",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 362,
+      "nearestStation": "新桜台 Shin-Sakuradai",
+      "notes": "公式サイト6ページ・画像を確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "グロービス経営大学院大学",
+      "campus": "大阪校",
+      "prefecture": "大阪府",
+      "region": "kansai",
+      "distanceMeters": 392,
+      "nearestStation": "心斎橋",
+      "notes": "公式サイト6ページ・PDF・画像を巡回したが1限時限の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "麻布大学",
+      "campus": "麻布大学",
+      "prefecture": "神奈川県",
+      "region": "kanto",
+      "distanceMeters": 415,
+      "nearestStation": "矢部 Yabe",
+      "notes": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "国際連合大学",
+      "campus": "国際連合大学",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 449,
+      "nearestStation": "表参道 Omote-sando",
+      "notes": "公式サイト1ページを確認したが時限時刻の記載なし（研究機関・大学院）。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "神戸情報大学院大学",
+      "campus": "神戸情報大学院大学",
+      "prefecture": "兵庫県",
+      "region": "kansai",
+      "distanceMeters": 460,
+      "nearestStation": "三ノ宮",
+      "notes": "公式サイト6ページ・PDF1件を確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "京都大学",
+      "campus": "宇治キャンパス",
+      "prefecture": "京都府",
+      "region": "kansai",
+      "distanceMeters": 546,
+      "nearestStation": "黄檗",
+      "notes": "公式サイト取得1ページ・PDF403のため1限時限を確認できず。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "京都情報大学院大学",
+      "campus": "京都駅前サテライト",
+      "prefecture": "京都府",
+      "region": "kansai",
+      "distanceMeters": 578,
+      "nearestStation": "東寺",
+      "notes": "公式サイト1ページを確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "京都大学",
+      "campus": "西部構内",
+      "prefecture": "京都府",
+      "region": "kansai",
+      "distanceMeters": 585,
+      "nearestStation": "出町柳",
+      "notes": "公式サイト6ページを巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "京都情報大学院大学",
+      "campus": "百万遍キャンパス",
+      "prefecture": "京都府",
+      "region": "kansai",
+      "distanceMeters": 607,
+      "nearestStation": "出町柳",
+      "notes": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "京都大学",
+      "campus": "吉田キャンパス",
+      "prefecture": "京都府",
+      "region": "kansai",
+      "distanceMeters": 650,
+      "nearestStation": "神宮丸太町",
+      "notes": "公式サイト6ページを巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "長浜バイオ大学",
+      "campus": "京都キャンパス河原町学者",
+      "prefecture": "京都府",
+      "region": "kansai",
+      "distanceMeters": 700,
+      "nearestStation": "出町柳",
+      "notes": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "東京工業大学",
+      "campus": "東京工業大学",
+      "prefecture": "神奈川県",
+      "region": "kanto",
+      "distanceMeters": 810,
+      "nearestStation": "青葉台 Aobadai",
+      "notes": "2024年に東京科学大学へ改称（カタログ旧称）。公式サイト6ページを巡回したが時限時刻の記載なし。",
+      "reasonCode": "mergedRenamed"
+    },
+    {
+      "university": "東京慈恵会医科大学",
+      "campus": "国領キャンパス",
+      "prefecture": "東京都",
+      "region": "kanto",
+      "distanceMeters": 859,
+      "nearestStation": "国領 Kokuryō",
+      "notes": "公式サイト6ページ・PDF2件を確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    }
+  ],
+  "excludedReasons": {
+    "noOfficialTimePublished": 22,
+    "closedAbolished": 2,
+    "mergedRenamed": 2
+  },
+  "statusSummary": {
+    "targets": 30,
+    "added": 3,
+    "needsReview": 1,
+    "excluded": 26
   }
 }

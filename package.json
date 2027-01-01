@@ -13,6 +13,7 @@
     "test": "node --test scripts/reachability-cache.test.mjs scripts/stop-coordinates.test.mjs",
     "validate": "node scripts/validate.mjs",
     "survey:expansion": "node scripts/survey-expansion.mjs",
-    "crawl:official": "node scripts/research/crawl-official.mjs"
+    "crawl:official": "node scripts/research/crawl-official.mjs",
+    "classify:candidates": "node scripts/research/classify-candidates.mjs"
   }
 }

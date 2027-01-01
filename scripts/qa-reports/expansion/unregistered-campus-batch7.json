@@ -162,250 +162,8 @@
       "notes": "公式PDFに令和7年度現行時限「Ⅰ時限 8:40～10:10」と「本荘・九品寺・大江キャンパスの授業時間帯は変更ありません」の注記を確認。"
     }
   ],
-  "needsReview": [
-    {
-      "university": "名古屋文化短期大学",
-      "campus": "名古屋文化短期大学",
-      "prefecture": "愛知県",
-      "region": "nagoya",
-      "distanceMeters": 203,
-      "nearestStation": "新栄町",
-      "notes": "公式サイト・在学生ページを巡回したが1限の時計時刻の記載を確認できず。"
-    },
-    {
-      "university": "名古屋産業大学",
-      "campus": "名古屋産業大学",
-      "prefecture": "愛知県",
-      "region": "nagoya",
-      "distanceMeters": 528,
-      "nearestStation": "尾張旭",
-      "notes": "公式教務課ページ等に時限時刻の記載なし（休講基準の「1限目から実施」のみ）。"
-    },
-    {
-      "university": "名古屋短期大学",
-      "campus": "名古屋短期大学",
-      "prefecture": "愛知県",
-      "region": "nagoya",
-      "distanceMeters": 577,
-      "nearestStation": "中京競馬場前",
-      "notes": "在学生・履修案内・時間割例ページおよびシラバスPDFを確認したが時限時刻の記載なし。"
-    },
-    {
-      "university": "名古屋芸術大学",
-      "campus": "東キャンパス",
-      "prefecture": "愛知県",
-      "region": "nagoya",
-      "distanceMeters": 703,
-      "nearestStation": "徳重・名古屋芸大",
-      "notes": "公式在学生ページ・履修ガイドPDFを巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "名古屋芸術大学",
-      "campus": "西キャンパス",
-      "prefecture": "愛知県",
-      "region": "nagoya",
-      "distanceMeters": 1032,
-      "nearestStation": "徳重・名古屋芸大",
-      "notes": "公式在学生ページ・履修ガイドPDFを巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "愛知みずほ短期大学",
-      "campus": "愛知みずほ短期大学",
-      "prefecture": "愛知県",
-      "region": "nagoya",
-      "distanceMeters": 825,
-      "nearestStation": "神宮前",
-      "notes": "公式在学生ページ・トップページを巡回したが1限時限の記載なし。"
-    },
-    {
-      "university": "愛知県立芸術大学",
-      "campus": "愛知県立芸術大学",
-      "prefecture": "愛知県",
-      "region": "nagoya",
-      "distanceMeters": 878,
-      "nearestStation": "芸大通",
-      "notes": "公式学事暦・シラバスページ等を巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "愛知産業大学短期大学",
-      "campus": "愛知産業大学短期大学",
-      "prefecture": "愛知県",
-      "region": "nagoya",
-      "distanceMeters": 925,
-      "nearestStation": "藤川",
-      "notes": "公式は通信教育部中心で、公開情報に1限時限の記載なし。"
-    },
-    {
-      "university": "愛知文教女子短期大学",
-      "campus": "愛知文教女子短期大学",
-      "prefecture": "愛知県",
-      "region": "nagoya",
-      "distanceMeters": 1309,
-      "nearestStation": "国府宮",
-      "notes": "公式サイトを巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "名古屋葵大学",
-      "campus": "名古屋葵大学",
-      "prefecture": "愛知県",
-      "region": "nagoya",
-      "distanceMeters": 313,
-      "nearestStation": "瑞穂区役所",
-      "notes": "公式履修要項PDF等を確認したが1限時限表の記載なし。"
-    },
-    {
-      "university": "尚絅大学",
-      "campus": "尚絅大学",
-      "prefecture": "熊本県",
-      "region": "kyushu",
-      "distanceMeters": 167,
-      "nearestStation": "交通局前",
-      "notes": "公式サイト（尚絅学園）を巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "尚絅大学短期大学部",
-      "campus": "尚絅大学短期大学部",
-      "prefecture": "熊本県",
-      "region": "kyushu",
-      "distanceMeters": 157,
-      "nearestStation": "交通局前",
-      "notes": "公式サイト（尚絅学園）を巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "崇城大学",
-      "campus": "崇城大学",
-      "prefecture": "熊本県",
-      "region": "kyushu",
-      "distanceMeters": 1089,
-      "nearestStation": "池田",
-      "notes": "公式在学生ページ・PDFを確認したが時限時刻の記載なし。"
-    },
-    {
-      "university": "高知学園大学",
-      "campus": "高知学園大学",
-      "prefecture": "高知県",
-      "region": "shikoku",
-      "distanceMeters": 729,
-      "nearestStation": "旭駅前通",
-      "notes": "公式サイト・在学生ページを巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "高知学園短期大学",
-      "campus": "高知学園短期大学",
-      "prefecture": "高知県",
-      "region": "shikoku",
-      "distanceMeters": 572,
-      "nearestStation": "旭町三丁目",
-      "notes": "公式サイト・在学生ページを巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "柴田学園大学短期大学部",
-      "campus": "柴田学園大学短期大学部",
-      "prefecture": "青森県",
-      "region": "tohoku",
-      "distanceMeters": 368,
-      "nearestStation": "中央弘前",
-      "notes": "公式Q&Aに90分/135分授業の記載はあるが1限開始時刻の記載なし。カリキュラムPDFにも時刻なし。"
-    },
-    {
-      "university": "神戸松蔭大学",
-      "campus": "神戸松蔭大学",
-      "prefecture": "兵庫県",
-      "region": "kansai",
-      "distanceMeters": 1038,
-      "nearestStation": "六甲",
-      "notes": "公式2027ガイドPDF・学生ページを巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "森ノ宮医療大学",
-      "campus": "森ノ宮医療大学",
-      "prefecture": "大阪府",
-      "region": "kansai",
-      "distanceMeters": 229,
-      "nearestStation": "コスモスクエア",
-      "notes": "公式学生生活・情報公表PDFを確認したが時限時刻の記載なし。"
-    },
-    {
-      "university": "京都薬科大学",
-      "campus": "京都薬科大学",
-      "prefecture": "京都府",
-      "region": "kansai",
-      "distanceMeters": 607,
-      "nearestStation": "京阪山科",
-      "notes": "公式年間スケジュールページ等を巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "大阪音楽大学",
-      "campus": "大阪音楽大学",
-      "prefecture": "大阪府",
-      "region": "kansai",
-      "distanceMeters": 583,
-      "nearestStation": "庄内",
-      "notes": "公式サイトを巡回したが時限時刻の記載なし（取得不可ページあり）。"
-    },
-    {
-      "university": "大阪音楽大学短期大学部",
-      "campus": "大阪音楽大学短期大学部",
-      "prefecture": "大阪府",
-      "region": "kansai",
-      "distanceMeters": 653,
-      "nearestStation": "庄内",
-      "notes": "公式サイトを巡回したが時限時刻の記載なし（取得不可ページあり）。"
-    },
-    {
-      "university": "神戸医療未来大学",
-      "campus": "神戸三宮サテライトキャンパス",
-      "prefecture": "兵庫県",
-      "region": "kansai",
-      "distanceMeters": 185,
-      "nearestStation": "三ノ宮",
-      "notes": "公式サイトを巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "神戸医療未来大学",
-      "campus": "大阪天王寺キャンパス",
-      "prefecture": "大阪府",
-      "region": "kansai",
-      "distanceMeters": 209,
-      "nearestStation": "桃谷",
-      "notes": "公式サイトを巡回したが時限時刻の記載なし。"
-    },
-    {
-      "university": "日本経済大学",
-      "campus": "神戸三宮キャンパス",
-      "prefecture": "兵庫県",
-      "region": "kansai",
-      "distanceMeters": 189,
-      "nearestStation": "三ノ宮",
-      "notes": "公式神戸キャンパスサイトを確認したが時限時刻の記載なし。"
-    }
-  ],
-  "needsReviewReasons": {
-    "名古屋文化短期大学|名古屋文化短期大学": "公式サイト・在学生ページを巡回したが1限の時計時刻の記載を確認できず。",
-    "名古屋産業大学|名古屋産業大学": "公式教務課ページ等に時限時刻の記載なし（休講基準の「1限目から実施」のみ）。",
-    "名古屋短期大学|名古屋短期大学": "在学生・履修案内・時間割例ページおよびシラバスPDFを確認したが時限時刻の記載なし。",
-    "名古屋芸術大学|東キャンパス": "公式在学生ページ・履修ガイドPDFを巡回したが時限時刻の記載なし。",
-    "名古屋芸術大学|西キャンパス": "公式在学生ページ・履修ガイドPDFを巡回したが時限時刻の記載なし。",
-    "愛知みずほ短期大学|愛知みずほ短期大学": "公式在学生ページ・トップページを巡回したが1限時限の記載なし。",
-    "愛知県立芸術大学|愛知県立芸術大学": "公式学事暦・シラバスページ等を巡回したが時限時刻の記載なし。",
-    "愛知産業大学短期大学|愛知産業大学短期大学": "公式は通信教育部中心で、公開情報に1限時限の記載なし。",
-    "愛知文教女子短期大学|愛知文教女子短期大学": "公式サイトを巡回したが時限時刻の記載なし。",
-    "名古屋葵大学|名古屋葵大学": "公式履修要項PDF等を確認したが1限時限表の記載なし。",
-    "尚絅大学|尚絅大学": "公式サイト（尚絅学園）を巡回したが時限時刻の記載なし。",
-    "尚絅大学短期大学部|尚絅大学短期大学部": "公式サイト（尚絅学園）を巡回したが時限時刻の記載なし。",
-    "崇城大学|崇城大学": "公式在学生ページ・PDFを確認したが時限時刻の記載なし。",
-    "高知学園大学|高知学園大学": "公式サイト・在学生ページを巡回したが時限時刻の記載なし。",
-    "高知学園短期大学|高知学園短期大学": "公式サイト・在学生ページを巡回したが時限時刻の記載なし。",
-    "柴田学園大学短期大学部|柴田学園大学短期大学部": "公式Q&Aに90分/135分授業の記載はあるが1限開始時刻の記載なし。カリキュラムPDFにも時刻なし。",
-    "神戸松蔭大学|神戸松蔭大学": "公式2027ガイドPDF・学生ページを巡回したが時限時刻の記載なし。",
-    "森ノ宮医療大学|森ノ宮医療大学": "公式学生生活・情報公表PDFを確認したが時限時刻の記載なし。",
-    "京都薬科大学|京都薬科大学": "公式年間スケジュールページ等を巡回したが時限時刻の記載なし。",
-    "大阪音楽大学|大阪音楽大学": "公式サイトを巡回したが時限時刻の記載なし（取得不可ページあり）。",
-    "大阪音楽大学短期大学部|大阪音楽大学短期大学部": "公式サイトを巡回したが時限時刻の記載なし（取得不可ページあり）。",
-    "神戸医療未来大学|神戸三宮サテライトキャンパス": "公式サイトを巡回したが時限時刻の記載なし。",
-    "神戸医療未来大学|大阪天王寺キャンパス": "公式サイトを巡回したが時限時刻の記載なし。",
-    "日本経済大学|神戸三宮キャンパス": "公式神戸キャンパスサイトを確認したが時限時刻の記載なし。"
-  },
+  "needsReview": [],
+  "needsReviewReasons": {},
   "resultsSummary": {
     "entriesBefore": 452,
     "entriesAfter": 458,
@@ -491,5 +249,257 @@
         "new": 6
       }
     }
+  },
+  "excluded": [
+    {
+      "university": "名古屋文化短期大学",
+      "campus": "名古屋文化短期大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 203,
+      "nearestStation": "新栄町",
+      "notes": "公式サイト・在学生ページを巡回したが1限の時計時刻の記載を確認できず。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "名古屋産業大学",
+      "campus": "名古屋産業大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 528,
+      "nearestStation": "尾張旭",
+      "notes": "公式教務課ページ等に時限時刻の記載なし（休講基準の「1限目から実施」のみ）。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "名古屋短期大学",
+      "campus": "名古屋短期大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 577,
+      "nearestStation": "中京競馬場前",
+      "notes": "在学生・履修案内・時間割例ページおよびシラバスPDFを確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "名古屋芸術大学",
+      "campus": "東キャンパス",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 703,
+      "nearestStation": "徳重・名古屋芸大",
+      "notes": "公式在学生ページ・履修ガイドPDFを巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "名古屋芸術大学",
+      "campus": "西キャンパス",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 1032,
+      "nearestStation": "徳重・名古屋芸大",
+      "notes": "公式在学生ページ・履修ガイドPDFを巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "愛知みずほ短期大学",
+      "campus": "愛知みずほ短期大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 825,
+      "nearestStation": "神宮前",
+      "notes": "公式在学生ページ・トップページを巡回したが1限時限の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "愛知県立芸術大学",
+      "campus": "愛知県立芸術大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 878,
+      "nearestStation": "芸大通",
+      "notes": "公式学事暦・シラバスページ等を巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "愛知産業大学短期大学",
+      "campus": "愛知産業大学短期大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 925,
+      "nearestStation": "藤川",
+      "notes": "公式は通信教育部中心で、公開情報に1限時限の記載なし。",
+      "reasonCode": "correspondence"
+    },
+    {
+      "university": "愛知文教女子短期大学",
+      "campus": "愛知文教女子短期大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 1309,
+      "nearestStation": "国府宮",
+      "notes": "公式サイトを巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "名古屋葵大学",
+      "campus": "名古屋葵大学",
+      "prefecture": "愛知県",
+      "region": "nagoya",
+      "distanceMeters": 313,
+      "nearestStation": "瑞穂区役所",
+      "notes": "公式履修要項PDF等を確認したが1限時限表の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "尚絅大学",
+      "campus": "尚絅大学",
+      "prefecture": "熊本県",
+      "region": "kyushu",
+      "distanceMeters": 167,
+      "nearestStation": "交通局前",
+      "notes": "公式サイト（尚絅学園）を巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "尚絅大学短期大学部",
+      "campus": "尚絅大学短期大学部",
+      "prefecture": "熊本県",
+      "region": "kyushu",
+      "distanceMeters": 157,
+      "nearestStation": "交通局前",
+      "notes": "公式サイト（尚絅学園）を巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "崇城大学",
+      "campus": "崇城大学",
+      "prefecture": "熊本県",
+      "region": "kyushu",
+      "distanceMeters": 1089,
+      "nearestStation": "池田",
+      "notes": "公式在学生ページ・PDFを確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "高知学園大学",
+      "campus": "高知学園大学",
+      "prefecture": "高知県",
+      "region": "shikoku",
+      "distanceMeters": 729,
+      "nearestStation": "旭駅前通",
+      "notes": "公式サイト・在学生ページを巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "高知学園短期大学",
+      "campus": "高知学園短期大学",
+      "prefecture": "高知県",
+      "region": "shikoku",
+      "distanceMeters": 572,
+      "nearestStation": "旭町三丁目",
+      "notes": "公式サイト・在学生ページを巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "柴田学園大学短期大学部",
+      "campus": "柴田学園大学短期大学部",
+      "prefecture": "青森県",
+      "region": "tohoku",
+      "distanceMeters": 368,
+      "nearestStation": "中央弘前",
+      "notes": "公式Q&Aに90分/135分授業の記載はあるが1限開始時刻の記載なし。カリキュラムPDFにも時刻なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "神戸松蔭大学",
+      "campus": "神戸松蔭大学",
+      "prefecture": "兵庫県",
+      "region": "kansai",
+      "distanceMeters": 1038,
+      "nearestStation": "六甲",
+      "notes": "公式2027ガイドPDF・学生ページを巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "森ノ宮医療大学",
+      "campus": "森ノ宮医療大学",
+      "prefecture": "大阪府",
+      "region": "kansai",
+      "distanceMeters": 229,
+      "nearestStation": "コスモスクエア",
+      "notes": "公式学生生活・情報公表PDFを確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "京都薬科大学",
+      "campus": "京都薬科大学",
+      "prefecture": "京都府",
+      "region": "kansai",
+      "distanceMeters": 607,
+      "nearestStation": "京阪山科",
+      "notes": "公式年間スケジュールページ等を巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "大阪音楽大学",
+      "campus": "大阪音楽大学",
+      "prefecture": "大阪府",
+      "region": "kansai",
+      "distanceMeters": 583,
+      "nearestStation": "庄内",
+      "notes": "公式サイトを巡回したが時限時刻の記載なし（取得不可ページあり）。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "大阪音楽大学短期大学部",
+      "campus": "大阪音楽大学短期大学部",
+      "prefecture": "大阪府",
+      "region": "kansai",
+      "distanceMeters": 653,
+      "nearestStation": "庄内",
+      "notes": "公式サイトを巡回したが時限時刻の記載なし（取得不可ページあり）。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "神戸医療未来大学",
+      "campus": "神戸三宮サテライトキャンパス",
+      "prefecture": "兵庫県",
+      "region": "kansai",
+      "distanceMeters": 185,
+      "nearestStation": "三ノ宮",
+      "notes": "公式サイトを巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "神戸医療未来大学",
+      "campus": "大阪天王寺キャンパス",
+      "prefecture": "大阪府",
+      "region": "kansai",
+      "distanceMeters": 209,
+      "nearestStation": "桃谷",
+      "notes": "公式サイトを巡回したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    },
+    {
+      "university": "日本経済大学",
+      "campus": "神戸三宮キャンパス",
+      "prefecture": "兵庫県",
+      "region": "kansai",
+      "distanceMeters": 189,
+      "nearestStation": "三ノ宮",
+      "notes": "公式神戸キャンパスサイトを確認したが時限時刻の記載なし。",
+      "reasonCode": "noOfficialTimePublished"
+    }
+  ],
+  "excludedReasons": {
+    "noOfficialTimePublished": 23,
+    "correspondence": 1
+  },
+  "statusSummary": {
+    "targets": 30,
+    "added": 6,
+    "needsReview": 0,
+    "excluded": 24
   }
 }
