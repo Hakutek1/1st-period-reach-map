@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import {journeySpansMultipleDays, parseHHMM} from './calendar-day.mjs';
+import {DAY_START_DEPARTURE_MINUTES, departsBeforeDayStart, journeySpansMultipleDays, parseHHMM} from './calendar-day.mjs';
 
 const leg = (dep, arr) => [null, true, '', '', '', null, null, '', null, null, dep, arr, null];
 
@@ -11,6 +11,16 @@ test('parseHHMM parses valid times and rejects invalid values', () => {
   assert.equal(parseHHMM('24:00'), null);
   assert.equal(parseHHMM('12:60'), null);
   assert.equal(parseHHMM(''), null);
+});
+
+test('departsBeforeDayStart rejects 00-03 departures and allows 04:00 onward', () => {
+  assert.equal(DAY_START_DEPARTURE_MINUTES, 240);
+  assert.equal(departsBeforeDayStart('00:23'), true);
+  assert.equal(departsBeforeDayStart('03:59'), true);
+  assert.equal(departsBeforeDayStart('04:00'), false);
+  assert.equal(departsBeforeDayStart('05:08'), false);
+  assert.equal(departsBeforeDayStart('8:11'), false);
+  assert.equal(departsBeforeDayStart(''), false);
 });
 
 test('journeySpansMultipleDays detects previous-day departure arriving next morning', () => {

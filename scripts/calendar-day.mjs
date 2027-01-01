@@ -7,6 +7,14 @@ export function parseHHMM(value) {
   return h * 60 + min;
 }
 
+export const DAY_START_DEPARTURE_MINUTES = 4 * 60;
+
+export function departsBeforeDayStart(departureHHMM, minMinutes = DAY_START_DEPARTURE_MINUTES) {
+  const start = parseHHMM(departureHHMM);
+  if (start === null) return false;
+  return start < minMinutes;
+}
+
 // Returns true when the first transit departure and the final transit arrival
 // fall on different calendar days (times are unwrapped forward from departure).
 export function journeySpansMultipleDays(departureHHMM, legs) {

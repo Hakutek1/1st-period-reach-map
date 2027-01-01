@@ -14,7 +14,11 @@ import {
   createCrossCacheKey,
   hashFileList,
 } from './reachability-cache.mjs';
-import {journeySpansMultipleDays} from './calendar-day.mjs';
+import {
+  DAY_START_DEPARTURE_MINUTES,
+  departsBeforeDayStart,
+  journeySpansMultipleDays,
+} from './calendar-day.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..');
@@ -30,6 +34,9 @@ const WALK_RADIUS_METERS = Number(process.env.CROSS_WALK_RADIUS_METERS || 800);
 const WALK_STREET_FACTOR = 1.2;
 const WALK_METERS_PER_MIN = 80;
 const PREV_DAY_START_SEC = Number(process.env.CROSS_PREV_DAY_START_SEC || -2 * 3600);
+const MIN_DEPARTURE_SEC = Number(
+  process.env.CROSS_MIN_DEPARTURE_SEC || DAY_START_DEPARTURE_MINUTES * 60,
+);
 const TRANSFER_SLACK_SEC = Number(process.env.CROSS_TRANSFER_SLACK_SEC ?? 120);
 const MAX_ROUNDS = 20;
 const NEG = -1_000_000_000;
@@ -201,23 +208,19 @@ async function main() {
   const calendar = await readCsv(path.join(JAPAN_DIR, 'calendar.txt'));
   const calendarDatesPath = path.join(JAPAN_DIR, 'calendar_dates.txt');
   const calendarDates = fs.existsSync(calendarDatesPath) ? await readCsv(calendarDatesPath) : [];
-  const prevDate = previousDateJst(QUERY_DATE);
   const currentServices = activeServices(calendar, calendarDates, QUERY_DATE);
-  const prevServices = activeServices(calendar, calendarDates, prevDate);
 
   const tripsRows = await readCsv(path.join(JAPAN_DIR, 'trips.txt'));
   const activeTripInfo = new Map();
   for (const t of tripsRows) {
-    const isCur = currentServices.has(t.service_id);
-    const isPrev = prevServices.has(t.service_id);
-    if (!isCur && !isPrev) continue;
+    if (!currentServices.has(t.service_id)) continue;
     const meta = {
       tripIdx: tripMetaByIndex.length,
       routeId: t.route_id,
       headsign: t.trip_headsign ?? '',
     };
     tripMetaByIndex.push(meta);
-    activeTripInfo.set(t.trip_id, {meta, isCur, isPrev});
+    activeTripInfo.set(t.trip_id, {meta, isCurrentDay: true});
   }
 
   const conns = [];
@@ -253,14 +256,12 @@ async function main() {
       const arr = toSec(arrival);
       const dep = toSec(departure);
       if (arr === null || dep === null) continue;
-      const relevantCur = info.isCur && arr <= maxDeadlineSec && dep <= maxDeadlineSec;
-      const relevantPrev =
-        info.isPrev &&
-        arr >= 22 * 3600 &&
-        arr <= maxDeadlineSec + 86400 &&
-        dep >= 22 * 3600 &&
-        dep <= maxDeadlineSec + 86400;
-      if (!relevantCur && !relevantPrev) continue;
+      const relevant =
+        info.isCurrentDay &&
+        dep >= MIN_DEPARTURE_SEC &&
+        dep <= maxDeadlineSec &&
+        arr <= maxDeadlineSec;
+      if (!relevant) continue;
       const idx = stopIdToIndex.get(stopId);
       if (idx === undefined) continue;
       let list = rowsByTrip.get(tripId);
@@ -276,15 +277,13 @@ async function main() {
       for (let i = 1; i < rows.length; i++) {
         const prev = rows[i - 1];
         const row = rows[i];
-        if (info.isCur && prev.dep <= maxDeadlineSec && row.arr <= maxDeadlineSec) {
+        if (
+          info.isCurrentDay &&
+          prev.dep >= MIN_DEPARTURE_SEC &&
+          prev.dep <= maxDeadlineSec &&
+          row.arr <= maxDeadlineSec
+        ) {
           conns.push({d: prev.idx, a: row.idx, dep: prev.dep, arr: row.arr, tripIdx: info.meta.tripIdx});
-        }
-        if (info.isPrev) {
-          const dA = prev.dep - 86400;
-          const aA = row.arr - 86400;
-          if (dA >= PREV_DAY_START_SEC && dA <= maxDeadlineSec && aA <= maxDeadlineSec) {
-            conns.push({d: prev.idx, a: row.idx, dep: dA, arr: aA, tripIdx: info.meta.tripIdx});
-          }
         }
       }
     }
@@ -452,6 +451,7 @@ async function main() {
   const candidatesByRegion = {};
   let totalReachable = 0;
   let excludedDayCrossing = 0;
+  let excludedBeforeDayStart = 0;
   const unionReachStations = new Set();
 
   const labels = new Int32Array(stops.length);
@@ -640,7 +640,11 @@ async function main() {
         minutes: Math.max(0, Math.round((firstStartSec - depSec) / 60)),
         transfers: Math.max(0, legs.length - 1),
       };
-      if (journeySpansMultipleDays(station.departure, legs)) {
+      if (depSec < MIN_DEPARTURE_SEC) {
+        excludedBeforeDayStart++;
+        continue;
+      }
+      if (journeySpansMultipleDays(station.departure, legs) || departsBeforeDayStart(station.departure)) {
         excludedDayCrossing++;
         continue;
       }
@@ -696,7 +700,7 @@ async function main() {
     crossRegion: 'japan',
     method: {
       description:
-        '主地域の計算結果を再利用し、300km以内の他地域鉄道駅からの到達を全国統合GTFSの逆CSA（時刻表スキャン）で計算。前日深夜便（22時以降）を含むが、出発日と最終到着日が異なる日跨ぎ経路は除外。徒歩乗換は停留所間直線距離800m以内を1.2倍補正・時速4.8km換算。OTP全国グラフの結果と1大学で一致検証済み。',
+        '主地域の計算結果を再利用し、300km以内の他地域鉄道駅からの到達を全国統合GTFSの逆CSA（時刻表スキャン）で計算。当日サービス日の04:00以降（当日始発の代替基準）の便のみを対象とし、前日深夜便・00〜03時台発・出発日と最終到着日が異なる日跨ぎ経路は除外。徒歩乗換は停留所間直線距離800m以内を1.2倍補正・時速4.8km換算。OTP全国グラフの結果と1大学で一致検証済み。',
       method: 'reverse-csa',
       searchWindow: SEARCH_WINDOW,
       campusWalkRadiusMeters: CAMPUS_WALK_RADIUS_METERS,
@@ -705,8 +709,9 @@ async function main() {
       walkingStreetFactor: WALK_STREET_FACTOR,
       walkingMetersPerMinute: WALK_METERS_PER_MIN,
       prevDayStartSec: PREV_DAY_START_SEC,
+      minDepartureSec: MIN_DEPARTURE_SEC,
       transferSlackSec: TRANSFER_SLACK_SEC,
-      serviceDates: {current: QUERY_DATE, previous: prevDate},
+      serviceDates: {current: QUERY_DATE},
       maxDeadline: secToHHMM(maxDeadlineSec),
       queryMode: 'light-first1-no-geometry',
     },
@@ -726,6 +731,7 @@ async function main() {
       candidateOrigins: totalCandidates,
       reachableOrigins: totalReachable,
       excludedDayCrossing,
+      excludedBeforeDayStart,
       candidatesByPrimaryRegion: candidatesByRegion,
       reachStationKeys: unionReachStations.size,
     },

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T13:50:24.795Z",
-  "phase": "全国横断の通学圏計算（他地域駅の反映・日跨ぎ除外）",
+  "generatedAt": "2027-01-01T14:00:11.424Z",
+  "phase": "全国横断の通学圏計算（他地域駅の反映・日跨ぎ除外・当日04:00以降限定）",
   "queryDate": "2026-12-18",
   "method": {
-    "description": "主地域の計算結果を再利用し、300km以内の他地域鉄道駅からの到達を全国統合GTFSの逆CSA（時刻表スキャン）で計算。前日深夜便（22時以降）を含むが、出発日と最終到着日が異なる日跨ぎ経路は除外。徒歩乗換は停留所間直線距離800m以内を1.2倍補正・時速4.8km換算。OTP全国グラフの結果と1大学で一致検証済み。",
+    "description": "主地域の計算結果を再利用し、300km以内の他地域鉄道駅からの到達を全国統合GTFSの逆CSA（時刻表スキャン）で計算。当日サービス日の04:00以降（当日始発の代替基準）の便のみを対象とし、前日深夜便・00〜03時台発・出発日と最終到着日が異なる日跨ぎ経路は除外。徒歩乗換は停留所間直線距離800m以内を1.2倍補正・時速4.8km換算。OTP全国グラフの結果と1大学で一致検証済み。",
     "method": "reverse-csa",
     "searchWindow": "PT6H",
     "campusWalkRadiusMeters": 1500,
@@ -12,10 +12,10 @@
     "walkingStreetFactor": 1.2,
     "walkingMetersPerMinute": 80,
     "prevDayStartSec": -7200,
+    "minDepartureSec": 14400,
     "transferSlackSec": 120,
     "serviceDates": {
-      "current": "2026-12-18",
-      "previous": "2026-12-17"
+      "current": "2026-12-18"
     },
     "maxDeadline": "09:29",
     "queryMode": "light-first1-no-geometry"
@@ -30,17 +30,18 @@
     "railStops": 4188
   },
   "otpValidation": {
-    "note": "日跨ぎ除外前の検証として、OTP全国グラフの大阪大学 豊中キャンパス到達199駅がすべて逆CSA結果に含まれることを確認。日跨ぎ除外後は両方から前日深夜発の日跨ぎ経路を除外する方針のため、OTP199駅全体との包含関係は日跨ぎ除外前の検証値。",
+    "note": "日跨ぎ除外前の検証として、OTP全国グラフの大阪大学 豊中キャンパス到達199駅がすべて逆CSA結果に含まれることを確認。現在は日跨ぎ・当日00〜03時台発を除外し当日04:00以降の便のみを表示するため、OTP199駅全体との包含関係は旧検証値。",
     "otpReachable": 199,
-    "csaReachableBeforeDayCrossing": 540,
-    "csaReachableAfterDayCrossing": 99
+    "csaReachableBeforeRestrictions": 540,
+    "csaReachableAfterRestrictions": 18
   },
   "stats": {
-    "connections": 584474,
+    "connections": 488274,
     "walkingEdges": 149337,
     "candidateOrigins": 585405,
-    "reachableOrigins": 45558,
-    "excludedDayCrossing": 81287,
+    "reachableOrigins": 37448,
+    "excludedDayCrossing": 0,
+    "excludedBeforeDayStart": 0,
     "candidatesByPrimaryRegion": {
       "kanto": 235116,
       "nagoya": 189464,
@@ -50,13 +51,17 @@
       "tohoku": 0,
       "shikoku": 4713
     },
-    "reachStationKeys": 2690
+    "reachStationKeys": 2677
   },
-  "dayCrossingRule": {
-    "policy": "最初の乗車と最後の降車が異なる暦日の経路は範囲外（表示しない）。同じ暦日内で完結する経路は残す。",
-    "baseExcluded": 485,
-    "crossExcluded": 81287,
-    "displayedDayCrossingRoutes": 0
+  "dayStartRule": {
+    "policy": "最初の乗車と最後の降車が異なる暦日の経路は範囲外。加えて当日00〜03時台発の便は除外し、当日04:00以降（当日始発の代替基準）の便のみを表示する。",
+    "minDeparture": "04:00",
+    "baseExcludedDayCrossing": 485,
+    "baseExcludedBeforeDayStart": 946,
+    "crossReachableBeforeDayStartCutoff": 45558,
+    "crossReachableAfterDayStartCutoff": 37448,
+    "displayedDayCrossingRoutes": 0,
+    "displayedBeforeDayStartRoutes": 0
   },
   "validation": {
     "duplicateStationKeys": 0,
@@ -64,20 +69,21 @@
     "timeBackwards": 0,
     "deadlineViolations": 0,
     "departureMismatches": 0,
-    "dayCrossingRoutes": 0
+    "dayCrossingRoutes": 0,
+    "beforeDayStartRoutes": 0
   },
   "totals": {
     "entries": 461,
     "universities": 317,
     "baseReachableEntriesRaw": 556490,
     "baseExcludedDayCrossing": 485,
-    "baseReachableEntriesDisplayed": 556005,
-    "crossReachableEntries": 45558,
-    "crossExcludedDayCrossing": 81287,
-    "totalReachableEntries": 601563,
+    "baseExcludedBeforeDayStart": 946,
+    "baseReachableEntriesDisplayed": 555059,
+    "crossReachableEntries": 37448,
+    "totalReachableEntries": 592507,
     "crossCandidateOrigins": 585405,
     "stationIndexStations": 3945,
-    "stationIndexReachEntries": 601563,
+    "stationIndexReachEntries": 592507,
     "stationIndexBefore": {
       "stations": 3917,
       "reachEntries": 556490
@@ -145,7 +151,7 @@
     "kanto": {
       "entries": 257,
       "universities": 170,
-      "min": 762,
+      "min": 415,
       "max": 1893,
       "searchedMin": 2240,
       "searchedMax": 3086
@@ -153,7 +159,7 @@
     "nagoya": {
       "entries": 65,
       "universities": 45,
-      "min": 423,
+      "min": 409,
       "max": 727,
       "searchedMin": 3373,
       "searchedMax": 3719
@@ -161,8 +167,8 @@
     "kansai": {
       "entries": 88,
       "universities": 59,
-      "min": 788,
-      "max": 1288,
+      "min": 767,
+      "max": 1273,
       "searchedMin": 1846,
       "searchedMax": 2015
     },
@@ -201,7 +207,7 @@
   },
   "osakaUniversityToyonaka": {
     "baseReachable": 785,
-    "crossReachable": 99,
+    "crossReachable": 18,
     "chubuExamples": [
       {
         "name": "関ケ原",
@@ -237,7 +243,7 @@
   },
   "osakaPrefExample": {
     "name": "大阪樟蔭女子大学",
-    "crossReachable": 280,
+    "crossReachable": 215,
     "examples": [
       {
         "name": "醒ケ井",
