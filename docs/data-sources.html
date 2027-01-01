@@ -75,15 +75,15 @@
 <p>本アプリは非公式の可視化ツールであり、大学・交通事業者・自治体とは提携・承認関係がありません。掲載内容は公開情報を基に作成していますが、正確性・最新性は保証しません。進学・通学の判断では必ず各公式情報を確認してください。</p>
 <h2>1. 対象範囲</h2>
 <ul>
-<li>大学・キャンパス: 1,016大学 / 1,477キャンパスのカタログ（<code>data/universities.json</code>）のうち、1限時刻を公式情報で確認でき、かつ対象GTFSの停留所から1.5km以内にある445エントリ（302大学）<ul>
+<li>大学・キャンパス: 1,016大学 / 1,477キャンパスのカタログ（<code>data/universities.json</code>）のうち、1限時刻を公式情報で確認でき、かつ対象GTFSの停留所から1.5km以内にある448エントリ（305大学）<ul>
 <li>関東圏: 254エントリ（167大学）</li>
 <li>名古屋圏: 60エントリ（41大学）</li>
 <li>関西圏: 88エントリ（59大学）</li>
-<li>中部・東海圏: 25エントリ（25大学）</li>
+<li>中部・東海圏: 28エントリ（28大学）</li>
 <li>九州・沖縄圏: 6エントリ（5大学）</li>
 <li>東北圏: 7エントリ（5大学）</li>
 <li>四国圏: 5エントリ（2大学）</li>
-<li>追加済み大学の未実装キャンパスはPhase 10/11で計60件（24＋36）、再抽出した既存大学の未実装キャンパスはPhase 16で5件を追加。未登録大学キャンパスはPhase 12〜15（3.21〜3.24）で計80件（20×4バッチ）を追加し、全445エントリ / 302大学。詳細は 3.19〜3.25 と <code>scripts/qa-reports/research/missing-campuses/README.md</code></li>
+<li>追加済み大学の未実装キャンパスはPhase 10/11で計60件（24＋36）、再抽出した既存大学の未実装キャンパスはPhase 16で5件を追加。未登録大学キャンパスはPhase 12〜15（3.21〜3.24）で計80件（20×4バッチ）、Phase 17（3.26）で中部・東海圏3件を追加し、全448エントリ / 305大学。詳細は 3.19〜3.26 と <code>scripts/qa-reports/research/missing-campuses/README.md</code></li>
 </ul>
 </li>
 <li>経路検索対象の鉄道GTFS:<ul>
@@ -628,6 +628,19 @@
 <li><strong>再調査で確認できず保留</strong>: 大阪歯科大学 天満橋・牧野、淑徳大学 千葉第二、新渡戸文化短期大学 中野臨検、愛知学院大学 楠元、大阪成蹊大学 駅前。その他、施設・サテライト等で通常授業がない/公式時限を確認できない候補は引き続き保留。再抽出後の未実装キャンパスは88件、うち1.5km以内17件（関東12・近畿4・中部1）</li>
 <li><strong>計算</strong>: <code>DRY_RUN=1 npm run compute:reachability</code> で既存440件 reuse・新規5件 new（cache-miss 0）を確認。鉄道GTFS・OTPグラフは変更せず新規5件のみを計算。新規5件の到達駅数は799〜863/920（関西全体は761〜863/920）。<code>station-index.json</code> は3,848駅・546,780到達エントリ・445エントリ（302大学）</li>
 </ul>
+<h3>3.26 未登録大学キャンパス追加（第6バッチ・中部・東海圏）</h3>
+<ul>
+<li><strong>2027-01-01実施</strong>: <code>chubu</code> 地域（岐阜県・静岡県・三重県・長野県・山梨県）の未登録大学キャンパスを、<code>chubu_all</code> GTFSの鉄道停留所から1.5km以内で抽出（12大学12キャンパス）。小型サブエージェント3本（1本4対象、<code>web_search</code>/<code>web_fetch</code>/<code>write_file</code>限定、1対象3回・合計12回・15ターン/8分）で全12対象を確認し、3キャンパスを追加。全448エントリ / 305大学になった</li>
+<li><strong>追加3キャンパス</strong>（詳細・出典URLは <code>scripts/qa-reports/expansion/chubu-unregistered-campus-batch6.json</code>）:<ul>
+<li>信州豊南短期大学（09:10〜10:40）— 公式PDF「令和2年度前期 言語コミュニケーション学科 部分開講時間割表」の1時限記載</li>
+<li>山梨大学（09:00〜10:30）— 公式サイト「授業時間・年間予定表」のI 9:00〜10:30（医学部キャンパスは医学部授業時間割による旨の注記あり）</li>
+<li>山梨英和大学（09:00〜10:35）— 公式「2020年度からの学年暦と授業期間の変更について」の95分授業時間割</li>
+</ul>
+</li>
+<li><strong>保留（needsReview 9件）</strong>: 山梨学院大学、長野県立大学、三重県立看護大学（時刻表が画像のみ）、大垣女子短期大学（PDF取得504）、情報科学芸術大学院大学、LEC東京リーガルマインド大学院大学（校舎が予備校本校）、放送大学 静岡学習センター（通信制）、信州大学 南信州・飯田サテライト（本体時限表PDF取得失敗・サテライト適用未確認）、総合研究大学院大学（静岡県・研究指導中心）。詳細はレポートJSON</li>
+<li><strong>調査</strong>: 候補12対象・3本のサブエージェント（確認3件・needsReview 9件）。供給源調査時の5県カタログ母数は75大学/89キャンパスだが、既存chubu鉄道駅1,346駅から1.5km以内は12キャンパスだった</li>
+<li><strong>計算</strong>: <code>DRY_RUN=1 npm run compute:reachability</code> で既存445件 reuse・新規3件 new（cache-miss 0）を確認。鉄道GTFS・OTPグラフは変更せず新規3件のみを計算。新規3件の到達駅数は36〜101（候補駅数1,310〜1,339）。中部・東海圏全体は36〜864（候補駅数1,343）。<code>station-index.json</code> は3,900駅・547,017到達エントリ・448エントリ（305大学）</li>
+</ul>
 <h2>4. 地図・道路・駅座標・大学データ</h2>
 <h3>4.1 OpenStreetMap / Geofabrik</h3>
 <ul>
@@ -1070,7 +1083,7 @@ npm run validate</code></pre>
 <h2>7. 検証・QAレポート</h2>
 <ul>
 <li>大学カタログQA: <code>npm run qa:universities</code>（<code>scripts/qa-reports/</code>）。読み仮名は全1,016大学で欠落0・不正文字0を確認。2026-12-23に大学名の旧称・略称・誤記26件を公式名称へ修正し、旧称・重複レコード6件をキャンパス単位で統合（<code>data/university-name-overrides.json</code>）</li>
-<li>自動検証: <code>npm run validate</code>（<code>scripts/validate.mjs</code>）。必須ファイル、大学カタログ・読み仮名、全445エントリ・route/station・station-index、地域設定、docs同期、<code>index.html</code> 版数、統合/名鉄/関西/中部/九州/東北/四国GTFSの構造（<code>calendar_dates</code>・時刻単調性・参照整合）を検証</li>
+<li>自動検証: <code>npm run validate</code>（<code>scripts/validate.mjs</code>）。必須ファイル、大学カタログ・読み仮名、全448エントリ・route/station・station-index、地域設定、docs同期、<code>index.html</code> 版数、統合/名鉄/関西/中部/九州/東北/四国GTFSの構造（<code>calendar_dates</code>・時刻単調性・参照整合）を検証</li>
 <li>単体テスト: <code>npm test</code>（<code>scripts/reachability-cache.test.mjs</code>）。キャッシュ指紋の安定性・GTFS/入力変更時の失効・再利用判定・並列リミッタを検証</li>
 <li>近畿圏追加鉄道・未実装キャンパス追加のQA（2026-12-25）:<ul>
 <li>大阪メトロ: 9路線・139停留所・7,058便・104,007 stop_times、時刻単調性違反0、境界範囲外発車は <code>skippedDeps</code> に記録（<code>osaka-metro-build.json</code>）</li>

@@ -1,0 +1,229 @@
+{
+  "generatedAt": "2027-01-01T07:41:25.936Z",
+  "batch": "未登録大学キャンパス追加（第6バッチ・中部・東海圏3キャンパス）",
+  "method": "chubu地域（岐阜県・静岡県・三重県・長野県・山梨県）の未登録大学キャンパスを、chubu_all GTFSの鉄道停留所から1.5km以内で抽出（12大学12キャンパス）。小型サブエージェント3本（各4対象、web_search/web_fetch/write_file限定、1対象3回・合計12回・15ターン/8分）で全12対象を確認。",
+  "candidateExtraction": {
+    "campuses": 12,
+    "universities": 12,
+    "note": "供給源調査時の5県カタログ母数は75大学/89キャンパスだが、chubu_all鉄道駅1,346駅から1.5km以内は12キャンパス"
+  },
+  "researchedTargets": 12,
+  "confirmedFromResearch": 3,
+  "added": [
+    {
+      "id": "shinshu-honan-jc",
+      "name": "信州豊南短期大学",
+      "campus": "信州豊南短期大学",
+      "lat": 35.9729081,
+      "lng": 138.0026328,
+      "region": "chubu",
+      "firstPeriod": {
+        "start": "09:10",
+        "end": "10:40",
+        "sourceLabel": "令和2年度前期 言語コミュニケーション学科 部分開講時間割表（信州豊南短期大学 公式PDF）",
+        "sourceUrl": "http://www.honan.ac.jp/information/docs/c70a11a17e9e8e94979bd3a4ad28ecf28d819763.pdf",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#0f766e",
+      "prefecture": "長野県",
+      "distanceMeters": 1142,
+      "nearestStation": "宮木",
+      "reachableStations": 36,
+      "searchedStations": 1339,
+      "walkMinutes": 22,
+      "stationArrivalDeadline": "08:48"
+    },
+    {
+      "id": "yamanashi-u",
+      "name": "山梨大学",
+      "campus": "山梨大学",
+      "lat": 35.6780631,
+      "lng": 138.5743974,
+      "region": "chubu",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:30",
+        "sourceLabel": "山梨大学 授業時間・年間予定表（公式サイト）",
+        "sourceUrl": "https://www.yamanashi.ac.jp/campuslife/78",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#1d4ed8",
+      "prefecture": "山梨県",
+      "distanceMeters": 1296,
+      "nearestStation": "甲府",
+      "reachableStations": 101,
+      "searchedStations": 1317,
+      "walkMinutes": 20,
+      "stationArrivalDeadline": "08:40"
+    },
+    {
+      "id": "yamanashi-eiwa",
+      "name": "山梨英和大学",
+      "campus": "山梨英和大学",
+      "lat": 35.6615262,
+      "lng": 138.613561,
+      "region": "chubu",
+      "firstPeriod": {
+        "start": "09:00",
+        "end": "10:35",
+        "sourceLabel": "山梨英和大学「2020年度からの学年暦と授業期間の変更について」",
+        "sourceUrl": "https://www.yamanashi-eiwa.ac.jp/post-11905/",
+        "fetchedAt": "2027-01-01"
+      },
+      "color": "#7e22ce",
+      "prefecture": "山梨県",
+      "distanceMeters": 1326,
+      "nearestStation": "酒折",
+      "reachableStations": 100,
+      "searchedStations": 1310,
+      "walkMinutes": 34,
+      "stationArrivalDeadline": "08:26"
+    }
+  ],
+  "needsReview": [
+    {
+      "university": "山梨学院大学",
+      "campus": "山梨学院大学",
+      "prefecture": "山梨県",
+      "notes": "公式トップページ（https://www.ygu.ac.jp/）を取得し、在学生向け情報(https://www.ygu.ac.jp/for-students/)・共通教育センター等への導線は確認したが、1限の開始時刻・終了時刻の両方が明記された「授業時間／時限／時間割」ページまたはPDFに到達できなかった。site:ygu.ac.jp の検索では「2026年度 開講授業一覧」PDF（https://www.ygu.ac.jp/wp_ygu/wp-content/uploads/2026/04/88689eae4e3cd6fbbcf2c5acfbebc89e.pdf 等）のみヒットし、時限時刻の記載は検索結果上では確認できず。予算（対象あたり3回）を使い切ったため needsReview。次段では「在学生向け情報」配下の履修要綱／学生便覧PDF、または教学センターの時間割ページを直接確認する必要がある。",
+      "sourceUrl": "https://www.ygu.ac.jp/"
+    },
+    {
+      "university": "長野県立大学",
+      "campus": "長野県立大学",
+      "prefecture": "長野県",
+      "notes": "公式ドメインは www.u-nagano.ac.jp（長野市三輪8-49-7、長野電鉄「本郷」駅下車徒歩10分）。※ www.nagano.ac.jp は別法人の「長野大学」（上田市）であり本対象ではないため不採用。検索で公式サイト・キャンパス案内(https://www.u-nagano.ac.jp/about/campus/)・大学概要(https://www.u-nagano.ac.jp/about/outline/)の存在は確認したが、1限の開始・終了時刻が明記された授業時間／時限／時間割／学生便覧ページには到達できず。予算（対象あたり3回）を使い切ったため needsReview。次段では学生生活・教務系ページおよび学生便覧PDFを直接確認する必要がある。",
+      "sourceUrl": "https://www.u-nagano.ac.jp/"
+    },
+    {
+      "university": "三重県立看護大学",
+      "campus": "三重県立看護大学",
+      "prefecture": "三重県",
+      "notes": "公式サイトに「授業時間」ページ（https://www.mcn.ac.jp/授業時間/）が存在することを確認。しかし本文にはテキストでの時限時刻の記載がなく、時刻表は画像 https://www.mcn.ac.jp/wp/wp-content/uploads/2021/09/授業時間.jpg として埋め込まれているのみで、取得したHTMLからは1限の開始時刻・終了時刻を数値として確認できなかった。関連ページ「学年・学期・授業について」(https://www.mcn.ac.jp/life/class/) も検索結果上は時刻の記載を確認できず。予算（対象あたり3回）を使い切ったため needsReview。次段では上記画像のOCR確認、または学生便覧・履修要領PDFの直接確認が必要。",
+      "sourceUrl": "https://www.mcn.ac.jp/%E6%8E%88%E6%A5%AD%E6%99%82%E9%96%93/"
+    },
+    {
+      "university": "大垣女子短期大学",
+      "campus": "大垣女子短期大学",
+      "prefecture": "岐阜県",
+      "notes": "公式ドメインは www.ogaki-tandai.ac.jp。site:ogaki-tandai.ac.jp の検索で学科別の「授業時間／授業時間割表」公式PDF（例: 令和5年度 授業時間割表 デザイン美術学科 design_20230401-2.pdf、幼児教育学科 child_20230401.pdf、令和8年度 11/3授業見学会時間割表 b0ade1a949564847efbe3dde235da2b2.pdf）が存在することを確認したが、design_20230401-2.pdf の取得が 504 upstream error（タイムアウト）で失敗。PDF取得失敗のリトライは行わない規則のため、時限時刻を数値として確認できず needsReview。次段では上記PDF（特に令和8年度の新しい時間割表）を再取得しヘッダーの時限時刻を確認する必要がある。",
+      "sourceUrl": "https://www.ogaki-tandai.ac.jp/wp-content/uploads/2023/03/design_20230401-2.pdf"
+    },
+    {
+      "university": "情報科学芸術大学院大学",
+      "campus": "情報科学芸術大学院大学",
+      "prefecture": "岐阜県",
+      "notes": "公式サイト・公式FAQ等を検索したが、1限の開始時刻・終了時刻を明記した公式ページまたは公式PDFを確認できなかった。",
+      "sourceUrl": "https://www.iamas.ac.jp/"
+    },
+    {
+      "university": "LEC東京リーガルマインド大学院大学",
+      "campus": "LEC東京リーガルマインド大学院大学（静岡県）",
+      "prefecture": "静岡県",
+      "notes": "新静岡駅187mの立地は資格予備校「LEC静岡本校」であり、LEC東京リーガルマインド大学院大学（専門職大学院）の校舎・キャンパスではない。公式大学サイト（lec.ac.jp）内検索でもキャンパス・時限・授業時間の記載はヒットせず。通信制大学院との確認も取れず、1限の開始・終了時刻を公式資料で確認できないためneedsReview。",
+      "sourceUrl": "https://www.lec-jp.com/school/shizuoka/"
+    },
+    {
+      "university": "放送大学",
+      "campus": "静岡学習センター",
+      "prefecture": "静岡県",
+      "notes": "公式ページに「1回90分の授業を7回、45分の授業を1回、計8回」との記述はあるが、1限（1時限目）の開始・終了時刻の明記はなし。時限時刻は別冊の『面接授業時間割表』PDFに記載される旨の案内のみで、静岡ブロック分の当該PDFは取得できず（九州・沖縄ブロック版のみ検索で確認）。開始・終了の両時刻を公式資料で確認できないためneedsReview。",
+      "sourceUrl": "https://www.sc.ouj.ac.jp/center/shizuoka/school/schooling.html"
+    },
+    {
+      "university": "信州大学",
+      "campus": "南信州・飯田サテライトキャンパス",
+      "prefecture": "長野県",
+      "notes": "信州大学本体の時限表を含む公式PDF（共通教育履修案内）の取得が504タイムアウトで失敗し、リトライ不可。shinshu-u.ac.jpドメイン内検索でも時限・授業時間の記載ページはヒットせず。加えて南信州・飯田サテライトキャンパスに通常の学部授業があり本体時限表が適用される根拠も確認できていないためneedsReview。",
+      "sourceUrl": "https://www.shinshu-u.ac.jp/faculty/general/uploads/2026rishuuannai.pdf"
+    },
+    {
+      "university": "総合研究大学院大学",
+      "campus": "総合研究大学院大学（静岡県）",
+      "prefecture": "静岡県",
+      "notes": "静岡県内の拠点は三島市の国立遺伝学研究所を主な研究場所とする遺伝学コース（5年一貫制博士課程・博士後期課程）。研究指導中心の大学院大学で、公式サイト（soken.ac.jp）内検索でも1限の開始・終了時刻を含む時限表・授業時間表は確認できず。開講科目一覧は年度別時間割表への言及があるものの古い情報のみで、時限時刻の明記なし。公式時限表を確認できないためneedsReview。",
+      "sourceUrl": "https://www.soken.ac.jp/prog/genetics/"
+    }
+  ],
+  "resultsSummary": {
+    "entriesBefore": 445,
+    "entriesAfter": 448,
+    "universitiesBefore": 302,
+    "universitiesAfter": 305,
+    "regionRanges": {
+      "kanto": {
+        "entries": 254,
+        "min": 1019,
+        "max": 1874,
+        "searched": 2033,
+        "universities": 167
+      },
+      "nagoya": {
+        "entries": 60,
+        "min": 372,
+        "max": 514,
+        "searched": 714,
+        "universities": 41
+      },
+      "kansai": {
+        "entries": 88,
+        "min": 761,
+        "max": 863,
+        "searched": 920,
+        "universities": 59
+      },
+      "chubu": {
+        "entries": 28,
+        "min": 36,
+        "max": 864,
+        "searched": 1343,
+        "universities": 28
+      },
+      "kyushu": {
+        "entries": 6,
+        "min": 38,
+        "max": 46,
+        "searched": 52,
+        "universities": 5
+      },
+      "tohoku": {
+        "entries": 7,
+        "min": 21,
+        "max": 25,
+        "searched": 44,
+        "universities": 5
+      },
+      "shikoku": {
+        "entries": 5,
+        "min": 67,
+        "max": 75,
+        "searched": 76,
+        "universities": 2
+      }
+    },
+    "newEntries": {
+      "count": 3,
+      "minReachable": 36,
+      "maxReachable": 101,
+      "totalReachableEntries": 237,
+      "chubu": {
+        "count": 3,
+        "min": 36,
+        "max": 101
+      }
+    },
+    "stationIndex": {
+      "stations": 3900,
+      "universityIds": 448,
+      "reachabilityEntries": 547017
+    },
+    "reachabilityReuse": {
+      "total": 448,
+      "reused": 445,
+      "recomputed": 3,
+      "reasons": {
+        "new": 3
+      }
+    }
+  }
+}
