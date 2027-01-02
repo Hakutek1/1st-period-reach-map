@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T15:17:07.224Z",
-  "phase": "全国横断の通学圏計算（阪堺電気軌道・山陽電気鉄道追加後・Phase 22・他地域駅の反映・日跨ぎ除外・当日04:00以降限定）",
+  "generatedAt": "2027-01-02T16:52:20.629Z",
+  "phase": "全国横断の通学圏計算（神戸電鉄・能勢電鉄追加後・Phase 23・他地域駅の反映・日跨ぎ除外・当日04:00以降限定）",
   "queryDate": "2026-12-18",
   "method": {
     "description": "主地域の計算結果を再利用し、300km以内の他地域鉄道駅からの到達を全国統合GTFSの逆CSA（時刻表スキャン）で計算。当日サービス日の04:00以降（当日始発の代替基準）の便のみを対象とし、前日深夜便・00〜03時台発・出発日と最終到着日が異なる日跨ぎ経路は除外。徒歩乗換は停留所間直線距離800m以内を1.2倍補正・時速4.8km換算。OTP全国グラフの結果と1大学で一致検証済み。",
@@ -23,11 +23,11 @@
   "gtfsBuild": {
     "dir": "transit/gtfs/japan_all",
     "zip": "transit/gtfs/japan_all.zip",
-    "stops": 48990,
-    "routes": 4916,
-    "trips": 253889,
-    "stopTimes": 4668915,
-    "railStops": 4372
+    "stops": 49044,
+    "routes": 4922,
+    "trips": 255929,
+    "stopTimes": 4689917,
+    "railStops": 4430
   },
   "otpValidation": {
     "note": "日跨ぎ除外前の検証として、OTP全国グラフ（旧ネットワーク時点）の大阪大学 豊中キャンパス到達199駅がすべて逆CSA結果に含まれることを確認した記録。現在は日跨ぎ・当日00〜03時台発を除外し当日04:00以降の便のみを表示する。OTP全国グラフは今回再構築していないため旧検証値。",
@@ -36,30 +36,30 @@
     "csaReachableAfterRestrictions": 18
   },
   "stats": {
-    "connections": 495333,
-    "walkingEdges": 149611,
-    "candidateOrigins": 602440,
-    "reachableOrigins": 38401,
+    "connections": 497854,
+    "walkingEdges": 149669,
+    "candidateOrigins": 607818,
+    "reachableOrigins": 38721,
     "excludedDayCrossing": 0,
     "excludedBeforeDayStart": 0,
     "candidatesByPrimaryRegion": {
       "kanto": 235116,
-      "nagoya": 201424,
+      "nagoya": 205194,
       "kansai": 89731,
-      "chubu": 70004,
+      "chubu": 71322,
       "kyushu": 532,
       "tohoku": 0,
-      "shikoku": 5633
+      "shikoku": 5923
     },
-    "reachStationKeys": 2798
+    "reachStationKeys": 2854
   },
   "dayStartRule": {
     "policy": "最初の乗車と最後の降車が異なる暦日の経路は範囲外。加えて当日00〜03時台発の便は除外し、当日04:00以降（当日始発の代替基準）の便のみを表示する。",
     "minDeparture": "04:00",
     "baseExcludedDayCrossing": 485,
     "baseExcludedBeforeDayStart": 946,
-    "crossReachableBeforeDayStartCutoff": 38401,
-    "crossReachableAfterDayStartCutoff": 38401,
+    "crossReachableBeforeDayStartCutoff": 38721,
+    "crossReachableAfterDayStartCutoff": 38721,
     "displayedDayCrossingRoutes": 0,
     "displayedBeforeDayStartRoutes": 0
   },
@@ -75,18 +75,18 @@
   "totals": {
     "entries": 461,
     "universities": 317,
-    "baseReachableEntriesRaw": 567798,
+    "baseReachableEntriesRaw": 572744,
     "baseExcludedDayCrossing": 485,
     "baseExcludedBeforeDayStart": 946,
-    "baseReachableEntriesDisplayed": 566367,
-    "crossReachableEntries": 38401,
-    "totalReachableEntries": 604768,
-    "crossCandidateOrigins": 602440,
-    "stationIndexStations": 4111,
-    "stationIndexReachEntries": 604768,
+    "baseReachableEntriesDisplayed": 571313,
+    "crossReachableEntries": 38721,
+    "totalReachableEntries": 610034,
+    "crossCandidateOrigins": 607818,
+    "stationIndexStations": 4169,
+    "stationIndexReachEntries": 610034,
     "stationIndexBefore": {
-      "stations": 3917,
-      "reachEntries": 556490
+      "stations": 4111,
+      "reachEntries": 604768
     }
   },
   "rangesBeforePrimaryOnly": {
@@ -109,10 +109,10 @@
     "kansai": {
       "entries": 88,
       "universities": 59,
-      "min": 864,
-      "max": 994,
-      "searchedMin": 1104,
-      "searchedMax": 1104
+      "min": 919,
+      "max": 1051,
+      "searchedMin": 1162,
+      "searchedMax": 1162
     },
     "chubu": {
       "entries": 32,
@@ -161,24 +161,24 @@
       "universities": 45,
       "min": 409,
       "max": 727,
-      "searchedMin": 3557,
-      "searchedMax": 3903
+      "searchedMin": 3615,
+      "searchedMax": 3961
     },
     "kansai": {
       "entries": 88,
       "universities": 59,
-      "min": 886,
-      "max": 1407,
-      "searchedMin": 2030,
-      "searchedMax": 2199
+      "min": 943,
+      "max": 1464,
+      "searchedMin": 2088,
+      "searchedMax": 2257
     },
     "chubu": {
       "entries": 32,
       "universities": 32,
       "min": 29,
-      "max": 1601,
-      "searchedMin": 2765,
-      "searchedMax": 3989
+      "max": 1624,
+      "searchedMin": 2823,
+      "searchedMax": 4047
     },
     "kyushu": {
       "entries": 7,
@@ -201,12 +201,12 @@
       "universities": 2,
       "min": 67,
       "max": 75,
-      "searchedMin": 1178,
-      "searchedMax": 1228
+      "searchedMin": 1236,
+      "searchedMax": 1286
     }
   },
   "osakaUniversityToyonaka": {
-    "baseReachable": 911,
+    "baseReachable": 966,
     "crossReachable": 18,
     "chubuExamples": [
       {
@@ -267,5 +267,5 @@
       }
     ]
   },
-  "note": "2027-01-02に阪堺電気軌道・山陽電気鉄道のGTFSを追加し、kansai_all・japan_allを再構築して主地域（関西88エントリ）と逆CSAクロスを再計算した。rangesBeforePrimaryOnlyは本フェーズの主地域のみ表示値、otpValidationはPhase 20（旧ネットワーク）時点の記録。"
+  "note": "2027-01-03に神戸電鉄・能勢電鉄のGTFSを追加し、kansai_all・japan_allを再構築して主地域（関西88エントリ）と逆CSAクロスを再計算した。rangesBeforePrimaryOnlyは本フェーズの主地域のみ表示値、otpValidationはPhase 20（旧ネットワーク）時点の記録。"
 }

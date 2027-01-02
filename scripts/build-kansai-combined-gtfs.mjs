@@ -71,7 +71,7 @@ function readFeed(dir) {
   };
 }
 
-const EXTRA_RAIL_FEEDS = ['osaka_metro', 'keihan', 'hankyu', 'hanshin', 'jrwest_kansai', 'kyoto_subway', 'kobe_subway', 'nankai', 'semboku', 'hankai', 'sanyo'];
+const EXTRA_RAIL_FEEDS = ['osaka_metro', 'keihan', 'hankyu', 'hanshin', 'jrwest_kansai', 'kyoto_subway', 'kobe_subway', 'nankai', 'semboku', 'hankai', 'sanyo', 'shintetsu', 'noseden'];
 const FEED_NAMES = ['kintetsu', ...EXTRA_RAIL_FEEDS, ...FEEDS.map((feed) => feed.name)];
 const feeds = FEED_NAMES.map((name) => ({name, dir: path.join(GTFS, name)}))
   .filter((f) => fs.existsSync(path.join(f.dir, 'stops.txt')))
@@ -325,6 +325,8 @@ const FEED_LABELS = {
   semboku: '泉北高速鉄道',
   hankai: '阪堺電気軌道（阪堺線・上町線）',
   sanyo: '山陽電気鉄道（本線・網干線）',
+  shintetsu: '神戸電鉄（有馬線・有馬・三田線・粟生線・公園都市線）',
+  noseden: '能勢電鉄（妙見線・日生線）',
 };
 function feedLabel(name) {
   if (FEED_LABELS[name]) return FEED_LABELS[name];

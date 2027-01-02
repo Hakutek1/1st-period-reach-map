@@ -1,0 +1,239 @@
+{
+  "generatedAt": "2027-01-02T16:28:33.968Z",
+  "source": "https://noseden.hankyu.co.jp/railway/station.html -> https://noseden.ekitan.com/norikae/timetable/station/{code}/{dir}?dw={0|1} (official station timetables, revised 2025-02-22)",
+  "pagesParsed": 56,
+  "parseWarnings": [],
+  "routes": {
+    "NS_MYOKEN|weekday|out": {
+      "trips": 105,
+      "stopTimes": 534,
+      "matched": 324,
+      "startedMid": 104,
+      "closedEst": 0,
+      "closedAtDest": 105,
+      "dropped": 0,
+      "depTotal": 429,
+      "gaps": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        3,
+        1,
+        3,
+        1,
+        3,
+        2,
+        2
+      ]
+    },
+    "NS_MYOKEN|weekday|in": {
+      "trips": 105,
+      "stopTimes": 525,
+      "matched": 315,
+      "startedMid": 0,
+      "closedEst": 0,
+      "closedAtDest": 105,
+      "dropped": 0,
+      "depTotal": 420,
+      "gaps": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "NS_MYOKEN|holiday|out": {
+      "trips": 102,
+      "stopTimes": 519,
+      "matched": 315,
+      "startedMid": 101,
+      "closedEst": 0,
+      "closedAtDest": 102,
+      "dropped": 0,
+      "depTotal": 417,
+      "gaps": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2,
+        2,
+        2,
+        1,
+        3,
+        2,
+        2
+      ]
+    },
+    "NS_MYOKEN|holiday|in": {
+      "trips": 103,
+      "stopTimes": 515,
+      "matched": 309,
+      "startedMid": 0,
+      "closedEst": 0,
+      "closedAtDest": 103,
+      "dropped": 0,
+      "depTotal": 412,
+      "gaps": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "NS_NISSEI|weekday|out": {
+      "trips": 111,
+      "stopTimes": 1185,
+      "matched": 963,
+      "startedMid": 4,
+      "closedEst": 0,
+      "closedAtDest": 111,
+      "dropped": 0,
+      "depTotal": 1074,
+      "gaps": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "NS_NISSEI|weekday|in": {
+      "trips": 110,
+      "stopTimes": 1197,
+      "matched": 977,
+      "startedMid": 1,
+      "closedEst": 0,
+      "closedAtDest": 110,
+      "dropped": 0,
+      "depTotal": 1087,
+      "gaps": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    "NS_NISSEI|holiday|out": {
+      "trips": 105,
+      "stopTimes": 1110,
+      "matched": 900,
+      "startedMid": 5,
+      "closedEst": 0,
+      "closedAtDest": 105,
+      "dropped": 0,
+      "depTotal": 1005,
+      "gaps": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "NS_NISSEI|holiday|in": {
+      "trips": 102,
+      "stopTimes": 1113,
+      "matched": 909,
+      "startedMid": 0,
+      "closedEst": 0,
+      "closedAtDest": 102,
+      "dropped": 0,
+      "depTotal": 1011,
+      "gaps": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1
+      ]
+    }
+  },
+  "types": {
+    "included": {
+      "普通": 7736
+    },
+    "excluded": {
+      "日生エクスプレス：山下・畦野・平野に停車": 49,
+      "日生エクスプレス：山下・畦野・平野・川西能勢口・池田・石橋阪大前・十三に停車": 28
+    },
+    "routeExcluded": {
+      "NS_MYOKEN|out|weekday|日生中央": 963,
+      "NS_MYOKEN|out|holiday|日生中央": 900,
+      "NS_NISSEI|out|weekday|妙見口": 9,
+      "NS_NISSEI|out|holiday|妙見口": 9
+    },
+    "unknownDest": {}
+  },
+  "coverageMissing": {},
+  "coordinatePicks": [
+    {
+      "routeId": "NS_MYOKEN",
+      "name": "川西能勢口",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.827561,
+        "lon": 135.414268
+      },
+      "kmFromPrevious": 0
+    },
+    {
+      "routeId": "NS_MYOKEN",
+      "name": "平野",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.868809,
+        "lon": 135.41735
+      },
+      "kmFromPrevious": 0.9
+    }
+  ],
+  "warnings": [],
+  "totalTrips": 843,
+  "totalStopTimes": 6698,
+  "stops": 25
+}

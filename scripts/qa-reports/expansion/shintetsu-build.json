@@ -1,0 +1,773 @@
+{
+  "generatedAt": "2027-01-02T16:21:51.362Z",
+  "source": "https://www.shintetsu.co.jp/railway/schedule/ (official train-by-train timetable PDFs, revised 2025-03-15)",
+  "files": [
+    {
+      "name": "hei_ari_up",
+      "pages": 9,
+      "trains": 165,
+      "types": {
+        "普通": 144,
+        "準急": 18,
+        "特快速": 2,
+        "急行": 1
+      },
+      "directions": {
+        "up": 165
+      },
+      "warnings": 0,
+      "sampleWarnings": [],
+      "pageHeaders": [
+        {
+          "page": 1,
+          "up": true,
+          "down": false,
+          "trains": 19
+        },
+        {
+          "page": 2,
+          "up": true,
+          "down": false,
+          "trains": 20
+        },
+        {
+          "page": 3,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 4,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 5,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 6,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 7,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 8,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 9,
+          "up": true,
+          "down": false,
+          "trains": 0
+        }
+      ]
+    },
+    {
+      "name": "hei_ari_down",
+      "pages": 9,
+      "trains": 166,
+      "types": {
+        "普通": 110,
+        "準急": 54,
+        "急行": 2
+      },
+      "directions": {
+        "down": 166
+      },
+      "warnings": 0,
+      "sampleWarnings": [],
+      "pageHeaders": [
+        {
+          "page": 1,
+          "up": false,
+          "down": true,
+          "trains": 19
+        },
+        {
+          "page": 2,
+          "up": false,
+          "down": true,
+          "trains": 21
+        },
+        {
+          "page": 3,
+          "up": false,
+          "down": true,
+          "trains": 21
+        },
+        {
+          "page": 4,
+          "up": false,
+          "down": true,
+          "trains": 21
+        },
+        {
+          "page": 5,
+          "up": false,
+          "down": true,
+          "trains": 21
+        },
+        {
+          "page": 6,
+          "up": false,
+          "down": true,
+          "trains": 21
+        },
+        {
+          "page": 7,
+          "up": false,
+          "down": true,
+          "trains": 21
+        },
+        {
+          "page": 8,
+          "up": false,
+          "down": true,
+          "trains": 21
+        },
+        {
+          "page": 9,
+          "up": false,
+          "down": true,
+          "trains": 0
+        }
+      ]
+    },
+    {
+      "name": "kyu_ari_up",
+      "pages": 9,
+      "trains": 165,
+      "types": {
+        "普通": 150,
+        "準急": 12,
+        "急行": 3
+      },
+      "directions": {
+        "up": 165
+      },
+      "warnings": 0,
+      "sampleWarnings": [],
+      "pageHeaders": [
+        {
+          "page": 1,
+          "up": true,
+          "down": false,
+          "trains": 19
+        },
+        {
+          "page": 2,
+          "up": true,
+          "down": false,
+          "trains": 20
+        },
+        {
+          "page": 3,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 4,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 5,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 6,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 7,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 8,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 9,
+          "up": true,
+          "down": false,
+          "trains": 0
+        }
+      ]
+    },
+    {
+      "name": "kyu_ari_down",
+      "pages": 9,
+      "trains": 157,
+      "types": {
+        "普通": 105,
+        "準急": 52
+      },
+      "directions": {
+        "down": 157
+      },
+      "warnings": 0,
+      "sampleWarnings": [],
+      "pageHeaders": [
+        {
+          "page": 1,
+          "up": false,
+          "down": true,
+          "trains": 18
+        },
+        {
+          "page": 2,
+          "up": false,
+          "down": true,
+          "trains": 19
+        },
+        {
+          "page": 3,
+          "up": false,
+          "down": true,
+          "trains": 20
+        },
+        {
+          "page": 4,
+          "up": false,
+          "down": true,
+          "trains": 20
+        },
+        {
+          "page": 5,
+          "up": false,
+          "down": true,
+          "trains": 20
+        },
+        {
+          "page": 6,
+          "up": false,
+          "down": true,
+          "trains": 20
+        },
+        {
+          "page": 7,
+          "up": false,
+          "down": true,
+          "trains": 20
+        },
+        {
+          "page": 8,
+          "up": false,
+          "down": true,
+          "trains": 20
+        },
+        {
+          "page": 9,
+          "up": false,
+          "down": true,
+          "trains": 0
+        }
+      ]
+    },
+    {
+      "name": "hei_ao_up",
+      "pages": 4,
+      "trains": 75,
+      "types": {
+        "普通": 33,
+        "準急": 42
+      },
+      "directions": {
+        "up": 75
+      },
+      "warnings": 0,
+      "sampleWarnings": [],
+      "pageHeaders": [
+        {
+          "page": 1,
+          "up": true,
+          "down": false,
+          "trains": 19
+        },
+        {
+          "page": 2,
+          "up": true,
+          "down": false,
+          "trains": 19
+        },
+        {
+          "page": 3,
+          "up": true,
+          "down": false,
+          "trains": 19
+        },
+        {
+          "page": 4,
+          "up": true,
+          "down": false,
+          "trains": 18
+        }
+      ]
+    },
+    {
+      "name": "hei_ao_down",
+      "pages": 4,
+      "trains": 75,
+      "types": {
+        "普通": 69,
+        "準急": 6
+      },
+      "directions": {
+        "down": 75
+      },
+      "warnings": 0,
+      "sampleWarnings": [],
+      "pageHeaders": [
+        {
+          "page": 1,
+          "up": false,
+          "down": true,
+          "trains": 19
+        },
+        {
+          "page": 2,
+          "up": false,
+          "down": true,
+          "trains": 19
+        },
+        {
+          "page": 3,
+          "up": false,
+          "down": true,
+          "trains": 19
+        },
+        {
+          "page": 4,
+          "up": false,
+          "down": true,
+          "trains": 18
+        }
+      ]
+    },
+    {
+      "name": "kyu_ao_up",
+      "pages": 4,
+      "trains": 61,
+      "types": {
+        "普通": 20,
+        "準急": 41
+      },
+      "directions": {
+        "up": 61
+      },
+      "warnings": 0,
+      "sampleWarnings": [],
+      "pageHeaders": [
+        {
+          "page": 1,
+          "up": true,
+          "down": false,
+          "trains": 19
+        },
+        {
+          "page": 2,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 3,
+          "up": true,
+          "down": false,
+          "trains": 21
+        },
+        {
+          "page": 4,
+          "up": true,
+          "down": false,
+          "trains": 0
+        }
+      ]
+    },
+    {
+      "name": "kyu_ao_down",
+      "pages": 4,
+      "trains": 57,
+      "types": {
+        "普通": 57
+      },
+      "directions": {
+        "down": 57
+      },
+      "warnings": 0,
+      "sampleWarnings": [],
+      "pageHeaders": [
+        {
+          "page": 1,
+          "up": false,
+          "down": true,
+          "trains": 19
+        },
+        {
+          "page": 2,
+          "up": false,
+          "down": true,
+          "trains": 19
+        },
+        {
+          "page": 3,
+          "up": false,
+          "down": true,
+          "trains": 19
+        },
+        {
+          "page": 4,
+          "up": false,
+          "down": true,
+          "trains": 0
+        }
+      ]
+    },
+    {
+      "name": "hei_kou",
+      "pages": 4,
+      "trains": 156,
+      "types": {
+        "普通": 156
+      },
+      "directions": {
+        "up": 78,
+        "down": 78
+      },
+      "warnings": 0,
+      "sampleWarnings": [],
+      "pageHeaders": [
+        {
+          "page": 1,
+          "up": true,
+          "down": false,
+          "trains": 36
+        },
+        {
+          "page": 2,
+          "up": true,
+          "down": false,
+          "trains": 40
+        },
+        {
+          "page": 3,
+          "up": true,
+          "down": false,
+          "trains": 40
+        },
+        {
+          "page": 4,
+          "up": true,
+          "down": false,
+          "trains": 40
+        }
+      ]
+    },
+    {
+      "name": "kyu_kou",
+      "pages": 4,
+      "trains": 120,
+      "types": {
+        "普通": 120
+      },
+      "directions": {
+        "up": 60,
+        "down": 60
+      },
+      "warnings": 0,
+      "sampleWarnings": [],
+      "pageHeaders": [
+        {
+          "page": 1,
+          "up": true,
+          "down": false,
+          "trains": 38
+        },
+        {
+          "page": 2,
+          "up": true,
+          "down": false,
+          "trains": 40
+        },
+        {
+          "page": 3,
+          "up": true,
+          "down": false,
+          "trains": 42
+        },
+        {
+          "page": 4,
+          "up": true,
+          "down": false,
+          "trains": 0
+        }
+      ]
+    }
+  ],
+  "routes": {
+    "ST_SANDA|weekday|up": {
+      "trips": 91,
+      "stopTimes": 1834,
+      "types": {
+        "普通": 70,
+        "準急": 18,
+        "特快速": 2,
+        "急行": 1
+      },
+      "skippedStops": 0
+    },
+    "ST_ARIMA|weekday|up": {
+      "trips": 74,
+      "stopTimes": 218,
+      "types": {
+        "普通": 74
+      },
+      "skippedStops": 0
+    },
+    "ST_SANDA|weekday|down": {
+      "trips": 91,
+      "stopTimes": 1802,
+      "types": {
+        "普通": 36,
+        "準急": 53,
+        "急行": 2
+      },
+      "skippedStops": 0
+    },
+    "ST_ARIMA|weekday|down": {
+      "trips": 75,
+      "stopTimes": 213,
+      "types": {
+        "普通": 74,
+        "準急": 1
+      },
+      "skippedStops": 0
+    },
+    "ST_SANDA|holiday|up": {
+      "trips": 90,
+      "stopTimes": 1833,
+      "types": {
+        "普通": 75,
+        "準急": 12,
+        "急行": 3
+      },
+      "skippedStops": 0
+    },
+    "ST_ARIMA|holiday|up": {
+      "trips": 75,
+      "stopTimes": 196,
+      "types": {
+        "普通": 75
+      },
+      "skippedStops": 0
+    },
+    "ST_SANDA|holiday|down": {
+      "trips": 83,
+      "stopTimes": 1730,
+      "types": {
+        "普通": 31,
+        "準急": 52
+      },
+      "skippedStops": 0
+    },
+    "ST_ARIMA|holiday|down": {
+      "trips": 74,
+      "stopTimes": 185,
+      "types": {
+        "普通": 74
+      },
+      "skippedStops": 0
+    },
+    "ST_AO|weekday|up": {
+      "trips": 75,
+      "stopTimes": 1262,
+      "types": {
+        "普通": 33,
+        "準急": 42
+      },
+      "skippedStops": 0
+    },
+    "ST_AO|weekday|down": {
+      "trips": 75,
+      "stopTimes": 1324,
+      "types": {
+        "普通": 69,
+        "準急": 6
+      },
+      "skippedStops": 0
+    },
+    "ST_AO|holiday|up": {
+      "trips": 61,
+      "stopTimes": 1024,
+      "types": {
+        "普通": 20,
+        "準急": 41
+      },
+      "skippedStops": 0
+    },
+    "ST_AO|holiday|down": {
+      "trips": 57,
+      "stopTimes": 1027,
+      "types": {
+        "普通": 57
+      },
+      "skippedStops": 0
+    },
+    "ST_KOU|weekday|up": {
+      "trips": 78,
+      "stopTimes": 468,
+      "types": {
+        "普通": 78
+      },
+      "skippedStops": 0
+    },
+    "ST_KOU|weekday|down": {
+      "trips": 78,
+      "stopTimes": 468,
+      "types": {
+        "普通": 78
+      },
+      "skippedStops": 0
+    },
+    "ST_KOU|holiday|up": {
+      "trips": 60,
+      "stopTimes": 360,
+      "types": {
+        "普通": 60
+      },
+      "skippedStops": 0
+    },
+    "ST_KOU|holiday|down": {
+      "trips": 60,
+      "stopTimes": 360,
+      "types": {
+        "普通": 60
+      },
+      "skippedStops": 0
+    }
+  },
+  "types": {
+    "普通": 964,
+    "準急": 225,
+    "特快速": 2,
+    "急行": 6
+  },
+  "coverageMissing": {},
+  "coordinatePicks": [
+    {
+      "routeId": "ST_ARIMA",
+      "name": "丸山",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.685798,
+        "lon": 135.144156
+      },
+      "kmFromPrevious": 0.7
+    },
+    {
+      "routeId": "ST_ARIMA",
+      "name": "有馬温泉",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.799256,
+        "lon": 135.246275
+      },
+      "kmFromPrevious": 2.4
+    },
+    {
+      "routeId": "ST_SANDA",
+      "name": "横山",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.876858,
+        "lon": 135.220006
+      },
+      "kmFromPrevious": 1.3
+    },
+    {
+      "routeId": "ST_SANDA",
+      "name": "三田",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.888358,
+        "lon": 135.230272
+      },
+      "kmFromPrevious": 0.7
+    },
+    {
+      "routeId": "ST_AO",
+      "name": "木津",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.744181,
+        "lon": 135.088351
+      },
+      "kmFromPrevious": 3
+    },
+    {
+      "routeId": "ST_AO",
+      "name": "木幡",
+      "candidates": 3,
+      "chosen": {
+        "lat": 34.748642,
+        "lon": 135.07088
+      },
+      "kmFromPrevious": 1.7
+    },
+    {
+      "routeId": "ST_AO",
+      "name": "市場",
+      "candidates": 2,
+      "chosen": {
+        "lat": 34.824335,
+        "lon": 134.944488
+      },
+      "kmFromPrevious": 0.6
+    },
+    {
+      "routeId": "ST_AO",
+      "name": "小野",
+      "candidates": 3,
+      "chosen": {
+        "lat": 34.843083,
+        "lon": 134.934391
+      },
+      "kmFromPrevious": 2.3
+    }
+  ],
+  "warnings": [
+    {
+      "type": "普通に通過駅あり",
+      "file": "kyu_ari_up",
+      "origin": "三田",
+      "destination": "新開地",
+      "n": 23
+    }
+  ],
+  "impossible": [],
+  "totalTrips": 1197,
+  "totalStopTimes": 14304,
+  "stops": 71
+}

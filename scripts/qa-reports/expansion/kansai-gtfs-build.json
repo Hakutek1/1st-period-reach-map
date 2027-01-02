@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-02T14:44:34.540Z",
+  "generatedAt": "2027-01-02T16:24:41.578Z",
   "region": "kansai",
-  "stops": 6401,
-  "railStops": 1104,
-  "mergedClusters": 2975,
-  "feedCount": 64,
+  "stops": 6455,
+  "railStops": 1162,
+  "mergedClusters": 3003,
+  "feedCount": 66,
   "feeds": [
     "kintetsu",
     "osaka_metro",
@@ -18,6 +18,8 @@
     "semboku",
     "hankai",
     "sanyo",
+    "shintetsu",
+    "noseden",
     "ks-omihachimancity-akakonbus",
     "ks-rittocity-rittoukurichanbus",
     "ks-shiga-konancity-konansimegurukun",
@@ -71,12 +73,12 @@
     "ks-rinkan-koyasan",
     "ks-aridagawatown-aridagawatownbus"
   ],
-  "routes": 438,
-  "trips": 45978,
-  "stopTimes": 650713,
-  "calendarServices": 258,
+  "routes": 444,
+  "trips": 48018,
+  "stopTimes": 671715,
+  "calendarServices": 262,
   "calendarDates": 11342,
-  "zipBytes": 4690371,
+  "zipBytes": 4832865,
   "feedSummaries": [
     {
       "name": "kintetsu",
@@ -161,6 +163,20 @@
       "routes": 2,
       "trips": 920,
       "stopTimes": 15796
+    },
+    {
+      "name": "shintetsu",
+      "stops": 71,
+      "routes": 4,
+      "trips": 1197,
+      "stopTimes": 14304
+    },
+    {
+      "name": "noseden",
+      "stops": 25,
+      "routes": 2,
+      "trips": 843,
+      "stopTimes": 6698
     },
     {
       "name": "ks-omihachimancity-akakonbus",

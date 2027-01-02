@@ -116,7 +116,9 @@ export function writeFeed({dirName, stopList, routes, calendar, trips, attributi
   for (const t of trips) {
     tripRows.push([t.routeId, t.serviceId, t.id, t.directionId ?? '0', t.headsign ?? '']);
     t.stops.forEach((st, i) => {
-      stRows.push([t.id, fmtTime(st.minutes), fmtTime(st.minutes), st.stopId, String(i + 1)]);
+      const arrMin = st.arrivalMinutes ?? st.minutes;
+      const depMin = st.departureMinutes ?? st.minutes;
+      stRows.push([t.id, fmtTime(arrMin), fmtTime(depMin), st.stopId, String(i + 1)]);
     });
   }
   const feedInfo = [['feed_publisher_name', 'feed_publisher_url', 'feed_lang', 'feed_start_date', 'feed_end_date', 'feed_version'], ['1限リーチマップ', 'http://localhost/', 'ja', startDate, endDate, feedVersion]];

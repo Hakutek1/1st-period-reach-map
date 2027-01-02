@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-02T14:48:35.249Z",
+  "generatedAt": "2027-01-02T16:51:39.496Z",
   "output": {
     "dir": "transit/gtfs/japan_all",
     "zip": "transit/gtfs/japan_all.zip",
-    "stops": 48990,
-    "routes": 4916,
-    "trips": 253889,
-    "stopTimes": 4668915,
-    "railStops": 4372
+    "stops": 49044,
+    "routes": 4922,
+    "trips": 255929,
+    "stopTimes": 4689917,
+    "railStops": 4430
   },
   "sources": [
     {
@@ -50,16 +50,16 @@
     }
   ],
   "stopClustering": {
-    "sourceStops": 50150,
-    "validSourceStops": 50150,
+    "sourceStops": 50204,
+    "validSourceStops": 50204,
     "invalidStops": 0,
-    "outputStops": 48990,
+    "outputStops": 49044,
     "mergedStopClusters": 648,
     "crossRegionStopClusters": 306,
     "missingRailStops": 0,
     "railByRegion": {
       "kanto": 2050,
-      "kansai": 1104,
+      "kansai": 1162,
       "chubu": 1046,
       "kyushu": 52,
       "tohoku": 44,
@@ -69,19 +69,19 @@
   "counts": {
     "sourceStopsByRegion": {
       "kanto": 2895,
-      "kansai": 6401,
+      "kansai": 6455,
       "chubu": 18630,
       "kyushu": 8230,
       "tohoku": 7454,
       "shikoku": 6540
     },
     "outputByTable": {
-      "agency": 444,
-      "routes": 4916,
-      "trips": 253889,
-      "calendar": 1871,
+      "agency": 446,
+      "routes": 4922,
+      "trips": 255929,
+      "calendar": 1875,
       "calendar_dates": 60428,
-      "stop_times": 4668915
+      "stop_times": 4689917
     },
     "missingStopReferences": 0,
     "regions": {
@@ -123,24 +123,24 @@
       "kansai": {
         "tables": {
           "agency": {
-            "source": 68,
+            "source": 70,
             "skipped": 0,
-            "written": 68
+            "written": 70
           },
           "routes": {
-            "source": 438,
+            "source": 444,
             "skipped": 0,
-            "written": 438
+            "written": 444
           },
           "trips": {
-            "source": 45978,
+            "source": 48018,
             "skipped": 0,
-            "written": 45978
+            "written": 48018
           },
           "calendar": {
-            "source": 258,
+            "source": 262,
             "skipped": 0,
-            "written": 258
+            "written": 262
           },
           "calendar_dates": {
             "source": 11342,
@@ -148,9 +148,9 @@
             "written": 11342
           },
           "stop_times": {
-            "source": 650713,
+            "source": 671715,
             "skipped": 0,
-            "written": 650713
+            "written": 671715
           }
         },
         "skipped": {}
