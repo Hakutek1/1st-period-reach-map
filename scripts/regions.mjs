@@ -56,7 +56,7 @@ export const REGIONS = {
     port: envPort('KANSAI_OTP_PORT', 8082),
     heap: '6g',
     railStopsFile: path.join(ROOT, 'transit/gtfs/kansai_all.rail-stops.json'),
-    description: '関西圏（近鉄・大阪メトロ・京阪・阪急・阪神・JR西日本近畿8路線グループ・京都市営地下鉄・神戸市営地下鉄・南海・泉北高速・関西圏オープンGTFS）',
+    description: '関西圏（近鉄・大阪メトロ・京阪・阪急・阪神・JR西日本近畿8路線グループ・京都市営地下鉄・神戸市営地下鉄・南海・泉北高速・阪堺電気軌道・山陽電気鉄道・関西圏オープンGTFS）',
     sources: [
       {name: '近鉄（鉄道線20路線）', license: '公式時刻表をGTFS化（非公式）'},
       {name: '大阪メトロ・北大阪急行（9路線）', license: '公式サイト時刻表をGTFS化（非公式）'},
@@ -68,6 +68,8 @@ export const REGIONS = {
       {name: '神戸市営地下鉄（西神・山手線・北神線・海岸線）', license: '公式サイト時刻表をGTFS化（非公式）'},
       {name: '南海電気鉄道（南海本線・空港線・高野線・汐見橋線・加太線・多奈川線・高師浜線・和歌山港線）', license: '公式駅別標準時刻表PDFをGTFS化（非公式）'},
       {name: '泉北高速鉄道（泉北線）', license: '公式駅別標準時刻表PDFをGTFS化（非公式）'},
+      {name: '阪堺電気軌道（阪堺線・上町線）', license: '公式停留場別時刻表HTMLをGTFS化（非公式）'},
+      {name: '山陽電気鉄道（本線・網干線）', license: '公式時刻表検索PDFをGTFS化（非公式）'},
       {name: '関西圏オープンGTFS 52フィード', license: 'CC BY 4.0 / CC BY 2.1 JP / CC0 1.0'},
     ],
   },
